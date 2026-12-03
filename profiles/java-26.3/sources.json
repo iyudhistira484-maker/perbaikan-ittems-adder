@@ -1,0 +1,18 @@
+{
+  "minecraft_version": "26.3",
+  "edition": "Java",
+  "resource_pack_format": [97, 1],
+  "metadata_source": "https://github.com/misode/mcmeta/blob/26.3-summary/version.json",
+  "asset_reference_root": "https://github.com/misode/mcmeta/tree/26.3-assets/assets/minecraft",
+  "reference_notice": "The small vanilla item definitions, parent models, atlas definitions and shader references in reference/ come from the version-pinned extracted Minecraft assets, not from ItemsAdder. Kept locally so migration and texture dependency audits are reproducible without a network request. Vanilla item fallbacks preserve dyes and trims; the leash shader is ported against this exact client interface. The file index establishes vanilla resource existence, not successful rendering.",
+  "texture_audit_reference_tree": "79962f2b091fb6213b425b277a8725d737f3def8",
+  "texture_audit_reference_index": "reference/vanilla-file-index.json",
+  "texture_audit_reference_assets": "reference/audit-vanilla/",
+  "pack_metadata_schema": "https://github.com/SpyglassMC/vanilla-mcdoc/blob/main/java/pack.mcdoc",
+  "item_definition_schema": "https://github.com/SpyglassMC/vanilla-mcdoc/blob/main/java/assets/item_definition.mcdoc",
+  "itemsadder_modern_items": "https://github.com/LoneDev6/Wiki-ItemsAdder/blob/4c214199685f4380ac0f7be0ab9f77415a033921/adding-content/items/modern-items-creation.md",
+  "itemsadder_equipment": "https://github.com/LoneDev6/Wiki-ItemsAdder/blob/4c214199685f4380ac0f7be0ab9f77415a033921/adding-content/items/armors.md",
+  "itemsadder_support_tracking": "https://github.com/PluginBugs/Issues-ItemsAdder/issues/5527",
+  "itemsadder_26_3_external_host_report": "https://github.com/PluginBugs/Issues-ItemsAdder/issues/5603",
+  "plugin_notice": "These sources document the configuration and report 26.3 deployments, not a successful test of an ItemsAdder JAR in this workspace. Use an official build explicitly supporting 26.3 and the dependencies required by that exact build. The old 3.5.1 JAR/config is not a 26.3 runtime."
+}

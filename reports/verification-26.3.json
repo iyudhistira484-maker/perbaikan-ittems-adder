@@ -1,0 +1,42 @@
+{
+  "target": "Minecraft Java 26.3 server and client",
+  "resource_pack_format": [
+    97,
+    1
+  ],
+  "artifact": "deliverables/ItemsAdder-SERVER-FILES-26.3.zip",
+  "artifact_sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+  "artifact_bytes": 16602795,
+  "artifact_files": 4831,
+  "artifact_type": "server-source-files (NOT generated.zip)",
+  "source_tree_1_20_1_sha256": "f41c8a2ffebd6629aa27568a8c69487111fdf02eb6420939873daad7fa2d16f1",
+  "source_tree_1_20_1_unchanged": true,
+  "old_1_20_1_bundle_sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+  "old_1_20_1_bundle_unchanged": true,
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "run": 81,
+    "failures": 0,
+    "errors": 0
+  },
+  "source_validation": {
+    "errors": 0,
+    "warnings": 163,
+    "unique_items": 1055,
+    "modern_item_definitions": 1065,
+    "native_equipment_sets": 4,
+    "armor_items": 16,
+    "json_checked": 2319,
+    "png_checked": 2110
+  },
+  "archive_crc_check_passed": true,
+  "separate_directory_rebuild_byte_identical": true,
+  "plugin_jars_included": false,
+  "plugin_runtime_tested": false,
+  "plugin_iazip_executed": false,
+  "minecraft_client_tested": false,
+  "gpu_shader_compilation_tested": false,
+  "hosted_zip_updated_or_verified": false,
+  "acceptance_criterion_complete": false,
+  "remaining": "Install an official ItemsAdder build explicitly supporting 26.3 with its required dependencies and fresh config, generate /iazip output, update hosting, and verify the same generated ZIP in a real Java 26.3 client. Missing original artwork remains reported, not fabricated."
+}

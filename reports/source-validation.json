@@ -1,0 +1,924 @@
+{
+  "target": "ItemsAdder",
+  "mode": "source",
+  "minecraft_target": "Java 1.20.1",
+  "static_checks_passed": true,
+  "minecraft_client_tested": false,
+  "notice": "Static checks only. A real client download and resource reload are still required.",
+  "stats": {
+    "unique_items": 1055,
+    "explicit_material_id_pairs": 981,
+    "asset_paths_in_inventory": 3637,
+    "json_files_checked": 1228,
+    "png_files_checked": 2102,
+    "texture_frame_pixels_upper_bound": 87834718
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "external_host_not_verified",
+      "path": "ItemsAdder/config.yml",
+      "message": "Changing source files does not update the hosted ZIP. Build /iazip, upload the new generated.zip, then verify the URL against that file."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/LostAssets_ClassPack_01_Swordmaster/assets",
+      "message": "Raw assets outside resourcepack/; not assumed to be loaded by /iazip. Kept unchanged to avoid activating conflicting packs."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/LostAssets_ClassPack_02_Bucaneer/assets",
+      "message": "Raw assets outside resourcepack/; not assumed to be loaded by /iazip. Kept unchanged to avoid activating conflicting packs."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/LostAssets_ClassPack_02_Bucaneer/assets/minecraft/models/item/paper.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/paper.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/LostAssets_ClassPack_02_Bucaneer/assets/minecraft/models/item/stone_sword.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/stone_sword.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/LostAssets_ClassPack_04_Revenant/assets",
+      "message": "Raw assets outside resourcepack/; not assumed to be loaded by /iazip. Kept unchanged to avoid activating conflicting packs."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/LostAssets_ClassPack_04_Revenant/assets/minecraft/models/item/paper.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/paper.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/LostAssets_ClassPack_04_Revenant/assets/minecraft/models/item/stone_sword.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/stone_sword.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/null/resourcepack/assets/minecraft/models/item/paper.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/paper.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/null/resourcepack/assets/minecraft/models/item/stone_sword.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/stone_sword.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/persona/assets",
+      "message": "Raw assets outside resourcepack/; not assumed to be loaded by /iazip. Kept unchanged to avoid activating conflicting packs."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ʙᴏᴡ/assets",
+      "message": "Raw assets outside resourcepack/; not assumed to be loaded by /iazip. Kept unchanged to avoid activating conflicting packs."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ʙᴏᴡ/assets/minecraft/models/item/coal.json",
+      "message": "Also supplied by contents/null/resourcepack/assets/minecraft/models/item/coal.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ʙᴏᴡ/assets/minecraft/models/item/paper.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/paper.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ʙᴏᴡ/assets/minecraft/models/null_model/null_bow.json",
+      "message": "Also supplied by contents/null/resourcepack/assets/minecraft/models/null_model/null_bow.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ʙᴏᴡ/assets/minecraft/models/null_model/void_circle_3.json",
+      "message": "Also supplied by contents/null/resourcepack/assets/minecraft/models/null_model/void_circle_3.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "asset_merge_conflict",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/item/paper.json",
+      "message": "Also supplied by contents/LostAssets_ClassPack_01_Swordmaster/assets/minecraft/models/item/paper.json; inspect the final /iazip result (no arbitrary winner is claimed)."
+    },
+    {
+      "code": "legacy_layout",
+      "path": "contents/vladimir/resource_pack",
+      "message": "Not the standard resourcepack/ layout; confirm whether this is included by your ItemsAdder version."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_arcane_devastation -> assets/archmage/models/archmage_model/icon_arcane_devastation.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_arcane_shield -> assets/archmage/models/archmage_model/icon_arcane_shield.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_arcane_slash -> assets/archmage/models/archmage_model/icon_arcane_slash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_blizzard -> assets/archmage/models/archmage_model/icon_blizzard.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_chains_of_void -> assets/archmage/models/archmage_model/icon_chains_of_void.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_cloak_of_hastur -> assets/archmage/models/archmage_model/icon_cloak_of_hastur.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/archmage/configs/archmage/archmage.yml",
+      "message": "archmage:icon_meteor_storm -> assets/archmage/models/archmage_model/icon_meteor_storm.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_arctic_charge -> assets/arctic_knight/models/arctic_knight_model/icon_arctic_charge.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_frost_strike -> assets/arctic_knight/models/arctic_knight_model/icon_frost_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_frostbite -> assets/arctic_knight/models/arctic_knight_model/icon_frostbite.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_frozen_shield -> assets/arctic_knight/models/arctic_knight_model/icon_frozen_shield.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_glacial_impalement -> assets/arctic_knight/models/arctic_knight_model/icon_glacial_impalement.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_glacier_smash -> assets/arctic_knight/models/arctic_knight_model/icon_glacier_smash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/arctic_knight/configs/arctic_knight/arctic_knight.yml",
+      "message": "arctic_knight:icon_permafrost_lance -> assets/arctic_knight/models/arctic_knight_model/icon_permafrost_lance.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:artificer_blaster_shiny -> assets/artificer/models/artificer_model/artificer_blaster_shiny.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_arcane_blast -> assets/artificer/models/artificer_model/icon_arcane_blast.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_arcane_mecha -> assets/artificer/models/artificer_model/icon_arcane_mecha.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_arcane_turret -> assets/artificer/models/artificer_model/icon_arcane_turret.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_chrono_cataclysm -> assets/artificer/models/artificer_model/icon_chrono_cataclysm.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_engine_glide -> assets/artificer/models/artificer_model/icon_engine_glide.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_flamethrower -> assets/artificer/models/artificer_model/icon_flamethrower.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/artificer/configs/artificer/artificer.yml",
+      "message": "artificer:icon_magical_tinkering -> assets/artificer/models/artificer_model/icon_magical_tinkering.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_assassins_blade -> assets/assassin/models/assassin_model/icon_assassins_blade.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_blade_dance -> assets/assassin/models/assassin_model/icon_blade_dance.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_blade_slash -> assets/assassin/models/assassin_model/icon_blade_slash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_dagger_throw -> assets/assassin/models/assassin_model/icon_dagger_throw.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_dash -> assets/assassin/models/assassin_model/icon_dash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/assassin/configs/assassin/assassin.yml",
+      "message": "assassin:icon_shadow_walk -> assets/assassin/models/assassin_model/icon_shadow_walk.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_death_spin -> assets/reaper/models/reaper_model/icon_death_spin.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_god_of_death -> assets/reaper/models/reaper_model/icon_god_of_death.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_reaping_claw -> assets/reaper/models/reaper_model/icon_reaping_claw.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_soul_collector -> assets/reaper/models/reaper_model/icon_soul_collector.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_soul_scythe -> assets/reaper/models/reaper_model/icon_soul_scythe.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_soul_slice -> assets/reaper/models/reaper_model/icon_soul_slice.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:icon_surge -> assets/reaper/models/reaper_model/icon_surge.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/avarice/configs/reaper/reaper.yml",
+      "message": "reaper:avarice_scythe_evo_2 -> assets/reaper/models/reaper_model/avarice_scythe_evo_2.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_bloodlust -> assets/barbarian/models/babarian_model/icon_bloodlust.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_double_edge -> assets/barbarian/models/babarian_model/icon_double_edge.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_eternal_fury -> assets/barbarian/models/babarian_model/icon_eternal_fury.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_primal_axe -> assets/barbarian/models/babarian_model/icon_primal_axe.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_rageblade -> assets/barbarian/models/babarian_model/icon_rageblade.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_relentless_leap -> assets/barbarian/models/babarian_model/icon_relentless_leap.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/barbarian/configs/barbarian/barbarian.yml",
+      "message": "barbarian:icon_war_cry -> assets/barbarian/models/babarian_model/icon_war_cry.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/draculaset/configs/draculaset_armor.yml",
+      "message": "draculaset:draculaboots -> assets/draculaset/textures/armor/dracula_boots_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/draculaset/configs/draculaset_armor.yml",
+      "message": "draculaset:draculachestplate -> assets/draculaset/textures/armor/dracula_chestplate_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/draculaset/configs/draculaset_armor.yml",
+      "message": "draculaset:draculahelmet -> assets/draculaset/textures/armor/dracula_helmet_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/draculaset/configs/draculaset_armor.yml",
+      "message": "draculaset:draculaleggings -> assets/draculaset/textures/armor/dracula_leggings_icon.png"
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragon_breath -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_breath.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragon_dash -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_dash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragon_skin -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_skin.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragon_slash -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_slash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragon_zone -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_zone.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/dragon_warrior/configs/dragon_warrior/dragon_warrior.yml",
+      "message": "dragon_warrior:icon_dragonborn -> assets/dragon_warrior/models/dragon_warrior_model/icon_dragonborn.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_bear_form -> assets/druid/models/druid_model/icon_bear_form.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_hawk_form -> assets/druid/models/druid_model/icon_hawk_form.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_healing_wisp -> assets/druid/models/druid_model/icon_healing_wisp.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_poison_thorns -> assets/druid/models/druid_model/icon_poison_thorns.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_vine_wave -> assets/druid/models/druid_model/icon_vine_wave.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/druid/configs/druid/druid.yml",
+      "message": "druid:icon_wolf_form -> assets/druid/models/druid_model/icon_wolf_form.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_cloudpiercer -> assets/gale_glaive/models/gale_glaive_model/icon_cloudpiercer.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_dancing_blade -> assets/gale_glaive/models/gale_glaive_model/icon_dancing_blade.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_gale_slash -> assets/gale_glaive/models/gale_glaive_model/icon_gale_slash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_torrent -> assets/gale_glaive/models/gale_glaive_model/icon_torrent.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_vault -> assets/gale_glaive/models/gale_glaive_model/icon_vault.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_windbound_fury -> assets/gale_glaive/models/gale_glaive_model/icon_windbound_fury.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/gale_glaive/configs/gale_glaive/gale_glaive.yml",
+      "message": "gale_glaive:icon_windrune_blade -> assets/gale_glaive/models/gale_glaive_model/icon_windrune_blade.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_card_throw -> assets/illusionist/models/illusionist_model/icon_card_throw.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_mirage_slot -> assets/illusionist/models/illusionist_model/icon_mirage_slot.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_mirror_dimension -> assets/illusionist/models/illusionist_model/icon_mirror_dimension.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_mirror_needles -> assets/illusionist/models/illusionist_model/icon_mirror_needles.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_mirror_shuriken -> assets/illusionist/models/illusionist_model/icon_mirror_shuriken.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_phantom_blink -> assets/illusionist/models/illusionist_model/icon_phantom_blink.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+      "message": "illusionist:icon_queen_tarot -> assets/illusionist/models/illusionist_model/icon_queen_tarot.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_dawnbringer_angel -> assets/cleric/models/cleric_model/icon_dawnbringer_angel.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_divine_immolation -> assets/cleric/models/cleric_model/icon_divine_immolation.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_luminous_wave -> assets/cleric/models/cleric_model/icon_luminous_wave.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_blessing_of_the_white_lantern -> assets/cleric/models/cleric_model/icon_blessing_of_the_white_lantern.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_divine_cross -> assets/cleric/models/cleric_model/icon_divine_cross.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_tears_of_god -> assets/cleric/models/cleric_model/icon_tears_of_god.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/lust/configs/cleric/cleric.yml",
+      "message": "cleric:icon_divine_punishment -> assets/cleric/models/cleric_model/icon_divine_punishment.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_arcane_missile -> assets/mage/models/mage_model/icon_arcane_missile.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_blink -> assets/mage/models/mage_model/icon_blink.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_fireball -> assets/mage/models/mage_model/icon_fireball.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_frost_nova -> assets/mage/models/mage_model/icon_frost_nova.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_inferno_chains -> assets/mage/models/mage_model/icon_inferno_chains.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/mage/configs/mage/mage.yml",
+      "message": "mage:icon_meteor -> assets/mage/models/mage_model/icon_meteor.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_agile_strike -> assets/martial_artist/models/martial_artist_model/icon_agile_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_deadly_squash -> assets/martial_artist/models/martial_artist_model/icon_deadly_squash.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_double_strike -> assets/martial_artist/models/martial_artist_model/icon_double_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_evasion -> assets/martial_artist/models/martial_artist_model/icon_evasion.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_multi_strike -> assets/martial_artist/models/martial_artist_model/icon_multi_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/martial_artist/configs/martial_artist/martial_artist.yml",
+      "message": "martial_artist:icon_uppercut -> assets/martial_artist/models/martial_artist_model/icon_uppercut.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:monk_gauntlet_shiny -> assets/monk/models/monk_model/monk_gauntlet_shiny.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_beads_of_karma -> assets/monk/models/monk_model/icon_beads_of_karma.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_chi_blast -> assets/monk/models/monk_model/icon_chi_blast.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_counterstrike -> assets/monk/models/monk_model/icon_counterstrike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_dragon_fists -> assets/monk/models/monk_model/icon_dragon_fists.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_focus_chi -> assets/monk/models/monk_model/icon_focus_chi.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_swift_strikes -> assets/monk/models/monk_model/icon_swift_strikes.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/monk/configs/monk/monk.yml",
+      "message": "monk:icon_zen_throw -> assets/monk/models/monk_model/icon_zen_throw.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_bound_seal -> assets/paladin/models/paladin_model/icon_bound_seal.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_hammer_of_justice -> assets/paladin/models/paladin_model/icon_hammer_of_justice.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_heavenly_shield -> assets/paladin/models/paladin_model/icon_heavenly_shield.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_holy_strike -> assets/paladin/models/paladin_model/icon_holy_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_last_stand -> assets/paladin/models/paladin_model/icon_last_stand.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_radiant_aura -> assets/paladin/models/paladin_model/icon_radiant_aura.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/paladin/configs/paladin/paladin.yml",
+      "message": "paladin:icon_unbreakable_will -> assets/paladin/models/paladin_model/icon_unbreakable_will.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/starlight/configs/starlight_armor.yml",
+      "message": "starlight:starlighthelmet -> assets/starlight/textures/armor/starlight_helmet_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/starlight/configs/starlight_armor.yml",
+      "message": "starlight:starlightchestplate -> assets/starlight/textures/armor/starlight_chestplate_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/starlight/configs/starlight_armor.yml",
+      "message": "starlight:starlightleggings -> assets/starlight/textures/armor/starlight_leggings_icon.png"
+    },
+    {
+      "code": "missing_item_texture",
+      "path": "contents/starlight/configs/starlight_armor.yml",
+      "message": "starlight:starlightboots -> assets/starlight/textures/armor/starlight_boots_icon.png"
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_guardians_defense -> assets/summoner/models/summoner_model/icon_guardians_defense.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_magical_blades -> assets/summoner/models/summoner_model/icon_magical_blades.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_soul_strike -> assets/summoner/models/summoner_model/icon_soul_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_spirit_guardian -> assets/summoner/models/summoner_model/icon_spirit_guardian.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_summon_horse -> assets/summoner/models/summoner_model/icon_summon_horse.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/summoner/configs/summoner/summoner.yml",
+      "message": "summoner:icon_summon_phoenix -> assets/summoner/models/summoner_model/icon_summon_phoenix.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml",
+      "message": "archer:icon_backstep -> assets/archer/models/archer_model/icon_backstep.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml",
+      "message": "archer:icon_deadly_javelin -> assets/archer/models/archer_model/icon_deadly_javelin.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml",
+      "message": "archer:icon_dragon_piercer -> assets/archer/models/archer_model/icon_dragon_piercer.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml",
+      "message": "archer:icon_hunters_focus -> assets/archer/models/archer_model/icon_hunters_focus.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_brutal_strike -> assets/warrior/models/warrior_model/icon_brutal_strike.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_chain_hook -> assets/warrior/models/warrior_model/icon_chain_hook.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_charge -> assets/warrior/models/warrior_model/icon_charge.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_judgement -> assets/warrior/models/warrior_model/icon_judgement.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_rampage -> assets/warrior/models/warrior_model/icon_rampage.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_item_model",
+      "path": "contents/warrior/configs/warrior/warrior.yml",
+      "message": "warrior:icon_shield_barrier -> assets/warrior/models/warrior_model/icon_shield_barrier.json. Original artwork/model absent; not silently replaced with a dummy."
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_1.json",
+      "message": "assets/druid/textures/druid_texture/crack_1.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_2.json",
+      "message": "assets/druid/textures/druid_texture/crack_2.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_3.json",
+      "message": "assets/druid/textures/druid_texture/crack_3.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_4.json",
+      "message": "assets/druid/textures/druid_texture/crack_4.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_5.json",
+      "message": "assets/druid/textures/druid_texture/crack_5.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_6.json",
+      "message": "assets/druid/textures/druid_texture/crack_6.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/druid_staff_shiny.json",
+      "message": "assets/druid/textures/druid_texture/druid_staff_shiny.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_1.json",
+      "message": "assets/druid/textures/druid_texture/scratch1.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_2.json",
+      "message": "assets/druid/textures/druid_texture/scratch2.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_3.json",
+      "message": "assets/druid/textures/druid_texture/scratch3.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_4.json",
+      "message": "assets/druid/textures/druid_texture/scratch4.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_5.json",
+      "message": "assets/druid/textures/druid_texture/scratch5.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_6.json",
+      "message": "assets/druid/textures/druid_texture/scratch6.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_7.json",
+      "message": "assets/druid/textures/druid_texture/scratch7.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_boots.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_boots.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_chestplate.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_chestplate.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_helmet.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_helmet.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_leggings.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_leggings.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/item/stone_sword.json",
+      "message": "assets/minecraft/models/flamos_model/flamos_scythe.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/item/stone_sword.json",
+      "message": "assets/minecraft/models/flamos_model/flamos_scythe_shiny.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/magiccosmetics/models/item/back2.json",
+      "message": "assets/minecraft/models/sac_a_dos.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_blackhole_shot.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_gravitational_boost.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_pulse_mode.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_retreat.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_void_arrow.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_void_rain.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/golden_apple.json",
+      "message": "assets/minecraft/models/miner_sandwitch.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/golden_apple.json",
+      "message": "assets/minecraft/models/weed_leaf.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/golden_apple.json",
+      "message": "assets/minecraft/models/grape.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/leather_boots.json",
+      "message": "assets/minecraft/models/custom/armor/null_boots.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/leather_chestplate.json",
+      "message": "assets/minecraft/models/custom/armor/null_chestplate.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/leather_helmet.json",
+      "message": "assets/minecraft/models/custom/armor/null_helmet.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/minecraft/models/item/leather_leggings.json",
+      "message": "assets/minecraft/models/custom/armor/null_leggings.json"
+    },
+    {
+      "code": "atlas_memory",
+      "path": "assets",
+      "message": "Sum of texture frame pixels exceeds an 8192x8192 atlas. Not all textures necessarily enter the blocks atlas; check client StitcherException/GPU limits. ZIP compression does not reduce GPU memory."
+    },
+    {
+      "code": "shader_runtime_test",
+      "path": "assets",
+      "message": "3 custom core shader files found; compilation still needs the actual Minecraft client/GPU."
+    }
+  ]
+}

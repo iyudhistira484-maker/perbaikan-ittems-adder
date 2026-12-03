@@ -1,0 +1,83 @@
+info:
+  namespace: pride
+items:
+  pride0:
+    display_name: "pride0"
+    permission: pride0
+    resource:
+      material: STICK
+      model_id: 1005044
+      generate: false
+      model_path: pride_model/pride0
+  pride1:
+    display_name: "pride1"
+    permission: pride1
+    resource:
+      material: STICK
+      model_id: 1005045
+      generate: false
+      model_path: pride_model/pride1
+  pride2:
+    display_name: "pride2"
+    permission: pride2
+    resource:
+      material: STICK
+      model_id: 1005043
+      generate: false
+      model_path: pride_model/pride2
+  pride3:
+    display_name: "pride3"
+    permission: pride3
+    resource:
+      material: STICK
+      model_id: 1005042
+      generate: false
+      model_path: pride_model/pride3
+  pride4:
+    display_name: "pride4"
+    permission: pride4
+    resource:
+      material: STICK
+      model_id: 1005036
+      generate: false
+      model_path: pride_model/pride4
+  pride_impact_1:
+    display_name: "pride_impact_1"
+    permission: pride_impact_1
+    resource:
+      material: PAPER
+      model_id: 22235666
+      generate: false
+      model_path: pride_model/pride_impact_fx_1
+  pride_impact_2:
+    display_name: "pride_impact_2"
+    permission: pride_impact_2
+    resource:
+      material: PAPER
+      model_id: 22245666
+      generate: false
+      model_path: pride_model/pride_impact_fx_2
+  pride_impact_3:
+    display_name: "pride_impact_3"
+    permission: pride_impact_3
+    resource:
+      material: PAPER
+      model_id: 22255666
+      generate: false
+      model_path: pride_model/pride_impact_fx_3
+  pride_impact_4:
+    display_name: "pride_impact_4"
+    permission: pride_impact_4
+    resource:
+      material: PAPER
+      model_id: 22265666
+      generate: false
+      model_path: pride_model/pride_impact_fx_4
+  pride_impact_5:
+    display_name: "pride_impact_5"
+    permission: pride_impact_5
+    resource:
+      material: PAPER
+      model_id: 22275666
+      generate: false
+      model_path: pride_model/pride_impact_fx_5

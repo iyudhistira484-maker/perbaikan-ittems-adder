@@ -1,0 +1,11 @@
+info:
+  namespace: righteousness
+items:
+  lightbringer_radiant_seraph:
+    display_name: "lightbringer_radiant_seraph"
+    permission: lightbringer_radiant_seraph
+    resource:
+      material: STICK
+      model_id: 77781723
+      generate: false
+      model_path: righteousness_model/lightbringer_radiant_seraph

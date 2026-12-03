@@ -1,0 +1,162 @@
+# Perbaikan dan migrasi ItemsAdder
+
+## Pilih target yang sesuai
+
+| Target | File server | Panduan |
+|---|---|---|
+| **Java 26.3 — server dan client** | [ItemsAdder-SERVER-FILES-26.3.zip](deliverables/ItemsAdder-SERVER-FILES-26.3.zip) | [Panduan migrasi 26.3](profiles/java-26.3/README.md) |
+| Java 1.20.1 — baseline yang diperbaiki | [ItemsAdder-SERVER-FILES-1.20.1.zip](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip) | Bagian di bawah |
+
+> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **108 tes alat pemeriksa/migrasi lulus; audit aset paket tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
+
+**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **108 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, dan 27 tes audit dependensi tekstur.
+
+Untuk 26.3, gunakan build ItemsAdder yang secara eksplisit mendukung 26.3 beserta config/dependency versi tersebut. **Jangan memakai JAR/config 3.5.1.** Tidak ada server atau Minecraft client yang dijalankan di workspace ini; lihat laporan batasan di [`reports/verification-26.3.json`](reports/verification-26.3.json). Artwork yang hilang dari arsip tetap dilaporkan.
+
+---
+
+## Baseline Minecraft Java 1.20.1
+
+Target dari log awal: **Paper 1.20.1, ItemsAdder 3.5.1**. Langkah di bawah **khusus 1.20.1**, bukan runtime 26.3.
+
+## Unduh dan status
+
+**Paket pemasangan:** [`deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip`](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip)
+
+> **Ini file untuk SERVER, bukan resource pack client. Jangan unggah ZIP ini ke Dropbox sebagai resource pack.**
+> Pack yang dikirim ke pemain harus merupakan `generated.zip` hasil `/iazip` di server.
+
+- Sumber yang sudah diperbaiki tersedia di folder [`ItemsAdder/`](ItemsAdder/).
+- Arsip masukan `archive-2026-12-03T153809Z.tar.gz` tetap utuh sebagai pembanding/backup.
+- Pemeriksaan sumber: **0 error pada aturan validator**, **181 peringatan** yang tetap dilaporkan.
+- **41 tes baseline lulus** (108 tes total bersama profil 26.3 dan audit tekstur). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
+- **Belum teruji di Minecraft client.** Arsip masukan tidak berisi `output/generated.zip`, JAR ItemsAdder/server, atau log client. Tes otomatis bukan bukti pack berhasil diterapkan oleh Minecraft.
+- Link Dropbox lama dipertahankan, **bukan dianggap sudah berisi hasil perbaikan**. File pada host belum diubah dan unduhan Dropbox belum diverifikasi dari lingkungan ini.
+
+## Yang benar-benar diperbaiki
+
+1. `surthar:hellrider_slash_5`: `resourcr` → `resource`, sehingga `material: PAPER` dan ID `28611` terbaca.
+2. `paladin:holy_wings_clean_5`: hapus suffix `#_MzK2MjSzsDC2NDEzswQA` pada **model_path**. File modelnya sudah ada; bukan filename yang perlu dicari/dihapus.
+3. **44 bentrok CustomModelData pada material PAPER** dipindah ke ID kosong, dengan tetap menjaga ID pemilik lama di cache arsip:
+
+   | Item yang dipindah | ID lama | ID baru |
+   |---|---|---|
+   | 7 `illusionist:illusion_impact_*` | 2873–2879 | 31001–31007 |
+   | 32 efek `flamos:*` yang bentrok | 1–10, 12–33 | 32001–32010, 32012–32033 |
+   | 5 efek `archer:archer_bow_spirit*` yang bentrok | 2223–2227 | 33001–33005 |
+
+   `reaper`, `doombringer_axe`, dan `wrath` tetap memakai ID lamanya. Semua ID eksplisit lain dipertahankan. ID `2007` pada empat armor `null_armor` **tidak** diubah: material helmet/chestplate/leggings/boots berbeda, sehingga bukan bentrok.
+4. Metadata sumber `pack.mcmeta`: `pack_format: 34` → **15**, sesuai resource pack Java 1.20/1.20.1. Format salah saja belum terbukti sebagai penyebab kegagalan yang dilaporkan; metadata **hasil `/iazip`** tetap harus diperiksa.
+5. Kedua `protect-file-from-unzip` dimatikan agar `/iazip` menghasilkan ZIP standar yang dapat diperiksa. Logging peringatan item dinyalakan.
+6. Typo texture `surthar_texture/hellrider_dash1` diarahkan ke file yang tersedia, `hellrider_dash_1.png`.
+7. `impact_5 _e.png` → `impact_5_e.png`; folder model `Sacred Slice` → `sacred_slice` agar path resource valid.
+8. **34 file texture Dragon Warrior** yang tersarang dua kali dipindah ke lokasi yang dirujuk modelnya. Tidak mengganti artwork.
+9. Salinan lama Mage `config/` dan `resourcepacks/` dihapus dari paket perbaikan; versi aktif `configs/` dan `resourcepack/` dipertahankan. Arsip asli tetap menyimpan keduanya.
+10. `null_head` memakai penulisan material `PAPER`; empat nilai `animation.frametime` pecahan dinormalisasi ke **2 tick**.
+
+Rincian: [`reports/changes.json`](reports/changes.json) dan [`reports/model-id-migrations.json`](reports/model-id-migrations.json).
+
+**Jika MythicMobs/skill/plugin lain merujuk angka CustomModelData secara langsung**, sesuaikan 44 ID tersebut di plugin terkait. Konfigurasi itu tidak ada di arsip ini. Referensi berdasarkan ID ItemsAdder `namespace:item` tidak berubah. Item lama yang menyimpan angka bentrok dapat perlu diberikan ulang; jangan mengubah semua PAPER ber-ID rendah secara global karena ID lama tetap dimiliki item lain.
+
+## Pasang dengan aman
+
+### 1. Backup, lalu ganti sumber — jangan hapus data pemain
+
+1. **Stop server.** Backup seluruh `plugins/ItemsAdder` sebelum memasang.
+2. Ekstrak paket `ItemsAdder-SERVER-FILES-1.20.1.zip` di lokasi sementara.
+3. Ganti **hanya** `plugins/ItemsAdder/contents/` dengan `ItemsAdder/contents/` dari paket. Pindahkan folder lama ke lokasi backup **di luar** `plugins/ItemsAdder/`; jangan menyisakan YAML lama di subfolder plugin.
+4. Salin `ItemsAdder/config.yml` yang diperbaiki. Jika konfigurasi server sudah berubah sejak arsip dibuat, gabungkan pengaturan baru Anda, khususnya URL hosting, alih-alih menimpanya tanpa memeriksa.
+5. `ia_gui.yml` dan `lang/` disertakan tanpa perubahan fungsional. Pertahankan modifikasi lokal yang lebih baru bila ada.
+6. **Pertahankan `plugins/ItemsAdder/storage/` milik server.** Paket ini sengaja tidak membawa cache/runtime atau data pemain lama. Jangan menghapus seluruh `storage/`, cache blok, maupun world. Jangan mengganti seluruh folder plugin dengan folder baru yang tidak memiliki data tersebut.
+7. Sumber resource pack ModelEngine yang disebut di `config.yml` **tidak ada** dalam arsip ini. Biarkan sumber ModelEngine yang asli di server; jangan menggantinya dengan folder kosong.
+
+### 2. Muat ulang dan bangun pack di server
+
+Nyalakan server, lalu jalankan sebagai admin (tanpa `/` jika lewat console):
+
+```text
+/iacleancache items
+/iareload
+/iazip
+```
+
+Tunggu `/iazip` selesai. Ambil **`plugins/ItemsAdder/output/generated.zip`** dari server (ikuti path yang dicetak plugin bila berbeda).
+
+- Pastikan `resourcr`, suffix `holy_wings_clean_5#...`, dan bentrok 44 ID di atas tidak muncul lagi.
+- Jangan memakai ZIP hasil build lama.
+- Jangan sekadar men-zip folder `ItemsAdder` dan menganggapnya pack client. ItemsAdder harus menghasilkan override item, font, atlas, dan armor sesuai konfigurasi/cache server.
+- Jika runtime Java bermasalah, gunakan Java 17 yang sesuai Paper 1.20.1. Mengganti Java saja tidak membuktikan resource pack sudah benar.
+
+### 3. Ganti file yang benar-benar diunduh pemain
+
+Konfigurasi menggunakan `external-host`, **bukan self-host**. Jadi `/iazip` tidak otomatis memperbarui Dropbox.
+
+1. Unggah **`generated.zip` yang baru** ke hosting resource pack Anda.
+2. Jika mengganti file yang lama, pastikan URL lama sekarang mengunduh **bytes file baru**. Jika mendapat link baru, ubah `resource-pack.hosting.external-host.url` di `plugins/ItemsAdder/config.yml`.
+3. Link harus bisa diakses pemain tanpa login dan memberikan file ZIP, bukan halaman preview/HTML. Cek dengan **GET**, bukan hanya HEAD atau pesan server “URL is valid”.
+4. Biarkan hanya **satu** metode hosting aktif. Jangan menyalakan self-host dengan `127.0.0.1` untuk pemain dari internet.
+5. Jalankan `/iareload`, lalu kirim ulang pack dengan `/iatexture <nama_pemain>` atau reconnect.
+6. Hindari pack lain yang menimpa pack ItemsAdder. Minecraft 1.20.1 hanya memakai satu server resource pack pada satu waktu; periksa juga pengirim pack dari `server.properties`, proxy, atau plugin lain.
+
+## Verifikasi sampai benar-benar keload
+
+### A. Periksa hasil build dan host
+
+Opsional di komputer/server dengan Python 3.11+:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+
+.venv/bin/python tools/check_itemsadder.py source ItemsAdder --report reports/source-validation.json
+
+# Ganti path ini dengan generated.zip BARU yang diambil dari server.
+.venv/bin/python tools/check_itemsadder.py zip /path/ke/generated.zip --report reports/generated-pack.json
+
+# URL harus diberi tanda kutip agar karakter & tidak diproses shell.
+# Pilih nama --download baru; pemeriksa tidak menimpa file yang sudah ada.
+.venv/bin/python tools/check_itemsadder.py url 'URL_UNDUHAN_PACK_ANDA' \
+  --download build/downloaded-pack.zip \
+  --expected /path/ke/generated.zip \
+  --report reports/hosted-pack.json
+```
+
+Di Windows gunakan `.venv\Scripts\python.exe` sebagai pengganti `.venv/bin/python`.
+
+Validator memeriksa root ZIP, format 15, CRC, JSON, PNG/animasi, path ilegal, ukuran, dan hash. Perbandingan `--expected` mencegah pengujian tanpa sadar terhadap ZIP host yang sudah usang. **Kelulusan pemeriksa tetap bukan uji render Minecraft/GPU.**
+
+### B. Bedakan kegagalan unduh dengan kegagalan menerapkan pack
+
+1. Gunakan **Minecraft Java 1.20.1** sebagai baseline, sementara tanpa OptiFine/Iris/shader/mod/pack tambahan.
+2. Uji `generated.zip` yang sama secara lokal: taruh di `.minecraft/resourcepacks/`, pilih pada menu Resource Packs, masuk world, lalu reload dengan `F3+T`. Jangan memakai ZIP file-server.
+3. Jika lokal berhasil, aktifkan **Server Resource Packs: Enabled** pada entri server, reconnect, dan pastikan pack baru benar-benar diunduh serta diterapkan. Bandingkan bytes host dengan hasil build; bila perlu bersihkan **hanya cache pack server terkait**, bukan seluruh folder Minecraft.
+4. Coba memberi item `surthar:hellrider_slash_5`, `paladin:holy_wings_clean_5`, dan pasangan efek yang sebelumnya bentrok melalui `/iaget`. Pastikan model yang memiliki artwork tampil sesuai item.
+5. Kriteria selesai: **unduhan ZIP baru berhasil, resource reload client berhasil, dan model uji tampil**. Pesan server `[Init] Loaded successfully`/`Resourcepack URL is valid` saja tidak cukup.
+
+Jika belum lolos, kirim:
+
+- **`generated.zip` yang benar-benar dikirim ke pemain** (dan hasil build baru bila berbeda).
+- **`.minecraft/logs/latest.log` dari CLIENT**, segera setelah percobaan gagal, beserta versi client. Log startup Paper saja tidak menunjukkan error render/atlas/shader client.
+- Potongan log `/iareload` dan `/iazip` jika build server masih error.
+
+## Batasan arsip yang masih terbuka
+
+Laporan lengkap: [`reports/source-validation.json`](reports/source-validation.json). Tidak ada placeholder yang disisipkan untuk menyembunyikan aset hilang.
+
+- **119 model item yang dirujuk tidak ada** dalam arsip (sebagian besar icon skill), ditambah **8 texture icon armor** yang tidak ada. Beberapa model juga merujuk texture Druid/aset lain yang tidak disertakan. Ini dapat menghasilkan missing texture walaupun reload pack berhasil. Perlu file artwork asli atau pack lama yang masih lengkap untuk memulihkannya dengan benar.
+- Ada **6 lokasi legacy/raw pack** dan **11 peringatan aset dengan target sama**. Folder tersebut dipertahankan, bukan diaktifkan/dipilih salah satunya secara sembarang. Hasil penggabungan `/iazip` perlu diperiksa; inventory validator mencakup file-file ini tetapi tidak mengklaim plugin pasti memuatnya.
+- Total batas atas piksel frame texture melebihi atlas 8192×8192. Tidak semua texture pasti masuk atlas blok, tetapi jika client menampilkan `StitcherException`, `Unable to fit`, atau masalah memori, optimasi resolusi/atlas perlu dilakukan berdasarkan log client. Kompresi PNG/ZIP tidak mengurangi ukuran atlas GPU. Artwork belum diturunkan resolusinya secara diam-diam.
+- Ada override shader `rendertype_leash`. Struktur JSON-nya bisa dibaca, tetapi kompilasi shader di GPU/client belum diuji. Jika log memuat `Failed to load required shader programs`, gunakan nama shader dari log untuk memperbaikinya, bukan menghapus semua fitur armor/emote tanpa diagnosis.
+- Cache/ID di server mungkin sudah berubah setelah arsip dibuat. Periksa log setelah instalasi; jangan menghapus data server secara menyeluruh untuk menghilangkan warning.
+
+## Tes dan membuat ulang paket server
+
+Dari checkout repository (arsip asli diperlukan untuk tes regresi):
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python tools/check_itemsadder.py source ItemsAdder --report reports/source-validation.json
+.venv/bin/python tools/package_server_files.py
+```
+
+Paket server dibuat deterministik, disertai SHA-256, tanpa `storage/` atau `output/`. Tool packaging **tidak** menggantikan `/iazip`.

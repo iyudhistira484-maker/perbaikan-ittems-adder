@@ -1,0 +1,14 @@
+{
+  "samus.wrath_of_satan": {
+    "category": "master",
+    "sounds": [
+      "wrath:samus/wrath/wrath_of_satan"
+    ]
+  },
+  "samus.wrath_dashes": {
+    "category": "master",
+    "sounds": [
+      "wrath:samus/wrath/wrath_dashes"
+    ]
+  }
+}

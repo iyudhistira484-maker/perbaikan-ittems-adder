@@ -1,0 +1,310 @@
+[
+  {
+    "item": "illusionist:illusion_impact_1",
+    "material": "PAPER",
+    "old_model_id": 2873,
+    "new_model_id": 31001,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_2",
+    "material": "PAPER",
+    "old_model_id": 2874,
+    "new_model_id": 31002,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_3",
+    "material": "PAPER",
+    "old_model_id": 2875,
+    "new_model_id": 31003,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_4",
+    "material": "PAPER",
+    "old_model_id": 2876,
+    "new_model_id": 31004,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_5",
+    "material": "PAPER",
+    "old_model_id": 2877,
+    "new_model_id": 31005,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_6",
+    "material": "PAPER",
+    "old_model_id": 2878,
+    "new_model_id": 31006,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "illusionist:illusion_impact_7",
+    "material": "PAPER",
+    "old_model_id": 2879,
+    "new_model_id": 31007,
+    "file": "contents/illusionist/configs/illusionist/illusionist.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_1",
+    "material": "PAPER",
+    "old_model_id": 1,
+    "new_model_id": 32001,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_2",
+    "material": "PAPER",
+    "old_model_id": 2,
+    "new_model_id": 32002,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_3",
+    "material": "PAPER",
+    "old_model_id": 3,
+    "new_model_id": 32003,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_4",
+    "material": "PAPER",
+    "old_model_id": 4,
+    "new_model_id": 32004,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_5",
+    "material": "PAPER",
+    "old_model_id": 5,
+    "new_model_id": 32005,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_6",
+    "material": "PAPER",
+    "old_model_id": 6,
+    "new_model_id": 32006,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_blaze_leap_7",
+    "material": "PAPER",
+    "old_model_id": 7,
+    "new_model_id": 32007,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_1",
+    "material": "PAPER",
+    "old_model_id": 8,
+    "new_model_id": 32008,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_2",
+    "material": "PAPER",
+    "old_model_id": 9,
+    "new_model_id": 32009,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_3",
+    "material": "PAPER",
+    "old_model_id": 10,
+    "new_model_id": 32010,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_4",
+    "material": "PAPER",
+    "old_model_id": 12,
+    "new_model_id": 32012,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_5",
+    "material": "PAPER",
+    "old_model_id": 13,
+    "new_model_id": 32013,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_6",
+    "material": "PAPER",
+    "old_model_id": 14,
+    "new_model_id": 32014,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_flame_slash_7",
+    "material": "PAPER",
+    "old_model_id": 15,
+    "new_model_id": 32015,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_1",
+    "material": "PAPER",
+    "old_model_id": 16,
+    "new_model_id": 32016,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_2",
+    "material": "PAPER",
+    "old_model_id": 17,
+    "new_model_id": 32017,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_3",
+    "material": "PAPER",
+    "old_model_id": 18,
+    "new_model_id": 32018,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_4",
+    "material": "PAPER",
+    "old_model_id": 19,
+    "new_model_id": 32019,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_5",
+    "material": "PAPER",
+    "old_model_id": 20,
+    "new_model_id": 32020,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_6",
+    "material": "PAPER",
+    "old_model_id": 21,
+    "new_model_id": 32021,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_hellfire_slash_7",
+    "material": "PAPER",
+    "old_model_id": 22,
+    "new_model_id": 32022,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_orb",
+    "material": "PAPER",
+    "old_model_id": 23,
+    "new_model_id": 32023,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_1",
+    "material": "PAPER",
+    "old_model_id": 24,
+    "new_model_id": 32024,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_2",
+    "material": "PAPER",
+    "old_model_id": 25,
+    "new_model_id": 32025,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_3",
+    "material": "PAPER",
+    "old_model_id": 26,
+    "new_model_id": 32026,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_4",
+    "material": "PAPER",
+    "old_model_id": 27,
+    "new_model_id": 32027,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_5",
+    "material": "PAPER",
+    "old_model_id": 28,
+    "new_model_id": 32028,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_6",
+    "material": "PAPER",
+    "old_model_id": 29,
+    "new_model_id": 32029,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_7",
+    "material": "PAPER",
+    "old_model_id": 30,
+    "new_model_id": 32030,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_8",
+    "material": "PAPER",
+    "old_model_id": 31,
+    "new_model_id": 32031,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_9",
+    "material": "PAPER",
+    "old_model_id": 32,
+    "new_model_id": 32032,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "flamos:flamos_inferno_wheel_10",
+    "material": "PAPER",
+    "old_model_id": 33,
+    "new_model_id": 32033,
+    "file": "contents/flamos/configs/flamos/flamos.yml"
+  },
+  {
+    "item": "archer:archer_bow_spirit_4",
+    "material": "PAPER",
+    "old_model_id": 2223,
+    "new_model_id": 33001,
+    "file": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml"
+  },
+  {
+    "item": "archer:archer_bow_spirit_dragon_1",
+    "material": "PAPER",
+    "old_model_id": 2224,
+    "new_model_id": 33002,
+    "file": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml"
+  },
+  {
+    "item": "archer:archer_bow_spirit_dragon_2",
+    "material": "PAPER",
+    "old_model_id": 2225,
+    "new_model_id": 33003,
+    "file": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml"
+  },
+  {
+    "item": "archer:archer_bow_spirit_dragon_3",
+    "material": "PAPER",
+    "old_model_id": 2226,
+    "new_model_id": 33004,
+    "file": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml"
+  },
+  {
+    "item": "archer:archer_bow_spirit_dragon_4",
+    "material": "PAPER",
+    "old_model_id": 2227,
+    "new_model_id": 33005,
+    "file": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml"
+  }
+]
