@@ -105,6 +105,8 @@ Jika gagal, kirim **generated.zip dari server 26.3**, **log `/iazip`**, versi It
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
+# Diperlukan jika menjalankan seluruh suite repo yang kini mencakup automation:
+.venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements-automation.txt
 .venv/bin/python tools/migrate_26_3.py \
   --source ItemsAdder \
   --output build/java-26.3 \
