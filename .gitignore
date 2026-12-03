@@ -1,6 +1,7 @@
 .venv/
 .cache/
 .local/
+.private-pack-keys/
 __pycache__/
 *.pyc
 build/

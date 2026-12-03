@@ -4,7 +4,7 @@
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan hotfix pada salinan, dan mengirim **artifact terenkripsi**. Request awal **disabled**, belum ada koneksi panel/Secrets yang diuji. Tidak menjalankan `iazip`, restart, tulis file server, atau upload ke hosting live. Karena repo publik, hasil pack tidak dipublikasikan sebagai ZIP plaintext. Pemilik harus mengisi empat Environment Secrets; izin baca Pterodactyl mencakup file satu server, bukan ACL per-folder. Transfer artifact balik ke Arena juga perlu diuji; ada fallback upload ciphertext bila host artifact diblokir.
 
-**178 tes alat lulus**, termasuk 36 tes automation berbasis mock, bukan uji koneksi panel atau renderer Minecraft. Dua bundle server sebelumnya tidak dibangun ulang.
+**178 tes alat lulus**, termasuk 36 tes automation berbasis mock, bukan uji koneksi panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): job validasi lulus dan akses panel dilewati karena request masih disabled. Dua bundle server sebelumnya tidak dibangun ulang.
 
 ## Update: kegagalan reload pada client 1.21.11
 

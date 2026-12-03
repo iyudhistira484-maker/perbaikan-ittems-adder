@@ -4,6 +4,8 @@
 
 Workflow [`pterodactyl-pack.yml`](../.github/workflows/pterodactyl-pack.yml) disiapkan untuk **GitHub-hosted runner**, bukan koneksi SSH langsung dari Arena. Permintaan awal sengaja **disabled**: belum ada kredensial panel, belum ada server yang dihubungi, dan belum ada `generated.zip` pengguna yang diproses.
 
+**Bootstrap sudah terverifikasi di GitHub:** [run 47166361464](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464) pada commit `5a7f5f0e827e223264ef8f49b2882bd3cadfe2c4` berhasil; job `validate` lulus, job `recover` dilewati sesuai request disabled, tanpa annotation. Actions dipin ke versi Node 24. Ini bukti workflow bisa berjalan di branch sesi, **bukan bukti koneksi panel atau pengambilan artifact berhasil**. [Receipt verifikasi](../reports/pterodactyl-automation-verification.json).
+
 Alurnya setelah setup:
 
 ```text
@@ -84,10 +86,10 @@ Tidak ada trigger pull request, jadwal, atau semua perubahan source. Permintaan 
 
 Artifact repo publik tidak boleh dianggap penyimpanan privat. Karena itu **hanya `build/pterodactyl-result.enc` yang diunggah**, dengan retensi satu hari. ZIP asli, ZIP hotfix, dan laporan tidak diunggah dalam plaintext atau di-commit ke repo.
 
-- Setiap permintaan memakai RSA public key baru; private key hanya dibuat di `.local/pterodactyl-keys/` milik peminta, permission `0600`, diabaikan Git.
+- Setiap permintaan memakai RSA public key baru; private key hanya dibuat di `.private-pack-keys/` dalam workspace peminta, permission `0600`, diabaikan Git.
 - Bundle dienkripsi streaming AES-256-GCM dengan key acak; key AES dibungkus RSA-OAEP/SHA-256. Header, request ID dan payload diautentikasi. Tidak ada shared password yang perlu dikirim ke chat atau Secrets.
-- Public key dalam request bukan rahasia. Private key **tidak dikirim ke GitHub/runner**. Jangan commit atau unggah `.local/`.
-- Private key lokal harus disimpan sampai dekripsi selesai. `.local/` bersifat sementara dan tidak dijamin bertahan bila sandbox diganti. Jika hilang, buat permintaan baru; tidak ada pack asli yang dihapus.
+- Public key dalam request bukan rahasia. Private key **tidak dikirim ke GitHub/runner**. Jangan commit atau unggah `.private-pack-keys/`.
+- Private key lokal harus disimpan sampai dekripsi selesai, termasuk bila transfer artifact dilanjutkan pada giliran berikutnya. Karena itu default tidak memakai folder sementara `build/` atau `.local/`. Jika key/workspace hilang, buat permintaan baru; tidak ada pack asli yang dihapus.
 - Unduh artifact **hanya dari run/commit repo yang benar**. Enkripsi melindungi kerahasiaan/integritas bundle, bukan pengganti pemeriksaan asal workflow.
 
 Artifact yang didekripsi berisi `generated.zip`, ZIP hasil hotfix jika berhasil, dan laporan. Jika hotfix ditolak karena shared include/filter/aset ambigu, ZIP asli tetap tersedia di dalam bundle untuk pemeriksaan manual. Job tersebut berstatus gagal, **bukan dianggap selesai**, walaupun artifact diagnostik tersedia.
@@ -122,7 +124,7 @@ Pantau run berdasarkan commit tersebut, bukan sembarang run terakhir. `gh run li
 Dekripsi artifact yang diunduh menggunakan request ID serta path key yang dicetak saat membuat request:
 
 ```text
-.venv/bin/python tools/pterodactyl_pack.py decrypt PATH_KE/pterodactyl-result.enc --request-id ID_REQUEST --private-key .local/pterodactyl-keys/ID_REQUEST/private-key.pem --output build/hasil-private.zip
+.venv/bin/python tools/pterodactyl_pack.py decrypt PATH_KE/pterodactyl-result.enc --request-id ID_REQUEST --private-key .private-pack-keys/ID_REQUEST/private-key.pem --output build/hasil-private.zip
 ```
 
 `decrypt` hanya menulis ZIP bundle baru, tidak mengekstrak path dari ZIP secara otomatis. Output yang sudah ada tidak ditimpa. Sesudah memeriksa hasilnya, publikasi ZIP plaintext atau pemasangan live tetap membutuhkan keputusan pemilik; jangan otomatis menaruh hasil server privat ke repo publik.

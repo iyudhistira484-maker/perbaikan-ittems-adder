@@ -394,7 +394,7 @@ class RecoveryAndWorkflowTests(unittest.TestCase):
     def test_key_directory_cannot_be_committed_source(self):
         with self.assertRaises(ValueError):
             automation.prepare_request(self.request_path, ROOT / "tools/private-keys")
-        result = subprocess.run(["git", "check-ignore", ".local/pterodactyl-keys/example/private-key.pem"],
+        result = subprocess.run(["git", "check-ignore", ".private-pack-keys/example/private-key.pem"],
                                 cwd=ROOT, capture_output=True, text=True, timeout=5)
         self.assertEqual(result.returncode, 0)
 

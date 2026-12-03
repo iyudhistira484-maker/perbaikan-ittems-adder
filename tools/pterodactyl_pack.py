@@ -22,7 +22,7 @@ from pterodactyl_client import PanelClient, PanelConfig, PanelError
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUEST_FILE = ROOT / ".github/requests/pterodactyl-pack.json"
-KEY_DIRECTORY = ROOT / ".local/pterodactyl-keys"
+KEY_DIRECTORY = ROOT / ".private-pack-keys"
 OPERATION = "download_and_hotfix"
 FIELDS = {"enabled", "operation", "request_id", "created_at", "recipient_public_key"}
 BUNDLE_FILES = (
@@ -61,12 +61,13 @@ def read_request(path, *, now=None):
 
 def prepare_request(path=REQUEST_FILE, key_directory=KEY_DIRECTORY):
     path, key_directory = Path(path), Path(key_directory)
-    # Inside this checkout, only the ignored .local/ directory may hold keys.
+    # Keep keys in a Git-ignored workspace directory, not in transient build/ or
+    # .local/: a later turn may need to decrypt an artifact after those expire.
     resolved = key_directory.resolve()
-    private_root = ROOT / ".local"
+    private_root = KEY_DIRECTORY
     if resolved == ROOT or ROOT in resolved.parents:
         if resolved != private_root and private_root not in resolved.parents:
-            raise ValueError("Private keys inside the checkout must stay under ignored .local/")
+            raise ValueError("Private keys inside the checkout must stay under ignored .private-pack-keys/")
     if path.parent.resolve() == resolved or path.parent.resolve() in resolved.parents:
         raise ValueError("Keep private keys outside the request directory")
     identifier = uuid.uuid4().hex
