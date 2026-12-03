@@ -2,7 +2,7 @@
 
 ## Status dan batas akses
 
-Workflow [`pterodactyl-pack.yml`](../.github/workflows/pterodactyl-pack.yml) disiapkan untuk **GitHub-hosted runner**, bukan koneksi SSH langsung dari Arena. Permintaan awal sengaja **disabled**: belum ada kredensial panel, belum ada server yang dihubungi, dan belum ada `generated.zip` pengguna yang diproses.
+Workflow [`pterodactyl-pack.yml`](../.github/workflows/pterodactyl-pack.yml) disiapkan untuk **GitHub-hosted runner**, bukan koneksi SSH langsung dari Arena. Request tetap **disabled**. Pemilik sudah menyatakan Secrets siap, tetapi akses API panel/transfer artifact belum diuji langsung. Pemilik kemudian mengunggah ZIP hasil `iazip` ke `main`; **[recovery ZIP aktual](../reports/CLIENT-RECOVERY-1.21.11.md)** dikerjakan langsung dari repo tanpa membaca Secrets atau menghubungi panel. Workflow ini masih menjalankan hotfix **shader-only**, bukan converter model/atlas penuh 1.21.11.
 
 **Bootstrap sudah terverifikasi di GitHub:** [run 47166361464](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464) pada commit `5a7f5f0e827e223264ef8f49b2882bd3cadfe2c4` berhasil; job `validate` lulus, job `recover` dilewati sesuai request disabled, tanpa annotation. Actions dipin ke versi Node 24. Ini bukti workflow bisa berjalan di branch sesi, **bukan bukti koneksi panel atau pengambilan artifact berhasil**. [Receipt verifikasi](../reports/pterodactyl-automation-verification.json).
 

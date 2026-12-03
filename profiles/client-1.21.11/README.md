@@ -1,0 +1,41 @@
+# Profil recovery client Java 1.21.11
+
+Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan client 1.21.11. **Bukan** upgrade plugin/server dan tidak mengganti keputusan migrasi server + client 26.3.
+
+- Tool: [`tools/recover_client_1_21_11.py`](../../tools/recover_client_1_21_11.py)
+- Audit: [`tools/audit_client_1_21_11.py`](../../tools/audit_client_1_21_11.py)
+- File client: [`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)
+- **Status, batasan, instalasi dan hash:** [laporan recovery](../../reports/CLIENT-RECOVERY-1.21.11.md)
+
+## Referensi offline yang dipin
+
+[`sources.json`](sources.json) mencatat SHA-256 setiap file lokal dan Git blob SHA untuk file vanilla, beserta URL sumbernya. Hash body vanilla diperiksa terhadap tree commit yang sama, bukan mencampur aset dari rilis berbeda.
+
+| Referensi | Pin |
+|---|---|
+| Minecraft resource format | **75.0** |
+| [Vanilla assets 1.21.11](https://github.com/misode/mcmeta/tree/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft) | `c5b876288e0df01b5cd5798434b066ab97eff88c` |
+| [Version summary](https://github.com/misode/mcmeta/blob/c976eb3b2cfcb9f205171527dec46b266afa3ac9/version.json) | `c976eb3b2cfcb9f205171527dec46b266afa3ac9` |
+| ZIP pemilik di `main` | commit `b45b22f842af273a1cfc1f1c075b1c988f3aa573`, blob `e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679` |
+
+`reference/` memuat:
+
+- 30 definisi item material vanilla untuk fallback/state/trim/tint/special renderer.
+- Atlas vanilla `items` dan `blocks`.
+- 58 file model vanilla: 57 body yang digunakan audit output, ditambah referensi shield. Body model dibaca untuk menelusuri parent/texture; keberadaan namanya di index saja tidak dihitung lolos.
+- `version.json` dan index lengkap 14.883 path aset vanilla (`truncated: false`). Tidak memuat PNG vanilla.
+- `legacy-override-fixture.json`: tabel JSON dan daftar 16 model `builtin/entity` yang diekstrak dari ZIP pemilik. Ini **bukan** data vanilla; asal dan SHA-256 input dicatat. Fixture tidak memuat seluruh artwork.
+
+## Semantik yang dijaga
+
+- CMD memakai float index 0, **last matching override wins**, bukan map yang menolak setiap ID duplikat atau mengurutkan ulang prioritas.
+- Gaps tetap mengikuti semantik rentang legacy; tidak memindah ID item tanpa perubahan server.
+- Bow mempertahankan `using_item` dan `use_duration × 0.05`; shield dan fishing mempertahankan kondisi state. Reset vanilla mengembalikan seluruh graph bawaan, bukan sekadar satu model polos.
+- Dua reset sintetis yang membulat ke float32 item terakhir digeser ke float berikutnya. Dua ID item nyata yang bertabrakan tetap ditolak.
+- Texture yang hanya tersedia lewat parent vanilla, alias atlas, dan palette-generated trims diperiksa. Palette 1.21.11 memakai `textures/trims/color_palettes/`, berbeda dari profile 26.3.
+- Seluruh PNG/font/metadata animasi asli tetap sama. Empat PNG Flamos yang salah folder dialias memakai bytes yang sudah tersedia; gambar baru tidak dibuat.
+- Konverter menolak input modern, filter/overlay yang belum dianalisis, predicate tak dikenal, renderer tak terpetakan, output yang sudah ada, serta ZIP ambigu/tidak aman. Ini bukan converter universal setiap pack.
+
+## Hal yang tidak disertifikasi
+
+Tes dan audit tidak menjalankan Minecraft, shader compiler/GPU, ItemsAdder, protocol bridge, hosting atau Pterodactyl. Pack masih mempunyai aset hilang/slot invalid; audit tetap mengembalikan exit code 1. Custom worn armor dan shader emote lama belum dipulihkan. Mengaktifkan ulang `iazip` dapat meregenerasi format/shader lama: **build dahulu, patch terakhir, host bytes hasil patch**.

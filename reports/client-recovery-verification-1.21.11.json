@@ -1,0 +1,60 @@
+{
+  "operation": "recover_actual_legacy_generated_zip_for_reported_1.21.11_client",
+  "source_main_commit": "b45b22f842af273a1cfc1f1c075b1c988f3aa573",
+  "source_git_blob": "e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679",
+  "input": {
+    "repository_filename": "generated (1).zip",
+    "bytes": 20476488,
+    "entries": 5632,
+    "sha1": "3709c0104241282fad5a2830ae60132e0283878c",
+    "sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6"
+  },
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip",
+    "bytes": 20461265,
+    "entries": 5661,
+    "sha1": "dfc4f0d8fd2b96b66cc53e966bf4659dd3b71247",
+    "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd"
+  },
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "passed": 228,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 40.92,
+    "new_recovery_tests": 32,
+    "new_client_audit_tests": 18,
+    "cmd_boundary_and_state_combinations": 7059
+  },
+  "compileall_passed": true,
+  "byte_identical_independent_rebuild": true,
+  "original_zip_unchanged": true,
+  "all_original_png_bytes_preserved": true,
+  "all_original_animation_metadata_preserved": true,
+  "all_original_font_bytes_preserved": true,
+  "mutations_independently_checked": {
+    "removed": 7,
+    "modified": 18,
+    "added": 36
+  },
+  "server_source_bundles_unchanged": {
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+    "ItemsAdder-SERVER-FILES-26.3.zip": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1"
+  },
+  "panel_api_used": false,
+  "secrets_read": false,
+  "live_server_modified": false,
+  "hosting_updated": false,
+  "minecraft_client_tested": false,
+  "standing_26_3_migration_completed": false,
+  "acceptance": "NOT_COMPLETE: missing artwork/slots, live download and client rendering remain unverified.",
+  "shader_only_control": {
+    "temporary_diagnostic_not_main_deliverable": true,
+    "output_sha256": "ee5c3d103029689252e0ab743611187426dd1aaf1b9eec5dbd1ab6e61203e95d",
+    "removed_shader_files": 6,
+    "preserved_entries": 5626,
+    "preserved_member_bytes_verified": true
+  },
+  "main_branch_modified": false,
+  "git_diff_whitespace_check_passed": true
+}

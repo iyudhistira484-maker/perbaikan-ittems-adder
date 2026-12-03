@@ -1,5 +1,7 @@
 # Pemulihan sementara: resource reload gagal di client 1.21.11
 
+> **Update setelah ZIP aktual diterima:** pemilik mengunggah `generated (1).zip` ke `main`. Kedua keluarga shader di bawah memang ada dalam ZIP itu. Hotfix shader-only sudah dijalankan pada salinan sebagai pemeriksaan terisolasi; hasil perbaikan model/atlas yang lebih lengkap ada di **[CLIENT-RECOVERY-1.21.11](CLIENT-RECOVERY-1.21.11.md)**. Total suite kini 228 tes; Minecraft/GPU dan hosting tetap belum diuji. Bagian berikut mendokumentasikan diagnosis serta alat shader-only, bukan status bahwa input masih ditunggu.
+
 ## Status dan penyebab yang sudah terbukti
 
 Log client yang dikirim pada 3 Desember 2026 menunjukkan:
@@ -22,7 +24,7 @@ Caught error loading resourcepacks, removing all selected resourcepacks
 Antarmuka fog vanilla 1.21.11 sudah memakai uniform block `Fog` (berisi `FogColor`) dan fungsi `apply_fog`. Deklarasi uniform `FogColor` lama bertabrakan dengan include tersebut; fungsi lama `linear_fog` tidak ada. Mengganti `pack_format`, menghapus hanya satu uniform, atau memperbaiki hanya leash **tidak** menyelesaikan semua error yang tercatat.
 
 - Sumber repo memang memiliki shader leash lama di `ItemsAdder/contents/ᴄᴏsᴍᴇᴛɪᴄs/resourcepack/minecraft/shaders/core/`.
-- Override `rendertype_text` **tidak ditemukan di sumber `ItemsAdder/` repo**. Asal persisnya belum diketahui: bisa berasal dari build/merge pack atau pack/mod lain yang aktif. Perlu melihat ZIP yang benar-benar diunduh client; jangan mengklaim sudah memperbaiki file text hanya dengan mengedit sumber leash.
+- Override `rendertype_text` **tidak ditemukan di sumber `ItemsAdder/` repo**, tetapi kemudian ditemukan pada ZIP hasil build yang diunggah pemilik. Karena itu perbaikan diterapkan pada salinan output aktual, bukan hanya mengedit sumber leash. Belum diverifikasi bahwa hosting live mengirim bytes ZIP yang sama.
 - Log terakhir server menunjukkan **Paper 1.20.1 + ItemsAdder 3.5.1**, 1.055 item terdaftar. Itu berbeda dari client 1.21.11. ViaVersion tidak mengonversi seluruh resource pack.
 - Log client memakai Fabric dengan beberapa mod renderer, termasuk Iris/Sodium. Ini alasan melakukan uji pembanding vanilla, **bukan bukti mod tersebut penyebab error**.
 
@@ -102,7 +104,7 @@ Output: ZIP baru dan satu laporan `.report.json`. Nama file input/output wajib b
 
 ## Bukan klaim kompatibilitas penuh
 
-- `generated.zip` milik pengguna **belum diterima** ketika alat ini dibuat; belum ada pack pengguna yang dipatch, diunggah ulang, atau diuji di Minecraft.
+- Saat alat ini pertama dibuat, ZIP pengguna belum diterima. **Kini salinan ZIP aktual sudah dipatch** (lihat laporan recovery baru); hosting belum diubah dan Minecraft belum diuji.
 - 34 tes regresi hotfix lulus; bersama 108 tes yang sudah ada, **142 tes alat lulus**. Tes hotfix memakai ZIP sintetis, bukan bukti shader berhasil dikompilasi GPU atau pack diterima client.
 - Format item/CustomModelData, equipment, atlas dan efek lain dari runtime 1.20.1 tetap perlu penanganan untuk client 1.21.11. Hotfix ini sengaja tidak menyamarkan pekerjaan itu dengan mengganti angka metadata.
 - Target migrasi **server dan client 26.3** yang dipilih sebelumnya tetap terpisah; belum disertifikasi atau diterapkan oleh langkah ini.
