@@ -79,7 +79,7 @@ class PanelConfig:
         if missing:
             raise PanelError("Missing environment secrets: " + ", ".join(missing))
         key = environ["PTERODACTYL_CLIENT_API_KEY"]
-        if not key.startswith("ptlc_") or any(character.isspace() for character in key):
+        if not key.startswith("ptlc_") or any(not 33 <= ord(character) <= 126 for character in key):
             raise PanelError("Use a Client API key from the dedicated account, not an Application/admin API key")
         server = environ["PTERODACTYL_SERVER_ID"]
         if not re.fullmatch(r"(?:[a-fA-F0-9]{8}|[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12})", server):

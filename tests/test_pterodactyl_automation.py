@@ -1,8 +1,7 @@
 from __future__ import annotations
 
 from contextlib import redirect_stderr, redirect_stdout
-import copy
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 import io
 import json
 import os
@@ -98,6 +97,7 @@ class PanelConfigTests(unittest.TestCase):
     def test_admin_keys_and_bad_server_identifiers_are_rejected(self):
         for change in ({"PTERODACTYL_CLIENT_API_KEY": "ptla_DoNotUseAnAdminKey"},
                        {"PTERODACTYL_CLIENT_API_KEY": "ptlc_bad\nheader"},
+                       {"PTERODACTYL_CLIENT_API_KEY": "ptlc_bad\x00header"},
                        {"PTERODACTYL_SERVER_ID": "id/../../secrets"},
                        {"PTERODACTYL_SERVER_ID": "https://panel.example.test/server/a1b2c3d4"}):
             with self.subTest(change=list(change)), self.assertRaises(client.PanelError):
