@@ -1,5 +1,11 @@
 # Perbaikan dan migrasi ItemsAdder
 
+## Update: kegagalan reload pada client 1.21.11
+
+Log client terbaru memastikan shader **`rendertype_text` dan `rendertype_leash` gagal dikompilasi** (`FogColor` didefinisikan ulang, `linear_fog` tidak tersedia), sehingga Minecraft membatalkan resource pack. Pendaftaran 1.055 item di server bukan bukti reload client berhasil.
+
+Tersedia [alat dan panduan fallback shader sementara](reports/CLIENT-RELOAD-1.21.11.md): [`tools/hotfix_client_shaders.py`](tools/hotfix_client_shaders.py) memproses **`generated.zip` aktual**, membuat ZIP baru tanpa override dua shader tersebut, dan memverifikasi bytes aset lain tetap utuh. Efek custom terkait akan nonaktif. **Ini bukan migrasi/sertifikasi 1.21.11**, bukan pengganti upgrade server/client 26.3, dan belum diterapkan ke pack pengguna karena ZIP aktual belum dikirim. Sumber maupun dua ZIP server yang sudah dibagikan tidak diubah. **34 tes hotfix tambahan lulus, 142 tes alat total; belum ada uji Minecraft/GPU.**
+
 ## Pilih target yang sesuai
 
 | Target | File server | Panduan |
@@ -7,9 +13,9 @@
 | **Java 26.3 — server dan client** | [ItemsAdder-SERVER-FILES-26.3.zip](deliverables/ItemsAdder-SERVER-FILES-26.3.zip) | [Panduan migrasi 26.3](profiles/java-26.3/README.md) |
 | Java 1.20.1 — baseline yang diperbaiki | [ItemsAdder-SERVER-FILES-1.20.1.zip](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip) | Bagian di bawah |
 
-> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **108 tes alat pemeriksa/migrasi lulus; audit aset paket tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
+> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **142 tes alat (termasuk hotfix shader) lulus; audit aset paket tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
 
-**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **108 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, dan 27 tes audit dependensi tekstur.
+**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **142 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, dan 34 tes hotfix shader sementara.
 
 Untuk 26.3, gunakan build ItemsAdder yang secara eksplisit mendukung 26.3 beserta config/dependency versi tersebut. **Jangan memakai JAR/config 3.5.1.** Tidak ada server atau Minecraft client yang dijalankan di workspace ini; lihat laporan batasan di [`reports/verification-26.3.json`](reports/verification-26.3.json). Artwork yang hilang dari arsip tetap dilaporkan.
 
@@ -29,7 +35,7 @@ Target dari log awal: **Paper 1.20.1, ItemsAdder 3.5.1**. Langkah di bawah **khu
 - Sumber yang sudah diperbaiki tersedia di folder [`ItemsAdder/`](ItemsAdder/).
 - Arsip masukan `archive-2026-12-03T153809Z.tar.gz` tetap utuh sebagai pembanding/backup.
 - Pemeriksaan sumber: **0 error pada aturan validator**, **181 peringatan** yang tetap dilaporkan.
-- **41 tes baseline lulus** (108 tes total bersama profil 26.3 dan audit tekstur). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
+- **41 tes baseline lulus** (142 tes total bersama profil 26.3, audit tekstur, dan hotfix shader). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
 - **Belum teruji di Minecraft client.** Arsip masukan tidak berisi `output/generated.zip`, JAR ItemsAdder/server, atau log client. Tes otomatis bukan bukti pack berhasil diterapkan oleh Minecraft.
 - Link Dropbox lama dipertahankan, **bukan dianggap sudah berisi hasil perbaikan**. File pada host belum diubah dan unduhan Dropbox belum diverifikasi dari lingkungan ini.
 
