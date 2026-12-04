@@ -1,5 +1,7 @@
 # Perbaikan blok dunia ungu-hitam — client 1.21.11
 
+> **Pembaruan laporan pemilik:** loading pada vanilla terasa sangat lama sampai freeze. [Audit performa read-only](CLIENT-PERFORMANCE-1.21.11.md) menemukan atlas besar/ganda dan sheet animasi besar; penyebab runtime belum dikonfirmasi tanpa log client/GPU. Seluruh bytes ZIP ini tetap sama, tidak ada versi ringan atau pengurangan aset. Angka tes di bawah adalah verifikasi historis saat WORLDFIX dibuat.
+
 ## File terbaru untuk dipakai
 
 **[Unduh `ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip)**

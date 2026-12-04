@@ -1,6 +1,14 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Terbaru: perbaikan blok dunia ungu-hitam
+## Audit terbaru: loading vanilla berat / freeze — tanpa mengubah pack
+
+**[Hasil audit performa WORLDFIX 1.21.11](reports/CLIENT-PERFORMANCE-1.21.11.md)** · **[Data JSON](reports/client-performance-1.21.11.json)** · **[Inventaris tekstur](reports/client-performance-1.21.11.textures.csv)** · **[Inventaris model](reports/client-performance-1.21.11.models.csv)**
+
+Pemilik melaporkan loading lama sampai freeze dan meminta semua slash, model 3D, animasi, particle serta komponen tetap utuh. Audit read-only menemukan **1.369 PNG terdaftar di atlas blok dan item sekaligus**; luas frame pack masing-masing **100,52 juta / 85,54 juta piksel**, belum termasuk vanilla. Ada kanvas 2048² yang lebih dari 99% transparan dan sheet animasi sampai 1024 × 13312. Atlas item ditambahkan saat recovery 1.21.11, sementara atlas blok lama yang luas tetap dipertahankan; ini kandidat utama beban tambahan, **belum penyebab freeze yang terukur pada client**.
+
+**Tidak ada asset/ZIP, resolusi, frame/timing, model, particle, server atau hosting yang diubah. Tidak ada pack “lite” baru.** Perlu `latest.log` client dan informasi GPU/RAM untuk membedakan atlas allocation, reload/baking, shader, atau beban efek saat bermain. **319 tes alat lulus** (285 sebelumnya + 34 audit performa), laporan ulang identik, hash seluruh ZIP tetap sama. Angka 285 di bagian tahap terdahulu di bawah mencatat verifikasi saat WORLDFIX dibuat, bukan sertifikasi performa Minecraft.
+
+## Perbaikan sebelumnya: blok dunia ungu-hitam
 
 **[Unduh ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip](deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip)** · **[Cara ganti pack, diagnosis dan hash](reports/CLIENT-WORLDFIX-1.21.11.md)**
 
