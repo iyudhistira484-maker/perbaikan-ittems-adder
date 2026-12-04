@@ -334,11 +334,17 @@ class FallbackArchiveTests(unittest.TestCase):
             self.assertIn("NOT tested", stream.getvalue())
 
 
-class DeliveredFallbackTests(unittest.TestCase):
+class RebuiltFallbackStageTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        # The public v1 ZIP remains pinned at commit e580acea. The current tree
+        # ships the superseding WORLDFIX ZIP rather than another 20 MB duplicate.
+        # Rebuild v1 offline here, also proving it remains reproducible.
+        cls.temporary = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(cls.temporary.cleanup)
         cls.source = ROOT / "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip"
-        cls.output = ROOT / "deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip"
+        cls.output = Path(cls.temporary.name) / "ItemsAdder-CLIENT-FALLBACK-1.21.11.zip"
+        invoke(cls.source, cls.output)
         cls.before_assets = audit.read_pack(cls.source)
         cls.after_assets = audit.read_pack(cls.output)
         cls.before_audit = audit.audit_pack(cls.source)
@@ -349,6 +355,7 @@ class DeliveredFallbackTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.source.read_bytes()).hexdigest(), "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd")
         self.assertEqual(self.report["input"]["sha256"], "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd")
         self.assertEqual(hashlib.sha256(self.output.read_bytes()).hexdigest(), self.report["output"]["sha256"])
+        self.assertEqual(self.report["output"]["sha256"], "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53")
         self.assertTrue(self.report["explicit_vanilla_fallback_accepted"])
 
     def test_exact_161_broken_ranges_use_fallback_and_2155_healthy_ranges_are_untouched(self):

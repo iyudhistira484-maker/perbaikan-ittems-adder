@@ -1,12 +1,20 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Terbaru: fallback sementara yang dipilih pemilik
+## Terbaru: perbaikan blok dunia ungu-hitam
 
-**[Unduh ItemsAdder-CLIENT-FALLBACK-1.21.11.zip](deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip)** · **[Cara uji, checksum dan konsekuensi](reports/CLIENT-FALLBACK-1.21.11.md)**
+**[Unduh ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip](deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip)** · **[Cara ganti pack, diagnosis dan hash](reports/CLIENT-WORLDFIX-1.21.11.md)**
+
+Pemilik melaporkan pack sebelumnya berhasil reload tetapi objek dunia masih ungu-hitam. Ditemukan **1.169 kombinasi blockstate yang tidak terpetakan** pada jamur, chorus, dan note block; ini belum tercakup oleh audit item sebelumnya. Lima definisi vanilla dipulihkan dengan data **1.21.11** yang dipin. Semua **1.918 kombinasi** dari enam keluarga blok yang dioverride kini lolos pemeriksaan cakupan dan dependensi atlas block; fire tidak diubah.
+
+**Ini satu ZIP lengkap untuk menggantikan FALLBACK lama.** Semua graph item, PNG, model, font, sound dan atlas tetap identik dengan fallback v1. **285 tes lulus, build ulang identik; hasil visual WORLDFIX baru masih perlu diuji di lokasi yang sama.** Tidak ada perubahan world, server, atau hosting. Khusus client **1.21.11**, bukan pack 26.3.
+
+## Tahap sebelumnya: fallback sementara yang dipilih pemilik
+
+**[Arsip ZIP fallback v1](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/blob/e580acea2512495361270f687179c23897440fb8/deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip)** · **[Laporan historis dan konsekuensi](reports/CLIENT-FALLBACK-1.21.11.md)**
 
 Sesuai pilihan **“Buat fallback sementara”**, 161 rentang CMD yang rusak kini memakai graph vanilla material yang sama. **2.155 rentang sehat, seluruh angka CMD, dan 2.644 PNG tetap tidak berubah.** Hanya 10 definisi material dan label deskripsi pack yang diubah pada salinan baru; recovery lama tidak ditimpa.
 
-**258 tes lulus; build ulang identik. Audit seluruh cabang item modern: 0 dependensi model/texture bermasalah.** Ini pengganti tampilan sementara, **bukan pemulihan artwork asli atau bukti reload Minecraft berhasil**. Inventaris model lain tetap melaporkan 44 temuan yang tidak terjangkau graph item tersebut. Server/hosting belum diubah, Minecraft/GPU belum diuji. File ini hanya untuk **client 1.21.11**, bukan migrasi 26.3.
+**Verifikasi tahap v1: 258 tes lulus; build ulang identik. Audit cabang item modern: 0 dependensi model/texture bermasalah.** Ini pengganti tampilan sementara, **bukan pemulihan artwork asli atau audit lengkap dunia**. Inventaris model lain tetap melaporkan 44 temuan di luar graph item tersebut. Pemilik kemudian melaporkan reload berhasil tetapi world masih bermasalah; gunakan WORLDFIX terbaru di atas. Server/hosting belum diubah oleh agent. Khusus **client 1.21.11**, bukan migrasi 26.3.
 
 ## Recovery sebelumnya: ZIP client dari hasil `/iazip` yang diunggah
 
@@ -22,13 +30,13 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik menyatakan Secrets siap, tetapi koneksi API panel/transfer artifact belum diuji langsung. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam total 258 tes, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam total 285 tes, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 
 Log memastikan **`rendertype_text` dan `rendertype_leash` gagal dikompilasi** (`FogColor` didefinisikan ulang, `linear_fog` tidak tersedia), sehingga Minecraft membatalkan resource pack. Pendaftaran 1.055 item di server bukan bukti reload client berhasil.
 
-[Alat/panduan shader-only](reports/CLIENT-RELOAD-1.21.11.md) tetap tersedia sebagai diagnosis terisolasi dan telah dijalankan pada salinan ZIP aktual. Tool itu mengubah hanya enam file shader, bukan model/format. **CLIENT-RECOVERY** adalah hasil konversi input, sedangkan **CLIENT-FALLBACK** di bagian paling atas adalah salinan terbaru dengan substitusi vanilla yang dipilih pemilik. Efek custom terkait nonaktif; artwork hilang, armor/emote lama, dan penerimaan client tetap belum selesai.
+[Alat/panduan shader-only](reports/CLIENT-RELOAD-1.21.11.md) tetap tersedia sebagai diagnosis terisolasi dan telah dijalankan pada salinan ZIP aktual. Tool itu mengubah hanya enam file shader, bukan model/format. **CLIENT-RECOVERY** adalah hasil konversi input; **CLIENT-WORLDFIX** di bagian paling atas menggabungkan substitusi vanilla yang dipilih pemilik dan perbaikan blockstate dunia. Efek custom terkait nonaktif; artwork hilang, armor/emote lama, dan penerimaan client tetap belum selesai.
 
 ## Pilih target yang sesuai
 
@@ -37,9 +45,9 @@ Log memastikan **`rendertype_text` dan `rendertype_leash` gagal dikompilasi** (`
 | **Java 26.3 — server dan client** | [ItemsAdder-SERVER-FILES-26.3.zip](deliverables/ItemsAdder-SERVER-FILES-26.3.zip) | [Panduan migrasi 26.3](profiles/java-26.3/README.md) |
 | Java 1.20.1 — baseline yang diperbaiki | [ItemsAdder-SERVER-FILES-1.20.1.zip](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip) | Bagian di bawah |
 
-> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **258 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
+> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **285 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
 
-**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **258 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, dan 30 tes fallback sementara.
+**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **285 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, 30 tes fallback sementara, dan 27 tes blockstate/world fix.
 
 Untuk 26.3, gunakan build ItemsAdder yang secara eksplisit mendukung 26.3 beserta config/dependency versi tersebut. **Jangan memakai JAR/config 3.5.1.** Tidak ada server atau Minecraft client yang dijalankan di workspace ini; lihat laporan batasan di [`reports/verification-26.3.json`](reports/verification-26.3.json). Artwork yang hilang dari arsip tetap dilaporkan.
 
@@ -59,7 +67,7 @@ Target dari log awal: **Paper 1.20.1, ItemsAdder 3.5.1**. Langkah di bawah **khu
 - Sumber yang sudah diperbaiki tersedia di folder [`ItemsAdder/`](ItemsAdder/).
 - Arsip masukan `archive-2026-12-03T153809Z.tar.gz` tetap utuh sebagai pembanding/backup.
 - Pemeriksaan sumber: **0 error pada aturan validator**, **181 peringatan** yang tetap dilaporkan.
-- **41 tes baseline lulus** (258 tes total bersama profil 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, dan fallback sementara). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
+- **41 tes baseline lulus** (285 tes total bersama profil 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, fallback sementara, dan world fix). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
 - **Belum teruji di Minecraft client.** Arsip masukan tidak berisi `output/generated.zip`, JAR ItemsAdder/server, atau log client. Tes otomatis bukan bukti pack berhasil diterapkan oleh Minecraft.
 - Link Dropbox lama dipertahankan, **bukan dianggap sudah berisi hasil perbaikan**. File pada host belum diubah dan unduhan Dropbox belum diverifikasi dari lingkungan ini.
 

@@ -1,0 +1,217 @@
+{
+  "version": "1.21.11",
+  "asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "summary_commit": "c976eb3b2cfcb9f205171527dec46b266afa3ac9",
+  "blocks_summary": {
+    "url": "https://github.com/misode/mcmeta/blob/c976eb3b2cfcb9f205171527dec46b266afa3ac9/blocks/data.json",
+    "blob": "e683b6781080a0221c77eadda8a45e3bd8da22b6",
+    "sha256": "d365936ff7ed70388394f3cd4a4bf3d7ffa0414b48ba3d8e194e55f9e313d8a1"
+  },
+  "files": {
+    "assets/minecraft/models/block/brown_mushroom_block.json": {
+      "sha256": "7829129665e4f1dca2c97930c9d22aa549d2aa5a97b2289eb09c53d210a8d12a",
+      "git_blob": "5ce72be648a04af570fa0947604be20420051889",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/brown_mushroom_block.json"
+    },
+    "assets/minecraft/models/block/chorus_plant_noside.json": {
+      "sha256": "8f0334563a6e7372b89124cd572af3fb69c435b762629abba0d19bd0ea40bf49",
+      "git_blob": "e7e60ce688b4a184fe68fe8667a36c44d22ff26a",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/chorus_plant_noside.json"
+    },
+    "assets/minecraft/models/block/chorus_plant_noside1.json": {
+      "sha256": "065065163a0e877ea6a66d16415a76d9d96db9a4be26b542f370aae922a1ddb1",
+      "git_blob": "f3fed503ecd735a660e83bbcda86d6dd7adf6c58",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/chorus_plant_noside1.json"
+    },
+    "assets/minecraft/models/block/chorus_plant_noside2.json": {
+      "sha256": "73c56b9b007676d74645adb5e597ad2095df5e0626e1ec103063fb56d87117e9",
+      "git_blob": "e2627b9a435bfdea8bfe0fa6483b60461728b6a3",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/chorus_plant_noside2.json"
+    },
+    "assets/minecraft/models/block/chorus_plant_noside3.json": {
+      "sha256": "065065163a0e877ea6a66d16415a76d9d96db9a4be26b542f370aae922a1ddb1",
+      "git_blob": "f3fed503ecd735a660e83bbcda86d6dd7adf6c58",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/chorus_plant_noside3.json"
+    },
+    "assets/minecraft/models/block/chorus_plant_side.json": {
+      "sha256": "29e0d1eb0274acbc27ddcc42aa807c88799620ae08d825ffdcd0d2f2f5aba817",
+      "git_blob": "e8117d2444be75bee7fc210b573f7ecfc0493961",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/chorus_plant_side.json"
+    },
+    "assets/minecraft/models/block/fire_floor0.json": {
+      "sha256": "76afb2def96c3f22bcb6ce025ca5c204cb76c1d42630def8abffb02ad04798d7",
+      "git_blob": "f137115df52c29314a948579955a62ed4dd6a451",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_floor0.json"
+    },
+    "assets/minecraft/models/block/fire_floor1.json": {
+      "sha256": "5a3020a6b15dc94c1cee99fd342563c32442020257ea3532e99c1c5b68a89b02",
+      "git_blob": "1822fe7569de43fc13065516dc2cdcc9ac61bd3a",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_floor1.json"
+    },
+    "assets/minecraft/models/block/fire_side0.json": {
+      "sha256": "597872685914c75788682c57e07effc260b26a5ec5b911f500e89a71781057a6",
+      "git_blob": "4ae9050866f7538038600c382b95b09a50f4bf87",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_side0.json"
+    },
+    "assets/minecraft/models/block/fire_side1.json": {
+      "sha256": "6f9c043e5d09e6bd7a4bb2a5f68449212a3e0b2e89763215a227038bf1c628f5",
+      "git_blob": "021602cd97a77b0f1a6a2ce98cdf12eff20e874c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_side1.json"
+    },
+    "assets/minecraft/models/block/fire_side_alt0.json": {
+      "sha256": "e99069eab4c0e3f0b077c0f11d8b63e9a84abe30544de12ff79cf50ae0c0540d",
+      "git_blob": "13e9e56b2a9f69eeeb8f856d540799c23008b43c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_side_alt0.json"
+    },
+    "assets/minecraft/models/block/fire_side_alt1.json": {
+      "sha256": "f74c158a13116fc122c9d65f2ea03c3780a69c87c7dffef1b35735f4215a6e36",
+      "git_blob": "d8a8550b1a553e4d345448eafe8563095f53754c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_side_alt1.json"
+    },
+    "assets/minecraft/models/block/fire_up0.json": {
+      "sha256": "60b2d647abd43cff6432c188fa866dc2631f2a2b4c8853fcfaf4e8418b03c176",
+      "git_blob": "ebae15a6180c3b0c7b28a211afad6f93b32be887",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_up0.json"
+    },
+    "assets/minecraft/models/block/fire_up1.json": {
+      "sha256": "8a9455d0be7546be9a3cbd3eca167d8ba39e24e79d9e000402c5c9d491259aa6",
+      "git_blob": "b80f0ebd2db0051d80979934958bcdb7a3fa7012",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_up1.json"
+    },
+    "assets/minecraft/models/block/fire_up_alt0.json": {
+      "sha256": "b71983e7a54ef62ddf34958d2b75669e889fc2789c4a7962aa887a86e7363560",
+      "git_blob": "8925e2f0f1c4bf60624ea3cbb5831806fd958476",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_up_alt0.json"
+    },
+    "assets/minecraft/models/block/fire_up_alt1.json": {
+      "sha256": "fe2cf7da5e10c9b54df904560837ad2e42c24d0f606899dc7aa13f92646b5c9d",
+      "git_blob": "696f351c42b7412a4d40e203c169ffc584a60afe",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/fire_up_alt1.json"
+    },
+    "assets/minecraft/models/block/mushroom_block_inside.json": {
+      "sha256": "1e54eaa80b9c6b9d3ffa9cb8a7a50795907581ffc102962fbdf20f6e384166de",
+      "git_blob": "8c7b371346b178d8115d097dda372a2e70d7aa88",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/mushroom_block_inside.json"
+    },
+    "assets/minecraft/models/block/mushroom_stem.json": {
+      "sha256": "2b66efdb7339a6806f4b03f1b062f57b39a48a9a7f6afa9612e0678d43831b14",
+      "git_blob": "76f8cdbc13e522780b46becf867fcc544b1b24f7",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/mushroom_stem.json"
+    },
+    "assets/minecraft/models/block/note_block.json": {
+      "sha256": "10b3bf30237a4b65a8eda7f6b0e3a16c8e07487571c99d3684945d174092a0e0",
+      "git_blob": "5d7671bdac4bf7dd1f842e25234055448099338c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/note_block.json"
+    },
+    "assets/minecraft/models/block/red_mushroom_block.json": {
+      "sha256": "efe508d3cc872a07562fdb4362d1c3b0b50577c9c6c2291753b85578a4f79d20",
+      "git_blob": "14ac5d54f44948a075ecd52795d0077bb886516a",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/red_mushroom_block.json"
+    },
+    "assets/minecraft/models/block/cube_all.json": {
+      "sha256": "be3205d629ffb9e03834c3d1d083f8a2c62e9f9ae80820755129408634e9144a",
+      "git_blob": "fa2f9e776173224b2b523b8b537c695b921267f6",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/cube_all.json"
+    },
+    "assets/minecraft/models/block/template_fire_floor.json": {
+      "sha256": "7c6212930b109bacd62090160cd061960d93d6d2d5807b2314509e3e51cb28d2",
+      "git_blob": "a5e46b559f1a15581312459fbaa65e9cb6013598",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_fire_floor.json"
+    },
+    "assets/minecraft/models/block/template_fire_side.json": {
+      "sha256": "a8474297f100cc80da91a79450b1664c2967f63ac00003f2efb40d8963c8bd8d",
+      "git_blob": "da323e3329e83cb27fc245d4947f3e9fd56c113b",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_fire_side.json"
+    },
+    "assets/minecraft/models/block/template_fire_side_alt.json": {
+      "sha256": "ab5d5e7c9592b69ea8b4c6631619311338390a0c806521012915a1abc0c0c7fe",
+      "git_blob": "83d76ea3c5d652b5cfb4a4c5d4c7a317bc505d62",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_fire_side_alt.json"
+    },
+    "assets/minecraft/models/block/template_fire_up.json": {
+      "sha256": "11b734b9b243d41f8576ce24f8157c9607e53eb2bb8801fc15b9d71af3a0b942",
+      "git_blob": "1cebdf22f28a9341fc187537342ca16bbfb58c4c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_fire_up.json"
+    },
+    "assets/minecraft/models/block/template_fire_up_alt.json": {
+      "sha256": "727c1014d37022d2974758585f1b388f13b4a30af4c98cc76dfb0ee35aab2e68",
+      "git_blob": "31be9be245b3a5e4217bf9d46c01c4331db7c2d5",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_fire_up_alt.json"
+    },
+    "assets/minecraft/models/block/template_single_face.json": {
+      "sha256": "3f7d2330f72318a7785cce4246e8ffcf0e2c9e59aafe1e8c21a0fc2ab8f12dc3",
+      "git_blob": "d23e5f207cb87dc0fc95ca79ffd07bf8c56b5755",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/template_single_face.json"
+    },
+    "assets/minecraft/models/block/cube.json": {
+      "sha256": "3e4aacd02e816aeba38f83076596e18ded4cf49c01e17c62d1fce79850ffb84e",
+      "git_blob": "1b9780b479aee527f79bde950656b82f1524128b",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/cube.json"
+    },
+    "assets/minecraft/models/block/block.json": {
+      "sha256": "212df16c5aa3e6aef3f4d3e080532d28a86cf9b2071618e4ca587ee9ef3c6d09",
+      "git_blob": "f9c72559950abcb186b8e3959e135c0f2d542bdf",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/block.json"
+    },
+    "assets/minecraft/blockstates/brown_mushroom_block.json": {
+      "sha256": "b10be8486c775a772c0e5eccd2b1f865f4ba0104d8a76e29eac7fa50fa4c6c70",
+      "git_blob": "9edb9370bac494220cef7f6b428d5abd94005f6c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/brown_mushroom_block.json"
+    },
+    "assets/minecraft/blockstates/chorus_plant.json": {
+      "sha256": "7f70fea6d7e246895247950ced5dbb0e5a5ab5ae15fd822e7b0cb56f5e441596",
+      "git_blob": "c84cff188f099cf4ea08a6ffaf9d13ba2c74b26c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/chorus_plant.json"
+    },
+    "assets/minecraft/blockstates/fire.json": {
+      "sha256": "c6a6ebf26bfef34489c61fdd78ecba18b21e0199dac8b909ff504daca935479b",
+      "git_blob": "835848751d6b57c94f41f2024c548f63363a4a81",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/fire.json"
+    },
+    "assets/minecraft/blockstates/mushroom_stem.json": {
+      "sha256": "7c66a2e258a19a5001def67b7cb71a6b1e8f49ec48c756d702a5c1408d22b447",
+      "git_blob": "f343a9b9d36164922e9438a3152f505e8163aa14",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/mushroom_stem.json"
+    },
+    "assets/minecraft/blockstates/note_block.json": {
+      "sha256": "359a3855cc5ee3fd3f22e39548eb9c70244abf8fd5b54bf5e7e8d1ff2831ddff",
+      "git_blob": "651e64c518d5198af07ae0760e8d613fbd166170",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/note_block.json"
+    },
+    "assets/minecraft/blockstates/red_mushroom_block.json": {
+      "sha256": "f53be2f154498e6e3fcd81710aaa3cd03442348280f6a2108acf4eaf53066d9d",
+      "git_blob": "2312116f7e163bdfc747ce10c4f23e9f09ddad64",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/blockstates/red_mushroom_block.json"
+    },
+    "block-properties.json": {
+      "sha256": "db53589605e06e73041f7e41a05d5226ba68595d50db6f7273e6fe30e8dae780",
+      "derived_from": "blocks_summary; exact six block entries only"
+    },
+    "legacy-input/assets/minecraft/blockstates/brown_mushroom_block.json": {
+      "sha256": "66c3ecc3e3ebbefd8646cd8d6f55f8c7cf63e29ebd19b7d2ac1c6d3fde6baee6",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    },
+    "legacy-input/assets/minecraft/blockstates/chorus_plant.json": {
+      "sha256": "c099d23e38501e21753a88e5a8a9b7bc91a08d81d96b3ed9cdfaea52cc42ab5b",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    },
+    "legacy-input/assets/minecraft/blockstates/fire.json": {
+      "sha256": "b4b47208e2fbefe0862438f6d97eddfd509720d7bcd1c5b28de6fb412587b67a",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    },
+    "legacy-input/assets/minecraft/blockstates/mushroom_stem.json": {
+      "sha256": "895544c615ff099e0dd0f6bc7f8cec3968f253ba91c44732811cc4c30308d1ac",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    },
+    "legacy-input/assets/minecraft/blockstates/note_block.json": {
+      "sha256": "a7ff5d02f8da2a8d4b507faed4427ab2f88ce428eda30b9ce0b2ee6c3650207c",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    },
+    "legacy-input/assets/minecraft/blockstates/red_mushroom_block.json": {
+      "sha256": "617b3c99722ddf7e9e58baa95aaf341eb55f4d80dcfa5247f092ba12a6938279",
+      "derived_from": "owner-generated ZIP; inherited unchanged by fallback v1"
+    }
+  },
+  "fallback_v1_commit": "e580acea2512495361270f687179c23897440fb8",
+  "fallback_v1_sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53"
+}

@@ -1,6 +1,6 @@
 # Perbaikan ZIP aktual — client Minecraft Java 1.21.11
 
-> **Update setelah pilihan pemilik:** tersedia **[CLIENT-FALLBACK-1.21.11](CLIENT-FALLBACK-1.21.11.md)** sebagai salinan baru yang sengaja memakai vanilla pada 161 rentang CMD rusak. Gunakan varian itu untuk pengujian fallback berikutnya. File recovery, hash, dan hasil audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla.
+> **Update:** pemilik memilih **[fallback item sementara](CLIENT-FALLBACK-1.21.11.md)**, lalu melaporkan reload berhasil tetapi objek dunia ungu-hitam. File terbaru adalah **[CLIENT-WORLDFIX](CLIENT-WORLDFIX-1.21.11.md)** yang sudah menggabungkan fallback tersebut dengan perbaikan blockstate. File recovery, hash, dan audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla.
 
 ## File recovery sebelum substitusi fallback
 

@@ -2,6 +2,7 @@
 
 Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan client 1.21.11. **Bukan** upgrade plugin/server dan tidak mengganti keputusan migrasi server + client 26.3.
 
+- **File terbaru:** [CLIENT-WORLDFIX — satu ZIP lengkap](../../reports/CLIENT-WORLDFIX-1.21.11.md), menambahkan perbaikan lima blockstate vanilla tanpa mengubah item/PNG.
 - Tool: [`tools/recover_client_1_21_11.py`](../../tools/recover_client_1_21_11.py)
 - Audit: [`tools/audit_client_1_21_11.py`](../../tools/audit_client_1_21_11.py)
 - File client: [`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)

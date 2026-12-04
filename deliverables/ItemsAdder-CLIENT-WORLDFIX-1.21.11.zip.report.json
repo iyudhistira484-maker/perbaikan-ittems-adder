@@ -1,0 +1,470 @@
+{
+  "operation": "restore_five_pinned_vanilla_blockstate_definitions",
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "modified_entries": [
+    "assets/minecraft/blockstates/brown_mushroom_block.json",
+    "assets/minecraft/blockstates/chorus_plant.json",
+    "assets/minecraft/blockstates/mushroom_stem.json",
+    "assets/minecraft/blockstates/note_block.json",
+    "assets/minecraft/blockstates/red_mushroom_block.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "unchanged_entries": 5655,
+  "pack_description_before": "ItemsAdder | TEMPORARY VANILLA FALLBACK | Java 1.21.11\nMissing custom models use vanilla; artwork is NOT restored.",
+  "pack_description_after": "ItemsAdder | VANILLA FALLBACK + WORLD FIX | Java 1.21.11\nMissing custom items use vanilla; world blockstate coverage repaired.",
+  "block_audit_before": {
+    "result": "FAIL",
+    "target_client": "1.21.11",
+    "asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+    "property_summary_commit": "c976eb3b2cfcb9f205171527dec46b266afa3ac9",
+    "summary": {
+      "block_families": 6,
+      "state_count": 1918,
+      "unmapped_states": 1169,
+      "ambiguous_states": 0,
+      "states_with_dependency_findings": 0,
+      "vanilla_model_bodies_read": 18
+    },
+    "blocks": [
+      {
+        "block": "minecraft:brown_mushroom_block",
+        "path": "assets/minecraft/blockstates/brown_mushroom_block.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 2,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {
+          "unmapped": [
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "true"
+            },
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "false"
+            }
+          ]
+        },
+        "root_models_checked": [
+          "minecraft:block/original/brown_mushroom_block"
+        ]
+      },
+      {
+        "block": "minecraft:chorus_plant",
+        "path": "assets/minecraft/blockstates/chorus_plant.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 63,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {
+          "unmapped": [
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "true",
+              "up": "true",
+              "west": "false"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "true",
+              "up": "false",
+              "west": "true"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "true",
+              "up": "false",
+              "west": "false"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "false",
+              "up": "true",
+              "west": "true"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "false",
+              "up": "true",
+              "west": "false"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "false",
+              "up": "false",
+              "west": "true"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "true",
+              "south": "false",
+              "up": "false",
+              "west": "false"
+            },
+            {
+              "down": "true",
+              "east": "true",
+              "north": "false",
+              "south": "true",
+              "up": "true",
+              "west": "true"
+            }
+          ]
+        },
+        "root_models_checked": [
+          "minecraft:block/original/chorus_plant"
+        ]
+      },
+      {
+        "block": "minecraft:fire",
+        "path": "assets/minecraft/blockstates/fire.json",
+        "definition_source": "pack_override",
+        "state_count": 512,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/fire_floor0",
+          "minecraft:block/fire_floor1",
+          "minecraft:block/fire_side0",
+          "minecraft:block/fire_side1",
+          "minecraft:block/fire_side_alt0",
+          "minecraft:block/fire_side_alt1",
+          "minecraft:block/fire_up0",
+          "minecraft:block/fire_up1",
+          "minecraft:block/fire_up_alt0",
+          "minecraft:block/fire_up_alt1"
+        ]
+      },
+      {
+        "block": "minecraft:mushroom_stem",
+        "path": "assets/minecraft/blockstates/mushroom_stem.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 2,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {
+          "unmapped": [
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "true"
+            },
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "false"
+            }
+          ]
+        },
+        "root_models_checked": [
+          "minecraft:block/original/mushroom_stem"
+        ]
+      },
+      {
+        "block": "minecraft:note_block",
+        "path": "assets/minecraft/blockstates/note_block.json",
+        "definition_source": "pack_override",
+        "state_count": 1150,
+        "unmapped_states": 1100,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {
+          "unmapped": [
+            {
+              "instrument": "basedrum",
+              "note": "0",
+              "powered": "true"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "0",
+              "powered": "false"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "1",
+              "powered": "true"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "1",
+              "powered": "false"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "2",
+              "powered": "true"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "2",
+              "powered": "false"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "3",
+              "powered": "true"
+            },
+            {
+              "instrument": "basedrum",
+              "note": "3",
+              "powered": "false"
+            }
+          ]
+        },
+        "root_models_checked": [
+          "minecraft:block/original/note_block"
+        ]
+      },
+      {
+        "block": "minecraft:red_mushroom_block",
+        "path": "assets/minecraft/blockstates/red_mushroom_block.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 2,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {
+          "unmapped": [
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "true"
+            },
+            {
+              "down": "false",
+              "east": "false",
+              "north": "false",
+              "south": "false",
+              "up": "false",
+              "west": "false"
+            }
+          ]
+        },
+        "root_models_checked": [
+          "minecraft:block/original/red_mushroom_block"
+        ]
+      }
+    ],
+    "findings": [],
+    "minecraft_client_tested": false,
+    "all_world_rendering_certified": false,
+    "limits": [
+      "All combinations of the six pack-overridden vanilla block families only; not every Minecraft block/entity.",
+      "Every weighted/multipart model is resolved through parent textures and the block atlas; no actual GPU, world or renderer execution.",
+      "This audit is separate from the modern item CMD graph audit. A loaded resource pack is not proof that all blockstates render."
+    ]
+  },
+  "block_audit_after": {
+    "result": "STATIC_BLOCKSTATE_DEPENDENCIES_PASS",
+    "target_client": "1.21.11",
+    "asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+    "property_summary_commit": "c976eb3b2cfcb9f205171527dec46b266afa3ac9",
+    "summary": {
+      "block_families": 6,
+      "state_count": 1918,
+      "unmapped_states": 0,
+      "ambiguous_states": 0,
+      "states_with_dependency_findings": 0,
+      "vanilla_model_bodies_read": 29
+    },
+    "blocks": [
+      {
+        "block": "minecraft:brown_mushroom_block",
+        "path": "assets/minecraft/blockstates/brown_mushroom_block.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/brown_mushroom_block",
+          "minecraft:block/mushroom_block_inside"
+        ]
+      },
+      {
+        "block": "minecraft:chorus_plant",
+        "path": "assets/minecraft/blockstates/chorus_plant.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/chorus_plant_noside",
+          "minecraft:block/chorus_plant_noside1",
+          "minecraft:block/chorus_plant_noside2",
+          "minecraft:block/chorus_plant_noside3",
+          "minecraft:block/chorus_plant_side"
+        ]
+      },
+      {
+        "block": "minecraft:fire",
+        "path": "assets/minecraft/blockstates/fire.json",
+        "definition_source": "pack_override",
+        "state_count": 512,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/fire_floor0",
+          "minecraft:block/fire_floor1",
+          "minecraft:block/fire_side0",
+          "minecraft:block/fire_side1",
+          "minecraft:block/fire_side_alt0",
+          "minecraft:block/fire_side_alt1",
+          "minecraft:block/fire_up0",
+          "minecraft:block/fire_up1",
+          "minecraft:block/fire_up_alt0",
+          "minecraft:block/fire_up_alt1"
+        ]
+      },
+      {
+        "block": "minecraft:mushroom_stem",
+        "path": "assets/minecraft/blockstates/mushroom_stem.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/mushroom_block_inside",
+          "minecraft:block/mushroom_stem"
+        ]
+      },
+      {
+        "block": "minecraft:note_block",
+        "path": "assets/minecraft/blockstates/note_block.json",
+        "definition_source": "pack_override",
+        "state_count": 1150,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/note_block"
+        ]
+      },
+      {
+        "block": "minecraft:red_mushroom_block",
+        "path": "assets/minecraft/blockstates/red_mushroom_block.json",
+        "definition_source": "pack_override",
+        "state_count": 64,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "failure_examples": {},
+        "root_models_checked": [
+          "minecraft:block/mushroom_block_inside",
+          "minecraft:block/red_mushroom_block"
+        ]
+      }
+    ],
+    "findings": [],
+    "minecraft_client_tested": false,
+    "all_world_rendering_certified": false,
+    "limits": [
+      "All combinations of the six pack-overridden vanilla block families only; not every Minecraft block/entity.",
+      "Every weighted/multipart model is resolved through parent textures and the block atlas; no actual GPU, world or renderer execution.",
+      "This audit is separate from the modern item CMD graph audit. A loaded resource pack is not proof that all blockstates render."
+    ]
+  },
+  "all_item_definitions_cmd_models_png_fonts_sounds_atlases_preserved": true,
+  "fire_blockstate_preserved": true,
+  "world_files_modified": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "minecraft_client_tested": false,
+  "limitations": [
+    "The user reported successful pack reload but missing world rendering; the exact screenshot block ID is not confirmed by F3/logs.",
+    "Restores vanilla shapes/faces for five reviewed vanilla-only mappings, not arbitrary custom-block artwork.",
+    "Existing deliberate COAL/other item fallbacks remain; custom armor/emote effects and atlas memory pressure are unchanged.",
+    "No Minecraft/GPU or live download test was performed here. Recheck the same affected location with this exact ZIP.",
+    "This 1.21.11 client recovery does not complete the standing server-and-client 26.3 migration."
+  ],
+  "input": {
+    "path": "build/worldfix-1.21.11/fallback-v1.zip",
+    "bytes": 20429523,
+    "sha1": "cf24a91e28867ffca51cfa6adadfb24d04d3cc6e",
+    "sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53"
+  },
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip",
+    "bytes": 20429458,
+    "sha1": "75263701f19b69f218c7d89bdf2e90a4d67dc3c6",
+    "sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4"
+  },
+  "item_audit_summary_preserved": {
+    "modern_material_definitions": 30,
+    "material_definitions_with_findings": 0,
+    "cmd_ranges": 2316,
+    "cmd_ranges_with_findings": 0,
+    "pack_models_audited": 2252,
+    "vanilla_model_bodies_read": 57,
+    "png_files_decoded_including_pack_icon": 2644,
+    "invalid_png_or_animation": 0,
+    "unique_findings": 44,
+    "findings_by_code": {
+      "missing_model": 1,
+      "missing_texture": 23,
+      "unresolved_texture_variable": 20
+    },
+    "findings_reached_by_cmd_ranges": 0,
+    "item_atlas_missing_sprite_findings": 0,
+    "remaining_shader_files": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ]
+  },
+  "crc_and_member_bytes_verified": true,
+  "input_bytes_unchanged": true
+}

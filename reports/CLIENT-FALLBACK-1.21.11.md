@@ -1,8 +1,10 @@
 # Solusi sementara yang dipilih: fallback vanilla 1.21.11
 
-## Pakai file ini untuk uji berikutnya
+> **Versi ini sudah digantikan oleh [CLIENT-WORLDFIX](CLIENT-WORLDFIX-1.21.11.md).** Pemilik melaporkan reload v1 berhasil tetapi objek dunia ungu-hitam; audit v1 di bawah hanya mencakup graph item, bukan cakupan blockstate. WORLDFIX mempertahankan semua substitusi item dan memperbaiki pemetaan blok. ZIP v1 tetap tersedia pada commit lama untuk rollback, sedangkan receipt/CSV/checksum historis dipindahkan ke `reports/fallback-v1/` tanpa mengubah isinya.
 
-**[Unduh `ItemsAdder-CLIENT-FALLBACK-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip)**
+## Arsip fallback v1 — gunakan WORLDFIX untuk uji berikutnya
+
+**[Arsip ZIP fallback v1 — bukan file terbaru](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/blob/e580acea2512495361270f687179c23897440fb8/deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip)**
 
 **20.429.523 byte · 5.661 entri · resource format 75.0 · khusus Minecraft Java 1.21.11.**
 
@@ -45,7 +47,7 @@ Penggantian dilakukan **hanya pada leaf model yang gagal audit**; state/conditio
 - Item armor vanilla di inventory bukan sertifikasi custom armor saat dipakai. Emote/player-body/shader armor lama tetap memiliki batasan recovery sebelumnya.
 - Label di menu Resource Packs sekarang secara eksplisit bertuliskan **TEMPORARY VANILLA FALLBACK** agar tidak tertukar dengan recovery/artwork asli.
 
-**Daftar tepat material, rentang CMD, model asal, pengganti dan penyebab:** [CSV substitusi](../deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.changes.csv).
+**Daftar tepat material, rentang CMD, model asal, pengganti dan penyebab:** [CSV substitusi](fallback-v1/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.changes.csv).
 
 ## Mengapa laporan seluruh aset masih bertuliskan FAIL?
 
@@ -58,8 +60,8 @@ Audit ketat juga memeriksa model yang **tidak terjangkau graph item modern yang 
 
 Bukti tersimpan:
 
-- [Receipt perubahan dan preservasi](../deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.report.json)
-- [Audit ketat output, termasuk 44 temuan inventaris](../deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.audit.json)
+- [Receipt perubahan dan preservasi](fallback-v1/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.report.json)
+- [Audit ketat output, termasuk 44 temuan inventaris](fallback-v1/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.audit.json)
 - [Verifikasi tes dan build ulang](client-fallback-verification-1.21.11.json)
 - [Diagnosis dan batasan recovery sebelumnya](CLIENT-RECOVERY-1.21.11.md)
 
