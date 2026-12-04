@@ -1,6 +1,12 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Terbaru: OPTIMIZED v2 — perbaikan konflik atlas world Java 1.21.11
+## Pemasangan ItemsAdder: folder terbaru sudah dicek, panel lama down
+
+Pemilik melaporkan **“oke work”** pada tes lokal OPTIMIZED v2, lalu mengizinkan pemasangan otomatis setelah folder terbaru diperiksa. **[Hasil pemeriksaan upload `main` terbaru](reports/ITEMSADDER-INSTALL-PREFLIGHT.md):** arsip pada commit `82034e9` berisi 4.022 file; **4.021 identik** dengan arsip awal. Hanya URL hosting di `config.yml` berubah menjadi mc-packs. Seluruh 4.007 file `contents/`, 12 file `storage/`, dan 1.016 entri cache CMD tetap sama; semua batas CMD cache ditemukan di v2.
+
+**Belum dipasang ke server.** Pemilik menyatakan panel Pterodactyl lama down; **tidak ada request ke API lama**. [Rencana URL-only](profiles/client-1.21.11/deployment/install-plan-82034e9.json) disiapkan tanpa mengubah ZIP, folder sumber, storage, atau workflow read-only yang masih disabled. URL hosting live belum diverifikasi. Tunggu konfirmasi panel/target server yang aktif dan jalur izin tulis yang sesuai; jangan menjalankan `iazip` atau menyalin seluruh folder repo untuk langkah ini.
+
+## OPTIMIZED v2 — perbaikan konflik atlas world Java 1.21.11
 
 **[Unduh ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip](deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip)** · **[Diagnosis, cara uji, checksum dan batasan](reports/CLIENT-OPTIMIZED-V2-1.21.11.md)**
 
@@ -12,7 +18,7 @@
 - Cakupan baru: **1.168 definisi blok / 2.136 root blok**, **1.505 definisi item / 4.014 root item biasa**, 64 base special untuk parent/particle. Cakupan WORLDFIX **1.918 state** tetap lolos.
 - **419 tes lulus**, termasuk **59 tes regresi atlas v2**; [receipt verifikasi lengkap](reports/client-atlas-ownership-verification-1.21.11.json) mencatat suite dan build ulang.
 
-**Belum ada hasil visual atau log client v2.** Peringatan slot `particle` (1.244 root dalam checker), 10 rujukan sound hilang dari log, artwork/fallback lama dan shader armor/emote belum diselesaikan oleh patch atlas. Atlas item tetap besar; tidak ada janji FPS/loading. Error Realms/skin/network dan kick anticheat terpisah, tidak ditangani dengan mengubah server.
+**Pemilik sudah melaporkan v2 bekerja pada tes lokal; log v2 baru dan delivery dari server belum diverifikasi.** Peringatan slot `particle` (1.244 root dalam checker), 10 rujukan sound hilang dari log, artwork/fallback lama dan shader armor/emote belum diselesaikan oleh patch atlas. Atlas item tetap besar; tidak ada janji FPS/loading. Error Realms/skin/network dan kick anticheat terpisah, tidak ditangani dengan mengubah server.
 
 Aktifkan hanya **OPTIMIZED v2 - ATLAS OWNERSHIP FIX**, lalu cek world dan kirim log sesi v2. **Jangan hapus world atau jalankan `iazip`.** Tidak ada perubahan server, hosting, otomasi atau kedua ZIP server. Target upgrade server + client 26.3 tetap terpisah.
 
@@ -54,7 +60,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 ## Otomasi akses Pterodactyl (read-only)
 
-[Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik menyatakan Secrets siap, tetapi koneksi API panel/transfer artifact belum diuji langsung. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
+[Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik pernah menyatakan Secrets siap untuk panel lama, yang kini dilaporkan down; koneksi panel pengganti belum disiapkan/diverifikasi melalui jalur ini. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
 Ada 36 tes automation berbasis mock dalam total 419 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 

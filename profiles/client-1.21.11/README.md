@@ -2,6 +2,8 @@
 
 Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan client 1.21.11. **Bukan** upgrade plugin/server dan tidak mengganti keputusan migrasi server + client 26.3.
 
+**Pemasangan:** pemilik melaporkan v2 bekerja pada tes lokal. [Folder terbaru di `main` sudah diperiksa](../../reports/ITEMSADDER-INSTALL-PREFLIGHT.md), tetapi panel lama dilaporkan down. [`deployment/install-plan-82034e9.json`](deployment/install-plan-82034e9.json) adalah rencana perubahan URL dengan hash input yang dikunci, **bukan executor live**. API lama tidak dihubungi; perlu target panel yang aktif dan jalur tulis terpisah dari workflow read-only.
+
 - **File terbaru:** [CLIENT-OPTIMIZED v2 — satu ZIP lengkap](../../reports/CLIENT-OPTIMIZED-V2-1.21.11.md), sudah mencakup fallback dan WORLDFIX. Mengurangi pendaftaran atlas ganda tanpa mengubah PNG, model, UV, frame/timing animasi, item, font atau suara. [WORLDFIX v1](../../reports/CLIENT-WORLDFIX-1.21.11.md) tetap tersedia sebagai arsip rollback.
 - Perbaikan konflik atlas yang dibuktikan log: [`fix_atlas_ownership_1_21_11.py`](../../tools/fix_atlas_ownership_1_21_11.py); checker [`audit_atlas_ownership_1_21_11.py`](../../tools/audit_atlas_ownership_1_21_11.py) memodelkan lookup item-first, quad blok dan atlas tunggal per leaf item. **V1/per-atlas checker lama belum cukup untuk validasi rendering.**
 - Optimizer historis v1, wajib dilanjutkan patch v2: [`optimize_atlases_1_21_11.py`](../../tools/optimize_atlases_1_21_11.py); [referensi lengkap konsumen atlas](atlas-reference/README.md), terpisah dari referensi recovery/world fix terdahulu.

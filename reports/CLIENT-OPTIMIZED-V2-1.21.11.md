@@ -10,7 +10,7 @@
 - Perubahan hanya **`assets/minecraft/atlases/blocks.json`**, **`assets/minecraft/atlases/items.json`**, dan deskripsi **`pack.mcmeta`**.
 - **5.658 payload lainnya identik** dengan OPTIMIZED v1: semua **2.644 PNG, 2.252 model JSON, 182 metadata animasi, 296 OGG**, font, shader dan graph item/CMD tidak berubah. Tidak ada downscale, crop, perubahan UV/mesh, frame/timing atau penghapusan efek.
 
-**Status:** kegagalan v1 berhasil direproduksi oleh checker baru; konflik tersebut menjadi nol setelah patch. **Belum ada log atau konfirmasi visual dari client yang menjalankan v2.** Ini bukan klaim semua artwork/fitur sudah sempurna.
+**Status terbaru:** kegagalan v1 berhasil direproduksi oleh checker baru; konflik tersebut menjadi nol setelah patch. **Pemilik kemudian melaporkan “oke work” pada tes lokal v2.** Belum ada log v2 baru atau konfirmasi seluruh skill/sound/particle, dan ini bukan klaim semua artwork/fitur sempurna. [Persiapan pemasangan ItemsAdder](ITEMSADDER-INSTALL-PREFLIGHT.md) memakai folder terbaru di `main`; pemasangan live belum berjalan karena pemilik melaporkan panel lama down. Receipt build di bawah tetap mencatat batas pengujian saat dibuat, bukan ditulis ulang menjadi hasil client oleh agent.
 
 ## Penyebab yang sekarang terbukti
 
@@ -72,7 +72,9 @@ Auditor: [`audit_atlas_ownership_1_21_11.py`](../tools/audit_atlas_ownership_1_2
 - Error **Realms/skin/network** dan kick **GrimAC** terjadi pada jalur berbeda. Tidak ada update plugin, pengubahan anticheat/login, atau tindakan terhadap akun/server.
 - Log v1 mencatat atlas **blocks 8192×4096×0** dan **items 16384×8192×0**. Ini ukuran yang benar-benar dilaporkan pada sesi **v1**, bukan ukuran v2 atau pengukuran keseluruhan RAM/VRAM. Atlas item tetap besar; tidak ada janji FPS/loading lebih cepat lagi.
 
-## Yang perlu dilakukan pemilik sekarang
+## Langkah uji lokal v2 — referensi untuk regresi
+
+Pemilik sudah melaporkan keberhasilan lokal; **tidak perlu mengulang tahapan ini hanya karena upload folder terbaru**. Pemasangan/delivery dari ItemsAdder mengikuti [preflight pemasangan](ITEMSADDER-INSTALL-PREFLIGHT.md) dan menunggu panel yang aktif.
 
 1. Unduh ZIP **v2** di atas; simpan utuh di folder `resourcepacks`, **jangan diekstrak**.
 2. Nonaktifkan **OPTIMIZED v1**, termasuk salinan bernama `(1)`, serta WORLDFIX/FALLBACK/RECOVERY. Pilih hanya **OPTIMIZED v2 - ATLAS OWNERSHIP FIX**.
