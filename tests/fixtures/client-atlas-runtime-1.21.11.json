@@ -1,0 +1,47 @@
+{
+  "provenance": "Unique failing model IDs transcribed from the owner's pasted client log, not a generated test run. Account names, UUIDs, server addresses and unrelated chat are intentionally excluded.",
+  "target_client": "1.21.11",
+  "observed_pack": "file/ItemsAdder-CLIENT-OPTIMIZED-1.21.11 (1).zip",
+  "resource_manager_line": "[22:57:01] [Render thread/INFO]: Reloading ResourceManager: vanilla, file/ItemsAdder-CLIENT-OPTIMIZED-1.21.11 (1).zip",
+  "block_failure_window": "22:57:07–22:57:08, before the first server connection at 22:57:46",
+  "rejection_message": "Rejecting block model minecraft:block/mushroom_stem, since it contains sprites from outside of supported atlas: {minecraft:textures/atlas/items.png=[minecraft:block/mushroom_stem]}",
+  "mixed_atlas_message": "Multiple atlases used in model, expected minecraft:textures/atlas/blocks.png, but also got minecraft:textures/atlas/items.png",
+  "rejected_block_groups": [
+    {"sprite": "minecraft:block/brown_mushroom_block", "models": ["minecraft:block/brown_mushroom_block"]},
+    {"sprite": "minecraft:block/mushroom_stem", "models": ["minecraft:block/mushroom_stem"]},
+    {"sprite": "minecraft:block/red_mushroom_block", "models": ["minecraft:block/red_mushroom_block"]},
+    {"sprite": "minecraft:block/note_block", "models": ["minecraft:block/note_block"]},
+    {"sprite": "minecraft:block/sea_lantern", "models": ["minecraft:block/sea_lantern"]},
+    {"sprite": "minecraft:block/soul_sand", "models": ["minecraft:block/soul_sand"]},
+    {"sprite": "minecraft:block/spawner", "models": ["minecraft:block/spawner"]},
+    {"sprite": "minecraft:block/chorus_plant", "models": [
+      "minecraft:block/chorus_plant_side", "minecraft:block/chorus_plant_noside",
+      "minecraft:block/chorus_plant_noside1", "minecraft:block/chorus_plant_noside2", "minecraft:block/chorus_plant_noside3",
+      "minecraft:block/chorus_flower", "minecraft:block/chorus_flower_dead"
+    ]},
+    {"sprite": "minecraft:block/dark_oak_planks", "models": [
+      "minecraft:block/dark_oak_planks", "minecraft:block/dark_oak_fence_post", "minecraft:block/dark_oak_fence_side",
+      "minecraft:block/dark_oak_stairs", "minecraft:block/dark_oak_stairs_inner", "minecraft:block/dark_oak_stairs_outer",
+      "minecraft:block/dark_oak_button", "minecraft:block/dark_oak_button_pressed",
+      "minecraft:block/dark_oak_fence_gate", "minecraft:block/dark_oak_fence_gate_open",
+      "minecraft:block/dark_oak_fence_gate_wall", "minecraft:block/dark_oak_fence_gate_wall_open",
+      "minecraft:block/dark_oak_pressure_plate", "minecraft:block/dark_oak_pressure_plate_down",
+      "minecraft:block/dark_oak_slab", "minecraft:block/dark_oak_slab_top",
+      "minecraft:block/bell_floor", "minecraft:block/bell_ceiling", "minecraft:block/bell_wall", "minecraft:block/bell_between_walls",
+      "minecraft:block/cartography_table"
+    ]}
+  ],
+  "failed_item_definitions": ["minecraft:cartography_table", "minecraft:chorus_flower"],
+  "atlas_creation_lines": [
+    "[22:57:23] [Render thread/INFO]: Created: 8192x4096x0 minecraft:textures/atlas/blocks.png-atlas",
+    "[22:57:25] [Render thread/INFO]: Created: 16384x8192x0 minecraft:textures/atlas/items.png-atlas"
+  ],
+  "other_observed_warnings_not_fixed_by_this_patch": [
+    "10 missing sound file references",
+    "Many missing model particle slots",
+    "Two unused animation frame warnings (frame index 3), not permission to remove frames",
+    "Realms/skin authentication or network failures",
+    "Anticheat kicks and connection termination, separate from the earlier resource bake failures"
+  ],
+  "v2_runtime_log_supplied": false
+}

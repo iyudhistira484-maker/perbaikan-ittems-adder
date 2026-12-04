@@ -1,0 +1,98 @@
+{
+  "target_client": "1.21.11",
+  "source_repository": "rrrRex1024/minecraft-1-21-11-source",
+  "source_commit": "fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18",
+  "source_kind": "Third-party source mirror labelled 1.21.11; corroboration, not an independently authenticated Mojang client JAR. No runtime or binary equivalence claim.",
+  "runtime_evidence": "../../../tests/fixtures/client-atlas-runtime-1.21.11.json",
+  "rules": [
+    "ModelManager normal material lookup tries items first, then blocks; it does not search other atlases.",
+    "SimpleModelWrapper rejects block geometry with any non-block quad sprite.",
+    "BlockModelWrapper requires a single atlas for each regular item model leaf, not an entire composite.",
+    "Particle icons are separate from the quad test; TerrainParticle selects terrain/items layer from its sprite atlas.",
+    "TextureSlots resolves child-over-parent aliases after merging; faces with or without # name slots.",
+    "An explicit empty elements list overrides inherited geometry. Generated layers stop at the first unresolved slot.",
+    "SimpleUnbakedGeometry omits faces along collapsed dimensions.",
+    "AtlasManager checks duplicate sprite IDs across all 15 known atlases; default source rules apply to pack filenames too."
+  ],
+  "files": [
+    {
+      "path": "net/minecraft/client/resources/model/AtlasManager.java",
+      "git_blob": "2ba1d4a22c25b29231df34a4a7b7f8b5ae12e531",
+      "sha256": "138fe169f103bd03c85cfed4832e8f19d624d46574ada5613e888f16066323f2",
+      "bytes": 9781,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/resources/model/AtlasManager.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/block/model/SimpleModelWrapper.java",
+      "git_blob": "069c02f20cb6e504c570c073c0da9f7eb12fb253",
+      "sha256": "7bee890628eb36f579abe04d0d966e6c870233fa6ef9e8cba1a73923e6f3033c",
+      "bytes": 2344,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/block/model/SimpleModelWrapper.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/item/BlockModelWrapper.java",
+      "git_blob": "fdf07cd3354f254a814d11d8920a5960c4243d7f",
+      "sha256": "419010cd28b94dd703cd3ea77d5945964cf44fa1626221c8da61c4b6b589cb17",
+      "bytes": 7282,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/item/BlockModelWrapper.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/block/model/TextureSlots.java",
+      "git_blob": "31d2c8cf8067da5fba5b2cf3897b9701f763073b",
+      "sha256": "86b44a2e01c386f59ccbdf9208f5f65b011ae0bc3ba5112a103b38fc064279d3",
+      "bytes": 6622,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/block/model/TextureSlots.java"
+    },
+    {
+      "path": "net/minecraft/client/resources/model/ModelManager.java",
+      "git_blob": "31466b39bba5c978b6e0aad9546512d85cc0c809",
+      "sha256": "12b40352b40d2b9971de9b86d441bddcb367179c94014056a3d5b4fd15bcf419",
+      "bytes": 15950,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/resources/model/ModelManager.java"
+    },
+    {
+      "path": "net/minecraft/client/resources/model/ResolvedModel.java",
+      "git_blob": "4873370fe9ef41cb112ef3eb08c956524b7f36ef",
+      "sha256": "14d861480f82c561ffb50bbd3eb5e95a5ac6642aa76b3da2edb3fae2ba89b9be",
+      "bytes": 4649,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/resources/model/ResolvedModel.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/block/model/ItemModelGenerator.java",
+      "git_blob": "9f5b2a22b199c5ccec548f081557ef2ce0875dcc",
+      "sha256": "5a786acd1dd7b4d6ade217cc5dae3f63ea25ba00bcea8b37c519bacf5b4ccb67",
+      "bytes": 8154,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/block/model/ItemModelGenerator.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/block/model/BlockModel.java",
+      "git_blob": "22faa67396b09afefb2fecfd8b8e29e8a52a80ac",
+      "sha256": "e865da149441bfa7a56da765bfc7f21dafe605797b830e61476fa03f425965be",
+      "bytes": 4027,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/block/model/BlockModel.java"
+    },
+    {
+      "path": "net/minecraft/client/renderer/block/model/SimpleUnbakedGeometry.java",
+      "git_blob": "1e37b578a3e4e9b2d50002122ba467bf85f1bc64",
+      "sha256": "816dc7d006acd13321280fc9ef2ec74c6cc1e05126b5e928183a9ab2a2775697",
+      "bytes": 2979,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/block/model/SimpleUnbakedGeometry.java"
+    },
+    {
+      "path": "net/minecraft/client/particle/TerrainParticle.java",
+      "git_blob": "f23d66c472c410ae7eac378f0fab95fd0f7cd02e",
+      "sha256": "e247fe58cb0040ffb9b632599e2ce52342a3afca0e65802fca8506229a01e12f",
+      "bytes": 4965,
+      "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/particle/TerrainParticle.java"
+    }
+  ],
+  "official_asset_reference": "sources.json",
+  "implementation": "../../../tools/audit_atlas_ownership_1_21_11.py",
+  "additional_plugin_documentation": "https://github.com/LoneDev6/Wiki-ItemsAdder/blob/4c214199685f4380ac0f7be0ab9f77415a033921/faq/multiple-atlases-used-in-model.md",
+  "no_remote_instructions_executed": true,
+  "limits": [
+    "Source files were inspected and Git-blob checked at the pinned mirror revision, not executed or redistributed here.",
+    "The client log confirms the before-state failure; a fresh v2 client run is still required.",
+    "No default first-texture substitutions, sound deletion, iazip regeneration, live config changes or plugin updates are performed."
+  ]
+}

@@ -1,6 +1,6 @@
 # Perbaikan blok dunia ungu-hitam — client 1.21.11
 
-> **Versi terbaru: [CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)**, sudah mencakup semua perbaikan WORLDFIX di bawah. Setelah laporan loading lama/freeze dan [audit performa](CLIENT-PERFORMANCE-1.21.11.md), pemilik menyetujui pengurangan pendaftaran atlas ganda tanpa mengurangi PNG/model/animasi. WORLDFIX v1 ini tetap diarsipkan pada commit lama, beserta receipt/checksum byte-identik di `reports/worldfix-v1/`. Angka tes dan petunjuk di bawah adalah catatan historis/rollback, bukan instruksi memilih pack lama untuk uji terbaru.
+> **Versi terbaru: [CLIENT-OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md)**, sudah mencakup semua perbaikan WORLDFIX di bawah. Setelah laporan loading lama/freeze dan [audit performa](CLIENT-PERFORMANCE-1.21.11.md), pemilik menyetujui pengurangan pendaftaran atlas ganda tanpa mengurangi PNG/model/animasi. WORLDFIX v1 ini tetap diarsipkan pada commit lama, beserta receipt/checksum byte-identik di `reports/worldfix-v1/`. Angka tes dan petunjuk di bawah adalah catatan historis/rollback, bukan instruksi memilih pack lama untuk uji terbaru. **V1 melewatkan konflik pemilik atlas yang dibuktikan oleh log client berikutnya; v2 memperbaiki routing tanpa mengubah aset.**
 
 ## Arsip WORLDFIX v1 untuk rollback
 

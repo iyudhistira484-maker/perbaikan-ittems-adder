@@ -1,10 +1,10 @@
 # Audit loading berat / freeze — WORLDFIX 1.21.11
 
-> **Catatan historis sebelum optimasi.** Pemilik kemudian menyetujui **[CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)**, yang mengurangi registrasi atlas ganda tanpa mengubah PNG/model/animasi. Angka di dokumen/JSON/CSV ini tetap menggambarkan WORLDFIX v1; tidak ditulis ulang sebagai hasil pack baru. WORLDFIX tetap tersedia pada commit lama dan dapat dibangun ulang offline dari recovery.
+> **Catatan historis sebelum optimasi. Versi yang direkomendasikan sekarang: [OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md)**, setelah log client membuktikan konflik atlas world pada v1. Angka di bawah adalah bukti statis historis, bukan sertifikasi rendering. Pemilik kemudian menyetujui **[CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)**, yang mengurangi registrasi atlas ganda tanpa mengubah PNG/model/animasi. Angka di dokumen/JSON/CSV ini tetap menggambarkan WORLDFIX v1; tidak ditulis ulang sebagai hasil pack baru. WORLDFIX tetap tersedia pada commit lama dan dapat dibangun ulang offline dari recovery.
 
 ## Kesimpulan untuk pemilik
 
-**Kandidat utama adalah beban atlas tekstur yang besar dan pendaftaran tekstur yang sama ke dua atlas, disusul ukuran sheet animasi.** Ini temuan konkret dari ZIP, **belum pengukuran penyebab freeze pada komputer pemilik**. Log client, GPU/VRAM, RAM dan tahap terjadinya freeze belum tersedia untuk laporan terbaru ini.
+**Kandidat utama adalah beban atlas tekstur yang besar dan pendaftaran tekstur yang sama ke dua atlas, disusul ukuran sheet animasi.** Ini temuan konkret dari ZIP, **belum pengukuran penyebab freeze pada komputer pemilik**. Log client, GPU/VRAM, RAM dan tahap terjadinya freeze belum tersedia saat laporan historis ini disusun. Log yang kemudian diterima mendasari perbaikan atlas v2, bukan benchmark penyebab freeze.
 
 **Sesuai permintaan, hanya diperiksa: tidak ada ZIP baru, penghapusan komponen, penurunan resolusi, pengurangan frame, perubahan kecepatan animasi, pemotongan model atau perubahan particle.** Seluruh isi WORLDFIX tetap identik. Ini bukan versi “lite”.
 
@@ -130,11 +130,11 @@ Tidak perlu mengulang reload berkali-kali ketika proses pertama belum selesai. T
 
 **319 tes lulus dalam 84,349 detik**: 285 tes terdahulu + 34 tes audit performa. Tes mencakup pemisahan sheet/frame, jadwal/interpolasi/repeated frame, ukuran atlas, alias dan duplikasi registrasi, alpha transparan, parent model, reachability modern vs override lama, penolakan scope yang tidak didukung, output eksklusif dan input tidak berubah. Dua eksekusi audit independen menghasilkan ketiga laporan **identik byte-for-byte**. Semua checksum ZIP deliverable tetap diperiksa terpisah; tes bukan pengukuran Minecraft.
 
-Audit minimal terhadap **pack terbaru**, offline setelah dependency development terpasang. Hasil OPTIMIZED akan berbeda dari angka historis WORLDFIX di atas; untuk mengulang angka historis gunakan rangkaian berikutnya.
+Audit minimal terhadap **pack terbaru**, offline setelah dependency development terpasang. Hasil OPTIMIZED v2 akan berbeda dari angka historis WORLDFIX di atas; untuk mengulang angka historis gunakan rangkaian berikutnya.
 
 ```bash
 .venv/bin/python tools/audit_pack_performance_1_21_11.py \
-  deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip \
+  deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip \
   --report build/performance-local/report.json
 ```
 

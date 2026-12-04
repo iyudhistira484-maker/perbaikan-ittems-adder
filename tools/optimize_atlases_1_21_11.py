@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Conservatively reduce duplicate block-atlas registrations in reviewed WORLDFIX.
+"""Reproduce the historical v1 optimization of the reviewed WORLDFIX archive.
+
+WARNING: v1 retains a log-proven cross-atlas ownership bug. Its existence-only
+checks do not certify rendering. Apply fix_atlas_ownership_1_21_11.py next for
+OPTIMIZED v2. This stage stays byte-reproducible for regression and provenance.
 
 Never remove/resample PNGs, edit geometry/UVs, alter animation timing, or deploy.
 Keep the item atlas byte-identical, every vanilla block-atlas sprite, every

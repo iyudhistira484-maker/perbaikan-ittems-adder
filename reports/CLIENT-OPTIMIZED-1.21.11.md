@@ -1,10 +1,12 @@
-# Optimasi atlas tanpa mengurangi aset — client Java 1.21.11
+# Arsip OPTIMIZED v1 — client Java 1.21.11
+
+> **DIGANTIKAN OLEH [OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md).** Log client setelah verifikasi ini membuktikan konflik atlas: sprite blok dipilih dari atlas item, sehingga 35 root blok ditolak dan 2 item gagal bake. Checker v1 hanya membuktikan preservasi/binding per atlas, bukan aturan pemilihan atlas runtime. Penambahan duplikat particle spawner di v1 juga keliru: particle dapat memakai atlas item terpisah dari quad blok. **Jangan gunakan panduan v1 ini sebagai rekomendasi pack terbaru.** Receipt/hash di bawah adalah catatan historis, tidak diubah agar bug dan reproduksinya tetap dapat ditelusuri.
 
 > **[Verifikasi ulang terhadap file yang dibagikan di GitHub](CLIENT-OPTIMIZED-RECHECK-1.21.11.md):** body ZIP diunduh kembali dan cocok, 360 tes dijalankan ulang, build dari recovery identik, seluruh PNG didekode dan pendaftaran atlas diperiksa dengan implementasi terpisah. **ZIP tidak direvisi.** Hasil runtime Minecraft/GPU tetap belum teruji.
 
-## File terbaru: satu ZIP lengkap
+## Arsip file v1: satu ZIP lengkap, bukan rekomendasi terbaru
 
-**[Unduh `ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip)**
+**[Unduh `ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip`](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/85951aea414608e906246fc6d4d38f79c0c5131c/deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip)**
 
 - **20.428.650 byte / 5.661 entri**, resource format **75.0**, untuk **Minecraft Java 1.21.11**.
 - Label: **ATLAS OPTIMIZED + WORLD FIX**.
@@ -45,7 +47,7 @@ Perhitungan RGBA8 dari luas frame kedua atlas adalah sekitar **709,77 → 386,17
 
 Dengan demikian, **1.369 registrasi lama dilepas dan satu registrasi dependensi ditambahkan**; bukan 1.369 file tekstur dihapus. Tidak ada perubahan pada `items.json`, file blockstate, model, animasi atau sumber server.
 
-Daftar lengkap setiap registrasi yang dilepas, binding item yang tetap sama, dan SHA-256 PNG-nya ada dalam [CSV perubahan atlas](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.atlas-changes.csv).
+Daftar lengkap setiap registrasi yang dilepas, binding item yang tetap sama, dan SHA-256 PNG-nya ada dalam [CSV perubahan atlas](optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.atlas-changes.csv).
 
 ## Pemeriksaan dependensi, bukan sekadar menebak berdasarkan folder
 
@@ -71,7 +73,7 @@ Audit khusus enam keluarga WORLDFIX tetap memeriksa **1.918 kombinasi state: 0 t
 
 **Batasan lama tetap berlaku:** 161 substitusi fallback sebelumnya, termasuk tampilan COAL vanilla, tetap seperti yang sudah dipilih pemilik; optimasi ini tidak mengembalikan artwork yang tidak tersedia. Shader armor/emote lama tidak diport ulang dan fungsi skill/particle live belum diuji. Preservasi di sini berarti tidak ada pengurangan baru dibanding WORLDFIX, bukan pemulihan semua fitur yang sebelumnya sudah bermasalah.
 
-## Cara uji sekarang
+## Cara uji pada tahap v1 — historis, gunakan panduan v2 di atas
 
 1. Gunakan **client vanilla Java 1.21.11** terlebih dahulu, tanpa pack tambahan/mod/shader yang dapat menimpa pengujian.
 2. Masukkan **ZIP OPTIMIZED utuh** ke folder `resourcepacks`, **jangan diekstrak**.
@@ -107,14 +109,16 @@ SHA-256 f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744
 SHA-1   4b8ec692c3baa9423f04b0932f864ca0e3f93613
 ```
 
-- [Receipt perubahan, bukti seluruh konsumen blok dan metrik sebelum/sesudah](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.report.json).
-- [Audit item, tetap terpisah dari dunia/performa](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.items-audit.json).
-- [Inventaris performa hasil, bukan benchmark Minecraft](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.performance.json).
+- [Receipt perubahan, bukti seluruh konsumen blok dan metrik sebelum/sesudah](optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.report.json).
+- [Audit item, tetap terpisah dari dunia/performa](optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.items-audit.json).
+- [Inventaris performa hasil, bukan benchmark Minecraft](optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.performance.json).
 - [Verifikasi preservasi, CRC, tes dan reproduksi](client-optimized-verification-1.21.11.json).
 
 **360 tes lulus dalam 130,306 detik**, termasuk **41 tes optimasi baru**. Meliputi seluruh cabang root/parent, pemisahan atlas, pemeliharaan block-only/vanilla-only, penolakan loader/special renderer yang tidak ditinjau, hashes referensi, input/output yang tidak boleh ditimpa, cleanup publikasi yang gagal, seluruh bytes aset dan build ulang identik. Tes ini tidak menjalankan Minecraft atau mengukur FPS.
 
-## Reproduksi offline
+## Reproduksi offline v1 untuk regresi/forensik
+
+Hasil rangkaian ini masih mengandung bug atlas yang dicatat di atas. Untuk output pemakaian, lanjutkan dengan `fix_atlas_ownership_1_21_11.py` sesuai panduan v2.
 
 Dengan dependency development/automation untuk suite tes sudah terpasang, gunakan **direktori output baru**:
 

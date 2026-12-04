@@ -2,8 +2,9 @@
 
 Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan client 1.21.11. **Bukan** upgrade plugin/server dan tidak mengganti keputusan migrasi server + client 26.3.
 
-- **File terbaru:** [CLIENT-OPTIMIZED — satu ZIP lengkap](../../reports/CLIENT-OPTIMIZED-1.21.11.md), sudah mencakup fallback dan WORLDFIX. Mengurangi pendaftaran atlas ganda tanpa mengubah PNG, model, UV, frame/timing animasi, item, font atau suara. [WORLDFIX v1](../../reports/CLIENT-WORLDFIX-1.21.11.md) tetap tersedia sebagai arsip rollback.
-- Optimizer konservatif: [`optimize_atlases_1_21_11.py`](../../tools/optimize_atlases_1_21_11.py); [referensi lengkap konsumen atlas](atlas-reference/README.md), terpisah dari referensi recovery/world fix terdahulu.
+- **File terbaru:** [CLIENT-OPTIMIZED v2 — satu ZIP lengkap](../../reports/CLIENT-OPTIMIZED-V2-1.21.11.md), sudah mencakup fallback dan WORLDFIX. Mengurangi pendaftaran atlas ganda tanpa mengubah PNG, model, UV, frame/timing animasi, item, font atau suara. [WORLDFIX v1](../../reports/CLIENT-WORLDFIX-1.21.11.md) tetap tersedia sebagai arsip rollback.
+- Perbaikan konflik atlas yang dibuktikan log: [`fix_atlas_ownership_1_21_11.py`](../../tools/fix_atlas_ownership_1_21_11.py); checker [`audit_atlas_ownership_1_21_11.py`](../../tools/audit_atlas_ownership_1_21_11.py) memodelkan lookup item-first, quad blok dan atlas tunggal per leaf item. **V1/per-atlas checker lama belum cukup untuk validasi rendering.**
+- Optimizer historis v1, wajib dilanjutkan patch v2: [`optimize_atlases_1_21_11.py`](../../tools/optimize_atlases_1_21_11.py); [referensi lengkap konsumen atlas](atlas-reference/README.md), terpisah dari referensi recovery/world fix terdahulu.
 - Tool: [`tools/recover_client_1_21_11.py`](../../tools/recover_client_1_21_11.py)
 - Audit: [`tools/audit_client_1_21_11.py`](../../tools/audit_client_1_21_11.py)
 - File client: [`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)
@@ -24,7 +25,7 @@ Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan c
 `reference/` memuat:
 
 - 30 definisi item material vanilla untuk fallback/state/trim/tint/special renderer.
-- Atlas vanilla `items` dan `blocks`.
+- Atlas vanilla `items` dan `blocks` (referensi recovery historis; referensi 15 atlas lengkap ada di `atlas-reference/`).
 - 58 file model vanilla: 57 body yang digunakan audit output, ditambah referensi shield. Body model dibaca untuk menelusuri parent/texture; keberadaan namanya di index saja tidak dihitung lolos.
 - `version.json` dan index lengkap 14.883 path aset vanilla (`truncated: false`). Tidak memuat PNG vanilla.
 - `legacy-override-fixture.json`: tabel JSON dan daftar 16 model `builtin/entity` yang diekstrak dari ZIP pemilik. Ini **bukan** data vanilla; asal dan SHA-256 input dicatat. Fixture tidak memuat seluruh artwork.
@@ -41,4 +42,4 @@ Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan c
 
 ## Hal yang tidak disertifikasi
 
-Tes dan audit tidak menjalankan Minecraft, shader compiler/GPU, ItemsAdder, protocol bridge, hosting atau Pterodactyl. Pack masih mempunyai aset hilang/slot invalid; audit tetap mengembalikan exit code 1. Custom worn armor dan shader emote lama belum dipulihkan. Mengaktifkan ulang `iazip` dapat meregenerasi format/shader lama: **build dahulu, patch terakhir, host bytes hasil patch**.
+Tes dan audit tidak menjalankan Minecraft, shader compiler/GPU, ItemsAdder, protocol bridge, hosting atau Pterodactyl. Inventaris historis masih mempunyai aset hilang/slot invalid; audit recovery lama tetap mengembalikan exit code 1. Auditor ownership v2 secara khusus lolos aturan atlas/quad dengan peringatan particle yang tetap dilaporkan, bukan sertifikasi semua aset. Custom worn armor dan shader emote lama belum dipulihkan. Mengaktifkan ulang `iazip` dapat meregenerasi format/shader lama: **build dahulu, patch terakhir, host bytes hasil patch**.

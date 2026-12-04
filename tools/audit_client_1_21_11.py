@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Offline dependency/atlas audit of the exact recovered 1.21.11 client ZIP.
+"""Historical per-atlas dependency audit of the recovered 1.21.11 client ZIP.
+
+IMPORTANT: this v1 audit does NOT model item-first cross-atlas selection. A pass
+here cannot certify rendering. Use audit_atlas_ownership_1_21_11.py for the v2
+ownership/quad rules; retain this implementation for exact historical rebuilds.
 
 Uses only pinned 1.21.11 vanilla data, never the separate 26.3 source audit.
 Audits every emitted CMD range and interactive/fallback branch. Reports missing

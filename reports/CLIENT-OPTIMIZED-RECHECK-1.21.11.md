@@ -1,6 +1,8 @@
-# Verifikasi ulang ZIP OPTIMIZED 1.21.11
+# Arsip verifikasi ulang ZIP OPTIMIZED v1 1.21.11
 
-**Hasil: tidak ditemukan regresi statis baru dalam cakupan yang diperiksa. ZIP tetap sama; tidak perlu mengunduh versi pengganti.**
+> **KOREKSI SETELAH LOG CLIENT DITERIMA:** rekomendasi “tetap gunakan ZIP yang sama” di laporan historis ini **tidak berlaku lagi**. Integritas bytes/build/PNG yang diperiksa tetap benar, tetapi kedua checker melewatkan konflik ID sprite antar-atlas dan aturan quad runtime 1.21.11. Log membuktikan world v1 masih gagal; **[unduh dan gunakan OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md)**. Receipt asli tidak diubah atau disembunyikan.
+
+**Hasil historis saat pemeriksaan itu:** tidak ditemukan regresi statis baru dalam cakupan terbatas yang diperiksa; ZIP tidak berubah pada tahap tersebut. **Kesimpulan ini tidak memvalidasi rendering dan telah digantikan oleh diagnosis/perbaikan v2.**
 
 Target pemeriksaan adalah file yang dibagikan pada commit **`85951aea414608e906246fc6d4d38f79c0c5131c`**, bukan sekadar salinan hasil build yang mungkin berbeda:
 
@@ -54,9 +56,9 @@ Unduhan GitHub di atas dilakukan melalui **API blob** untuk membuktikan bytes fi
 
 Tidak ada perubahan ZIP, kode builder, pengaturan RAM, world, storage, panel, server atau hosting pada verifikasi ulang ini. Recovery dan kedua ZIP server juga masih cocok dengan checksum semula. Batasan fallback COAL/artwork yang tidak tersedia serta armor/emote lama tetap sama seperti sebelumnya.
 
-## Langkah pemakaian
+## Langkah pemakaian historis — dibatalkan, gunakan v2
 
-Tetap gunakan **CLIENT-OPTIMIZED yang sama**, aktifkan sendiri pada **vanilla Java 1.21.11** dan nonaktifkan WORLDFIX/FALLBACK/RECOVERY lama. Tunggu satu proses reload selesai, jangan menekan F3+T berulang kali.
+Pada tahap ini sebelum log tersedia, rekomendasi yang diberikan adalah menggunakan **CLIENT-OPTIMIZED yang sama** (sekarang **diganti v2**), aktifkan sendiri pada **vanilla Java 1.21.11** dan nonaktifkan WORLDFIX/FALLBACK/RECOVERY lama. Tunggu satu proses reload selesai, jangan menekan F3+T berulang kali.
 
 Jika masih freeze, bukti berikutnya yang diperlukan adalah `logs/latest.log` **client** dari sesi tersebut, GPU/VRAM, RAM total/alokasi Minecraft, serta kapan dan berapa lama freeze terjadi. Tidak perlu menghapus world atau menjalankan `iazip`.
 

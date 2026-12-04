@@ -20,6 +20,19 @@ import fix_world_blocks_1_21_11 as world
 
 FALLBACK_SHA256 = "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53"
 WORLDFIX_SHA256 = "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4"
+OPTIMIZED_V1_SHA256 = "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744"
+
+
+@lru_cache(maxsize=1)
+def optimized_v1():
+    """Reproduce the now-superseded v1 artifact, including its atlas bug."""
+    import optimize_atlases_1_21_11 as opt
+    stages = historical_stages()
+    path = stages["worldfix"].parent / "ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip"
+    opt.optimize_pack(stages["worldfix"], path)
+    if hashlib.sha256(path.read_bytes()).hexdigest() != OPTIMIZED_V1_SHA256:
+        raise AssertionError("Rebuilt OPTIMIZED v1 differs from the published historical ZIP")
+    return path
 
 
 @lru_cache(maxsize=1)

@@ -16,10 +16,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import audit_client_1_21_11 as item_audit
 import optimize_atlases_1_21_11 as opt
-from client_stage_fixtures import historical_stages
+from client_stage_fixtures import historical_stages, optimized_v1
 from recover_client_1_21_11 import encode, load
 
-OUTPUT = ROOT / "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip"
+ARCHIVED_RECEIPT = ROOT / "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.report.json"
 OUTPUT_SHA256 = "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744"
 
 
@@ -184,8 +184,9 @@ class ActualAtlasOptimizationTests(unittest.TestCase):
         cls.source = historical_stages()["worldfix"]
         cls.before = item_audit.read_pack(cls.source)
         cls.after, cls.plan = opt.plan_optimization(cls.before)
-        cls.receipt = load(opt.output_paths(OUTPUT)["receipt"].read_bytes())
-        cls.actual = item_audit.read_pack(OUTPUT)
+        cls.output = optimized_v1()
+        cls.receipt = load(ARCHIVED_RECEIPT.read_bytes())
+        cls.actual = item_audit.read_pack(cls.output)
         cls.index, cls.vanilla, _ = opt.load_reference()
         available = set(cls.index["files"]) | set(cls.before)
         defaults = load(cls.vanilla[opt.BLOCK_ATLAS])
@@ -196,10 +197,10 @@ class ActualAtlasOptimizationTests(unittest.TestCase):
 
     def test_exact_historical_input_and_delivered_output_identities(self):
         self.assertEqual(hashlib.sha256(self.source.read_bytes()).hexdigest(), opt.INPUT_SHA256)
-        self.assertEqual(hashlib.sha256(OUTPUT.read_bytes()).hexdigest(), OUTPUT_SHA256)
+        self.assertEqual(hashlib.sha256(self.output.read_bytes()).hexdigest(), OUTPUT_SHA256)
         self.assertEqual(self.receipt["input"]["sha256"], opt.INPUT_SHA256)
         self.assertEqual(self.receipt["output"]["sha256"], OUTPUT_SHA256)
-        self.assertEqual(OUTPUT.stat().st_size, 20428650)
+        self.assertEqual(self.output.stat().st_size, 20428650)
         self.assertEqual(self.after, self.actual)
 
     def test_only_block_atlas_and_description_change_with_no_members_removed(self):
@@ -274,7 +275,7 @@ class ActualAtlasOptimizationTests(unittest.TestCase):
         self.assertEqual(world["summary"]["state_count"], 1918)
         self.assertEqual(world["summary"]["unmapped_states"], 0)
         self.assertEqual(world["summary"]["states_with_dependency_findings"], 0)
-        actual_items = item_audit.audit_pack(OUTPUT)
+        actual_items = item_audit.audit_pack(self.output)
         old_items = item_audit.audit_pack(self.source)
         for key in ("summary", "cmd_ranges", "materials", "findings", "item_atlas_metrics"):
             self.assertEqual(actual_items[key], old_items[key])
@@ -313,6 +314,7 @@ class AtlasArchivePublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.source = historical_stages()["worldfix"]
+        cls.output = optimized_v1()
 
     def test_cli_independent_rebuild_and_archive_metadata_are_identical(self):
         source_before = self.source.read_bytes()
@@ -322,7 +324,7 @@ class AtlasArchivePublicationTests(unittest.TestCase):
             with redirect_stdout(stream):
                 self.assertEqual(opt.main([str(self.source), "--output", str(output)]), 0)
             self.assertFalse(json.loads(stream.getvalue())["minecraft_client_tested"])
-            self.assertEqual(output.read_bytes(), OUTPUT.read_bytes())
+            self.assertEqual(output.read_bytes(), self.output.read_bytes())
             self.assertEqual(self.source.read_bytes(), source_before)
             report = load(opt.output_paths(output)["receipt"].read_bytes())
             self.assertTrue(report["crc_and_all_member_payloads_verified"])
@@ -360,7 +362,7 @@ class AtlasArchivePublicationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             source = Path(folder) / "unknown.zip"
             source.write_bytes(b"not the reviewed input")
-            for candidate in (source, OUTPUT):
+            for candidate in (source, self.output):
                 with self.subTest(candidate=candidate), self.assertRaisesRegex(ValueError, "byte-reviewed"):
                     opt.optimize_pack(candidate, Path(folder) / "out.zip")
             self.assertFalse((Path(folder) / "out.zip").exists())
@@ -391,6 +393,6 @@ class AtlasArchivePublicationTests(unittest.TestCase):
             output = Path(folder) / "out.zip"
             stream = io.StringIO()
             with redirect_stderr(stream):
-                self.assertEqual(opt.main([str(OUTPUT), "--output", str(output)]), 1)
+                self.assertEqual(opt.main([str(self.output), "--output", str(output)]), 1)
             self.assertIn("byte-reviewed", stream.getvalue())
             self.assertFalse(output.exists())

@@ -1,8 +1,8 @@
 # Solusi sementara yang dipilih: fallback vanilla 1.21.11
 
-> **File terbaru adalah [CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md), sudah termasuk [WORLDFIX](CLIENT-WORLDFIX-1.21.11.md) dan fallback ini.** Pemilik melaporkan reload v1 berhasil tetapi objek dunia ungu-hitam; audit v1 di bawah hanya mencakup graph item, bukan cakupan blockstate. WORLDFIX memperbaiki pemetaan blok; OPTIMIZED mengurangi registrasi atlas ganda tanpa pengurangan PNG/model/animasi baru. ZIP v1 tetap tersedia pada commit lama untuk rollback, sedangkan receipt/CSV/checksum historis tetap di `reports/fallback-v1/` tanpa mengubah isinya.
+> **File terbaru adalah [CLIENT-OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md), sudah termasuk [WORLDFIX](CLIENT-WORLDFIX-1.21.11.md) dan fallback ini.** Pemilik melaporkan reload v1 berhasil tetapi objek dunia ungu-hitam; audit v1 di bawah hanya mencakup graph item, bukan cakupan blockstate. WORLDFIX memperbaiki pemetaan blok; OPTIMIZED mengurangi registrasi atlas ganda tanpa pengurangan PNG/model/animasi baru. ZIP v1 tetap tersedia pada commit lama untuk rollback, sedangkan receipt/CSV/checksum historis tetap di `reports/fallback-v1/` tanpa mengubah isinya. **V1 melewatkan konflik pemilik atlas yang dibuktikan oleh log client berikutnya; v2 memperbaiki routing tanpa mengubah aset.**
 
-## Arsip fallback v1 — gunakan OPTIMIZED untuk uji berikutnya
+## Arsip fallback v1 — gunakan OPTIMIZED v2 untuk uji berikutnya
 
 **[Arsip ZIP fallback v1 — bukan file terbaru](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/blob/e580acea2512495361270f687179c23897440fb8/deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip)**
 
