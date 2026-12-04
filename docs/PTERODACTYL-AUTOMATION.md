@@ -2,6 +2,8 @@
 
 ## Status dan batas akses
 
+> **Panel pengganti sudah dipilih; Secrets-nya belum siap.** Untuk pemasangan v2, gunakan [panduan environment terpisah `pterodactyl-deploy`](PTERODACTYL-NEW-PANEL-INSTALL.md). Jangan menambahkan izin tulis ke kredensial read-only lama atau menyalakan request recovery di bawah sebagai cara deploy. Executor write/reload belum tersedia pada workflow ini.
+
 > **Pembaruan pemasangan:** pemilik menyatakan **panel Pterodactyl lama down**. Jangan memicu request atau memakai ulang endpoint/key/server ID lama tanpa konfirmasi target yang aktif. Pemilik sudah mengizinkan pemasangan v2 setelah review folder; [review upload `main` terbaru dan rencana URL-only](../reports/ITEMSADDER-INSTALL-PREFLIGHT.md) selesai, **belum ada koneksi panel atau deploy**. Workflow di bawah tetap read-only/disabled: izin pemasangan tidak otomatis membuatnya mampu menulis config atau mengirim `iareload`. Jalur tulis dan kredensial panel pengganti harus ditinjau tersendiri.
 
 Workflow [`pterodactyl-pack.yml`](../.github/workflows/pterodactyl-pack.yml) disiapkan untuk **GitHub-hosted runner**, bukan koneksi SSH langsung dari Arena. Request tetap **disabled**. Pemilik sudah menyatakan Secrets siap, tetapi akses API panel/transfer artifact belum diuji langsung. Pemilik kemudian mengunggah ZIP hasil `iazip` ke `main`; **[recovery ZIP aktual](../reports/CLIENT-RECOVERY-1.21.11.md)** dikerjakan langsung dari repo tanpa membaca Secrets atau menghubungi panel. Workflow ini masih menjalankan hotfix **shader-only**, bukan converter model/atlas penuh 1.21.11.

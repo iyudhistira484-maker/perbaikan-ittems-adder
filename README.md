@@ -1,10 +1,10 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Pemasangan ItemsAdder: folder terbaru sudah dicek, panel lama down
+## Pemasangan ItemsAdder: panel baru dipilih, Secrets belum siap
 
 Pemilik melaporkan **“oke work”** pada tes lokal OPTIMIZED v2, lalu mengizinkan pemasangan otomatis setelah folder terbaru diperiksa. **[Hasil pemeriksaan upload `main` terbaru](reports/ITEMSADDER-INSTALL-PREFLIGHT.md):** arsip pada commit `82034e9` berisi 4.022 file; **4.021 identik** dengan arsip awal. Hanya URL hosting di `config.yml` berubah menjadi mc-packs. Seluruh 4.007 file `contents/`, 12 file `storage/`, dan 1.016 entri cache CMD tetap sama; semua batas CMD cache ditemukan di v2.
 
-**Belum dipasang ke server.** Pemilik menyatakan panel Pterodactyl lama down; **tidak ada request ke API lama**. [Rencana URL-only](profiles/client-1.21.11/deployment/install-plan-82034e9.json) disiapkan tanpa mengubah ZIP, folder sumber, storage, atau workflow read-only yang masih disabled. URL hosting live belum diverifikasi. Tunggu konfirmasi panel/target server yang aktif dan jalur izin tulis yang sesuai; jangan menjalankan `iazip` atau menyalin seluruh folder repo untuk langkah ini.
+**Belum dipasang ke server.** Pemilik memilih **panel pengganti, tetapi Secrets belum siap**; ikuti [panduan setup environment terpisah `pterodactyl-deploy`](docs/PTERODACTYL-NEW-PANEL-INSTALL.md). **Tidak ada request ke API lama atau panel baru.** [Rencana URL-only](profiles/client-1.21.11/deployment/install-plan-82034e9.json) tidak mengubah ZIP, folder sumber, storage, atau workflow read-only yang masih disabled. Executor write/reload terpisah masih perlu disiapkan dan ditinjau; mengisi Secrets saja tidak memicu deploy. Jangan menjalankan `iazip` atau menyalin seluruh folder repo untuk langkah ini.
 
 ## OPTIMIZED v2 — perbaikan konflik atlas world Java 1.21.11
 

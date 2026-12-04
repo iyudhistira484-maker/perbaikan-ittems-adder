@@ -1,5 +1,7 @@
 # Pemeriksaan folder terbaru sebelum pemasangan ItemsAdder
 
+> **Pembaruan akses setelah preflight:** pemilik memilih **panel pengganti**, dengan **Secrets belum disiapkan**. [Panduan setup `pterodactyl-deploy`](../docs/PTERODACTYL-NEW-PANEL-INSTALL.md) tersedia. Tidak ada koneksi panel/deploy; hasil inspeksi dan receipt asli di bawah tetap tidak diubah menjadi bukti pemasangan.
+
 **Hasil:** arsip terbaru di `main` sudah diperiksa. Pack **OPTIMIZED v2 tidak perlu dibuat ulang hanya karena upload ini**. Rencana perubahan hanya pada URL resource pack sudah disiapkan, tetapi **belum dipasang ke server**: pemilik menyatakan **panel Pterodactyl lama down**.
 
 Pemilik sebelumnya melaporkan **“oke work”** untuk tes lokal v2 dan mengizinkan pemasangan otomatis **setelah** folder terbaru diperiksa. Itu diterima sebagai laporan keberhasilan lokal, bukan hasil pengujian agent, bukti semua skill/sound/particle sempurna, atau bukti delivery dari server.
@@ -93,4 +95,4 @@ Sebelum pemasangan otomatis boleh berjalan:
 - [Receipt pemeriksaan](itemsadder-install-preflight-82034e9.json) mencatat perbandingan bytes, cache, identitas ZIP dan preview URL-only.
 - Verifikasi baru adalah pemeriksaan offline arsip/YAML/batas CMD/CRC. **419 tes rilis v2 adalah hasil tahap sebelumnya, bukan suite yang diklaim dijalankan ulang pada pemeriksaan folder ini.**
 
-Langkah yang ditunggu: **panel pengganti sudah tersedia, atau panel lama akan dipulihkan?** Setelah target akses dipastikan, pemasangan otomatis dapat dilanjutkan melalui jalur izin yang sesuai—bukan menghubungi API lama secara coba-coba.
+Keputusan lanjutan pemilik: **gunakan panel pengganti; Secrets belum siap**. Lanjutkan [setup akses terpisah](../docs/PTERODACTYL-NEW-PANEL-INSTALL.md), bukan mencoba API lama. Setelah setup dikonfirmasi, jalur tulis perlu disiapkan/ditinjau dan akses diverifikasi sebelum pemasangan.
