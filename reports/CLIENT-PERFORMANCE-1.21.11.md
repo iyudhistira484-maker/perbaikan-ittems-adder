@@ -1,12 +1,14 @@
 # Audit loading berat / freeze — WORLDFIX 1.21.11
 
+> **Catatan historis sebelum optimasi.** Pemilik kemudian menyetujui **[CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)**, yang mengurangi registrasi atlas ganda tanpa mengubah PNG/model/animasi. Angka di dokumen/JSON/CSV ini tetap menggambarkan WORLDFIX v1; tidak ditulis ulang sebagai hasil pack baru. WORLDFIX tetap tersedia pada commit lama dan dapat dibangun ulang offline dari recovery.
+
 ## Kesimpulan untuk pemilik
 
 **Kandidat utama adalah beban atlas tekstur yang besar dan pendaftaran tekstur yang sama ke dua atlas, disusul ukuran sheet animasi.** Ini temuan konkret dari ZIP, **belum pengukuran penyebab freeze pada komputer pemilik**. Log client, GPU/VRAM, RAM dan tahap terjadinya freeze belum tersedia untuk laporan terbaru ini.
 
 **Sesuai permintaan, hanya diperiksa: tidak ada ZIP baru, penghapusan komponen, penurunan resolusi, pengurangan frame, perubahan kecepatan animasi, pemotongan model atau perubahan particle.** Seluruh isi WORLDFIX tetap identik. Ini bukan versi “lite”.
 
-Input: [`ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip), **20.429.458 byte / 5.661 entri**, client **Java 1.21.11 / format 75.0**.
+Input historis: [`ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip`](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/c05ad9152babea4582bd416c82b5cfb88adebebe/deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip), **20.429.458 byte / 5.661 entri**, client **Java 1.21.11 / format 75.0**.
 
 ```text
 SHA-256 sebelum dan sesudah audit:
@@ -128,11 +130,11 @@ Tidak perlu mengulang reload berkali-kali ketika proses pertama belum selesai. T
 
 **319 tes lulus dalam 84,349 detik**: 285 tes terdahulu + 34 tes audit performa. Tes mencakup pemisahan sheet/frame, jadwal/interpolasi/repeated frame, ukuran atlas, alias dan duplikasi registrasi, alpha transparan, parent model, reachability modern vs override lama, penolakan scope yang tidak didukung, output eksklusif dan input tidak berubah. Dua eksekusi audit independen menghasilkan ketiga laporan **identik byte-for-byte**. Semua checksum ZIP deliverable tetap diperiksa terpisah; tes bukan pengukuran Minecraft.
 
-Audit minimal, offline setelah dependency development terpasang:
+Audit minimal terhadap **pack terbaru**, offline setelah dependency development terpasang. Hasil OPTIMIZED akan berbeda dari angka historis WORLDFIX di atas; untuk mengulang angka historis gunakan rangkaian berikutnya.
 
 ```bash
 .venv/bin/python tools/audit_pack_performance_1_21_11.py \
-  deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip \
+  deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip \
   --report build/performance-local/report.json
 ```
 
@@ -150,8 +152,12 @@ git cat-file blob e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679 \
   deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip \
   --output build/performance-repro/fallback-v1.zip --accept-vanilla-fallback
 
+.venv/bin/python tools/fix_world_blocks_1_21_11.py \
+  build/performance-repro/fallback-v1.zip \
+  --output build/performance-repro/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip
+
 .venv/bin/python tools/audit_pack_performance_1_21_11.py \
-  deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip \
+  build/performance-repro/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip \
   --compare build/performance-repro/original-generated.zip \
   --compare deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip \
   --compare build/performance-repro/fallback-v1.zip \

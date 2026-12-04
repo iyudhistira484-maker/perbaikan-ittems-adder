@@ -1,0 +1,118 @@
+{
+  "kind": "conservative_atlas_optimization_verification",
+  "base_commit": "f9f72863687f187b9eb07bb56fd3e536cc436c70",
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "count": 360,
+    "new_atlas_optimization_tests": 41,
+    "seconds": 130.306,
+    "result": "PASS",
+    "log_sha256": "fbe6191f85284def3fb13f06afb29c89875bff1359edf038c4f69218f1a7ee00"
+  },
+  "compileall_pass": true,
+  "input_worldfix_sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4",
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip",
+    "bytes": 20428650,
+    "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+    "sha1": "4b8ec692c3baa9423f04b0932f864ca0e3f93613"
+  },
+  "independent_zip_build_identical": true,
+  "independent_performance_audit_matches_stored_result": true,
+  "member_count": 5661,
+  "modified_entries": [
+    "assets/minecraft/atlases/blocks.json",
+    "pack.mcmeta"
+  ],
+  "unchanged_member_payloads": 5659,
+  "png_count": 2644,
+  "all_png_bytes_identical": true,
+  "model_count": 2252,
+  "all_model_bytes_identical": true,
+  "all_animation_metadata_font_sound_shader_and_item_definition_bytes_identical": true,
+  "unique_pack_png_paths_reachable_from_either_atlas_before_and_after": 1645,
+  "all_previously_atlased_pack_png_paths_still_atlased": true,
+  "item_atlas_registry_and_bytes_identical": true,
+  "all_block_only_and_vanilla_only_registrations_preserved": true,
+  "removed_block_registrations": 1369,
+  "added_spawner_empty_particle_registration": [
+    {
+      "sprite": "minecraft:item/empty",
+      "physical_png": "assets/minecraft/textures/item/empty.png",
+      "reason": "Existing reviewed spawner model particle dependency; original PNG retained"
+    }
+  ],
+  "blockstate_definitions_examined": 1168,
+  "all_block_root_models_examined": 2136,
+  "parent_closure_models_examined": 2307,
+  "worldfix_exhaustive_state_count": 1918,
+  "worldfix_unmapped_or_ambiguous_or_dependency_states": 0,
+  "full_root_generic_baseline_findings_before": 21,
+  "full_root_generic_baseline_findings_after": 20,
+  "no_new_generic_block_dependency_findings": true,
+  "active_cmd_dependency_findings": 0,
+  "historical_item_inventory_findings_retained": 44,
+  "deliverables": {
+    "ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip": {
+      "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+      "bytes": 20428650,
+      "crc_pass": true
+    },
+    "ItemsAdder-CLIENT-RECOVERY-1.21.11.zip": {
+      "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd",
+      "bytes": 20461265,
+      "crc_pass": true
+    },
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": {
+      "sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+      "bytes": 17390886,
+      "crc_pass": true
+    },
+    "ItemsAdder-SERVER-FILES-26.3.zip": {
+      "sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+      "bytes": 16602795,
+      "crc_pass": true
+    }
+  },
+  "worldfix_v1_rollback_commit": "c05ad9152babea4582bd416c82b5cfb88adebebe",
+  "worldfix_v1_archived_sidecars": {
+    "reports/worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.sha1": {
+      "sha256": "ecacb69a2a7f5bab8208068dd37e20ec4291d2bd70eefde1ce0387b6c1d2e353",
+      "bytes": 81,
+      "unchanged_from_public_commit": true
+    },
+    "reports/worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.report.json": {
+      "sha256": "b9d01b396801475a2618cc1fbd9756ba7d8a3effb208037e49f6f1ba99b780fc",
+      "bytes": 15792,
+      "unchanged_from_public_commit": true
+    },
+    "reports/worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.items-audit.json": {
+      "sha256": "306124fccd479048c409d8aa70ecb35a17557889378ff0f3106ee9aec4d8b1c4",
+      "bytes": 367731,
+      "unchanged_from_public_commit": true
+    },
+    "reports/worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.sha256": {
+      "sha256": "c22a41173673a21c1db4708bcd4fb83177680997f1a085ef34dd100054b969be",
+      "bytes": 105,
+      "unchanged_from_public_commit": true
+    }
+  },
+  "pinned_reference_bundle": {
+    "path": "vanilla-consumers.json.gz",
+    "bytes": 605492,
+    "sha256": "d8e81b14282d8e1f6743f1db61ec9865c9494eff0d23271404d562c1f50b6c6f",
+    "uncompressed_bytes": 3966047,
+    "uncompressed_sha256": "1e92662d521d525ba90332f174165ca2d90d6814cb5a08b22bff491025328236"
+  },
+  "minecraft_client_tested": false,
+  "reload_time_fps_or_gpu_allocations_measured": false,
+  "user_freeze_confirmed_resolved": false,
+  "server_hosting_panel_world_or_storage_modified": false,
+  "limits": [
+    "Only reviewed format-75.0 WORLDFIX input is accepted; no arbitrary generated-pack pruning.",
+    "Texture/model/animation bytes and all old atlas-backed PNG paths remain; an item/block registration is removed only with a consumer proof and an identical item binding.",
+    "Generic vanilla renderer findings are comparative and remain visible, not dismissed as a global clean pass.",
+    "Area/sheet/schedule reductions are static metrics. Actual visual/effect and performance acceptance still needs the user client."
+  ]
+}

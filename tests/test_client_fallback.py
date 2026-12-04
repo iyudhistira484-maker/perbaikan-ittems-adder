@@ -338,7 +338,7 @@ class RebuiltFallbackStageTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         # The public v1 ZIP remains pinned at commit e580acea. The current tree
-        # ships the superseding WORLDFIX ZIP rather than another 20 MB duplicate.
+        # ships the superseding OPTIMIZED ZIP rather than another 20 MB duplicate.
         # Rebuild v1 offline here, also proving it remains reproducible.
         cls.temporary = tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.temporary.cleanup)

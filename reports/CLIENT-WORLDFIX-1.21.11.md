@@ -1,10 +1,10 @@
 # Perbaikan blok dunia ungu-hitam — client 1.21.11
 
-> **Pembaruan laporan pemilik:** loading pada vanilla terasa sangat lama sampai freeze. [Audit performa read-only](CLIENT-PERFORMANCE-1.21.11.md) menemukan atlas besar/ganda dan sheet animasi besar; penyebab runtime belum dikonfirmasi tanpa log client/GPU. Seluruh bytes ZIP ini tetap sama, tidak ada versi ringan atau pengurangan aset. Angka tes di bawah adalah verifikasi historis saat WORLDFIX dibuat.
+> **Versi terbaru: [CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)**, sudah mencakup semua perbaikan WORLDFIX di bawah. Setelah laporan loading lama/freeze dan [audit performa](CLIENT-PERFORMANCE-1.21.11.md), pemilik menyetujui pengurangan pendaftaran atlas ganda tanpa mengurangi PNG/model/animasi. WORLDFIX v1 ini tetap diarsipkan pada commit lama, beserta receipt/checksum byte-identik di `reports/worldfix-v1/`. Angka tes dan petunjuk di bawah adalah catatan historis/rollback, bukan instruksi memilih pack lama untuk uji terbaru.
 
-## File terbaru untuk dipakai
+## Arsip WORLDFIX v1 untuk rollback
 
-**[Unduh `ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip)**
+**[Unduh `ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip` dari commit `c05ad9152`](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/c05ad9152babea4582bd416c82b5cfb88adebebe/deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip)**
 
 **Ini ZIP lengkap**, sudah berisi recovery shader/model, fallback item yang dipilih, dan perbaikan blockstate. **Ganti pack FALLBACK lama dengan file ini; jangan aktifkan keduanya bersamaan.** Tidak perlu menumpuk patch atau menjalankan Python untuk memakainya.
 
@@ -66,8 +66,8 @@ File lama yang ditinjau hanya menunjuk ke model `block/original/...`, bukan bind
 **Ini hasil pemeriksaan statis.** Pemilik sudah melaporkan reload **versi sebelumnya** berhasil, tetapi hasil visual **WORLDFIX baru belum dikonfirmasi di Minecraft**. Agent tidak menjalankan client/GPU, menguji unduhan hosting live, atau membuka server. Beban atlas dan batasan armor/emote lama tidak berubah.
 
 Bukti:
-- [Receipt, audit blockstate sebelum/sesudah](../deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.report.json)
-- [Audit item output yang tetap terpisah dari audit dunia](../deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.items-audit.json)
+- [Receipt, audit blockstate sebelum/sesudah](worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.report.json)
+- [Audit item output yang tetap terpisah dari audit dunia](worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.items-audit.json)
 - [Verifikasi tes, preservasi, dan build ulang](client-worldfix-verification-1.21.11.json)
 - [Referensi versi dan fixture blockstate](../profiles/client-1.21.11/world-reference/sources.json)
 

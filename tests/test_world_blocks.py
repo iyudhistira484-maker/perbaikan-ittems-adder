@@ -18,6 +18,7 @@ import fallback_client_1_21_11 as fallback
 import fix_world_blocks_1_21_11 as world
 import recover_client_1_21_11 as recovery
 from test_client_fallback import assets_fixture, write_zip
+from client_stage_fixtures import historical_stages
 
 
 def world_fixture():
@@ -233,17 +234,17 @@ class WorldPatchArchiveTests(unittest.TestCase):
             self.assertTrue(all(not path.exists() for path in world.output_paths(output).values()))
 
 
-class DeliveredWorldFixTests(unittest.TestCase):
+class RebuiltWorldFixStageTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.temp = tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.temp.cleanup)
-        cls.base = Path(cls.temp.name) / "fallback-v1.zip"
-        fallback.create_fallback(ROOT / "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip", cls.base, accept_vanilla_fallback=True)
-        cls.output = ROOT / "deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip"
+        stages = historical_stages()
+        cls.base = stages["fallback"]
+        cls.output = stages["worldfix"]
         cls.before = audit.read_pack(cls.base)
         cls.after = audit.read_pack(cls.output)
-        cls.receipt = recovery.load(world.output_paths(cls.output)["receipt"].read_bytes())
+        cls.receipt = recovery.load((ROOT / "reports/worldfix-v1/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip.report.json").read_bytes())
         cls.world_audit = world.audit_world_assets(cls.after)
         cls.item_audit = audit.audit_pack(cls.output)
 

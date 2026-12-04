@@ -16,6 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import audit_pack_performance_1_21_11 as performance
+from client_stage_fixtures import historical_stages
 
 
 def encode(value):
@@ -327,10 +328,10 @@ class PerformancePublicationTests(unittest.TestCase):
         self.assertEqual(json.dumps(first, sort_keys=True), json.dumps(second, sort_keys=True))
 
 
-class DeliveredWorldFixPerformanceTests(unittest.TestCase):
+class RebuiltWorldFixPerformanceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.pack = ROOT / "deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip"
+        cls.pack = historical_stages()["worldfix"]
         cls.report, cls.textures, cls.models = performance.audit(
             cls.pack, [ROOT / "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip"])
 

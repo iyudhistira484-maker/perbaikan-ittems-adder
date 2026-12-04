@@ -2,7 +2,8 @@
 
 Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan client 1.21.11. **Bukan** upgrade plugin/server dan tidak mengganti keputusan migrasi server + client 26.3.
 
-- **File terbaru:** [CLIENT-WORLDFIX — satu ZIP lengkap](../../reports/CLIENT-WORLDFIX-1.21.11.md), menambahkan perbaikan lima blockstate vanilla tanpa mengubah item/PNG.
+- **File terbaru:** [CLIENT-OPTIMIZED — satu ZIP lengkap](../../reports/CLIENT-OPTIMIZED-1.21.11.md), sudah mencakup fallback dan WORLDFIX. Mengurangi pendaftaran atlas ganda tanpa mengubah PNG, model, UV, frame/timing animasi, item, font atau suara. [WORLDFIX v1](../../reports/CLIENT-WORLDFIX-1.21.11.md) tetap tersedia sebagai arsip rollback.
+- Optimizer konservatif: [`optimize_atlases_1_21_11.py`](../../tools/optimize_atlases_1_21_11.py); [referensi lengkap konsumen atlas](atlas-reference/README.md), terpisah dari referensi recovery/world fix terdahulu.
 - Tool: [`tools/recover_client_1_21_11.py`](../../tools/recover_client_1_21_11.py)
 - Audit: [`tools/audit_client_1_21_11.py`](../../tools/audit_client_1_21_11.py)
 - File client: [`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)

@@ -1,0 +1,29 @@
+{
+  "version": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "source_url": "https://github.com/misode/mcmeta/tree/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft",
+  "git_tree_api": "https://api.github.com/repos/misode/mcmeta/git/trees/c5b876288e0df01b5cd5798434b066ab97eff88c?recursive=1",
+  "upstream_tree_truncated": false,
+  "upstream_blob_count": 14886,
+  "asset_file_index_sha256": "9feafd1d86644e7edaa3d469b835937a10e0db5c762e539c50124678ab85ea4e",
+  "folders": {
+    "atlases": 15,
+    "blockstates": 1168,
+    "items": 1505,
+    "models": 3673,
+    "particles": 104
+  },
+  "bundle": {
+    "path": "vanilla-consumers.json.gz",
+    "bytes": 605492,
+    "sha256": "d8e81b14282d8e1f6743f1db61ec9865c9494eff0d23271404d562c1f50b6c6f",
+    "uncompressed_bytes": 3966047,
+    "uncompressed_sha256": "1e92662d521d525ba90332f174165ca2d90d6814cb5a08b22bff491025328236"
+  },
+  "verification": "Every JSON UTF-8 body matches its pinned upstream Git blob and SHA-256. Exact membership matches all JSON files in the five selected directories of the existing complete asset index.",
+  "download_note": "Only selected JSON members were read from a bounded codeload stream. The unneeded archive tail was not downloaded/validated; individual JSON bodies were independently verified against the complete pinned Git tree."
+}

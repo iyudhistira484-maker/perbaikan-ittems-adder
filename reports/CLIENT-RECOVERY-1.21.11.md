@@ -1,6 +1,6 @@
 # Perbaikan ZIP aktual — client Minecraft Java 1.21.11
 
-> **Update:** pemilik memilih **[fallback item sementara](CLIENT-FALLBACK-1.21.11.md)**, lalu melaporkan reload berhasil tetapi objek dunia ungu-hitam. File terbaru adalah **[CLIENT-WORLDFIX](CLIENT-WORLDFIX-1.21.11.md)** yang sudah menggabungkan fallback tersebut dengan perbaikan blockstate. File recovery, hash, dan audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla.
+> **Update:** setelah memilih **[fallback item sementara](CLIENT-FALLBACK-1.21.11.md)** dan mendapat **[WORLDFIX](CLIENT-WORLDFIX-1.21.11.md)**, pemilik menyetujui optimasi loading. File terbaru **[CLIENT-OPTIMIZED](CLIENT-OPTIMIZED-1.21.11.md)** sudah mencakup kedua tahap itu, dengan pendaftaran atlas ganda dikurangi tanpa pengurangan PNG/model/animasi. File recovery, hash, dan audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla.
 
 ## File recovery sebelum substitusi fallback
 
