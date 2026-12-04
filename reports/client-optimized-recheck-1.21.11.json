@@ -1,0 +1,175 @@
+{
+  "kind": "fresh_reverification_of_published_optimized_client_release",
+  "release_commit": "85951aea414608e906246fc6d4d38f79c0c5131c",
+  "result": "NO_NEW_STATIC_REGRESSIONS_FOUND_IN_VERIFIED_SCOPE",
+  "published_github_object_verification": {
+    "repository": "iyudhistira484-maker/perbaikan-ittems-adder",
+    "published_commit": "85951aea414608e906246fc6d4d38f79c0c5131c",
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip",
+    "git_blob_sha1": "fea55567990472edda99aeb3afa2c43a36876110",
+    "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+    "sha1": "4b8ec692c3baa9423f04b0932f864ca0e3f93613",
+    "bytes": 20428650,
+    "download_method": "GitHub contents metadata followed by Git blob API body",
+    "downloaded_published_blob_matches_workspace": true,
+    "github_browser_redirect_flow_tested": false,
+    "minecraft_runtime_hosting_tested": false
+  },
+  "fresh_pipeline_rebuild": {
+    "fallback.zip": {
+      "sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53",
+      "bytes": 20429523,
+      "historical_or_delivered_hash_matches": true
+    },
+    "worldfix.zip": {
+      "sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4",
+      "bytes": 20429458,
+      "historical_or_delivered_hash_matches": true
+    },
+    "optimized.zip": {
+      "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+      "bytes": 20428650,
+      "historical_or_delivered_hash_matches": true
+    }
+  },
+  "fresh_full_test_suite": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "tests": 360,
+    "seconds": 134.967,
+    "result": "PASS",
+    "log_sha256": "3e23a2110bb702686ba2fe0a9874f1a89179703b21d566a76f56f0f8a5d9fded",
+    "timing_is_not_a_minecraft_benchmark": true
+  },
+  "compileall_pass": true,
+  "independent_preservation_and_atlas_check": {
+    "result": "INDEPENDENT_STATIC_PRESERVATION_AND_ATLAS_RECHECK_PASS",
+    "input": {
+      "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+      "bytes": 20428650,
+      "source": "freshly downloaded published GitHub blob"
+    },
+    "archive_crc_safety_and_metadata_pass": true,
+    "entries": 5661,
+    "changed_entries": [
+      "assets/minecraft/atlases/blocks.json",
+      "pack.mcmeta"
+    ],
+    "unchanged_member_payloads": 5659,
+    "all_2644_pngs_fully_decoded": true,
+    "animation_metadata_files_checked": 182,
+    "models_preserved": 2252,
+    "all_other_asset_bytes_preserved": true,
+    "reference_json_bodies_verified_against_fresh_upstream_tree": 6465,
+    "independent_blockstate_definitions": 1168,
+    "independent_block_roots": 2136,
+    "independent_block_parent_closure": 2307,
+    "special_base_roots": 17,
+    "removed_registrations_with_identical_item_binding_and_no_block_dependency": 1369,
+    "added_registrations": [
+      "minecraft:item/empty"
+    ],
+    "every_old_block_only_vanilla_only_and_default_binding_preserved": true,
+    "item_atlas_bytes_and_full_registry_identical": true,
+    "measurements_before": {
+      "atlases": {
+        "blocks": {
+          "pack_sprite_registrations": 1547,
+          "pack_frame_pixels": 100516686
+        },
+        "items": {
+          "pack_sprite_registrations": 1467,
+          "pack_frame_pixels": 85544158
+        }
+      },
+      "shared_pack_png_paths": 1369,
+      "union_pack_png_paths": 1645,
+      "combined_frame_pixels": 186060844
+    },
+    "measurements_after": {
+      "atlases": {
+        "blocks": {
+          "pack_sprite_registrations": 179,
+          "pack_frame_pixels": 15689216
+        },
+        "items": {
+          "pack_sprite_registrations": 1467,
+          "pack_frame_pixels": 85544158
+        }
+      },
+      "shared_pack_png_paths": 1,
+      "union_pack_png_paths": 1645,
+      "combined_frame_pixels": 101233374
+    },
+    "item_audit_summary": {
+      "modern_material_definitions": 30,
+      "material_definitions_with_findings": 0,
+      "cmd_ranges": 2316,
+      "cmd_ranges_with_findings": 0,
+      "pack_models_audited": 2252,
+      "vanilla_model_bodies_read": 57,
+      "png_files_decoded_including_pack_icon": 2644,
+      "invalid_png_or_animation": 0,
+      "unique_findings": 44,
+      "findings_by_code": {
+        "missing_model": 1,
+        "missing_texture": 23,
+        "unresolved_texture_variable": 20
+      },
+      "findings_reached_by_cmd_ranges": 0,
+      "item_atlas_missing_sprite_findings": 0,
+      "remaining_shader_files": [
+        "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+        "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+        "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+        "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+        "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+        "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+      ]
+    },
+    "all_item_inventory_result": "FAIL",
+    "worldfix_1918_state_audit": {
+      "block_families": 6,
+      "state_count": 1918,
+      "unmapped_states": 0,
+      "ambiguous_states": 0,
+      "states_with_dependency_findings": 0,
+      "vanilla_model_bodies_read": 29
+    },
+    "generic_full_root_baseline_findings_before": 21,
+    "generic_full_root_baseline_findings_after": 20,
+    "minecraft_client_tested": false,
+    "freeze_resolved_or_fps_improvement_verified": false,
+    "server_hosting_or_deployment_tested": false,
+    "independent_checker_sha256": "3d4db15b71b890f0065c5d42d625136b6f5d2e24890d2c924e61ac7397fd6638"
+  },
+  "all_deliverable_checksums_still_match": {
+    "ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip": {
+      "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+      "bytes": 20428650
+    },
+    "ItemsAdder-CLIENT-RECOVERY-1.21.11.zip": {
+      "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd",
+      "bytes": 20461265
+    },
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": {
+      "sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+      "bytes": 17390886
+    },
+    "ItemsAdder-SERVER-FILES-26.3.zip": {
+      "sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+      "bytes": 16602795
+    }
+  },
+  "pack_content_or_builder_code_changed_during_recheck": false,
+  "replacement_zip_required": false,
+  "runtime_client_log_for_reported_freeze_provided": false,
+  "minecraft_client_or_gpu_run": false,
+  "live_server_panel_world_or_hosting_modified": false,
+  "remaining_limits": [
+    "The published GitHub blob was downloaded and verified; browser redirect behavior and actual Minecraft server resource-pack hosting were not exercised.",
+    "All 2644 PNGs were fully decoded by Pillow, not rendered by a Minecraft/GPU driver.",
+    "44 pre-existing whole-item-inventory findings remain, while all 2316 active CMD ranges have zero dependency findings.",
+    "20 generic full-block-root baseline findings remain explicit; no new findings were introduced by optimization.",
+    "Actual reload duration, FPS, VRAM, custom skill behavior and elimination of the user freeze are not established by static checks."
+  ]
+}

@@ -2,7 +2,7 @@
 
 ## Terbaru: optimasi atlas tanpa mengurangi aset — Java 1.21.11
 
-**[Unduh ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip](deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip)** · **[Panduan, hasil, checksum dan rollback](reports/CLIENT-OPTIMIZED-1.21.11.md)**
+**[Unduh ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip](deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip)** · **[Panduan, hasil, checksum dan rollback](reports/CLIENT-OPTIMIZED-1.21.11.md)** · **[Verifikasi ulang file yang dibagikan](reports/CLIENT-OPTIMIZED-RECHECK-1.21.11.md)**
 
 **Satu ZIP lengkap**, sudah termasuk fallback dan WORLDFIX; aktifkan sendiri, jangan ditumpuk dengan pack lama. **Seluruh 2.644 PNG, 2.252 model, resolusi, UV, frame/timing animasi, slash, particle, font, suara dan ID tetap identik dengan WORLDFIX.** Hanya atlas blok dan label deskripsi berubah; 5.659 payload lainnya dipertahankan.
 

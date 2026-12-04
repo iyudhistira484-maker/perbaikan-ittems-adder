@@ -1,5 +1,7 @@
 # Optimasi atlas tanpa mengurangi aset — client Java 1.21.11
 
+> **[Verifikasi ulang terhadap file yang dibagikan di GitHub](CLIENT-OPTIMIZED-RECHECK-1.21.11.md):** body ZIP diunduh kembali dan cocok, 360 tes dijalankan ulang, build dari recovery identik, seluruh PNG didekode dan pendaftaran atlas diperiksa dengan implementasi terpisah. **ZIP tidak direvisi.** Hasil runtime Minecraft/GPU tetap belum teruji.
+
 ## File terbaru: satu ZIP lengkap
 
 **[Unduh `ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip)**
