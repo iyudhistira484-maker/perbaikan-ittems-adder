@@ -1,6 +1,8 @@
 # Perbaikan ZIP aktual — client Minecraft Java 1.21.11
 
-## File yang harus dipakai untuk uji client
+> **Update setelah pilihan pemilik:** tersedia **[CLIENT-FALLBACK-1.21.11](CLIENT-FALLBACK-1.21.11.md)** sebagai salinan baru yang sengaja memakai vanilla pada 161 rentang CMD rusak. Gunakan varian itu untuk pengujian fallback berikutnya. File recovery, hash, dan hasil audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla.
+
+## File recovery sebelum substitusi fallback
 
 **[`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)** — 20.461.265 byte, 5.661 entri.
 

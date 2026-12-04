@@ -6,6 +6,7 @@ Profil ini khusus salinan **generated.zip** dari server lama yang diuji dengan c
 - Audit: [`tools/audit_client_1_21_11.py`](../../tools/audit_client_1_21_11.py)
 - File client: [`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)
 - **Status, batasan, instalasi dan hash:** [laporan recovery](../../reports/CLIENT-RECOVERY-1.21.11.md)
+- **Varian yang dipilih pemilik:** [CLIENT-FALLBACK](../../reports/CLIENT-FALLBACK-1.21.11.md), dari [`fallback_client_1_21_11.py`](../../tools/fallback_client_1_21_11.py). Mengalihkan hanya cabang model rusak ke vanilla dengan persetujuan eksplisit. Recovery dan referensi asli tidak ditimpa.
 
 ## Referensi offline yang dipin
 
