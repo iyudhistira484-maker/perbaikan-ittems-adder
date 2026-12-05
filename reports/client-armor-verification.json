@@ -93,6 +93,14 @@
       "result": "PASS",
       "new_active_uniform_or_sampler_interface": false,
       "minecraft_gpu_execution": false
+    },
+    "local_documentation_links_before_publication": {
+      "checked": 111,
+      "result": "PASS"
+    },
+    "local_documentation_links_after_publication": {
+      "checked": 109,
+      "result": "PASS"
     }
   },
   "environment": {
@@ -508,8 +516,60 @@
     }
   },
   "publication": {
-    "verified": false,
-    "pending": "Immutable release and authenticated Git blob download comparison"
+    "verified": true,
+    "immutable_release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "archives": {
+      "1.21.11": {
+        "commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+        "git_blob": "20336274516d50f895374c9e2694c20e8f75d150",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "actual_shader_resources_equal_to_compiled_receipt": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip.download.json"
+      },
+      "26.3": {
+        "commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+        "git_blob": "d15d73c85f7d53e27b043221cda54f0187f020b7",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "actual_shader_resources_equal_to_compiled_receipt": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip.download.json"
+      }
+    },
+    "downloaded_zip_final_audits": {
+      "1.21.11": {
+        "result": "STATIC_WORN_ARMOR_BRIDGE_WITH_MISSING_ICONS_RUNTIME_PENDING",
+        "summary": {
+          "worn_sets_routed": 4,
+          "equipped_slots_covered": 16,
+          "original_inventory_icons_retained": 8,
+          "missing_icon_fallbacks_retained": 8,
+          "restored_inventory_icons": 0
+        },
+        "audit_body_sha256": "f74681d76b86e7ffe69418995e6549a83acd344b1a93b56cd4c610339e31367c"
+      },
+      "26.3": {
+        "result": "STATIC_WORN_ARMOR_BRIDGE_WITH_MISSING_ICONS_RUNTIME_PENDING",
+        "summary": {
+          "worn_sets_routed": 4,
+          "equipped_slots_covered": 16,
+          "original_inventory_icons_retained": 8,
+          "missing_icon_fallbacks_retained": 8,
+          "restored_inventory_icons": 0
+        },
+        "audit_body_sha256": "3d0451d0043a3cbdbc7aee395225dc3b742a9221ecdae3e0cad067eb9f314575"
+      }
+    }
   },
   "acceptance": {
     "owner_post_fix_visual_test": false,
@@ -527,7 +587,8 @@
     "server_or_plugin_modified": false,
     "hosting_updated": false,
     "world_or_inventory_modified": false,
-    "automation_enabled": false
+    "automation_enabled": false,
+    "original_source_historical_tools_tests_reference_bundles_unchanged": true
   },
   "limits": [
     "This is a client-only compatibility bridge for minecraft:leather equipment, with the four original RGB dye selectors. Worn-item CMD is not available to the shader. An ordinary leather item dyed to one of those exact four colors also selects that set, as in the legacy color scheme.",

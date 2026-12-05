@@ -4,8 +4,10 @@
 
 | Client | ZIP pengganti | Mencakup |
 |---|---|---|
-| **Java 1.21.11 / resource 75.0** | [ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip](../deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip) | WEAPONFIX + portal Envy + world/atlas v2 |
-| **Java 26.3 / resource 97.1** | [ItemsAdder-CLIENT-TEST5-26.3.zip](../deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip) | TEST4 + portal Envy + workaround bake TEST2 |
+| **Java 1.21.11 / resource 75.0** | [ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip) | WEAPONFIX + portal Envy + world/atlas v2 |
+| **Java 26.3 / resource 97.1** | [ItemsAdder-CLIENT-TEST5-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip) | TEST4 + portal Envy + workaround bake TEST2 |
+
+Kedua ZIP dipublikasikan pada commit immutable `fb49c79f91d0add9c9bccdecb4810cc41201448e`. [Descriptor ARMORFIX](../deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip.download.json) dan [descriptor TEST5](../deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip.download.json) mencatat checksum/rekonstruksi. Unduhan GitHub terautentikasi telah dibandingkan byte-per-byte, CRC dan identitas shader hasil compile. Hosting anonim/delivery Minecraft belum diuji. Binary tidak diduplikasi di checkout terkini; semua input build offline tetap ada.
 
 **Perbaikan tampilan saat dipakai untuk empat set tersedia dibuat di kedua pack. Ikon yang tidak mempunyai PNG asli belum dipulihkan.** Ini kandidat uji client; belum ada Minecraft/GPU atau hasil visual pemilik setelah patch.
 

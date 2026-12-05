@@ -1,0 +1,15 @@
+{
+  "file": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+  "target_client": "26.3",
+  "bytes": 20467595,
+  "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+  "sha1": "2e4e8850d0d03d1963d47681f3536a3ece23c839",
+  "immutable_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+  "git_blob": "d15d73c85f7d53e27b043221cda54f0187f020b7",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip",
+  "verification": "Authenticated gh api Git blob download is byte-for-byte equal to the verified build; CRC valid. Actual shader resources match successful compiler receipts. Anonymous download and Minecraft/server delivery not tested.",
+  "checkout_storage": "Full ZIP intentionally absent from latest checkout; immutable release, sidecars and offline builder retained to avoid duplicate 20 MB binaries.",
+  "offline_rebuild_command": ".venv/bin/python tools/repair_client_armor.py build --version 26.3 --output build/armor-rebuilt/ItemsAdder-CLIENT-TEST5-26.3.zip",
+  "requires_network_or_server_for_offline_rebuild": false,
+  "runtime_status": "Four original static worn armor sets bridged via minecraft:leather and legacy dye keys. Eight available icons retained, eight Dracula/Starlight icon PNGs still absent and vanilla. No original image/geometry/CMD/animation edits. Post-fix visual test pending; emissive mod effects, emote shader and set-specific glowing cutouts not restored."
+}

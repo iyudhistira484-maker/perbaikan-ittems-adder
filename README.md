@@ -2,7 +2,7 @@
 
 ## Terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 
-**[ARMORFIX Java 1.21.11](deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip)** · **[TEST5 Java 26.3](deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-ARMOR-FIX.md)** · [Build ulang offline](profiles/client-armor-repair/README.md).
+**[ARMORFIX Java 1.21.11](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip)** · **[TEST5 Java 26.3](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-ARMOR-FIX.md)** · [Build ulang offline](profiles/client-armor-repair/README.md).
 
 Pemilik memilih perbaikan **badan dan ikon yang artwork aslinya tersedia**. Penghubung renderer untuk **Null, Darkness, Dracula dan Starlight** dibuat di kedua pack, memakai atlas/kode warna dye yang sudah ada. Bukan sekadar mengembalikan ikon CMD atau rename shader lama secara buta.
 
