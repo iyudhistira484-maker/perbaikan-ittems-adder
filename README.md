@@ -1,6 +1,12 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Terbaru: armor di badan dan pemeriksaan ikon — kedua versi
+## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
+
+**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build tahap geometri offline](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json).
+
+Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Converter tahap geometri menghasilkan **2.118 definisi authored / 2.832 part**, dengan **66.682 face** diperiksa numeric round-trip. Model multi-texture/tint/rotasi UV tidak diratakan. **Belum ada `.mcpack`, mapping Geyser, texture/controller binding, GUI/armor/UI integration atau uji client yang selesai.** Bundle internal bukan pack penuh dan tidak dipasang/diserahkan sebagai hasil siap pakai. **676 regresi lulus, termasuk 37 tes target/geometri baru**—bukan uji visual Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+
+## Rilis Java terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 
 **[ARMORFIX Java 1.21.11](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip)** · **[TEST5 Java 26.3](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-TEST5-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-ARMOR-FIX.md)** · [Build ulang offline](profiles/client-armor-repair/README.md).
 

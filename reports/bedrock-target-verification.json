@@ -1,0 +1,34 @@
+{
+  "bedrock_version_explicitly_registered": "26.66",
+  "client_login_tested": false,
+  "codec_class": "Bedrock_v2225",
+  "full_conversion_complete": false,
+  "geometry_format": "1.21.0",
+  "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+  "installed_jar_identity_verified": false,
+  "limitations": [
+    "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+    "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+    "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+  ],
+  "owner_reported": {
+    "bedrock_client_version": "26.66",
+    "device_and_graphics_mode": null,
+    "geyser_build_number_or_commit": null,
+    "geyser_distribution": "Geyser-Spigot",
+    "geyser_version_label": "2.12.1-SNAPSHOT",
+    "installed_jar_sha256": null,
+    "usage": "geyser",
+    "version_command": "version geyser-spigot",
+    "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+  },
+  "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+  "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+  "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+  "sample_min_engine_version": [
+    1,
+    26,
+    60
+  ],
+  "server_modified": false
+}

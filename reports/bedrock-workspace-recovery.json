@@ -1,0 +1,52 @@
+{
+  "absent_files_restored": 195,
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "branch_switched": false,
+  "initial_local_head": "047bbd7a7b242f64a1b3cd2fff82c6e30fc7beeb",
+  "known_historical_files_restored": [
+    {
+      "local_git_blob": "ef146abcb408b8a83bd35bf885b1ff524fe77cca",
+      "matching_ancestor": "ad6e8cb5981afbde72c0e99a8ad8a7b1d8e2a1b5",
+      "path": "README.md",
+      "restoring_blob": "c9271db037d1a15851baad1d057aa31f98534f95"
+    },
+    {
+      "local_git_blob": "32bc330b1dfb7203b4acbf983fc9e60d70188491",
+      "matching_ancestor": "ad6e8cb5981afbde72c0e99a8ad8a7b1d8e2a1b5",
+      "path": "docs/PTERODACTYL-AUTOMATION.md",
+      "restoring_blob": "3664e16fbb26dab56e00ae36db470d571c977d03"
+    },
+    {
+      "local_git_blob": "47ea5ceb4be2c2acb78c23d553e5fa01889ced79",
+      "matching_ancestor": "ad6e8cb5981afbde72c0e99a8ad8a7b1d8e2a1b5",
+      "path": "profiles/client-1.21.11/README.md",
+      "restoring_blob": "823858b848b328461f1fa373c73b530470428298"
+    },
+    {
+      "local_git_blob": "ff4c8dc2fda4d1b61a869642192a2716603f5898",
+      "matching_ancestor": "57f40a65e11d3d67b2fe1544308d621c6822aba5",
+      "path": "profiles/java-26.3/README.md",
+      "restoring_blob": "8f090e7305feb9b0907d041fe69155f5ceea2016"
+    },
+    {
+      "local_git_blob": "9f8c38371b37fe0209ce2959a507431e902082f9",
+      "matching_ancestor": "ad6e8cb5981afbde72c0e99a8ad8a7b1d8e2a1b5",
+      "path": "reports/CLIENT-RECOVERY-1.21.11.md",
+      "restoring_blob": "32f5784afb314a0f20cc9b62b402534258c1f222"
+    },
+    {
+      "local_git_blob": "8cdc480a5f78045b91a69da7bd380962d6e3715e",
+      "matching_ancestor": "ad6e8cb5981afbde72c0e99a8ad8a7b1d8e2a1b5",
+      "path": "tools/audit_client_1_21_11.py",
+      "restoring_blob": "d8a618da0ad159e0ab55ca65221c667390912f33"
+    }
+  ],
+  "method": "Verified each differing blob in saved-branch ancestry; updated only current branch HEAD/index with a mixed reset, restored only absent or verified historical copies; no hard reset or clean.",
+  "prior_conversation_test_counts_reused_as_current_proof": false,
+  "prior_uncommitted_bedrock_preflight_files_present_on_entry": false,
+  "restored_saved_head": "46e534ae7ac6fc7f7d111c12cc18d19a8e4cdb22",
+  "root_or_git_directory_moved_or_deleted": false,
+  "same_existing_files": 4102,
+  "schema": 1,
+  "unknown_local_user_changes_overwritten": false
+}

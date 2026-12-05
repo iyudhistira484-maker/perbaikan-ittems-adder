@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "request": "Full Java-to-Bedrock conversion, Java-equivalent texture/model/animation/effect quality, no silent omissions or missing textures.",
+  "owner_reported": {
+    "usage": "geyser",
+    "bedrock_client_version": "26.66",
+    "geyser_distribution": "Geyser-Spigot",
+    "geyser_version_label": "2.12.1-SNAPSHOT",
+    "version_command": "version geyser-spigot",
+    "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT",
+    "device_and_graphics_mode": null,
+    "geyser_build_number_or_commit": null,
+    "installed_jar_sha256": null
+  },
+  "reference_target": {
+    "geyser_repository": "GeyserMC/Geyser",
+    "geyser_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "bedrock_geometry_format": "1.21.0",
+    "bedrock_sample_min_engine_version": [1, 26, 60],
+    "snapshot_label_identifies_installed_commit": false,
+    "exact_user_client_version_is_known": true,
+    "device_information_required_for_this_geometry_stage": false
+  },
+  "source": {
+    "edition": "Java",
+    "version": "26.3",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "bytes": 20467595,
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "offline_builder": "tools/repair_client_armor.py"
+  },
+  "constraints": {
+    "live_installation_authorized": false,
+    "java_sources_and_deliverables_unchanged": true,
+    "preserve_original_png_pixels_resolution_and_all_animation_frames": true,
+    "preserve_geometry_uv_rotation_tints_model_states_and_material_intent": true,
+    "include_fonts_ui_sounds_armor_and_skill_bindings": true,
+    "release_partial_as_full": false,
+    "invent_missing_artwork": false,
+    "missing_avarice_evo2": "repair_available_only",
+    "evo2_cmd_range_remains_vanilla": [3, 4],
+    "static_validation_is_not_bedrock_runtime_acceptance": true
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "conversion_failures": [],
+  "internal_bundle": {
+    "bytes": 5208481,
+    "file": "geometry-stage.json.gz",
+    "kind": "internal_geometry_stage_not_a_resource_pack",
+    "reproducible_scratch_not_vendored": true,
+    "sha256": "da8b3b6b795bd6bc86fd2be0c494b32155e17a9f834582301bb64c74ed8f2c2c"
+  },
+  "limits": [
+    "This is actual authored-cuboid conversion code, but ONLY a geometry stage. No pack or working item mapping is claimed.",
+    "The CPU inverse-convention audit checks numeric UV/shape preservation, not Bedrock schema loading, pixel sampling, shading, animation, tint or runtime rendering.",
+    "Material splitting does not itself implement a material, texture or render controller. All parts must be bound before an item can be released.",
+    "Source reversed-axis sizes and out-of-sprite UVs are retained explicitly, not clamped, flattened, hidden or certified in a native client.",
+    "Unreached and generated assets are not deleted, replaced with vanilla, or counted as converted. The original Java pack remains unchanged."
+  ],
+  "model_index": {
+    "bytes": 287474,
+    "file": "geometry-stage.model-index.json.gz",
+    "sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c"
+  },
+  "pending_models": [
+    {
+      "model": "_iainternal:entity/player/parm_left_3",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:entity/player/parm_right_4",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:entity/player/pbody_2",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:entity/player/phead_0",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:entity/player/pleg_left_1",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:entity/player/pleg_right_5",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_arrow_chest",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_back_orange",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_cancel",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_left_blue",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_next_orange",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_right_blue",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "_iainternal:ia_auto_gen/icon_search",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "darkness_armor:ia_auto_gen/darkness_boots",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "darkness_armor:ia_auto_gen/darkness_chestplate",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "darkness_armor:ia_auto_gen/darkness_helmet",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "darkness_armor:ia_auto_gen/darkness_leggings",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:custom/entities/player/head",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/left_arm",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/left_leg",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/right_arm",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/right_leg",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/slim_left",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/slim_right",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:custom/entities/player/torso",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:item/bow",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/coal",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/diamond_axe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/diamond_hoe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/diamond_pickaxe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/diamond_shovel",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/diamond_sword",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/feather",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/fishing_rod",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/golden_apple",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/iron_axe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/iron_hoe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/iron_pickaxe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/iron_shovel",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/iron_sword",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/leather_boots",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/leather_chestplate",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/leather_helmet",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/leather_horse_armor",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/leather_leggings",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/netherite_axe",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/paper",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/potion",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/shield",
+      "status": "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW"
+    },
+    {
+      "model": "minecraft:item/stick",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/stone_sword",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "minecraft:item/wooden_sword",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "null_armor:ia_auto_gen/null_boots",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "null_armor:ia_auto_gen/null_chestplate",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "null_armor:ia_auto_gen/null_helmet",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    },
+    {
+      "model": "null_armor:ia_auto_gen/null_leggings",
+      "status": "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER"
+    }
+  ],
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "mcpack_created": false,
+    "remaining": [
+      "generated-layer item extrusion and GUI icons",
+      "empty/special renderer contexts and vanilla reference models",
+      "texture/frame/interpolation bindings and native render controllers",
+      "display transforms, attachables, equipment and tint/material rendering",
+      "all CMD/state/fallback Geyser registrations",
+      "font/UI, sound and plugin effect integration",
+      "native Bedrock/Geyser validation"
+    ],
+    "source_files_modified": false,
+    "source_images_resampled": false
+  },
+  "result": "NATIVE_GEOMETRY_STAGE_ONLY_FULL_PORT_BLOCKED",
+  "schema": 1,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "summary": {
+    "cmd_ranges": 2316,
+    "converted_authored_geometry_models": 2118,
+    "item_graphs": 30,
+    "material_geometry_parts": 2832,
+    "maximum_cpu_roundtrip_error": 0.0,
+    "model_conversion_failures": 0,
+    "model_statuses": {
+      "CONVERTED_AUTHORED_GEOMETRY_ONLY": 2118,
+      "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW": 15,
+      "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER": 41
+    },
+    "models_with_outside_sprite_uv_needing_review": 4,
+    "models_with_signed_sizes_needing_native_test": 51,
+    "nonzero_uv_rotations_converted": 18420,
+    "reached_pack_models": 2174,
+    "source_degenerate_face_declarations_not_rendered_by_java": 13190,
+    "source_payloads": 5678,
+    "tinted_faces_preserved_in_binding_plan": 18814,
+    "visible_source_faces_converted_and_roundtrip_checked": 66682
+  },
+  "target_compatibility": {
+    "bedrock_version_explicitly_registered": "26.66",
+    "client_login_tested": false,
+    "codec_class": "Bedrock_v2225",
+    "full_conversion_complete": false,
+    "geometry_format": "1.21.0",
+    "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_identity_verified": false,
+    "limitations": [
+      "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+      "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+      "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+    ],
+    "owner_reported": {
+      "bedrock_client_version": "26.66",
+      "device_and_graphics_mode": null,
+      "geyser_build_number_or_commit": null,
+      "geyser_distribution": "Geyser-Spigot",
+      "geyser_version_label": "2.12.1-SNAPSHOT",
+      "installed_jar_sha256": null,
+      "usage": "geyser",
+      "version_command": "version geyser-spigot",
+      "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+    },
+    "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+    "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+    "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+    "sample_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "server_modified": false
+  }
+}
