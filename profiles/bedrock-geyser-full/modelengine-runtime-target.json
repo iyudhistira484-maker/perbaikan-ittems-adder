@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "owner_reported": {
+    "plugin": "ModelEngine",
+    "major_version": 4,
+    "version_label": "4.x",
+    "confirmation": "Owner selected ModelEngine 4.x in installed_modelengine_build clarification",
+    "exact_version_or_build": null,
+    "installed_jar_sha256": null
+  },
+  "constraints": {
+    "do_not_repeat_major_version_or_blueprint_request": true,
+    "do_not_assume_r4_1_0_from_a_third_party_build_file": true,
+    "do_not_use_modelengine3_armorstand_contract_for_modelengine4": true,
+    "both_display_quaternions_and_signed_nonuniform_scale_required": true,
+    "read_all_display_bone_data_entries_not_only_first": true,
+    "do_not_poll_or_clear_modelengine_queues_or_dirty_flags_in_a_read_only_probe": true,
+    "original_test5_items_and_textures_remain_authoritative": true,
+    "live_installation_authorized": false,
+    "source_blueprints_reupload_required": false,
+    "full_conversion_complete": false
+  },
+  "remaining_binary_evidence": [
+    "Exact ModelEngine version/build and actual API signatures, rather than a major-version label alone",
+    "Actual Geyser-Spigot 2.12.1-SNAPSHOT build/commit and public/core compatibility",
+    "A provided JAR identity is not by itself evidence that this is the currently installed binary"
+  ]
+}

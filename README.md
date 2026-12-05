@@ -16,7 +16,19 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Pada milestone equipment, 828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
-### Terbaru: renderer actor langsung dari TEST5 dan selector CMD terkompilasi
+### Terbaru: ModelEngine 4, pemeriksaan JAR dan adaptor dua rotasi
+
+Pemilik sudah mengonfirmasi **ModelEngine 4.x**; exact build/JAR belum diketahui. Pemeriksa baru membaca metadata/classfile **tanpa menjalankan plugin atau mengubah server**. Dokumentasi resmi berlabel R4.1.0 dipin sebagai referensi, bukan dianggap versi terpasang.
+
+**Adaptor sampel dua quaternion kini dibangun untuk 1.075 actor / 1.185 material parts**, mempertahankan urutan **translation → left rotation → signed scale → right rotation → item-display Y 180°**. Geometri/UV TEST5 tidak diganti; **1.770 artifact sebelumnya byte-identik**, termasuk 359 PNG, 558 frame dan graph 1.135 entri. ABI baru 16 properti memakai identifier terpisah, tanpa menimpa ABI lama atau membuat registrasi aktif.
+
+**56 tes baru lulus / 120,563 detik, tanpa skip/error/failure**. Acuan JOML asli menguji **20.042 sampel / 160.336 titik**; maximum error pose pada titik uji **0,000284 pixel** (dibulatkan), bukan error native/GPU. Audit terpisah memeriksa 4.999 hash artifact, 14.923 face/UV dan 6 class library baru; source geometry tetap numeric-identik. Input eksplisit dan rekonstruksi offline identik.
+
+**Belum full pack.** Adaptor ini belum menghubungkan ModelEngine ke carrier/spawn Geyser, belum meniru timing/slerp Java atau menguji renderer native. Semua 49 geometry holds dan gate item/armor/UI/clock/material tetap terbuka; **938 kandidat / 1.270 regular pending / 23 special / 0 registrasi aktif tidak berubah**. Tidak ada `.mcpack`, install/reload/restart atau perubahan rilis Java. Suite 927 dan 48 sebelumnya tetap receipt historis terpisah.
+
+[Implementasi, batasan dan reproduksi](bridge/display/README.md) · [Laporan](reports/bedrock-display-stage.json) · [Indeks](reports/bedrock-display-index.json.gz) · [Receipt 56 tes](reports/bedrock-display-verification.json).
+
+### Milestone actor: renderer langsung dari TEST5 dan selector CMD terkompilasi
 
 Sekarang **1.075 native actor definitions / 1.185 material parts / 14.923 face** terikat langsung ke model dan texture **TEST5**, termasuk UV scythe yang sudah diperbaiki. **359 PNG asli dan 558 slot frame dari 41 animasi texture** dipertahankan; tidak mengganti artwork dengan texture blueprint yang berbeda. **49 actor / 2.752 face** masih ditahan seluruhnya karena 47 signed-size dan 2 overscan-UV, bukan dihilangkan atau di-clamp.
 

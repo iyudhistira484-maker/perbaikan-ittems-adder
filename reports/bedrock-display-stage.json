@@ -1,0 +1,294 @@
+{
+  "artifact_files": 5000,
+  "artifact_uncompressed_bytes": 24427363,
+  "compilation": {
+    "api_reference_classes": 399,
+    "dependencies_or_test_doubles_packaged": false,
+    "entries": {
+      "META-INF/MANIFEST.MF": {
+        "bytes": 121,
+        "sha256": "ef2aba21b16e1d710bb31c462d6873abdc86a62853847b48512d2f62e2ca3e42"
+      },
+      "NOT-INSTALLABLE.txt": {
+        "bytes": 253,
+        "sha256": "f6e31455b8607fedaa0c76c7f062038800750c70d80e95f60f57caebb236d9b6"
+      },
+      "compile-contract.json": {
+        "bytes": 12320,
+        "sha256": "99f1b3af7bad21cbb2ed00533d30078dfade823a4e96ba2fa19a28719dcf58d1"
+      },
+      "org/itemsadder/port/display/DisplayPose$Limits.class": {
+        "bytes": 2242,
+        "sha256": "a79a28381d4ba0ec59c9746e791c214a3adde0324db1fb1855ddc8c0e37caecd"
+      },
+      "org/itemsadder/port/display/DisplayPose$Quaternion.class": {
+        "bytes": 1746,
+        "sha256": "aa22c417d60b201fdfe1f334c21ddea75b7bd1826ba6dac83405acf87a3e6587"
+      },
+      "org/itemsadder/port/display/DisplayPose$Sample.class": {
+        "bytes": 2297,
+        "sha256": "deac203513416493823baf91efffa4ccd9d2674353bf9c00074e30970f8a617d"
+      },
+      "org/itemsadder/port/display/DisplayPose$Vec3.class": {
+        "bytes": 1719,
+        "sha256": "c220b957d4cb3d15f2f8e0b1d01c3e1ef22d2e74559293b1e0000faace0a4e84"
+      },
+      "org/itemsadder/port/display/DisplayPose.class": {
+        "bytes": 5061,
+        "sha256": "1ad2fc6515221e978863f3a8537e3e46172b5e1b9a1cd254cf4deeec119ee0a2"
+      },
+      "org/itemsadder/port/display/DisplayProperties.class": {
+        "bytes": 7618,
+        "sha256": "66bb4aa25ff1ba3adbf83b1101cd111551b28da48fa443c897a8f77d1c4c9b76"
+      }
+    },
+    "installable_plugin_or_extension": false,
+    "installed_modelengine_or_geyser_tested": false,
+    "jar_bytes": 16043,
+    "jar_sha256": "9c63d74faa89b941e2696ac8027ec671e6c1052f5ee0d1fb7f5d3152f74efe5d",
+    "java_bytecode_release": 21,
+    "library_classes": 6,
+    "math_preprocessor_defines": [
+      "__HAS_NIO__",
+      "__HAS_UNSAFE__"
+    ],
+    "math_reference_classes": 118,
+    "math_source_bundle": {
+      "bytes": 661438,
+      "commit": "c3dd86042d17773622c940f9175a4ccdc6093e35",
+      "file": "display-math-sources.json.gz",
+      "files": 90,
+      "license": "MIT",
+      "purpose": "Compile original reference arithmetic for numerical tests; not an assertion about installed JOML. No library dependency is packaged.",
+      "repository": "JOML-CI/JOML",
+      "sha256": "4029f4e5dbc631a44dc8355992f8b24fb83a0cccc2dca72f23ce37f684d8137c",
+      "version": "1.10.8"
+    },
+    "modelengine_api_stubs_compiled": false,
+    "processed_math_source_hashes": {
+      "src/main/java/org/joml/AxisAngle4d.java": "d4b4a77369360ac101cd549f57f99084163551b4a93359062ae8a8edac34f4dd",
+      "src/main/java/org/joml/AxisAngle4f.java": "69c989dc8f52366beeef9c64068f6d19d7db88b1ee68a6aa6709b2c2a6e67f4b",
+      "src/main/java/org/joml/ConfigurationException.java": "31c81282850491688cb2b8e3ea1f938c38d6125843179e2b01350208f1360f31",
+      "src/main/java/org/joml/FrustumIntersection.java": "56f56e5ae23f9d752f2a3fd2e38d4309c55782da2ff184a434c9a868248d6de6",
+      "src/main/java/org/joml/FrustumRayBuilder.java": "e3b2b31a967f35749179c982821e38da4e3635b2066ddfe0abec960124afd665",
+      "src/main/java/org/joml/GeometryUtils.java": "c54e8ee81db9693bdb01336bfb6f53dcb95814b4c45e5148f3340d096dc108b1",
+      "src/main/java/org/joml/Interpolationd.java": "f2ff563981c430fa53b5379118f0ebba7eac2d766fcb42215ea249ced11de0b0",
+      "src/main/java/org/joml/Interpolationf.java": "70a54074e4c8b52949ba4f7d5a83c2d0b63809589859109ca1d075bc9749d364",
+      "src/main/java/org/joml/Intersectiond.java": "0551495229dd4f3489e144270541f4057f6c085bcce60c059b1790f24958a05f",
+      "src/main/java/org/joml/Intersectionf.java": "284659a915ba4ecea8cec0639be3460e91b26d91c2cd914d808102c3bf7d6338",
+      "src/main/java/org/joml/JvmciCode.java": "478aa81ec9f95d4b40a903ef0a90d83f523cd4ed4a962fad013bcca79c8318dd",
+      "src/main/java/org/joml/Math.java": "4f29a1b9246acd29274d8eab55953097d55027be0783de95f4b5403117d66a1d",
+      "src/main/java/org/joml/Matrix2d.java": "b84272ef66a7b02dcbae94badc97dcfcd2b7d6e06fd82e28586dad65709715b7",
+      "src/main/java/org/joml/Matrix2dc.java": "b9106d6854f7ea200d43d97805e1fa2113177c398c707c828b6424bad3f2ba4c",
+      "src/main/java/org/joml/Matrix2f.java": "3c97568b25d44d421cf63fbbcf9780950f0799142ed9c5b97405a7a9a42958a7",
+      "src/main/java/org/joml/Matrix2fc.java": "f537e359979a1e05de773d4c9db4907e32fcd0477591d42130a262bc311f4664",
+      "src/main/java/org/joml/Matrix3d.java": "811d88ae21afdcbb2f14a78068ee8211ccbeb965ca8227d7cf955a466058911f",
+      "src/main/java/org/joml/Matrix3dStack.java": "17bb3624e101d495c0eb43b05c8269efb92636f0292eb19f521066341eee08f6",
+      "src/main/java/org/joml/Matrix3dc.java": "34a9cf0774ca14c1d96c5beab297384c3fa91f2f085162525143f02387195bba",
+      "src/main/java/org/joml/Matrix3f.java": "4f76c202cdc65056e8695c8f9d3457813f326751414e1c299d91ae5d996a0ea2",
+      "src/main/java/org/joml/Matrix3fStack.java": "acb40af8fdf94aa23c38a6a865e37f9ac83736917980fce3b9493cdf6192d968",
+      "src/main/java/org/joml/Matrix3fc.java": "8abef48d3807893c9f39574fb002eaec200c9e343533d462080924a55e2ed228",
+      "src/main/java/org/joml/Matrix3x2d.java": "4e534ef99b590d0f6a426895f280a7c5b13c139c95d48c769d77f875b827bb5f",
+      "src/main/java/org/joml/Matrix3x2dStack.java": "8f39da54e73176005ea3073c970f8ea6fc1e12b60d00029d50a643e73312e5b1",
+      "src/main/java/org/joml/Matrix3x2dc.java": "44d12a7cbc3e27621722f717ae3267afe460f1f7c68a2343c6d6656043230fd4",
+      "src/main/java/org/joml/Matrix3x2f.java": "1c40c205d401f40d8d9f677f83921ee1c5709094aa1438109530a6a1725d7634",
+      "src/main/java/org/joml/Matrix3x2fStack.java": "ebbb23736ffccec36970dceb60a52427f588ece403c57b713327d43ecec9797a",
+      "src/main/java/org/joml/Matrix3x2fc.java": "f01a55788c67c8cdc740fae3a6adc5784a79764808e96478645568a023a03ef4",
+      "src/main/java/org/joml/Matrix4d.java": "9759ecaa8482bb879e64a6a97eb79a2aece37ddd530c4d66950a6561b2078383",
+      "src/main/java/org/joml/Matrix4dStack.java": "03179a11498a360e17221578e597ad0247a344be7b99b85021a0fe7c035d0b33",
+      "src/main/java/org/joml/Matrix4dc.java": "825d39d730060b2bb1b7315b844863c9384983e459d7d0299ca4ae7b0082f1a7",
+      "src/main/java/org/joml/Matrix4f.java": "62e5cf766115127abec91da20d482a508da6bef7b268ed091590854e09a7b0d3",
+      "src/main/java/org/joml/Matrix4fStack.java": "b23d65e41852dece2dfb6d5a6cf9f47e6689c0466e57a2dd35c07753d413729f",
+      "src/main/java/org/joml/Matrix4fc.java": "83233d7fbfb80b08b84dfe57ba7af8f22cd17cabd2954d5b1f91b64f4d748694",
+      "src/main/java/org/joml/Matrix4x3d.java": "1b1a0cb8d176129ccd99ee2ce79b1ec7a422a17296a1fc14379f0fbfd74824ec",
+      "src/main/java/org/joml/Matrix4x3dStack.java": "46ff5673ea8173ba534363eb390549036984e5d6a7908e16f35c613de135dc09",
+      "src/main/java/org/joml/Matrix4x3dc.java": "3024eb17d7907f88f8236cc345dfa212a0d1ec5442c7951619e935ce80a66c64",
+      "src/main/java/org/joml/Matrix4x3f.java": "bdeb409b20b0c6b0fb3307442ec58336f71dc35311de0599d5c6bf43ec3ccf37",
+      "src/main/java/org/joml/Matrix4x3fStack.java": "b5f1ba93d26ff8cfa1d634b8644a70d13d76a6cca88a690cdef283d1d897d623",
+      "src/main/java/org/joml/Matrix4x3fc.java": "983e8635c1ce6c4908a18ded401f05edf44d03ccb29127aff8a95bc932c37a80",
+      "src/main/java/org/joml/MemUtil.java": "d95cc2ece32da7cf85eaf594beb93b766ea91fd469426f36d0d2a44c5fb0affa",
+      "src/main/java/org/joml/Options.java": "9debe6c5b46d59ddd28605244be556556b51519a2f6073919e58f89f155b729b",
+      "src/main/java/org/joml/PolygonsIntersection.java": "42f32504ab71a8796de970ab1421505fd904f0844e879b22203705d912e1d2a7",
+      "src/main/java/org/joml/Quaterniond.java": "df8746aac3a5767998f5bd26233dd6ecb687629b8948a6b473744b944eb266ec",
+      "src/main/java/org/joml/QuaterniondInterpolator.java": "75930f1a0326838ac1a4a280e417ebaad7c553ce9cd8266f22a2a064b19683e9",
+      "src/main/java/org/joml/Quaterniondc.java": "de6d98c4a4d63b81a8496536449c850bf9ef7141bae2053efe10a6f4ab4ddca7",
+      "src/main/java/org/joml/Quaternionf.java": "c304272e660e4077a30b5dad6def6e29e2162a17ad082f612d40968a7b5defc2",
+      "src/main/java/org/joml/QuaternionfInterpolator.java": "cde26a3ef1f6cfb0581fba9b4e9f6e341325036667068d89bf2bcd556f0a1567",
+      "src/main/java/org/joml/Quaternionfc.java": "84dcf620cfcf577e42d3a3e396a32a4df30d147b1ab54baeabedaf79e6ed818f",
+      "src/main/java/org/joml/Random.java": "b8524af2106d996ff8315ae4e51d674dc2e7682afc4966b06f457284ed0dae12",
+      "src/main/java/org/joml/RayAabIntersection.java": "3adf77c5325fbfc526133c982cc6d54c315dc2a365cffcb3c69bb6a8e4f2c599",
+      "src/main/java/org/joml/RoundingMode.java": "b7bec449d76d000b4cd41154e5bbbadca7c58b55de3828737b90a6fc0df38bc3",
+      "src/main/java/org/joml/Runtime.java": "965cd1000ec97bd62b51f2d9f3c7715fcc07fbf9d589448a741ca55b01d818ea",
+      "src/main/java/org/joml/SimplexNoise.java": "3e236c66c6dc8353e0c6613c6bbb33cbb3bfb6ac1f1fe53345f4dacda9efc82a",
+      "src/main/java/org/joml/Vector2L.java": "c82a4f980cf6242f7671d33272c16ed283a074129bf711dc1112edfb8a364fe6",
+      "src/main/java/org/joml/Vector2Lc.java": "968ddeb5a4e8ebd0be966b869393842ec8a2a691ea3f068b6085e323fb8b82e1",
+      "src/main/java/org/joml/Vector2d.java": "4ed1cb15c2bba393a9603178dde32be84d765e35fc9963f654c5de94cf43fcce",
+      "src/main/java/org/joml/Vector2dc.java": "d8e1d391b2ee748facb99f8ccef613946f821c880b64dfccd7747e261b9706b7",
+      "src/main/java/org/joml/Vector2f.java": "624e46824f2e804ae4bfa777606d6839b6323f56c8560b31fd6f45628761b8a2",
+      "src/main/java/org/joml/Vector2fc.java": "e219d024c6dc7178558a15ed905b723fb3e5ac61a28de3c668085a4fe24bb87a",
+      "src/main/java/org/joml/Vector2i.java": "62de856d86dd59e5825c772ca4f5d9ec0776091787e6c83f141e3a24035dc7f9",
+      "src/main/java/org/joml/Vector2ic.java": "006ce2a85967b3521810dd627cc1b9278a8f08b5c4bc3dabd5696c7f220735d1",
+      "src/main/java/org/joml/Vector3L.java": "a42be2da8981ceb101dd0d92ed4aaaf868655ca695f7fe61738842125edf9058",
+      "src/main/java/org/joml/Vector3Lc.java": "771cdc36bb01b796cc537aaf5f60b855e8a9627285e8affc225254693cdcdbd5",
+      "src/main/java/org/joml/Vector3d.java": "07a7d30356eb6ffad076fa485cc8a5a4ee34d7aede6281970580ceff73d60ee3",
+      "src/main/java/org/joml/Vector3dc.java": "8d2528487a2edb5776dab4068a2c2ae34c903df50a66ffb0bb4bb7f9dd170dc8",
+      "src/main/java/org/joml/Vector3f.java": "635910388e56b1c13fb70a7cee44a2414be06ecb480797f35ca0689b40ebc9b1",
+      "src/main/java/org/joml/Vector3fc.java": "691eadbd4e1d2cc1ca3433d28f5cff1acfa5a2c7612505bf9b4fe4aacc36a908",
+      "src/main/java/org/joml/Vector3i.java": "6202e5cc3403057668dead1f7637664bf10dbbadd5ee5e03e3b3597bd2b2a731",
+      "src/main/java/org/joml/Vector3ic.java": "04cd51fc2edcc830d17acc4fb73577af886a161dbe743e2f131f90c7f6eb601e",
+      "src/main/java/org/joml/Vector4L.java": "7998647dc9b5573d0d282d8742af7fa54616de180f3bb8ca4a7dcf14ca4902a6",
+      "src/main/java/org/joml/Vector4Lc.java": "02c6cb5913c48c507c6fb35acf65db597ff6571822d2a585f4d1db4df199f31d",
+      "src/main/java/org/joml/Vector4d.java": "19f761d1bfc14bfa9dcf687604dc4b56d295aab10419be20c681ba0accfb69c3",
+      "src/main/java/org/joml/Vector4dc.java": "36eef8e9a9ead04d633c2656b18d59257b5b44e0aa825dc5ea5c0c5c8e79c422",
+      "src/main/java/org/joml/Vector4f.java": "061dc284e7f144036a7c1de17935a9b5a8a34abe1079630aadccd57a512f326f",
+      "src/main/java/org/joml/Vector4fc.java": "a1541970d63caccea5ee95105c36d4b9a20332f59f44a2a0f7b919efba739a52",
+      "src/main/java/org/joml/Vector4i.java": "e36ff445c27cffa6b99306ca11c8730254025d19cfb679d69106ce9bb0ec15df",
+      "src/main/java/org/joml/Vector4ic.java": "639cd425dda9f04f370d9a6542845a9f6b854889053d55c8bc658d7a37957c27",
+      "src/main/java/org/joml/experimental/Vector4fa.java": "8702e000b9c52b976bae651fe6b57472d3dd6355694c41a843dc715ace64eb40",
+      "src/main/java/org/joml/sampling/BestCandidateSampling.java": "1f5a9da8d36fde4b7d9ddfdc7ddf944c83077ed8941a8ee594065a3431b556b7",
+      "src/main/java/org/joml/sampling/Callback2d.java": "eb12b3f6cfe0cef2d0d73eda0b9589abc524e087dc5922a1e83138dbe890de83",
+      "src/main/java/org/joml/sampling/Callback3d.java": "86721bfc1556895dcbbf84d4e95d077c0a613656722ed1049b0b2d94ff389b15",
+      "src/main/java/org/joml/sampling/Convolution.java": "3d21bb1462f614f98af0aa2be037d2f5e338d75c55d356869b14d311737ed67b",
+      "src/main/java/org/joml/sampling/Math.java": "8c9bce3d4fd50b71c1ec4f11c6eb9c5d6e649065aa170e12a48a793cfc2bd338",
+      "src/main/java/org/joml/sampling/PoissonSampling.java": "4ace406723812cae82841f07ec8c5f83efab0eca55445aea6c8f2a8201586d9d",
+      "src/main/java/org/joml/sampling/SpiralSampling.java": "44477d7ae54702ba67cba07293ca1efa8801345ead5060eea267aa83baaf3895",
+      "src/main/java/org/joml/sampling/StratifiedSampling.java": "ffc7bbb40e9bb79526212650803eb2d79620cd7146024d876f0bd838b5aef5c8",
+      "src/main/java/org/joml/sampling/UniformSampling.java": "8d27a9786ea15993921f6b9a4fc5e682350dc72a117d044455e7739707a563cd"
+    },
+    "public_api_reference_sha256": "5bedda632e48aab96f705430de612ff0708fa4db8933efbc46b268b60613165f",
+    "reference_sha256": "71861783d47b09f7054158ea209ec31ff7b27180e0a2bf4b8e78ac6b6312dfa6",
+    "self_test": {
+      "bedrock_evaluator": "CPU single-axis convention only, not native",
+      "cases": 11,
+      "checks": 661505,
+      "maximum_linear_coefficient_error": 1.7888592935833003e-06,
+      "maximum_pixel_error_on_test_points": 0.00028363651540530554,
+      "points": 160336,
+      "result": "DUAL_ROTATION_SAMPLE_AND_PUBLIC_API_TESTS_PASSED_NOT_NATIVE_OR_LIVE",
+      "samples": 20042,
+      "source_arithmetic": "original JOML 1.10.8 rotate/scale chain, compile-only test reference"
+    },
+    "source_hashes": {
+      "bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java": "3e94a4ceab1f2688ed9f30125b60fa817c7940666556b211b5bdd73527ac5a1f",
+      "bridge/display/src/main/java/org/itemsadder/port/display/DisplayProperties.java": "9d87ddf07f8f820c6ba366b8d2f6ab3893fb87f59214ecddf0d6c526be91ebef",
+      "tests/java/org/itemsadder/port/display/DisplayPoseSelfTest.java": "8603c17382a03415fc518dd889fdb5ca0f8762aa3dfd6f6589957a389b12db8b"
+    },
+    "upstream_build_scripts_executed": false
+  },
+  "display_index": {
+    "bytes": 249032,
+    "file": "test5-dual-rotation.display-stage.index.json.gz",
+    "sha256": "93c2544c9386d87f5c069c741978933acc81e0debfeac6a10e82160f87a6031d"
+  },
+  "internal_archive": {
+    "file": "test5-dual-rotation.display-stage.tar.gz",
+    "kind": "display_sample_data_not_installable",
+    "sha1": "d9fcc1c3bd1029c73f79712de05c642e96c467f6",
+    "sha256": "75413196c8e062894cea357183bcf8b587ae1756c36f3a6c273464c4b84c868b"
+  },
+  "native_contract": {
+    "accepted_item_display_contexts": [
+      "NONE",
+      "FIXED"
+    ],
+    "actor_identifier_prefix": "ia_port:me4_",
+    "coordinate_policy": "Native centered mesh=(8-x,y-8,z-8). Display-local translation maps to (-16*x,16*y,16*z); each Java XYZ factor maps to native declared single-axis (-x,-y,+z).",
+    "effective_scale_limit": 16.0,
+    "euler_degrees_limit": 180.0,
+    "float_properties": [
+      "dp_px",
+      "dp_py",
+      "dp_pz",
+      "dp_lx",
+      "dp_ly",
+      "dp_lz",
+      "dp_sx",
+      "dp_sy",
+      "dp_sz",
+      "dp_rx",
+      "dp_ry",
+      "dp_rz"
+    ],
+    "hierarchy": [
+      "ia_dp_position",
+      "ia_dp_lx",
+      "ia_dp_ly",
+      "ia_dp_lz",
+      "ia_dp_scale",
+      "ia_dp_rx",
+      "ia_dp_ry",
+      "ia_dp_rz",
+      "ia_dp_item"
+    ],
+    "initial_visibility": false,
+    "integer_rgb_properties": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "java_item_display_child_y_degrees": 180,
+    "namespace": "ia_port",
+    "native_item_display_child_rotation": [
+      0,
+      -180,
+      0
+    ],
+    "norm_policy": "Quadratic rotate-quaternion norm factors are carried into signed scale; not silently normalized away. Nonfinite/underflow/out-of-envelope samples are rejected.",
+    "position_pixels_limit": 128.0,
+    "property_count": 16,
+    "visibility_property": "visible",
+    "world_billboard_or_interpolation_inferred": false
+  },
+  "parent_actor_stage": {
+    "bytes": 7431545,
+    "file": "test5-native-actors.actor-stage.tar.gz",
+    "index": "reports/bedrock-actor-index.json.gz",
+    "index_sha256": "3b94f1adcc2e51f2def5f4fedce74baf9fe6dadef8f6a591f423bab10d93073b",
+    "reference_sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b",
+    "sha256": "ce6ec070ee397e180bdb9d852a60b121947cd004dfc719ac0b3c0f829fec4817"
+  },
+  "reference_sha256": "71861783d47b09f7054158ea209ec31ff7b27180e0a2bf4b8e78ac6b6312dfa6",
+  "release_gate": {
+    "blueprint_to_test5_rig_binding_inferred": false,
+    "display_sample_adapter_implemented": true,
+    "full_conversion_complete": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_tested": false,
+    "java_interpolation_timing_implemented": false,
+    "java_source_modified": false,
+    "mcpack_created": false,
+    "modelengine_producer_complete": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "prior_item_candidates_unchanged": 938,
+    "prior_pending_regular_unchanged": 1270,
+    "prior_pending_special_unchanged": 23,
+    "registered_item_or_entity_instances": 0,
+    "remaining": [
+      "This adapts individual evaluated samples, not Java quaternion slerp timing or ModelEngine renderer callbacks. Never interpolate output Euler channels as a substitute.",
+      "Outer entity/pivot world position and billboard/camera orientation, actual viewer/multi-display lifecycle and transport remain unbound.",
+      "Only identity item transforms for NONE/FIXED are asserted against TEST5. GUI, other display contexts, brightness/glow/glint/hurt overlays are not silently ignored by a producer.",
+      "Floating-point error is measured against a pinned JOML CPU reference; no bitwise GPU or native parity claim.",
+      "49 whole geometry holds, resource-global texture phase, material/lighting/alpha/OIT and client performance remain open.",
+      "A supported Geyser carrier/transport/bootstrap and authoritative ModelEngine snapshots/lifecycle",
+      "All previous item/armor/GUI/special/font/audio/registration/full-pack gates remain unchanged"
+    ],
+    "server_modified": false
+  },
+  "result": "TEST5_DUAL_ROTATION_SAMPLE_LAYER_NOT_MODELENGINE_PRODUCER_TIMING_OR_FULL_PACK",
+  "schema": 1,
+  "summary": {
+    "all_source_frame_slots_unchanged": 558,
+    "all_source_texture_files_unchanged": 359,
+    "bones_per_material_part": 9,
+    "bound_faces_unchanged": 14923,
+    "complete_cmd_graph_entries_unchanged": 1135,
+    "dual_rotation_actor_definitions": 1075,
+    "native_material_parts": 1185,
+    "native_properties_per_actor": 16,
+    "new_item_coverage": 0,
+    "preserved_prior_files_byte_identical": 1770,
+    "source_item_pieces": 1124,
+    "whole_actor_holds": 49
+  }
+}

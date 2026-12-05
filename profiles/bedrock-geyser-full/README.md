@@ -12,7 +12,24 @@
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
-## Terbaru: renderer actor TEST5 dan selector CMD
+## Terbaru: ModelEngine 4 dan adaptor sampel dua rotasi
+
+**ModelEngine 4.x sudah dikonfirmasi pemilik**, bukan lagi versi mayor yang perlu ditanyakan. Exact build/JAR dan binary Geyser tetap belum diketahui. [Konfirmasi](modelengine-runtime-target.json) · [Kontrak dokumentasi/classfile](modelengine4-api-contract.json) · [Implementasi dan cara audit JAR tanpa menjalankannya](../../bridge/display/README.md).
+
+Tahap baru memasang hierarchy **`T * L * S * R * item-Y-180°`** pada **1.075 actor / 1.185 part**, memakai **16 properti** dan identifier terpisah dari ABI lama. Seluruh cube/UV/material TEST5 dipertahankan; 1.770 artifact lama byte-identik, termasuk 359 PNG, 558 frame, 1.124 model sumber dan graph 1.135 entri. **49 whole actor holds tetap sama.**
+
+**56 tes baru lulus / 120,563 detik / tanpa skip/error/failure**; 11 skenario JVM mencakup 20.042 sampel/160.336 titik terhadap source JOML asli. Maximum error pose pada titik uji **0,000284 pixel** (dibulatkan), bukan error native. Audit independen 2,667 detik mencocokkan 4.999 hash artifact dan raw geometry/UV dengan error static geometry 0.0. Jalur input eksplisit dan rekonstruksi offline identik. Suite historis 927 dan 48 tetap terpisah.
+
+```sh
+.venv/bin/python tools/bedrock_display_transforms.py \
+  --actors build/bedrock-conversion/final/test5-native-actors.actor-stage.tar.gz \
+  --output build/bedrock-work/test5-dual-rotation.display-stage.tar.gz
+# Omit --actors untuk rekonstruksi parent TEST5/actor offline.
+```
+
+Exit **2**: internal stage berhasil, bukan full-pack PASS. **Belum producer ModelEngine, Geyser carrier/transport/bootstrap, Java interpolation timing atau native acceptance.** Tidak ada `.mcpack` atau plugin siap pasang; coverage **938 / 1.270 pending / 23 special / 0 registrasi aktif** tetap. [Laporan](../../reports/bedrock-display-stage.json) · [Indeks](../../reports/bedrock-display-index.json.gz) · [Receipt](../../reports/bedrock-display-verification.json) · [Pin math/format](display-references.json) · [Notices](../../bridge/display/THIRD-PARTY.md).
+
+## Milestone actor: renderer TEST5 dan selector CMD
 
 [Implementasi/reproduksi](../../bridge/actors/README.md) · [Laporan](../../reports/bedrock-actor-stage.json) · [Indeks](../../reports/bedrock-actor-index.json.gz) · [Receipt](../../reports/bedrock-actor-verification.json) · [Pin kontrak](actor-references.json).
 

@@ -1,0 +1,462 @@
+{
+  "contracts": {
+    "geyser": {
+      "class_kinds": {
+        "org/geysermc/geyser/api/entity/type/GeyserEntity": "interface",
+        "org/geysermc/geyser/api/event/bedrock/SessionSpawnEntityEvent": "class",
+        "org/geysermc/geyser/api/event/java/ServerSpawnEntityEvent": "class",
+        "org/geysermc/geyser/api/event/lifecycle/GeyserDefineEntitiesEvent": "interface",
+        "org/geysermc/geyser/api/event/lifecycle/GeyserDefineEntityPropertiesEvent": "interface"
+      },
+      "classes": {
+        "org/geysermc/geyser/api/entity/type/GeyserEntity": [
+          {
+            "descriptor": "(Ljava/util/function/Consumer;Z)V",
+            "name": "updatePropertiesBatched",
+            "static": false
+          }
+        ],
+        "org/geysermc/geyser/api/event/bedrock/SessionSpawnEntityEvent": [
+          {
+            "descriptor": "()Lorg/geysermc/geyser/api/entity/definition/GeyserEntityDefinition;",
+            "name": "definition",
+            "static": false
+          },
+          {
+            "descriptor": "(Lorg/geysermc/geyser/api/entity/definition/GeyserEntityDefinition;)V",
+            "name": "definition",
+            "static": false
+          },
+          {
+            "descriptor": "(Ljava/util/function/Consumer;)V",
+            "name": "preSpawnConsumer",
+            "static": false
+          }
+        ],
+        "org/geysermc/geyser/api/event/java/ServerSpawnEntityEvent": [
+          {
+            "descriptor": "()I",
+            "name": "entityId",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/UUID;",
+            "name": "uuid",
+            "static": false
+          },
+          {
+            "descriptor": "()Lorg/geysermc/geyser/api/entity/definition/JavaEntityType;",
+            "name": "entityType",
+            "static": false
+          }
+        ],
+        "org/geysermc/geyser/api/event/lifecycle/GeyserDefineEntitiesEvent": [
+          {
+            "descriptor": "(Lorg/geysermc/geyser/api/entity/custom/CustomEntityDefinition;)V",
+            "name": "register",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/Collection;",
+            "name": "entities",
+            "static": false
+          }
+        ],
+        "org/geysermc/geyser/api/event/lifecycle/GeyserDefineEntityPropertiesEvent": [
+          {
+            "descriptor": "(Lorg/geysermc/geyser/api/util/Identifier;Lorg/geysermc/geyser/api/util/Identifier;FFLjava/lang/Float;)Lorg/geysermc/geyser/api/entity/property/type/GeyserFloatEntityProperty;",
+            "name": "registerFloatProperty",
+            "static": false
+          },
+          {
+            "descriptor": "(Lorg/geysermc/geyser/api/util/Identifier;Lorg/geysermc/geyser/api/util/Identifier;IILjava/lang/Integer;)Lorg/geysermc/geyser/api/entity/property/type/GeyserIntEntityProperty;",
+            "name": "registerIntegerProperty",
+            "static": false
+          },
+          {
+            "descriptor": "(Lorg/geysermc/geyser/api/util/Identifier;Lorg/geysermc/geyser/api/util/Identifier;Z)Lorg/geysermc/geyser/api/entity/property/type/GeyserBooleanEntityProperty;",
+            "name": "registerBooleanProperty",
+            "static": false
+          }
+        ]
+      },
+      "expected_main_prefix": "org.geysermc.geyser.",
+      "expected_plugin_names": [
+        "Geyser-Spigot"
+      ]
+    },
+    "modelengine4": {
+      "class_kinds": {
+        "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues": "interface",
+        "com/ticxo/modelengine/api/model/render/DisplayBone": "interface",
+        "com/ticxo/modelengine/api/model/render/DisplayBone$BoneData": "interface",
+        "com/ticxo/modelengine/api/model/render/DisplayRenderer": "interface",
+        "com/ticxo/modelengine/api/model/render/ModelRenderer": "interface",
+        "com/ticxo/modelengine/api/model/render/ModelRendererParser": "interface",
+        "com/ticxo/modelengine/api/nms/RenderParsers": "class",
+        "com/ticxo/modelengine/api/utils/data/tracker/DataTracker": "class",
+        "com/ticxo/modelengine/api/utils/math/Transform": "class"
+      },
+      "classes": {
+        "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues": [
+          {
+            "descriptor": "()Ljava/util/Map;",
+            "name": "getSpawnQueue",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/Map;",
+            "name": "getRendered",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/Map;",
+            "name": "getDestroyQueue",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/model/render/DisplayBone": [
+          {
+            "descriptor": "()Ljava/lang/String;",
+            "name": "getBoneId",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/Map;",
+            "name": "getModel",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getPosition",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getLeftRotation",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getScale",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getRightRotation",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getVisibility",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getRender",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getStep",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getBillboard",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getDisplay",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getBrightness",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getGlowColor",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getGlowing",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/model/render/DisplayBone$BoneData": [
+          {
+            "descriptor": "()I",
+            "name": "getId",
+            "static": false
+          },
+          {
+            "descriptor": "()Ljava/util/UUID;",
+            "name": "getUuid",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/model/render/DisplayBone;",
+            "name": "getBone",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+            "name": "getModel",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/model/render/DisplayRenderer": [
+          {
+            "descriptor": "()I",
+            "name": "getTick",
+            "static": false
+          },
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/model/render/DisplayRenderer$Pivot;",
+            "name": "getPivot",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/model/render/ModelRenderer": [
+          {
+            "descriptor": "()Lcom/ticxo/modelengine/api/model/ActiveModel;",
+            "name": "getActiveModel",
+            "static": false
+          },
+          {
+            "descriptor": "()Z",
+            "name": "isInitialized",
+            "static": false
+          },
+          {
+            "descriptor": "()V",
+            "name": "readModelData",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/model/render/ModelRendererParser": [
+          {
+            "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)V",
+            "name": "sendToClients",
+            "static": false
+          },
+          {
+            "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)V",
+            "name": "destroy",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/nms/RenderParsers": [
+          {
+            "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)Lcom/ticxo/modelengine/api/model/render/ModelRendererParser;",
+            "name": "getModelParser",
+            "static": false
+          },
+          {
+            "descriptor": "(Ljava/util/function/Predicate;Ljava/util/function/Supplier;)V",
+            "name": "registerModelParser",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/utils/data/tracker/DataTracker": [
+          {
+            "descriptor": "()Ljava/lang/Object;",
+            "name": "get",
+            "static": false
+          }
+        ],
+        "com/ticxo/modelengine/api/utils/math/Transform": [
+          {
+            "descriptor": "()Lorg/joml/Vector3f;",
+            "name": "getPosition",
+            "static": false
+          },
+          {
+            "descriptor": "()Lorg/joml/Vector3f;",
+            "name": "getScale",
+            "static": false
+          },
+          {
+            "descriptor": "()Lorg/joml/Quaternionf;",
+            "name": "getLeftQuaternion",
+            "static": false
+          },
+          {
+            "descriptor": "()Lorg/joml/Quaternionf;",
+            "name": "getRightQuaternion",
+            "static": false
+          }
+        ]
+      },
+      "expected_main_prefix": "com.ticxo.modelengine.",
+      "expected_plugin_names": [
+        "ModelEngine"
+      ]
+    }
+  },
+  "documentation_version_label": "api R4.1.0 API (documentation only; not the owner installed version)",
+  "findings": {
+    "bone_data_has_real_java_entity_id_and_uuid": true,
+    "display_bone_can_have_multiple_bone_data_instances": true,
+    "display_pose_components": [
+      "position_xyz",
+      "left_quaternion_xyzw",
+      "signed_scale_xyz",
+      "right_quaternion_xyzw"
+    ],
+    "modelengine_bone_model_hash_is_not_custom_model_data": true,
+    "read_model_data_and_send_hooks_must_not_be_invoked_by_read_only_jar_probe": true,
+    "register_parser_event_is_model_file_parser_registration_not_renderer_transport_hook": true,
+    "render_queue_getters_and_data_tracker_get_are_read_accessors_not_permission_to_mutate": true,
+    "render_transport_registration_api": "RenderParsers.registerModelParser(Predicate<ModelRenderer>, Supplier<ModelRendererParser<?>>)",
+    "renderer_send_method": "ModelRendererParser.sendToClients(ModelRenderer)"
+  },
+  "geyser_api_source_reference": "profiles/bedrock-geyser-full/runtime-bridge-references.json",
+  "limits": {
+    "classfile_signature_match_is_not_semantic_or_runtime_compatibility": true,
+    "full_conversion_complete": false,
+    "item_display_support_not_established_by_public_api_signatures": true,
+    "jar_files_never_executed_or_extracted": true,
+    "native_client_tested": false,
+    "no_modelengine_api_stubs_used_to_claim_a_real_plugin_compiled": true,
+    "plugin_metadata_is_untrusted_self_description_not_signature_authentication": true
+  },
+  "modelengine4_javadocs": [
+    {
+      "body_bundled": false,
+      "bytes": 13392,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "85a03046e960147dff6bc93c6a06f249982c4f0e",
+      "path": "com/ticxo/modelengine/api/events/ModelRegistrationEvent.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "472d0a8732bd6a93bf7e0f987c0df0b23ad8bf616a584b11fbb2194d1286aa76",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/events/ModelRegistrationEvent.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 15769,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "122ecf5595456006470428e6cb416d4646fcfbbe",
+      "path": "com/ticxo/modelengine/api/events/RegisterParserEvent.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "11d8989a3cac36e062a062770445e899af934e516ce2c2fb0d44699bfd4a52e3",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/events/RegisterParserEvent.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 81094,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "04040ca03d7fde015a7044ad91c412177a361869",
+      "path": "com/ticxo/modelengine/api/model/bone/ModelBone.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "7733da8bf8d1698e6781b54b843b7571e06be5bff6d60050a957a859dfa45034",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/bone/ModelBone.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 12574,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "d6472df890a6507fc7bf21ba7c85e98353d068df",
+      "path": "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "8f29f7e2337a384fc1980ad634243de0107c3c84f13575ffc5a3b1b35774c950",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 9582,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "829c28762383d0158d4a89cf2dea4e2d44cb420c",
+      "path": "com/ticxo/modelengine/api/model/render/DisplayBone.BoneData.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "afe4dc81e82c8ec3abcecbb83e1f71115638873365f1896f81b58fd9908b0cf1",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/render/DisplayBone.BoneData.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 35330,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "df71fb31892315212f37ffad631a4b2e0a3ea7c1",
+      "path": "com/ticxo/modelengine/api/model/render/DisplayBone.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "92f09c42b1373a9df87a1534bfdf98d4ca807609d99972a94633b6edf48cfd7f",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/render/DisplayBone.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 13699,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "76aee224b99bd05a5a5fbe321eb17ee3ddfd7814",
+      "path": "com/ticxo/modelengine/api/model/render/DisplayRenderer.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "d4b31a40f687ff213401e7b1c80d4c66313e66cc65886e235b5c9a01a2ba2ba4",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/render/DisplayRenderer.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 12964,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "7678230e2efada269410b9ae7447ddbbd10cac60",
+      "path": "com/ticxo/modelengine/api/model/render/ModelRenderer.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "0a11c277c6434737d1376777bd74a203c7b2f6c6fcaa1442d6d6b7f926ca41f9",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/render/ModelRenderer.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 7495,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "c8084bd325799a40f5162112a1ca79495c82f3ab",
+      "path": "com/ticxo/modelengine/api/model/render/ModelRendererParser.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "04191d751619f209d5921a32131128c099d1910b34ab59fc21795ebb21a75afa",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/model/render/ModelRendererParser.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 16726,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "53abfac797ba430e4b3464e3224c71aa23b9b243",
+      "path": "com/ticxo/modelengine/api/nms/RenderParsers.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "3d644a7f1eea9843577755e7731fd100aa0dcfc6182f4558f7cd8e2b695a315d",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/nms/RenderParsers.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 24009,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "f3b698872cb54fa6d4cb4f4b3288c59902a47834",
+      "path": "com/ticxo/modelengine/api/utils/data/tracker/DataTracker.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "2c18597662b3f2a214c49b4b7f083a5fbc52b4af9ff3aa96d3e9e4db89554c06",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/utils/data/tracker/DataTracker.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 23852,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "1b864f2dd9170e368d137ddf2b956193daf2ca91",
+      "path": "com/ticxo/modelengine/api/utils/math/SafeTransform.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "51fd39a84b890ec72ca2ae471fa7e4b7b044e776cc2b6dd94083721af32764cd",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/utils/math/SafeTransform.html"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 32080,
+      "commit": "dd996319c38f73032469db2bcc86b2e26fac7eec",
+      "git_blob": "7e0447c7f7fa0b88337fb91483d1954666f3171b",
+      "path": "com/ticxo/modelengine/api/utils/math/Transform.html",
+      "repository": "Ticxo/Model-Engine-4.0-JavaDocs",
+      "sha256": "7f574f201e00c20d1927c7bf431248265c42202d7673acecf095fc597fce6d5b",
+      "url": "https://github.com/Ticxo/Model-Engine-4.0-JavaDocs/blob/dd996319c38f73032469db2bcc86b2e26fac7eec/com/ticxo/modelengine/api/utils/math/Transform.html"
+    }
+  ],
+  "schema": 1,
+  "scope": "Read-only bytecode/API-shape probe for the owner-confirmed ModelEngine 4 family. The official documentation snapshot is not the installed plugin version. No commercial implementation or Javadoc body is vendored/executed."
+}

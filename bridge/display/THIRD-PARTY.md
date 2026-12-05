@@ -1,0 +1,46 @@
+# Third-party reference sources
+
+Production `DisplayPose` / `DisplayProperties` are project source. The output library does **not** package JOML, ModelEngine, Geyser API/reference classes, annotations or test doubles.
+
+## JOML numerical test oracle
+
+- Repository: https://github.com/JOML-CI/JOML
+- Commit: `c3dd86042d17773622c940f9175a4ccdc6093e35` (version label 1.10.8).
+- Original 88 Java files, upstream `build.gradle` (data only, never executed), and license are retained with Git-blob/SHA256 identities in [`display-math-sources.json.gz`](../../profiles/bedrock-geyser-full/display-math-sources.json.gz).
+- Tests use the upstream default `__HAS_NIO__` / `__HAS_UNSAFE__` preprocessor selections; JVMCI/vector experiments are excluded. The test JVM sets `joml.nounsafe=true`. Preprocessing is explicit/strict; no upstream build helper, Gradle plugin or download hook is executed.
+- Original JetBrains `MagicConstant` / `NonNls` annotations are compiled from the already-retained API dependency bundle, not replaced with invented stubs.
+- This reference version does **not** identify the JOML binary in the owner's server or establish native rendering compatibility.
+
+### Original JOML license
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2015-2024 JOML
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Geyser API and compilation dependencies
+
+Reuse the pinned originals and notices documented in [the existing runtime notice](../modelengine/THIRD-PARTY.md). These classes are compile/test references only and are not shipped in the new six-class library.
+
+## ModelEngine documentation and Java renderer reference
+
+The official ModelEngine Javadoc snapshot and Java renderer sources listed in [`display-references.json`](../../profiles/bedrock-geyser-full/display-references.json) / [`modelengine4-api-contract.json`](../../profiles/bedrock-geyser-full/modelengine4-api-contract.json) are consulted for API facts and transform ordering. Their bodies, commercial ModelEngine implementation and plugin binaries are **not** bundled. No ModelEngine API stub is compiled as proof of actual plugin compatibility. The JAR inspector reads metadata/classfiles without loading or executing them.

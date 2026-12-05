@@ -8,7 +8,22 @@
 
 [Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
-## Terbaru: native actor dari repaired TEST5 + selector graph terkompilasi
+## Terbaru: ModelEngine 4 dan sampel transformasi dua quaternion
+
+**Pemilik sudah mengonfirmasi ModelEngine 4.x.** Exact build/JAR ModelEngine dan commit binary Geyser belum terverifikasi. [Pemeriksa JAR read-only](../tools/audit_bedrock_runtime_jars.py) kini tersedia: metadata/signature/class-vs-interface diperiksa tanpa memuat/menjalankan plugin, ekstraksi atau akses server. Dokumentasi resmi R4.1.0 bukan identitas versi pemilik.
+
+[Implementasi/batasan/reproduksi](../bridge/display/README.md) · [Laporan](bedrock-display-stage.json) · [Indeks](bedrock-display-index.json.gz) · [Receipt 56 tes](bedrock-display-verification.json) · [Evidence](bedrock-display-evidence.json.gz).
+
+- **1.075 actor / 1.185 part / 14.923 face** kini mempunyai hierarchy terpisah untuk `T * L * S * R`, ditambah child basis item-display Java **Y 180°**. Tidak menggabungkan dua quaternion menjadi satu rotasi di luar signed/nonuniform scale.
+- **16 properti**, identifier baru `ia_port:me4_<context>`; ABI 13 properti lama tetap utuh. **1.770 artifact lama byte-identik**, termasuk 1.124 model sumber, 359 PNG, 42 metadata, 558 frame dan graph 1.135 entri. **49 whole holds tetap ditahan**, bukan dihapus atau di-clamp.
+- **56 tes baru lulus, 0 skip/error/failure, 120,563 detik**. Source API asli dan JOML compile-only digunakan untuk **11 skenario JVM / 661.505 checks / 20.042 sampel / 160.336 titik**. Maximum error pose pada titik uji **0,00028363651540530554 pixel**; bukan batas GPU/universal. Input eksplisit dan rekonstruksi offline byte-identik.
+- Audit raw-source terpisah **2,667 detik** memeriksa **4.999 hash artifact**, hierarchy dan geometry/UV/PNG/frame/class. Error geometry statis **0.0** terhadap TEST5 float32, bukan nol error pose/rendering.
+
+**Sampel affine bukan producer/timing adapter.** Outer world/pivot/billboard, semua display entries/viewers, interpolasi/slerp Java, carrier/transport/bootstrap serta modifier dan native acceptance masih harus dihubungkan. Source Geyser tetap tidak memiliki translator Java item-display. NONE/FIXED adalah dua item-context identity yang diperiksa; konteks lain tidak dinyatakan didukung. Envelope effective scale ±16 menolak overflow, tidak merata-ratakan sumbu.
+
+**Full conversion belum selesai; tidak ada `.mcpack`, mapping/plugin siap pasang, registrasi aktif atau perubahan server.** Coverage **938 / 1.270 pending / 23 special** tidak berubah. Receipt suite penuh 927 dan actor 48 di bawah adalah milestone terpisah, bukan diklaim sebagai satu suite gabungan terbaru.
+
+## Milestone actor: native actor dari repaired TEST5 + selector graph terkompilasi
 
 [Implementasi/reproduksi](../bridge/actors/README.md) · [Laporan](bedrock-actor-stage.json) · [Indeks](bedrock-actor-index.json.gz) · [Receipt terbaru](bedrock-actor-verification.json) · [Evidence durable](bedrock-actor-evidence.json.gz).
 

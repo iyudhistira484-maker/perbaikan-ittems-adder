@@ -2,6 +2,8 @@
 
 **Kode/data integrasi internal, belum `.mcpack`, plugin atau bridge ModelEngine siap dipasang.** Tidak ada pemasangan, listener aktif, world/entity/inventory edit, panel, reload atau restart. Asset dan rilis Java tidak berubah.
 
+**Tindak lanjut terpisah:** [ModelEngine 4 / adaptor sampel dua quaternion](../display/README.md) sekarang menyediakan hierarchy `T*L*S*R` dan child basis item-display Y 180° dengan **16 properti / identifier baru**. Library/ABI 13 properti pada halaman ini tetap historis dan tidak diubah. Tindak lanjut itu juga belum menyediakan producer, timing Java, carrier/transport atau native acceptance.
+
 [Status keseluruhan](../../reports/BEDROCK-FULL-PREFLIGHT.md) · [Laporan](../../reports/bedrock-actor-stage.json) · [Indeks actor/graph](../../reports/bedrock-actor-index.json.gz) · [Receipt](../../reports/bedrock-actor-verification.json) · [Log/script audit durable](../../reports/bedrock-actor-evidence.json.gz) · [Pin format/API dan policy](../../profiles/bedrock-geyser-full/actor-references.json).
 
 ## Yang sekarang benar-benar dihasilkan
@@ -60,7 +62,7 @@ Producer untuk build ModelEngine/Geyser yang benar masih harus menyediakan:
 - lifecycle, despawn, disconnect, multi-model, head/manual/blend/phase, dan penggantian item-model. Pergantian mesh bukan hanya update `PoseFrame` pada route lama;
 - bootstrap registration dan validasi native. Tidak ada polling nama entity, reflection ke build plugin yang tidak diketahui, pemilihan model pertama atau channel payload fiktif.
 
-Versi/build ModelEngine terpasang dan identitas binary Geyser masih belum diberikan. Seluruh blueprint/texture sudah ada; **tidak perlu meminta ulang asset tersebut**. Data build native dapat dibuat offline, tetapi memilih adapter plugin live yang tepat tidak boleh berdasarkan asumsi.
+**Mayor ModelEngine 4.x sudah dikonfirmasi pemilik.** Exact version/build ModelEngine terpasang dan identitas binary Geyser masih belum diberikan. Seluruh blueprint/texture sudah ada; **tidak perlu meminta ulang asset atau versi mayor tersebut**. Data build native dapat dibuat offline; [probe JAR read-only](../display/README.md#reproduksi) membantu pemeriksaan binary tanpa menjalankannya, tetapi memilih adapter plugin live yang tepat tidak boleh berdasarkan asumsi.
 
 ## Reproduksi offline
 
