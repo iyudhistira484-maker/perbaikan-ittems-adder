@@ -2,7 +2,7 @@
 
 ## Terbaru: kapak/hoe vanilla — dua senjata diperbaiki
 
-**[WEAPONFIX Java 1.21.11](deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip)** · **[TEST4 Java 26.3](deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-WEAPON-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
+**[WEAPONFIX Java 1.21.11](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip)** · **[TEST4 Java 26.3](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-WEAPON-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
 
 **Doombringer Ultimate (DIAMOND_AXE CMD 2)** dan **Avarice Evolution (DIAMOND_HOE CMD 2)** kembali memilih model custom setelah sisi yang kehilangan texture slot diperbaiki. Bukan sekadar membatalkan fallback: berbeda dari portal Envy, 26 face yang bermasalah ini memang dirender.
 

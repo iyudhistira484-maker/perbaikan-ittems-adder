@@ -68,7 +68,11 @@
     },
     "compileall": "PASS",
     "git_diff_check": "PASS",
-    "offline_rebuild": "Both actual-pack regressions reconstruct exact ENVYFIX/TEST3 from retained v2 with socket.socket forbidden, build new ZIPs and verify exact SHA1/SHA256/bytes matching explicit-input CLI builds."
+    "offline_rebuild": "Both actual-pack regressions reconstruct exact ENVYFIX/TEST3 from retained v2 with socket.socket forbidden, build new ZIPs and verify exact SHA1/SHA256/bytes matching explicit-input CLI builds.",
+    "local_documentation_links_before_publication": {
+      "checked": 93,
+      "result": "PASS"
+    }
   },
   "independent_verification": {
     "method": "Independent zipfile/json/hashlib/Pillow verification. Imports no patch/auditor or repair manifest.",
@@ -372,8 +376,34 @@
     }
   },
   "publication": {
-    "verified": false,
-    "pending": "Immutable release and authenticated Git blob download comparison"
+    "verified": true,
+    "immutable_release_commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+    "archives": {
+      "1.21.11": {
+        "commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+        "git_blob": "f713af8b0bc75ff406261a67379630bf7506f004",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip.download.json"
+      },
+      "26.3": {
+        "commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+        "git_blob": "3121d2efe7e5afe39c18ab7edd3948dbc1e960b5",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip.download.json"
+      }
+    }
   },
   "acceptance": {
     "agent_minecraft_or_gpu_execution": false,
@@ -387,7 +417,8 @@
     "server_modified": false,
     "hosting_updated": false,
     "world_or_inventory_modified": false,
-    "automation_enabled": false
+    "automation_enabled": false,
+    "protected_inputs_source_files_historical_builders_references_unchanged": true
   },
   "limits": [
     "Only DIAMOND_AXE CMD 2 (Doombringer Ultimate) and DIAMOND_HOE CMD 2 (Avarice Evolution) are restored. No other vanilla resets or fallback leaves are changed.",

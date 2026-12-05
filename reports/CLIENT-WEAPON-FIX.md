@@ -4,8 +4,10 @@
 
 | Client | File | Baseline |
 |---|---|---|
-| **Java 1.21.11 / 75.0** | [ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip](../deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip) | ENVYFIX + seluruh perbaikan world/atlas v2 |
-| **Java 26.3 / 97.1** | [ItemsAdder-CLIENT-TEST4-26.3.zip](../deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip) | TEST3 + portal Envy + workaround bake TEST2 |
+| **Java 1.21.11 / 75.0** | [ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip) | ENVYFIX + seluruh perbaikan world/atlas v2 |
+| **Java 26.3 / 97.1** | [ItemsAdder-CLIENT-TEST4-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip) | TEST3 + portal Envy + workaround bake TEST2 |
+
+Kedua ZIP dipublikasikan pada commit immutable `346e13444b5d22eee6cd51208f931be50f8ccd3f`. [Descriptor WEAPONFIX](../deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip.download.json) dan [descriptor TEST4](../deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip.download.json) menyimpan checksum/rekonstruksi. Unduhan blob GitHub terautentikasi sudah diverifikasi byte-per-byte dan CRC; anonymous hosting/delivery Minecraft belum diuji. Binary tidak diduplikasi di checkout terbaru, tetapi seluruh input build offline tetap tersedia.
 
 **Dua senjata yang asetnya tersedia diperbaiki. Avarice Evolution 2 tetap hoe vanilla, sesuai pilihan eksplisit pemilik.** Ini bukan klaim ketiga varian atau semua skill sudah dipulihkan.
 
