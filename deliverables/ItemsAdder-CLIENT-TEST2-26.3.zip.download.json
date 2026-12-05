@@ -1,0 +1,14 @@
+{
+  "file": "ItemsAdder-CLIENT-TEST2-26.3.zip",
+  "bytes": 20433791,
+  "sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779",
+  "sha1": "88b9cffcef96e1a652f8081381bcb20e803bf747",
+  "immutable_commit": "31bda461d76e74ccb095feae4b5279fb6e806fee",
+  "git_blob": "17c6a09a6d41114b14850297eb0d39cc81b43f87",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip",
+  "verification": "Authenticated gh api Git blob download is byte-for-byte identical to the presented ZIP; CRC valid. Anonymous hosting/client delivery not tested.",
+  "checkout_storage": "The duplicate ZIP is intentionally absent from the latest checkout; immutable Git publication, sidecars and offline reconstruction are retained to stay within the snapshot budget.",
+  "offline_rebuild_command": ".venv/bin/python tools/client_bake_fix_26_3.py build --output build/client-test2-rebuilt/ItemsAdder-CLIENT-TEST2-26.3.zip",
+  "requires_network_or_server_for_offline_rebuild": false,
+  "runtime_status": "TEST2 client/GPU acceptance pending. Ten faces now use translucent material; original out-of-sprite UV edge sampling is retained and must be tested. Legacy armor/emote shader port remains incomplete."
+}

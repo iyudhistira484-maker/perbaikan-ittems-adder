@@ -101,8 +101,18 @@
     "original_outside_uv_faces_retained": 30
   },
   "publication": {
-    "verified": false,
-    "notice": "Filled after immutable Git publication and byte-for-byte authenticated download verification."
+    "verified": true,
+    "commit": "31bda461d76e74ccb095feae4b5279fb6e806fee",
+    "git_blob": "17c6a09a6d41114b14850297eb0d39cc81b43f87",
+    "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip",
+    "method": "authenticated gh api Git blob GET",
+    "byte_for_byte_equal_to_presented_zip": true,
+    "sha256_verified": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779",
+    "crc_valid": true,
+    "anonymous_download_tested": false,
+    "minecraft_server_delivery_tested": false,
+    "checkout_duplicate_zip_removed_after_publication": true,
+    "durable_download_descriptor": "deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip.download.json"
   },
   "acceptance": {
     "test1_owner_reported_failure": true,

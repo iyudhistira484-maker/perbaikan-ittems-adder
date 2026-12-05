@@ -2,7 +2,7 @@
 
 ## Terbaru: CLIENT TEST 2 — perbaikan item ungu-hitam Java 26.3
 
-**[Unduh TEST 2](deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-TEST2-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
+**[Unduh TEST 2](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-TEST2-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
 
 Log pemilik memastikan TEST 1 gagal membangun seluruh definisi **`stone_sword`** dan **`leather_horse_armor`** karena pembacaan transparansi melewati batas PNG. Ini terjadi sebelum masuk server. Pemeriksa baru mereproduksi kedua persegi panjang error persis dan menemukan satu pemicu tambahan yang tertutup exception pertama.
 

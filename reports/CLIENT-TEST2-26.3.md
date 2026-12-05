@@ -2,7 +2,7 @@
 
 **Ganti TEST 1 dengan TEST 2 untuk percobaan berikutnya.** Log client pemilik membuktikan TEST 1 gagal membangun dua definisi item. Ini perbaikan terarah terhadap error tersebut, **bukan klaim semua komponen sudah sempurna**.
 
-**[Unduh ItemsAdder-CLIENT-TEST2-26.3.zip](../deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** — pack client lengkap, **20.433.791 byte / 5.669 file**, resource format **97.1**, khusus **Minecraft Java 26.3**. Bukan ZIP `SERVER-FILES`, bukan patch tambahan yang ditumpuk di atas TEST 1.
+**[Unduh ItemsAdder-CLIENT-TEST2-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** — pack client lengkap, **20.433.791 byte / 5.669 file**, resource format **97.1**, khusus **Minecraft Java 26.3**. Bukan ZIP `SERVER-FILES`, bukan patch tambahan yang ditumpuk di atas TEST 1.
 
 ## Yang dibuktikan oleh log
 

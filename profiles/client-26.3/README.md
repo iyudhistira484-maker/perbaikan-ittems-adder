@@ -22,6 +22,8 @@ TEST 2: **20.433.791 byte / 5.669 file**, SHA-256 `03ddda7f5bad975a9baa2e726f914
 
 Referensi tambahan `reference/bake-sources.json.gz` berisi **8 source body** yang diverifikasi terhadap commit runtime yang sama. `reference/bake-rules.json` mengunci hash, aturan dan fixture log yang sudah disanitasi. Bundle 27 source lama tidak diubah. Auditor baru mencakup 6.077 root geometri / 91.045 sisi; TEST 1 gagal, TEST 2 lolos dengan **30 UV luar sprite tetap dilaporkan**. Audit lama di `client_pack_26_3.py` tetap atlas/world-only dan tidak cukup untuk menerima pack.
 
+ZIP TEST 2 disimpan pada [commit immutable `31bda46`](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip); [descriptor unduhan](../../deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip.download.json) dan sidecar tetap ada di checkout. Binary baru tidak diduplikasi 20 MB lagi di tree; builder di atas tetap bisa merekonstruksinya offline dari v2. Bytes unduhan GitHub terautentikasi sudah dibandingkan dengan ZIP yang disajikan, bukan bukti anonymous hosting atau delivery Minecraft.
+
 ## TEST 1 historis — untuk regresi/rekonstruksi, bukan hasil yang disarankan
 
 **[ZIP dan diagnosis TEST 1](../../reports/CLIENT-TEST1-26.3.md)** · [Receipt historis](../../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip.report.json).
