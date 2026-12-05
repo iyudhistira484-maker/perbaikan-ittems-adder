@@ -2,7 +2,7 @@
 
 ## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
 
-**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline tiga tahap](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Receipt tes terbaru](reports/bedrock-attachable-verification.json).
+**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline empat tahap](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Hasil ikon/armor/API source](reports/bedrock-equipment-stage.json) · [Receipt terbaru: 828 tes](reports/bedrock-equipment-verification.json).
 
 Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
 
@@ -10,9 +10,11 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Linker material/display/attachable kini tersedia:** semua **66.682 face** dipartisi lossless menjadi **2.946 material parts**, mengikuti alpha region dan pipeline item Java. **923 kandidat attachable** memiliki geometri/texture/material, **1.514 part controller** dan **4.615 animasi pose lokal** yang saling terhubung. Tujuh portal, Doombringer Ultimate dan Avarice Evolution termasuk kandidat; belum diuji tampilannya di Bedrock.
 
-**Belum ada `.mcpack` atau mapping Geyser siap pakai.** **1.285 konteks regular + 23 occurrence special** masih pending. Dye/potion runtime, shade=false dan signed/overscan geometry tidak diganti putih/fullbright atau dipotong sebagian. Posisi slot/camera, GUI/worn armor, state/fallback Geyser, font/UI/efek, clock global serta material/alpha cutoff/glint/mip/GPU parity tetap perlu integrasi dan uji native. Arsip internal bukan full pack dan tidak diserahkan sebagai hasil siap pakai.
+**Tahap ikon/armor kini menambah 15 kandidat**, termasuk delapan ikon asli Null/Darkness, tanpa menggambar ulang atau mengambil ikon dari sheet armor. Ekstrusi mengikuti pixel tepi Java 26.3: **1.258 face baru**, total **938 kandidat regular**. Delapan crop worn **128×64** mempertahankan pixel atlas sumber; empat rig pemain mengarahkan 16 kombinasi set-slot. **15 definisi API Geyser berbatas bawah dan atas** baru berupa source, belum extension yang dikompilasi/dipasang atau mapping lengkap.
 
-**777 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + **44 linker**. Audit arsip terpisah memeriksa 8.055 file, seluruh face/material dan link kandidat—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+**Belum ada `.mcpack` atau mapping Geyser siap pakai.** **1.270 konteks regular + 23 occurrence special** masih pending, termasuk 26 generated vanilla yang belum mendapat adapter. Dye/potion runtime, shade=false dan signed/overscan geometry tidak diganti putih/fullbright atau dipotong sebagian. Warna ikon dyeable, slot/camera dan worn rig, state/fallback Geyser, font/UI/efek, clock global serta material/alpha cutoff/glint/mip/GPU parity tetap perlu integrasi dan uji native. Arsip internal bukan full pack dan tidak diserahkan sebagai hasil siap pakai.
+
+**828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
 ## Rilis Java terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 
@@ -145,7 +147,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam 639 regresi tahap Java (tetap termasuk dalam 733 tes repository terbaru), bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam 639 regresi tahap Java (tetap termasuk dalam 828 tes repository terbaru), bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 

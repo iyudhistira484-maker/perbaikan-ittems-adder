@@ -4,9 +4,9 @@
 
 **Nomor versi sudah diterima.** Pemilik melaporkan output `version geyser-spigot`: **Geyser-Spigot 2.12.1-SNAPSHOT**, serta client **Bedrock 26.66**. Target bukan lagi sekadar “26.x belum diketahui”. Tidak ada permintaan akses panel, token, install atau upgrade server.
 
-**Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Setelah geometri dan texture/frame, linker sekarang menghasilkan **923 kandidat attachable** dengan material/controller/pose dan dependensi yang terhubung. Ada **1.285 konteks regular + 23 occurrence special** yang masih pending, bukan diganti putih/fullbright/vanilla atau dipotong sebagian. Semua output masih bahan integrasi internal, bukan full pack siap pasang.
+**Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap baru menambahkan **15 kandidat generated-item dengan ikon asli** pada 923 kandidat linker sebelumnya: **938 kandidat regular gabungan**. Ada pula **4 rig worn armor pemain / 16 rute set-slot** dan **15 definisi registrasi berbentuk source API Geyser**, belum JAR atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** masih pending. Semua output tetap bahan integrasi internal, bukan full pack siap pasang; tidak ada substitusi putih/fullbright/vanilla atau pemotongan model untuk menyembunyikan bagian yang belum ditangani.
 
-[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker attachable](bedrock-attachable-stage.json) · [Indeks konteks/link/pending](bedrock-attachable-index.json.gz) · [Receipt tes terbaru](bedrock-attachable-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
+[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt terbaru: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
 ## Verifikasi versi, tanpa mengklaim telah memeriksa JAR live
 
@@ -41,12 +41,12 @@ Semua **5.678 payload sumber tetap byte-identik**. Tahap baru juga menyalin **2.
 | Face bertint yang dicatat dalam rencana binding | **18.814** |
 | Deklarasi face degenerate yang tidak dirender bake Java | **13.190**, tetap tercatat sebagai witness, tidak diaktifkan ulang |
 | Model gagal dikonversi dalam tahap yang ditinjau | **0** |
-| Model generated-layer yang masih pending | **41** |
+| Model generated-layer pending pada tahap geometri awal | **41**; tahap equipment di bawah menangani 15 custom, menyisakan 26 vanilla |
 | Model kosong/special-base yang masih membutuhkan konteks | **15** |
 | Error numerik maksimum round-trip CPU | **0,0** pada source yang ditinjau |
 | Uji renderer/GPU/client Bedrock | **Belum dilakukan** |
 
-**2.118 bukan jumlah item Geyser yang terdaftar** dan bukan persentase full port yang sudah selesai. Hitungan ini mencakup definisi pendukung/parent dan hanya mencakup tahap geometri. 41 + 15 model pending tidak ditutup dengan pengganti vanilla atau mesh palsu. Model lain di luar graph aktif dan vanilla reference models tidak dianggap sudah dikonversi atau boleh dibuang.
+**2.118 bukan jumlah item Geyser yang terdaftar** dan bukan persentase full port yang sudah selesai. Hitungan ini mencakup definisi pendukung/parent pada tahap geometri authored. Angka 41 generated + 15 model kosong/special-base adalah catatan tahap awal; **15 generated custom baru ditangani pada tahap equipment**, berbeda dari 15 model kosong tersebut. Tidak ada pending yang ditutup memakai pengganti vanilla atau mesh palsu. Model lain di luar graph aktif dan vanilla reference models tidak dianggap sudah dikonversi atau boleh dibuang.
 
 ### Yang dipertahankan pada tahap ini
 
@@ -93,7 +93,7 @@ JSON controller mengikat alias geometry dan array texture yang benar. Fragmen de
 
 Metadata lama `assets/minecraft/textures/misc/enchanted_item_glint.png.mcmeta` tidak mempunyai PNG pasangan dalam pack maupun index vanilla 26.3. File itu tetap disalin dan ditandai **unbound**, bukan dipasangkan ke path glint yang namanya mirip. Tidak memengaruhi hitungan 0 PNG hilang pada 1.405 binding geometri yang ditinjau.
 
-## Hasil tahap material/display/attachable terbaru
+## Hasil tahap material/display/attachable — milestone dasar
 
 | Pemeriksaan | Hasil aktual |
 |---|---:|
@@ -120,12 +120,37 @@ Java display left→right fallback diselesaikan **pada tiap ancestor sebelum par
 
 Tujuh portal Envy (42 face visible), Doombringer Ultimate dan Avarice Evolution ada dalam kandidat yang terhubung. Itu **bukan bukti cast/plugin/carrier di server akan memakai kandidat tersebut**. Model+graph Java asli tetap utuh dan Evo2 tidak dialias.
 
+## Tahap terbaru: ikon generated, armor pemain dan bounded API source
+
+| Pemeriksaan | Hasil aktual |
+|---|---:|
+| Kandidat generated baru / kandidat regular gabungan | **15 / 938** |
+| Ikon asli terhubung | **15**, termasuk 8 Null/Darkness; PNG 16×16 / 32×32 tidak diubah |
+| Layer generated / controller / pose baru | **23 / 23 / 75** |
+| Face permukaan / pixel-edge / total baru | **46 / 1.212 / 1.258** |
+| Face authored + generated dalam ledger | **67.940**; tidak termasuk worn rig |
+| Draw dinonaktifkan setelah bukti seluruh sheet alpha nol | **8**; geometri, PNG dan intent tint sumber tetap ada |
+| Crop atlas worn / rig adult-player / rute set-slot | **8 / 4 / 16**, crop lossless 128×64 |
+| Definisi Geyser berbatas bawah dan atas | **15 source-only**, 0 extension dikompilasi/dipasang |
+| Konteks regular / special yang masih pending | **1.270 / 23**, termasuk 26 generated vanilla |
+| Warna GUI native untuk definisi dyeable | **8 belum tervalidasi**, bukan diasumsikan tetap untinted |
+
+Kode: [`bedrock_generated.py`](../tools/bedrock_generated.py), [`bedrock_equipment.py`](../tools/bedrock_equipment.py); [32 fingerprint/fakta referensi](../profiles/bedrock-geyser-full/equipment-references.json). Tidak ada body upstream baru yang dibundel. Seluruh 8.055 artifact linker lama tetap byte-identik; delta equipment tidak mengubah milestone sebelumnya.
+
+Ekstrusi mengikuti generator **Java 26.3**, bukan algoritma merged-span lama: satu face per transisi pixel/direction, UV inset 0,1 texel float32, layer berhenti pada gap, dan union frame aktif. Normalisasi reversed-Y LEFT/RIGHT mempertahankan setiap vertex/UV dan normal; authored signed-size tidak digeneralisasi menjadi absolut. Model 3D authored **tidak diratakan menjadi ikon**. PNG asli dipakai langsung hanya untuk generated GUI statis, single-visible-layer dan transform identity; animasi/tint/transform yang belum ditangani tidak dibekukan atau diabaikan.
+
+Worn router memakai empat **reserved dye RGB**, tidak CMD. Ordinary leather dengan warna tersebut juga memilih set custom, sesuai bridge Java. Delapan crop hanya untuk worn; ikon Dracula/Starlight yang hilang tidak dikarang dari crop itu. Rig memakai inflate/ukuran sumber, logical UV 64×32 dengan PNG 128×64 tanpa resampling, serta branch leather biasa/trim. **Native rig parenting, slim pose, material/dye/trim, hand↔worn switching dan wearer selain pemain belum diterima melalui client.**
+
+Source registrasi memakai lower predicate **AND negated upper predicate** melalui API Geyser, bukan JSON range dengan field `expected:false` yang tidak didukung reader. Carrier/item-definition mengikuti graph; interval tidak dibuat lower-bound-only dan tidak membocor ke reset vanilla. **Hanya 15 generated-icon definitions** yang tercakup; kandidat senjata sebelumnya bukan otomatis diregistrasi. Belum ada event bootstrap/JAR, compiler Java, pemuatan extension atau verifikasi komponen snapshot live.
+
+Ada gate khusus warna ikon: delapan definisi leather membutuhkan dyeable untuk armor; API memakai default icon jika dyed icon tidak diberikan. **Byte PNG yang tetap asli bukan bukti GUI native tidak ikut diwarnai.** Tidak dibuat ikon grayscale/repainted sebagai tebakan. Custom dyeable attachable memakai format **1.21.30**, mengikuti minimum tertulis dokumentasi, bukan contoh lengkap di halaman itu yang masih bernomor lama.
+
 ## Yang masih menghalangi pack penuh
 
-1. **Generated items dan GUI:** ekstrusi layer/icon renderer dan special-renderer contexts.
+1. **Generated items dan GUI:** 26 vanilla generated tersisa, authored GUI dan special-renderer contexts. 15 custom generated tidak berarti semua GUI sudah ditangani.
 2. **Texture/animasi:** frame/jadwal/controller kini terhubung pada subset kandidat; pemakaian native, clock global/phase, mip/filtering/material dan kesamaan interpolasi GPU belum selesai.
-3. **Display dan armor:** kalibrasi slot/hand/camera, GUI/ground/fixed, worn rig, runtime tint/shade dan material-equivalent serta pembuktian client. Menyalin GLSL/OptiFine bukan port renderer. 923 kandidat bukan full coverage.
-4. **Geyser mapping:** semua ID, batas rentang/fallback dan state harus sesuai. Mapping belum dibuat, dimuat, atau diuji. Reader JSON yang ditinjau tidak dengan sendirinya menerapkan seluruh state machine visual Java.
+3. **Display dan armor:** kalibrasi slot/hand/camera, GUI/ground/fixed, penerimaan worn rig pemain, warna ikon dyeable, wearer lain, runtime tint/shade dan material-equivalent. Menyalin GLSL/OptiFine bukan port renderer. 938 kandidat bukan full coverage.
+4. **Geyser mapping:** seluruh ID, batas rentang/fallback dan state harus sesuai. Baru ada source API untuk subset 15; belum mapping lengkap, extension terkompilasi atau uji pemuatan. Reader JSON yang ditinjau tidak dengan sendirinya menerapkan seluruh state machine visual Java.
 5. **Font/UI, sound dan skill:** named-font/spacing/overlay dan trigger/plugin/entity-carrier integration belum diimplementasikan. Pack source tidak mengungkap seluruh perilaku plugin live.
 6. **Uji client:** import/content log, registration log, inventory, held/worn/dropped/entity, skill/animasi, UI, audio dan world. Belum ada pack penuh untuk menjalankan tes tersebut sekarang.
 
@@ -133,16 +158,16 @@ Delapan ikon Dracula/Starlight yang source-nya memang hilang dan Evo2 adalah bat
 
 ## Reproduksi dan bukti saat ini
 
-**777 tes repository lulus (1.055,684 detik)**: 639 regresi sebelumnya + **37 target/geometri + 57 texture/frame/binding + 44 linker**. Fokus linker: 44 tes / 185,902 detik. Angka ini memeriksa converter/source dan regresi Java lama, bukan uji visual/Molang/GPU Bedrock. Input eksplisit dan rekonstruksi offline menghasilkan bundle/arsip/report/index identik.
+**828 tes repository lulus (1.237,245 detik)**: 639 regresi sebelumnya + **37 target/geometri + 57 texture/frame/binding + 44 linker + 51 equipment**. Fokus equipment: **51 tes / 190,521 detik**. Ini memeriksa converter/source dan regresi Java lama, bukan uji visual/Molang/GPU Bedrock atau compiler Java/Geyser. Input eksplisit dan rekonstruksi offline menghasilkan bundle/arsip/report/index identik.
 
-- Kode: [`bedrock_geometry.py`](../tools/bedrock_geometry.py), [`bedrock_target.py`](../tools/bedrock_target.py), [`bedrock_textures.py`](../tools/bedrock_textures.py), [`bedrock_attachables.py`](../tools/bedrock_attachables.py).
-- Tes: [`test_bedrock_geometry.py`](../tests/test_bedrock_geometry.py), [`test_bedrock_textures.py`](../tests/test_bedrock_textures.py), [`test_bedrock_attachables.py`](../tests/test_bedrock_attachables.py).
-- Socket diblokir dalam tes kedua jalur input/offline. Hash artifact, source preservation, alias/frame, face alpha/partition, tint, inheritance/clamp/handedness/pose, error bounds, fresh-only publication, rollback dan concurrent owner-file protection diperiksa.
-- Audit arsip terpisah: **8.055 artifact**, hash **5.678 payload source**, seluruh **66.682 alpha witness** dihitung ulang tanpa helper linker, preservasi PNG/crop dan dependensi **923 kandidat** dibandingkan tanpa meregenerasi dokumennya. Bukan eksekusi Bedrock.
-- Receipt terbaru: [bedrock-attachable-verification.json](bedrock-attachable-verification.json). [Receipt 733 tes texture](bedrock-texture-verification.json) dan [676 tes geometri](bedrock-geometry-verification.json) tetap bukti historis, bukan diubah menjadi klaim baru.
-- Scratch internal: `build/bedrock-conversion/final/geometry-stage.json.gz`, `textures.texture-stage.tar.gz` dan `bindings.attachable-stage.tar.gz`. Arsip linker **21.719.196 byte**, SHA256 `22343c12ccfc27f9e50d0d6e00c2855a5dda38d73e22312a769add4052ed5d4a`. Bukan file instalasi/rilis dan tidak divendor; [panduan offline](../profiles/bedrock-geyser-full/README.md) mereproduksinya.
-- Indeks linker durable **754.116 byte**, SHA256 `ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2`; berisi setiap konteks, link, tint/display dan alasan pending.
-- **Exit 2** adalah “tahap selesai, full port masih blocked”; bukan PASS full pack. `.mcpack`/`.zip` ditolak. Tahap texture tidak berisi attachable; tahap linker memilikinya tetapi **keduanya tanpa manifest/mapping Geyser**. Suffix khusus stage mencegah penamaan menyesatkan.
+- Kode empat tahap: [`bedrock_geometry.py`](../tools/bedrock_geometry.py), [`bedrock_textures.py`](../tools/bedrock_textures.py), [`bedrock_attachables.py`](../tools/bedrock_attachables.py), [`bedrock_equipment.py`](../tools/bedrock_equipment.py), helper [`bedrock_generated.py`](../tools/bedrock_generated.py) dan [`bedrock_target.py`](../tools/bedrock_target.py).
+- Tes: [`test_bedrock_geometry.py`](../tests/test_bedrock_geometry.py), [`test_bedrock_textures.py`](../tests/test_bedrock_textures.py), [`test_bedrock_attachables.py`](../tests/test_bedrock_attachables.py), [`test_bedrock_equipment.py`](../tests/test_bedrock_equipment.py).
+- Socket diblokir dalam tes kedua jalur input/offline. Hash artifact, source preservation, alias/frame, face alpha/partition, tint, inheritance/clamp/handedness/pose, pixel-edge extrusion/UV/winding, source-sized worn rigs, CMD float32 bounds, fresh-only publication, rollback dan concurrent owner-file protection diperiksa.
+- Audit equipment terpisah **5,210 detik**: hash **8.140 artifact / 5.678 payload source**; seluruh **8.055 artifact lama** dibandingkan byte-identik dengan arsip linker yang sudah dipublikasikan. Diperiksa ulang 2.656 PNG asli/21 PNG 16-bit, 1.375 crop animasi, hash 148 intermediate, 1.258 face generated, 15 ikon, 8 crop worn, 32 body reference dan **17.770 evaluasi batas graph** tanpa memanggil converter baru. Bukan eksekusi Bedrock.
+- Receipt terbaru: [bedrock-equipment-verification.json](bedrock-equipment-verification.json). [Receipt 777 tes linker](bedrock-attachable-verification.json), [733 tes texture](bedrock-texture-verification.json) dan [676 tes geometri](bedrock-geometry-verification.json) tetap bukti historis yang tidak diubah. Audit 66.682 alpha witness ada pada milestone linker; bukan diklaim baru dihitung ulang oleh auditor equipment.
+- Scratch terbaru: `build/bedrock-conversion/final/icons-armor.equipment-stage.tar.gz`, **23.008.204 byte**, SHA256 `2ac7a9ce9e812219ef8ae9478fa66a86fa77a3bdd98ca93c47ae796b84567b33`. Bukan file instalasi/rilis dan tidak divendor; [panduan offline](../profiles/bedrock-geyser-full/README.md) mereproduksinya.
+- Indeks delta equipment durable **15.113 byte**, SHA256 `fc331812b5cc2479dcfd675765c66903306e3f8da9efa9ec987c461f307c0f56`; harus dibaca bersama indeks linker dasar **754.116 byte**, SHA256 `ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2`. Delta bukan daftar baru semua konteks. Di dalam arsip, `stage.json` tetap ledger linker; `equipment-stage.json` adalah ledger gabungan.
+- **Exit 2** adalah “tahap selesai, full port masih blocked”; bukan PASS full pack. `.mcpack`/`.zip` ditolak. Semua arsip stage tanpa manifest atau mapping/JAR siap pakai; source registrasi subset tidak berarti extension sudah dibuat/dipasang. Suffix khusus stage mencegah penamaan menyesatkan.
 
 ### Catatan kontinuitas workspace
 

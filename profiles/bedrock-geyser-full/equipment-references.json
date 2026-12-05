@@ -1,0 +1,451 @@
+{
+  "armor_facts": {
+    "adult_java_inner_inflate": 0.5,
+    "adult_java_outer_inflate": 1.0,
+    "custom_dyeable_attachable_format": "1.21.30",
+    "custom_dyeable_format_evidence": "AddCustomItems explicitly requires 1.21.30+ for custom dyeable item and attachable; its later full JSON sample still says 1.20.60. Follow the stated higher minimum, not that inconsistent sample.",
+    "hat_inflate_adjustment": 0.5,
+    "java_texture_basis": [
+      64,
+      32
+    ],
+    "leg_inflate_adjustment": -0.1,
+    "native_animation": "engine armor locator offset animations, while owner skin bones drive the rig; native camera/pose parity not tested",
+    "native_color_query": "query.armor_color_slot(slot, channel) as used by pinned horse controller; no claim this reads arbitrary held-item colors",
+    "ordinary_leather_reserved_colors_also_select_custom": true,
+    "player_slim_uses_same_armor_mesh": true,
+    "slots": {
+      "boots": {
+        "bones": [
+          "rightLeg",
+          "leftLeg"
+        ],
+        "index": 3,
+        "layer": 1,
+        "parent_visibility": "boot_layer_visible"
+      },
+      "chestplate": {
+        "bones": [
+          "body",
+          "rightArm",
+          "leftArm"
+        ],
+        "index": 1,
+        "layer": 1,
+        "parent_visibility": "chest_layer_visible"
+      },
+      "helmet": {
+        "bones": [
+          "head",
+          "hat"
+        ],
+        "index": 0,
+        "layer": 1,
+        "parent_visibility": "helmet_layer_visible"
+      },
+      "leggings": {
+        "bones": [
+          "body",
+          "rightLeg",
+          "leftLeg"
+        ],
+        "index": 2,
+        "layer": 2,
+        "parent_visibility": "leg_layer_visible"
+      }
+    },
+    "source_selector": "four reserved dye RGB values, independent of CMD, matching Java bridge",
+    "source_worn_atlas_tile_size": [
+      128,
+      64
+    ]
+  },
+  "dependencies": {
+    "armor_review_sha256": "db51db3f7cd4d7c686b6019427c0b8db6f2e8f3c5ed56328428b0f76b8a12d8b",
+    "prior_attachable_index_sha256": "ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2"
+  },
+  "engine_texture_allowlist": {
+    "textures/misc/enchanted_actor_glint": {
+      "bytes": 630,
+      "git_blob": "6420ee372ab1f976a09468f6570f4e7841b9f849",
+      "path": "resource_pack/textures/misc/enchanted_actor_glint.png"
+    },
+    "textures/models/armor/leather_1": {
+      "bytes": 8236,
+      "git_blob": "2e20315f9b569cb2e4cb2e6dfc46acb6d1f89943",
+      "path": "resource_pack/textures/models/armor/leather_1.tga"
+    },
+    "textures/models/armor/leather_2": {
+      "bytes": 8236,
+      "git_blob": "712ddb507d8ae6121ab0b2cc703a19c0bf2f41e4",
+      "path": "resource_pack/textures/models/armor/leather_2.tga"
+    }
+  },
+  "files": [
+    {
+      "body_bundled": false,
+      "bytes": 10365,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "git_blob": "37d4eb0a432f127c024c21a4936c8ea60a32c615",
+      "path": "net/minecraft/client/resources/model/cuboid/ItemModelGenerator.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "897b62cc633649c246d3a9e485d9505be6501f374e34a10b73998dfc505865fb",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/ItemModelGenerator.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 17902,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "git_blob": "2b2561e5463008f9dd7a7499fe8af8275e5abe14",
+      "path": "net/minecraft/client/renderer/texture/SpriteContents.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "a2ef8926581b0d826ec890b3757e0f9bba2edf4b2854c78f8f68c4a78f7cddcc",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/texture/SpriteContents.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10056,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "git_blob": "49974e4441aa24e74bf04014b14872de87ffbbf3",
+      "path": "net/minecraft/client/resources/model/cuboid/FaceBakery.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "6f5e4bb1de60e094952e5803bbceb5e827c69235ec24bd00a82284c82ad613cf",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/FaceBakery.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 25955,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "f01122e4e7be224124498a53b21c38e75edc1bbd",
+      "path": "net/minecraft/client/model/HumanoidModel.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "0a3eb1723ea542850cef283a7560fc4f9a0dd97ec0dfdcb676d1294bbea86ea0",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/model/HumanoidModel.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 47893,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "6630b9cb1af923461e6665d2f1864df564d62571",
+      "path": "net/minecraft/client/model/geom/LayerDefinitions.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "6e3fe9fc06127646fd566e61f105c3b2966d2ba0c37f0f7f80bd06b0125ed906",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/model/geom/LayerDefinitions.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 6876,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "dd551487d7fc4ca9fc44b2f9292de9f2f89df29c",
+      "path": "net/minecraft/client/model/player/PlayerModel.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "8e157044feb11bc0d9bae85789fc54ec58afb0302a7a50e6ef4bc53eea737968",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/model/player/PlayerModel.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3793,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "4c4f19ce444d3865d670368628166792468c1993",
+      "path": "net/minecraft/client/renderer/FaceInfo.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "584dca98a1710f6bacfbdc5ea9f8d3bb45284b66a19d13e32db54dfba58735a4",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/FaceInfo.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 1972,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "70f7fb070702c33c53d97338d85dae672cb4b815",
+      "path": "net/minecraft/client/renderer/entity/ArmorModelSet.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "97e4dace923f83c72e49e826318aa8bfcb33e51022b42057b1aeef3b454e3d0f",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/entity/ArmorModelSet.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3893,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "f7b951e204b555307bea606fa5dfff2e2c8bff47",
+      "path": "net/minecraft/client/resources/model/cuboid/CuboidFace.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "15e3535e52a9fe1513a1033d490fd015231d13fea31b74ff5215f6f399d65ba1",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/CuboidFace.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 857,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "3c016a0b00b3953171b01188fe6d5ec5606948e9",
+      "path": "resource_pack/attachables/leather_helmet.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "3fcd97508ccb70b788b45fab1ed8cde5021ff2776617b9f54030addd9020e48e",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/leather_helmet.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 872,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "87ddd8fafe3c2a0cc7655a6e395d0f701c93e3e7",
+      "path": "resource_pack/attachables/leather_chestplate.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "23af1c9e011ec4d7effb4dc86fe2bb0554316acfba3254f64f5ed494c5c73880",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/leather_chestplate.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 862,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "960554b08fe7ea1235c5e4876cae311d04922eec",
+      "path": "resource_pack/attachables/leather_leggings.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "61a85e11a7eea648dd0c09811074776a7f26385e56b1a4b177b6a0c466ad3e49",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/leather_leggings.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 851,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "cce855ed7ffafc1385d22d8ebb4b2b415068f1cc",
+      "path": "resource_pack/attachables/leather_boots.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "11fb48a934af50ae671705b8aa85bf04e0a6286c62dcc04e7341055637f6a13d",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/leather_boots.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 832,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "b9439cd9ae9cff8ea50e9c9fc02f797e3f19db05",
+      "path": "resource_pack/attachables/iron_helmet.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "625f1e3f68d31e3ccbd8419aaaf906883c886434ea34f869310083eaa82b73bb",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/iron_helmet.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3502,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "3a8119970a6ed398543f21014cae21bc5b3d5bde",
+      "path": "resource_pack/models/entity/player_armor.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "f05bb7de47c09eab411e8f9778768c3110d176ca6c224a8c76c9488da353b78b",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/models/entity/player_armor.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3002,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "12548dbe292abd8a01590582c27eb6719d019ce3",
+      "path": "resource_pack/animations/armor.animation.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "1ec6e60ab6d419d12eeed7ab36e1186888d9b74139d41fbbe5f21f90c17bc78c",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/animations/armor.animation.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 356,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "fe6ca0033e531e17b6f08803fb95012ced3cee91",
+      "path": "resource_pack/render_controllers/armor.render_controllers.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "68a9f925709b3c0e5128aa8c29d098ef03178a57c8d26411e34c4e028da48766",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/render_controllers/armor.render_controllers.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 2629,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "e3f8490ad64da405436607ed6e06f8be55b4f67a",
+      "path": "resource_pack/render_controllers/horse.v4.render_controllers.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "314e48558cc7bc7f00e8ab326054980db125b267b882ed4dedc9b2fe86f532ff",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/render_controllers/horse.v4.render_controllers.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 6109,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "58fdb9e3d174733b313e871f8f0db6b00013b1df",
+      "path": "api/src/main/java/org/geysermc/geyser/api/event/lifecycle/GeyserDefineCustomItemsEvent.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "8a8c27ed06a5585f543c01abb456df043af17657e53b04a5493c59bcfe37f604",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/event/lifecycle/GeyserDefineCustomItemsEvent.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 16145,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "ed50d701fe65d47e8e4511047cdcba0864543e3c",
+      "path": "api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemDefinition.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "e786e18dbe9d7a7c4b9302836f79b92491d0ecbeae7b8b8b77fa97769f6476e8",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemDefinition.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 11312,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "545e2948d441ed9c40176e8897f763cebc3e42d4",
+      "path": "api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemBedrockOptions.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "ff18210a38d4e0c78d963d852bccdfa214eaa4ef180021adb1fac3512a46a26c",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemBedrockOptions.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 5563,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "57fcb1c2bf17994035d7463826e46df72e0ae66e",
+      "path": "api/src/main/java/org/geysermc/geyser/api/predicate/item/ItemRangeDispatchPredicate.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "608264d4f3aeda4e57a3831d93ac9694321ab2fe4e0c83d6ced82e0b13452b1d",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/predicate/item/ItemRangeDispatchPredicate.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 2621,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "26f72b86793192f4ff8845dae2ed84a58de592c4",
+      "path": "api/src/main/java/org/geysermc/geyser/api/predicate/MinecraftPredicate.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "23416142f79092246102e62d37e9bd5816bedae45526033423b66060fe1cd05c",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/predicate/MinecraftPredicate.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3696,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "37893cf555540e592ef24160a844101f0cde5184",
+      "path": "api/src/main/java/org/geysermc/geyser/api/util/Identifier.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "9388a882a6c6b923cf0a0a4ea9dcd306196d5c3d964d96af38723c59a0063a57",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/util/Identifier.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 5053,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "cdb3e83aa5bcdc7ebafdcb17cb864f90f2f660d4",
+      "path": "core/src/main/java/org/geysermc/geyser/item/custom/impl/predicates/GeyserRangeDispatchPredicate.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "9a5aa8408e14c7415d52226370a14f155f0da3d89706d70aa27e71b25991e6c1",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/item/custom/impl/predicates/GeyserRangeDispatchPredicate.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10982,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "647ee47037d2adbade3d3bd9e27946a5f7a22b96",
+      "path": "core/src/main/java/org/geysermc/geyser/registry/mappings/definition/SingleDefinitionReader.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "6d8df7c5def35280e609370b86f81cf2472558b257a8a6aeb5b6820c81522d53",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/registry/mappings/definition/SingleDefinitionReader.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 18468,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "e7b9afc702cff198d44db134047b5e2bfb05c860",
+      "path": "core/src/main/java/org/geysermc/geyser/item/type/Item.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "9727c1fd09c56478e6599c6bcab90ce504b51e4516e41fa80fd5a409cc8356de",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/item/type/Item.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 47160,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "dca76ecde94a77fa0f32259684ef7c3fd7ba596a",
+      "path": "core/src/main/java/org/geysermc/geyser/registry/populator/CustomItemRegistryPopulator.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "743abac2fbc15a094c2c51be6c175163429c5f1f6e644ea897bd04e99e844cad",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/registry/populator/CustomItemRegistryPopulator.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3686,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "50f65f5288632f9418e324a3b19fd2bda4522480",
+      "path": "api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemIcons.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "5995a0e1d28a7e7d156be434332e7dbd1f4fd55ea7294b380f1818d6ff810c30",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/api/src/main/java/org/geysermc/geyser/api/item/custom/v2/CustomItemIcons.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 29066,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "d03002e3b7ad2cea01b18dc90c5e53b5ee1b9709",
+      "path": "creator/Documents/AddCustomItems.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "aecbd29584085cad07276ab720b6c9e8004d1e9a228091972f2f43dd0e2b11cc",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Documents/AddCustomItems.md"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 951,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "d29a871ea31d1977b3240cbacacd448beeba4ad3",
+      "path": "creator/Reference/Content/ItemReference/Examples/ItemComponents/minecraft_dyeable.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "6c52bba758422978fa4b873c8877e3d4bff9c8498ea2d1029fccb6beabb2ad53",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Reference/Content/ItemReference/Examples/ItemComponents/minecraft_dyeable.md"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 3923,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "d3a84f5e864f057cd0246adbc3530fe82bb877b2",
+      "path": "creator/Reference/Content/ItemReference/Examples/ItemComponents/minecraft_icon.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "3383e28a74f36fa26c5fde166922403782d5eab441b07283bc657c3804509029",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Reference/Content/ItemReference/Examples/ItemComponents/minecraft_icon.md"
+    }
+  ],
+  "geyser_facts": {
+    "api_registration_hook": "GeyserDefineCustomItemsEvent.register(Identifier, CustomItemDefinition)",
+    "bounds": "customModelData(0, lower) AND customModelData(0, upper).negate()",
+    "custom_color": "Item.java forwards DYED_COLOR to NBT customColor; dyeable component requires explicit Bedrock option",
+    "dyed_icon_fallback": "CustomItemIcons uses the default icon if no dyed icon is supplied. This stage retains the original untinted PNG; native dyeable UI color behavior remains an explicit acceptance gate, not proof that the component cannot tint it.",
+    "installed_snapshot_identity_verified": false,
+    "json_reader_negates_range_predicate": false,
+    "model_is_item_definition_id_not_mesh_id": true,
+    "source_only_not_compiled_jar": true,
+    "upper_is_exclusive": true
+  },
+  "java_generated_facts": {
+    "edge_uv_inset_in_texels": 0.1,
+    "layers": [
+      "layer0",
+      "layer1",
+      "layer2",
+      "layer3",
+      "layer4"
+    ],
+    "material": "whole-sprite transparency shared by every face in layer; unlike authored FaceBakery path, force_translucent does not override this generated layer classification",
+    "rounding": "float32 at each Java arithmetic operation",
+    "side_detection": "alpha != 0 against alpha == 0/out-of-frame neighbor; union of unique active frame indices",
+    "side_quads": "one per pixel/direction transition, not merged spans",
+    "stop_at_first_missing_layer": true,
+    "tint_index": "layer number, not all layers use tint 0",
+    "winding": "reversed Y in generated LEFT/RIGHT is normalized using exact per-vertex position/UV correspondence and computed normal; arbitrary authored signed sizes remain blocked",
+    "z_range": [
+      7.5,
+      8.5
+    ]
+  },
+  "policy": {
+    "full_conversion_complete": false,
+    "gui": "Only unchanged static square single visible source layer with identity GUI transform and front lighting; no generated or borrowed art.",
+    "native_client_tested": false,
+    "registration": "Only direct source CMD range leaves with proven icon+candidate can receive bounded API source. No lower-bound-only mappings, fake extra JSON fields, server install or full-coverage claim.",
+    "transparent_source_layer": "Keep original PNG, all geometry and live-tint intent in ledger; disable draw only when entire original sheet alpha is exactly zero. Never substitute a visible live-tinted layer with white.",
+    "worn": "Crop only actual worn atlas tiles, never fabricate missing inventory icons. Preserve ordinary leather and native trim branch. Adult player candidate only; other wearer adapters remain pending."
+  },
+  "schema": 1,
+  "scope": "Generated-layer extrusion, original flat icons, adult-player worn armor candidates and bounded Geyser API registration source. No full pack or native rendering assertion. No new upstream bodies are bundled."
+}
