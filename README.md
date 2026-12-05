@@ -1,6 +1,21 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Baru: ZIP resource pack client 26.3 dulu — TEST 1
+## Terbaru: CLIENT TEST 2 — perbaikan item ungu-hitam Java 26.3
+
+**[Unduh TEST 2](deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-TEST2-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
+
+Log pemilik memastikan TEST 1 gagal membangun seluruh definisi **`stone_sword`** dan **`leather_horse_armor`** karena pembacaan transparansi melewati batas PNG. Ini terjadi sebelum masuk server. Pemeriksa baru mereproduksi kedua persegi panjang error persis dan menemukan satu pemicu tambahan yang tertutup exception pertama.
+
+- **10 sisi / 3 model** (Druid Staff, Shadow Slash, kepala hiu) mendapat alias material `force_translucent` yang khusus melewati scan bermasalah; **bukan** mengubah semua material menjadi translucent.
+- **4 file berubah**, termasuk label pack. **5.665 payload lainnya identik**, seluruh PNG, numeric UV, geometri, frame/timing dan 30 graph CMD dipertahankan. Tidak ada fallback baru atau penghapusan efek.
+- Audit berlapis kini membuat **TEST 1 FAIL** (10 sisi / 3 model / 2 definisi item), lalu **TEST 2 0 kegagalan batas gambar** dalam simulasi; aturan atlas/world tetap lolos.
+- **Batas penting:** klasifikasi material berubah pada 10 sisi. UV luar sprite sengaja dipertahankan; tepi tekstur, blending dan sorting masih perlu tes client. Ini bukan klaim semua artwork/efek sudah benar.
+
+**515 tes otomatis lulus**, termasuk **48 regresi bake baru**; rekonstruksi offline menghasilkan ZIP identik. Verifikasi ZIP terpisah memastikan preservasi, bukan menjalankan renderer.
+
+**Ganti TEST 1, jangan ditumpuk.** TEST 2 khusus client Java 26.3 / format 97.1, ZIP lengkap **20.433.791 byte**. Belum ada penerimaan runtime setelah patch; shader armor/emote dan warning particle/sound lama tetap terbuka. Otomasi tetap dibatalkan, tanpa perubahan plugin/server/hosting/world.
+
+## TEST 1 — kandidat historis yang gagal bake pada uji pemilik
 
 **Klarifikasi pemilik: buat pack seperti v2, tetapi versi 26.3 dulu; bukan upgrade server sekarang.** **[Unduh ZIP client TEST 1](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip)** · **[Cara uji, perubahan dan batasan](reports/CLIENT-TEST1-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
 
@@ -13,7 +28,9 @@ Dibangun langsung dari **OPTIMIZED v2 yang sudah bekerja**, bukan dari ZIP sumbe
 
 **467 tes otomatis lulus**, termasuk 48 regresi baru untuk port client 26.3. Build ulang offline identik; pemeriksaan arsip terpisah membuktikan preservasi aset.
 
-**TEST 1 adalah kandidat uji lokal, belum sertifikasi runtime. Shader armor/emote legacy masih belum di-port/diikat oleh pipeline 26.3; menyimpan bytes bukan bukti efeknya bekerja.** Warning lama tetap dilaporkan. Gunakan client Java 26.3 dengan TEST 1 saja di world uji; v2 tetap untuk 1.21.11. Tidak perlu mengubah server produksi untuk tes ini.
+**Uji pemilik: TEST 1 / Java 26.3 menampilkan beberapa item ungu-hitam** di menu `Item Explorer: Sword` dan hotbar. Log berikutnya menetapkan penyebab bake di luar batas PNG; lihat **[perbaikan TEST 2](reports/CLIENT-TEST2-26.3.md)**. Audit atlas-only dan 467 tes saat TEST 1 dibangun tidak mencakup kegagalan itu. Angka dan receipt historis di bagian ini bukan penerimaan runtime.
+
+**TEST 1 belum diterima secara runtime. Shader armor/emote legacy masih belum di-port/diikat oleh pipeline 26.3; menyimpan bytes bukan bukti efeknya bekerja.** Warning lama tetap dilaporkan. TEST 1 khusus Java 26.3; v2 tetap untuk 1.21.11. Tidak perlu mengubah server produksi untuk diagnosis ini.
 
 **Otomasi panel tetap dibatalkan.** Server yang dilaporkan masih Paper 1.20.1 build 196 + ItemsAdder 3.5.1; tidak ada panel/API, `iazip`, restart, hosting atau world yang diubah. [Readiness server sebelumnya](reports/CLIENT-26.3-READINESS.md) kini merupakan panduan untuk **tahap integrasi server berikutnya**, bukan penghalang pembuatan ZIP client ini.
 
@@ -73,7 +90,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam total 467 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam total 515 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 
@@ -88,9 +105,9 @@ Log memastikan **`rendertype_text` dan `rendertype_leash` gagal dikompilasi** (`
 | **Java 26.3 — server dan client** | [ItemsAdder-SERVER-FILES-26.3.zip](deliverables/ItemsAdder-SERVER-FILES-26.3.zip) | [Panduan migrasi 26.3](profiles/java-26.3/README.md) |
 | Java 1.20.1 — baseline yang diperbaiki | [ItemsAdder-SERVER-FILES-1.20.1.zip](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip) | Bagian di bawah |
 
-> **Audit tekstur terbaru: BELUM LOLOS.** Pada ZIP 26.3 yang dibagikan, **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **467 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
+> **Audit tekstur sumber server: BELUM LOLOS.** Pada ZIP **SERVER-FILES-26.3** (bukan client TEST 2), **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **515 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
 
-**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **467 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, 30 tes fallback sementara, 27 tes blockstate/world fix, 34 tes audit performa read-only, 41 tes optimasi atlas v1, 59 tes aturan/preservasi atlas v2, dan 48 regresi client TEST 1 26.3.
+**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **515 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, 30 tes fallback sementara, 27 tes blockstate/world fix, 34 tes audit performa read-only, 41 tes optimasi atlas v1, 59 tes aturan/preservasi atlas v2, 48 regresi client TEST 1 26.3, dan 48 regresi bake/preservasi TEST 2.
 
 Untuk 26.3, gunakan build ItemsAdder yang secara eksplisit mendukung 26.3 beserta config/dependency versi tersebut. **Jangan memakai JAR/config 3.5.1.** Tidak ada server atau Minecraft client yang dijalankan di workspace ini; lihat laporan batasan di [`reports/verification-26.3.json`](reports/verification-26.3.json). Artwork yang hilang dari arsip tetap dilaporkan.
 
@@ -110,7 +127,7 @@ Target dari log awal: **Paper 1.20.1, ItemsAdder 3.5.1**. Langkah di bawah **khu
 - Sumber yang sudah diperbaiki tersedia di folder [`ItemsAdder/`](ItemsAdder/).
 - Arsip masukan `archive-2026-12-03T153809Z.tar.gz` tetap utuh sebagai pembanding/backup.
 - Pemeriksaan sumber: **0 error pada aturan validator**, **181 peringatan** yang tetap dilaporkan.
-- **41 tes baseline lulus** (467 tes total bersama client TEST 1 26.3, profil server 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, fallback sementara, world fix, audit performa, optimasi atlas dan perbaikan kepemilikan atlas v2). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
+- **41 tes baseline lulus** (515 tes total bersama client TEST 1/TEST 2 26.3, profil server 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, fallback sementara, world fix, audit performa, optimasi atlas dan perbaikan kepemilikan atlas v2). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
 - **Belum teruji di Minecraft client.** Arsip masukan tidak berisi `output/generated.zip`, JAR ItemsAdder/server, atau log client. Tes otomatis bukan bukti pack berhasil diterapkan oleh Minecraft.
 - Link Dropbox lama dipertahankan, **bukan dianggap sudah berisi hasil perbaikan**. File pada host belum diubah dan unduhan Dropbox belum diverifikasi dari lingkungan ini.
 

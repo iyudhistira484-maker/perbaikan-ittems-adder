@@ -1,6 +1,30 @@
-# Profil CLIENT TEST 1 — Java 26.3, build langsung dari v2
+# Profil client Java 26.3 — TEST 2 dan rekonstruksi TEST 1
 
-**[ZIP dan panduan uji lokal](../../reports/CLIENT-TEST1-26.3.md)** · [Receipt](../../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip.report.json).
+## Terbaru: TEST 2, perbaikan kegagalan bake item
+
+**[ZIP dan panduan TEST 2](../../reports/CLIENT-TEST2-26.3.md)** · [Receipt](../../deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip.report.json).
+
+Log pemilik menunjukkan exception pembacaan transparansi di luar PNG pada TEST 1. Auditor berlapis baru mereproduksi kedua error dan menguji semua root geometri efektif, bukan hanya dependensi atlas. Patch hanya menambahkan tiga alias material `force_translucent` dan mengganti rujukan **10 sisi di 3 model**, ditambah label pack. PNG, numeric UV, geometri, animasi dan CMD tetap utuh. **Klasifikasi translucent berubah; original UV luar sprite tetap berisiko pada tepi gambar dan wajib tes visual.** Tidak ada klaim penerimaan runtime atau penyelesaian shader armor/emote.
+
+Build **TEST 2 lengkap** langsung dari file/referensi repo, tanpa jaringan/server/Git history setelah dependency terpasang:
+
+```sh
+.venv/bin/python tools/client_bake_fix_26_3.py build \
+  --output build/client-test2-rebuilt/ItemsAdder-CLIENT-TEST2-26.3.zip
+.venv/bin/python tools/client_bake_fix_26_3.py audit \
+  build/client-test2-rebuilt/ItemsAdder-CLIENT-TEST2-26.3.zip
+.venv/bin/python -m unittest discover -s tests -p 'test_client_bake_fix_26_3.py'
+```
+
+Tanpa `--input`, builder merekonstruksi TEST 1 sementara dari v2, memverifikasi checksum, kemudian mempatch salinan. Jika TEST 1 tersedia, `--input path/to/ItemsAdder-CLIENT-TEST1-26.3.zip` diterima hanya dengan SHA-256 tepat. Gunakan output baru; existing ZIP/sidecar dan symlink input ditolak.
+
+TEST 2: **20.433.791 byte / 5.669 file**, SHA-256 `03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779`, SHA-1 `88b9cffcef96e1a652f8081381bcb20e803bf747`. **48 regresi baru** mencakup kedua error log, pemicu hiu tambahan, pemilihan 10 sisi, opaque shortcut, animasi/float32, preservasi dan output safety.
+
+Referensi tambahan `reference/bake-sources.json.gz` berisi **8 source body** yang diverifikasi terhadap commit runtime yang sama. `reference/bake-rules.json` mengunci hash, aturan dan fixture log yang sudah disanitasi. Bundle 27 source lama tidak diubah. Auditor baru mencakup 6.077 root geometri / 91.045 sisi; TEST 1 gagal, TEST 2 lolos dengan **30 UV luar sprite tetap dilaporkan**. Audit lama di `client_pack_26_3.py` tetap atlas/world-only dan tidak cukup untuk menerima pack.
+
+## TEST 1 historis — untuk regresi/rekonstruksi, bukan hasil yang disarankan
+
+**[ZIP dan diagnosis TEST 1](../../reports/CLIENT-TEST1-26.3.md)** · [Receipt historis](../../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip.report.json).
 
 Ini **pack client mandiri**, sesuai klarifikasi pemilik: “buat pack kaya tadi, tapi versi 26.3 dulu”. Tidak memerlukan server 26.3/generator baru untuk dibangun. Profil `java-26.3` yang lama adalah migrasi **sumber server** dengan named `item_model`, bukan input build ini. Jangan mencampur kedua mapping.
 
@@ -67,6 +91,8 @@ Identitas, jumlah, Git blob, ukuran dan SHA-256 berada di [`reference/sources.js
 
 **48 regresi baru** mencakup perubahan material/missingno, palsu metadata-only, 80 sumber atlas lama, transformasi per leaf, unknown-loader rejection, preservasi semua aset, checksum, build ulang, output collision/tamper dan keselamatan input.
 
-**Belum ada tes Minecraft/GPU atau penerimaan semua komponen.** Enam shader armor/emote legacy tetap byte-identik tetapi tidak dipakai pipeline vanilla 26.3 yang diperiksa. Port shader itu belum selesai; sengaja tidak diaktifkan dengan rename berisiko ke `core/entity`. Warning particle/sound/artwork lama tetap terbuka. Lihat [panduan utama](../../reports/CLIENT-TEST1-26.3.md) sebelum mencoba.
+**Agent belum menjalankan Minecraft/GPU; pemilik mencoba TEST 1 / 26.3 dan log berikutnya membuktikan kegagalan bake transparansi.** Bagian di atas dan [panduan TEST 2](../../reports/CLIENT-TEST2-26.3.md) menjelaskan perbaikannya. Penerimaan runtime setelah patch belum tercapai; hasil atlas-only TEST 1 tidak cukup untuk menerima rendering.
+
+Enam shader armor/emote legacy tetap byte-identik tetapi tidak dipakai pipeline vanilla 26.3 yang diperiksa. Port shader itu belum selesai; sengaja tidak diaktifkan dengan rename berisiko ke `core/entity`. Ini belum terbukti sebagai penyebab ikon senjata ungu-hitam. Warning particle/sound/artwork lama tetap terbuka. Lihat [panduan utama](../../reports/CLIENT-TEST1-26.3.md) sebelum mencoba.
 
 Tidak ada perubahan server, world, hosting atau request automation. Runtime/generator server baru baru dibutuhkan untuk integrasi/migrasi server berikutnya, **bukan untuk menghasilkan kandidat client ini**.

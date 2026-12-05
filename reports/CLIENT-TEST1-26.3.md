@@ -1,6 +1,18 @@
-# Resource pack client 26.3 — TEST 1 dari OPTIMIZED v2
+# Resource pack client 26.3 — TEST 1 historis dari OPTIMIZED v2
+
+> **Update: gunakan [CLIENT TEST 2](CLIENT-TEST2-26.3.md) untuk percobaan berikutnya.** Log pemilik membuktikan TEST 1 gagal bake pada `stone_sword` dan `leather_horse_armor`. TEST 2 menangani pemicu dengan penyesuaian material terarah; hash/build/receipt TEST 1 tetap tersedia untuk reproduksi regresi, bukan dianggap runtime lolos.
 
 **Permintaan terbaru: buat ZIP pack 26.3 dulu, bukan upgrade server sekarang.** Pack ini dibuat langsung dari v2 1.21.11 yang dilaporkan bekerja. Tidak perlu `generated.zip` baru, JAR ItemsAdder, atau akses panel untuk membangun dan mencoba salinan client ini.
+
+## Feedback uji pemilik — item ungu-hitam (belum selesai)
+
+Pemilik mengirim `image-7.png` dengan laporan **“masih banyak yang ini ungu hitam”**, lalu mengonfirmasi **CLIENT TEST1 — Minecraft Java 26.3**. Screenshot memperlihatkan beberapa ikon ungu-hitam pada menu `Item Explorer: Sword` serta hotbar, sementara sebagian senjata lain tampil. Ini **laporan kegagalan visual pada pengujian pemilik**, bukan penerimaan TEST 1. Screenshot tidak menampilkan tooltip/ID item atau daftar resource pack; checksum file client, susunan pack dan komponen item belum diperiksa.
+
+Saat triase screenshot sebelum log diterima, pemeriksaan ulang pada salinan ZIP rilis menghasilkan SHA-256 yang sama dan CRC valid. Auditor atlas-only 26.3 tetap menghasilkan `STATIC_CLIENT_TEST_CANDIDATE_PASS_WITH_LIMITATIONS`: 0 konflik atlas, 0 sumber atlas hilang, 0 dependensi quad hilang dalam cakupannya. **Pemeriksaan itu tidak mencakup batas pembacaan transparansi yang kemudian dibuktikan log.** Jumlah tes sebelumnya tidak membatalkan bukti visual pemilik; receipt build historis tetap disimpan tanpa diganti menjadi klaim runtime lulus.
+
+**Log yang diminta kemudian diterima:** reload TEST 1 pada 07:44:03, lalu `Cannot compute translucency out of bounds` pada 07:44:11 untuk `stone_sword` dan `leather_horse_armor`, sebelum masuk server. Pemeriksa baru menemukan Druid Staff (8 sisi), Shadow Slash (1 sisi), serta kepala hiu (1 sisi) sebagai pemicu. Dua area piksel pertama cocok persis dengan log. **Akar kegagalan bake sekarang teridentifikasi**; tidak perlu menunggu tooltip untuk memperbaiki kasus ini.
+
+**[TEST 2](CLIENT-TEST2-26.3.md)** menambahkan material translucent hanya pada 10 sisi tersebut untuk melewati scan batas bermasalah, tanpa memotong/mengganti PNG, UV, geometri atau animasi. Bukan pemulihan shader armor/emote atau klaim semua komponen selesai; blending dan tepi UV asli tetap perlu tes visual. Auditor berlapis baru membuat **TEST 1 FAIL**, walaupun auditor atlas-only historis masih lolos. Otomasi tetap disabled; tidak ada server/world yang diubah.
 
 ## Unduh dan coba
 

@@ -1,0 +1,130 @@
+{
+  "result": "CLIENT_TEST2_26_3_BUILT_LOG_FAILURES_REPRODUCED_STATIC_FIX_VERIFIED_RUNTIME_PENDING",
+  "archive": {
+    "filename": "ItemsAdder-CLIENT-TEST2-26.3.zip",
+    "bytes": 20433791,
+    "sha1": "88b9cffcef96e1a652f8081381bcb20e803bf747",
+    "sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779"
+  },
+  "source_test1_sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70",
+  "source_v2_sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+  "owner_test1_runtime_failure": {
+    "log_received": true,
+    "client": "26.3",
+    "active_pack_name": "ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "reload_before_server_connection": true,
+    "exact_reported_pixel_rectangles_reproduced": true,
+    "fixture": "tests/fixtures/client-bake-runtime-26.3.json",
+    "fixture_sha256": "2516301119a3b2ef6f1208f92c8d715f9c95fa683da84e40313dce5681599584",
+    "private_username_uuid_server_address_chat_omitted": true
+  },
+  "tests": {
+    "full_suite": {
+      "command": ".venv/bin/python -m unittest discover -s tests",
+      "tests": 515,
+      "seconds": 281.129,
+      "result": "OK"
+    },
+    "new_targeted_regressions": {
+      "tests": 48,
+      "initial_targeted_seconds": 48.343,
+      "result": "OK"
+    },
+    "compileall": "PASS",
+    "git_diff_check": "PASS",
+    "offline_reconstruction": "The actual-pack regression reconstructs TEST1 from retained v2 without network, builds TEST2, and checks exact ZIP SHA1/SHA256/bytes."
+  },
+  "before": {
+    "geometry_roots_examined": 6077,
+    "authored_rendered_faces_examined": 91045,
+    "generated_roots_without_authored_cuboid_uvs": 1275,
+    "special_display_bases_not_geometry_baked": 48,
+    "outside_uv_faces_retained": 30,
+    "bake_failing_faces": 10,
+    "bake_failing_models": 3,
+    "item_definitions_invalidated": 2,
+    "forced_translucent_outside_uv_faces": 0,
+    "opaque_image_short_circuits": 20
+  },
+  "after": {
+    "geometry_roots_examined": 6077,
+    "authored_rendered_faces_examined": 91045,
+    "generated_roots_without_authored_cuboid_uvs": 1275,
+    "special_display_bases_not_geometry_baked": 48,
+    "outside_uv_faces_retained": 30,
+    "bake_failing_faces": 0,
+    "bake_failing_models": 0,
+    "item_definitions_invalidated": 0,
+    "forced_translucent_outside_uv_faces": 10,
+    "opaque_image_short_circuits": 20
+  },
+  "independent_archive_verification": {
+    "verification": "Independent ZIP/JSON/Pillow checks without importing the patch or audit implementation. Not independent renderer execution.",
+    "test1_sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70",
+    "test2_sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779",
+    "bytes": 20433791,
+    "files": 5669,
+    "crc_valid": true,
+    "changed_entries": [
+      "assets/druid/models/druid_model/druid_staff.json",
+      "assets/modelengine/models/fx_shadow_slash_3/body.json",
+      "assets/modelengine/models/shark_muter_muter/head.json",
+      "pack.mcmeta"
+    ],
+    "new_files": 0,
+    "removed_files": 0,
+    "face_aliases_verified": 10,
+    "model_semantics_identical_after_restoring_only_alias_changes": true,
+    "unchanged_payloads": 5665,
+    "pngs_decoded_and_byte_identical": 2652,
+    "item_graphs_byte_identical": true,
+    "numeric_uv_geometry_and_animation_changes": false,
+    "minecraft_gpu_tested": false,
+    "material_classification_change": true,
+    "outside_sprite_uv_sampling_risk_retained": true
+  },
+  "preservation": {
+    "changed_entries": [
+      "assets/druid/models/druid_model/druid_staff.json",
+      "assets/modelengine/models/fx_shadow_slash_3/body.json",
+      "assets/modelengine/models/shark_muter_muter/head.json",
+      "pack.mcmeta"
+    ],
+    "unchanged_entry_payloads": 5665,
+    "all_original_pngs_byte_identical": 2652,
+    "animation_metadata_byte_identical": 182,
+    "unchanged_model_json_files": 2249,
+    "three_modified_models_semantically_identical_except_material_aliases_and_ten_face_slots": true,
+    "numeric_uvs_geometry_original_slots_and_item_graphs_preserved": true,
+    "new_fallbacks": false,
+    "material_classification_changed_on_faces": 10,
+    "original_outside_uv_faces_retained": 30
+  },
+  "publication": {
+    "verified": false,
+    "notice": "Filled after immutable Git publication and byte-for-byte authenticated download verification."
+  },
+  "acceptance": {
+    "test1_owner_reported_failure": true,
+    "test2_minecraft_client_tested": false,
+    "test2_gpu_rendering_tested": false,
+    "full_component_runtime_acceptance": false,
+    "custom_armor_emote_shader_port_complete": false,
+    "anonymous_hosting_or_client_delivery_tested": false,
+    "visual_edge_sampling_and_blending_test_pending": true
+  },
+  "operations": {
+    "panel_access": false,
+    "server_modified": false,
+    "hosting_updated": false,
+    "world_modified": false,
+    "automation_enabled": false
+  },
+  "limits": [
+    "Static bounds/control-flow reproduction from pinned third-party source and owner log, not Minecraft/GPU execution.",
+    "The ten repaired faces use a translucent material. PNG alpha, UVs and geometry are unchanged, but GPU sorting/blending and original outside-sprite edge sampling require a client test.",
+    "Out-of-range UVs are explicitly retained, including twenty faces on an opaque cosmetics texture that do not trigger this exception. No clamping, padding or guessed artwork.",
+    "Legacy armor/emote shader port, missing particle slots, missing sounds, old fallback artwork and unused-frame warnings remain unresolved and are not hidden.",
+    "No plugin, panel, server, hosting or world change; no FPS/loading or full-component acceptance claim."
+  ]
+}

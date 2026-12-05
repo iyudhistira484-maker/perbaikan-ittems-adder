@@ -1,0 +1,315 @@
+{
+  "operation": "targeted_26_3_translucency_bake_material_workaround",
+  "status": "LOCAL_TEST2_CANDIDATE_RUNTIME_PENDING",
+  "input_sha256_required": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70",
+  "resource_format": [
+    97,
+    1
+  ],
+  "modified_entries": [
+    "assets/druid/models/druid_model/druid_staff.json",
+    "assets/modelengine/models/fx_shadow_slash_3/body.json",
+    "assets/modelengine/models/shark_muter_muter/head.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "changes": [
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 21,
+      "face": "east",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 21,
+      "face": "west",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 22,
+      "face": "east",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 22,
+      "face": "west",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 23,
+      "face": "east",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 23,
+      "face": "west",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 24,
+      "face": "east",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "druid:druid_model/druid_staff",
+      "path": "assets/druid/models/druid_model/druid_staff.json",
+      "element": 24,
+      "face": "west",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "druid:druid_texture/blood_0",
+      "pixel_rectangle_before": [
+        74,
+        0,
+        129,
+        27
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/stone_sword.json"
+      ]
+    },
+    {
+      "model": "modelengine:fx_shadow_slash_3/body",
+      "path": "assets/modelengine/models/fx_shadow_slash_3/body.json",
+      "element": 0,
+      "face": "down",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "modelengine:entity/shadow_slash3",
+      "pixel_rectangle_before": [
+        0,
+        -32,
+        128,
+        128
+      ],
+      "image_size": [
+        128,
+        128
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/leather_horse_armor.json"
+      ]
+    },
+    {
+      "model": "modelengine:shark_muter_muter/head",
+      "path": "assets/modelengine/models/shark_muter_muter/head.json",
+      "element": 0,
+      "face": "south",
+      "old_slot": "#0",
+      "new_slot": "#ia26_3_bake_translucent_0",
+      "sprite": "modelengine:entity/shark_muter_muter",
+      "pixel_rectangle_before": [
+        64,
+        160,
+        76,
+        172
+      ],
+      "image_size": [
+        64,
+        64
+      ],
+      "item_definitions": [
+        "assets/minecraft/items/leather_horse_armor.json"
+      ]
+    }
+  ],
+  "new_material_aliases": 3,
+  "reclassified_faces": 10,
+  "unchanged_entry_payloads": 5665,
+  "unchanged_component_counts": {
+    "png_files": 2652,
+    "animation_metadata_files": 182,
+    "png_metadata_files": 183,
+    "ogg_files": 296,
+    "item_definition_files": 30,
+    "unchanged_model_json_files": 2249,
+    "shader_files": 6
+  },
+  "unchanged_payload_manifest_sha256": "6df3293077f2e41c5ae393c338d04631ae997fdcdeea065a39e454ae04b1804a",
+  "numeric_uvs_geometry_original_texture_slots_frames_timings_and_graphs_preserved": true,
+  "material_classification_changed": true,
+  "outside_uv_sampling_risk_retained": true,
+  "artwork_downscaled_cropped_padded_or_replaced": false,
+  "new_vanilla_fallbacks": false,
+  "before": {
+    "geometry_roots_examined": 6077,
+    "authored_rendered_faces_examined": 91045,
+    "generated_roots_without_authored_cuboid_uvs": 1275,
+    "special_display_bases_not_geometry_baked": 48,
+    "outside_uv_faces_retained": 30,
+    "bake_failing_faces": 10,
+    "bake_failing_models": 3,
+    "item_definitions_invalidated": 2,
+    "forced_translucent_outside_uv_faces": 0,
+    "opaque_image_short_circuits": 20
+  },
+  "after": {
+    "geometry_roots_examined": 6077,
+    "authored_rendered_faces_examined": 91045,
+    "generated_roots_without_authored_cuboid_uvs": 1275,
+    "special_display_bases_not_geometry_baked": 48,
+    "outside_uv_faces_retained": 30,
+    "bake_failing_faces": 0,
+    "bake_failing_models": 0,
+    "item_definitions_invalidated": 0,
+    "forced_translucent_outside_uv_faces": 10,
+    "opaque_image_short_circuits": 20
+  },
+  "layered_audit_result": "STATIC_MODEL_BAKE_FIX_CANDIDATE_WITH_LIMITATIONS",
+  "minecraft_client_tested_after_fix": false,
+  "full_component_runtime_acceptance": false,
+  "custom_armor_emote_shader_port_complete": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "panel_access_performed": false,
+  "world_files_modified": false,
+  "limits": [
+    "Static bounds/control-flow reproduction from pinned third-party source and owner log, not Minecraft/GPU execution.",
+    "The ten repaired faces use a translucent material. PNG alpha, UVs and geometry are unchanged, but GPU sorting/blending and original outside-sprite edge sampling require a client test.",
+    "Out-of-range UVs are explicitly retained, including twenty faces on an opaque cosmetics texture that do not trigger this exception. No clamping, padding or guessed artwork.",
+    "Legacy armor/emote shader port, missing particle slots, missing sounds, old fallback artwork and unused-frame warnings remain unresolved and are not hidden.",
+    "No plugin, panel, server, hosting or world change; no FPS/loading or full-component acceptance claim."
+  ],
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2652,
+    "png_metadata_files_checked": 182
+  },
+  "input": {
+    "filename": "ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "bytes": 20433137,
+    "sha1": "bab2b95d9986128d00e9bb69029955063b9ab1a7",
+    "sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70"
+  },
+  "offline_test1_reconstruction_used": false,
+  "output": {
+    "filename": "ItemsAdder-CLIENT-TEST2-26.3.zip",
+    "bytes": 20433791,
+    "sha1": "88b9cffcef96e1a652f8081381bcb20e803bf747",
+    "sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779"
+  },
+  "input_bytes_unchanged": true,
+  "crc_and_all_member_payloads_verified": true
+}

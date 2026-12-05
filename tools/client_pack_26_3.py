@@ -6,9 +6,12 @@ server upgrade, network, or credentials are needed to build/test this artifact.
 Keep every original PNG, model, animation, sound, font and legacy shader byte.
 Port only reviewed vanilla atlas paths and special-renderer item transforms.
 
-This is a local-test candidate, not full renderer/skill/shader acceptance. The
-six already-legacy armor/emote shader files are retained, NOT silently renamed
-onto the much broader modern entity pipeline; those effects remain unported.
+Historical TEST1 builder/auditor: the owner's later 26.3 log exposed material
+transparency-bounds failures this atlas/quad audit does NOT catch. Use
+client_bake_fix_26_3.py for the layered audit and TEST2 repair; TEST1 remains
+reconstructible for regression/rollback, not a runtime-accepted release.
+The six legacy armor/emote shader files are retained, NOT silently renamed
+onto the broader modern entity pipeline; those effects remain unported.
 """
 from __future__ import annotations
 

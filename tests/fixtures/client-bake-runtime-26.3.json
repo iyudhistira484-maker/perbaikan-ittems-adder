@@ -1,0 +1,49 @@
+{
+  "provenance": "Technical excerpts manually transcribed from the owner-provided 26.3 client log in this conversation. Username, UUID, server address, chat, auth errors and unrelated URLs are intentionally omitted.",
+  "client_version": "26.3",
+  "reload_time": "07:44:03",
+  "resource_manager_entries": ["vanilla", "vanilla", "file/ItemsAdder-CLIENT-TEST1-26.3.zip"],
+  "reported_archive_bytes_authenticated": false,
+  "failures_precede_first_server_connection": true,
+  "failures": [
+    {
+      "time": "07:44:11",
+      "item_definition": "minecraft:stone_sword",
+      "exception": "java.lang.IllegalArgumentException",
+      "message": "Cannot compute translucency out of bounds: [74, 0, 129, 27] in 128x128 image",
+      "pixel_rectangle": [74, 0, 129, 27],
+      "image_size": [128, 128]
+    },
+    {
+      "time": "07:44:11",
+      "item_definition": "minecraft:leather_horse_armor",
+      "exception": "java.lang.IllegalArgumentException",
+      "message": "Cannot compute translucency out of bounds: [0, -32, 128, 128] in 128x128 image",
+      "pixel_rectangle": [0, -32, 128, 128],
+      "image_size": [128, 128]
+    }
+  ],
+  "shared_stack_symbols": [
+    "com.mojang.blaze3d.platform.NativeImage.computeTransparency",
+    "net.minecraft.client.renderer.texture.SpriteContents.computeTransparency",
+    "net.minecraft.client.resources.model.cuboid.FaceBakery.computeMaterialTransparency",
+    "net.minecraft.client.resources.model.cuboid.FaceBakery.bakeQuad",
+    "net.minecraft.client.resources.model.cuboid.UnbakedCuboidGeometry.bake",
+    "net.minecraft.client.renderer.item.CuboidItemModelWrapper$Unbaked.bake",
+    "net.minecraft.client.renderer.item.RangeSelectItemModel$Unbaked.bake",
+    "net.minecraft.client.resources.model.ModelBakery.lambda$bakeModels$1"
+  ],
+  "retained_separate_warnings": {
+    "missing_sound_files": 10,
+    "unused_frame_index_3_sprites": [
+      "gluttony_evo:gluttony_evo_texture/death_charge_spin",
+      "reaper:reaper_texture/shadow_spin"
+    ],
+    "missing_particle_slots": true
+  },
+  "observed_atlas_sizes": {
+    "blocks": [8192, 4096, 2],
+    "items": [16384, 8192, 0]
+  },
+  "after_fix_client_test_available": false
+}
