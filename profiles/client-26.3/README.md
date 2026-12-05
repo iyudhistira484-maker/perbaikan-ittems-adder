@@ -1,6 +1,21 @@
-# Profil client Java 26.3 — TEST 2 dan rekonstruksi TEST 1
+# Profil client Java 26.3 — TEST3, TEST2 dan rekonstruksi TEST1
 
-## Terbaru: TEST 2, perbaikan kegagalan bake item
+## Terbaru: TEST3 — portal Envy Evolution tidak lagi diarahkan ke kertas
+
+**[ZIP, diagnosis dan cara tes TEST3](../../reports/CLIENT-ENVY-PORTAL-FIX.md)** · **[Builder/referensi pemulihan portal kedua versi](../client-skill-repairs/README.md)**.
+
+Tujuh leaf PAPER CMD 61011–61071 (langkah 10) masih memakai kertas vanilla pada TEST2. Model/PNG asli lengkap; fallback historis salah menilai `#missing` pada face nol-luas yang dilewati renderer. TEST3 mengembalikan tujuh mapping asli, tanpa mengubah model, PNG, UV, atlas, animasi atau workaround bake TEST2. Label pack membedakan hasil baru. **550 tes keseluruhan lulus, termasuk 35 regresi portal baru.**
+
+```sh
+.venv/bin/python tools/restore_envy_portals.py build --version 26.3 \
+  --output build/client-test3-rebuilt/ItemsAdder-CLIENT-TEST3-26.3.zip
+.venv/bin/python tools/restore_envy_portals.py audit --version 26.3 \
+  build/client-test3-rebuilt/ItemsAdder-CLIENT-TEST3-26.3.zip
+```
+
+Tanpa input, TEST2 direkonstruksi offline dari v2 terlebih dahulu. Jika tersedia, `--input` hanya menerima ZIP TEST2 persis. **TEST3 menggantikan TEST2, bukan ditumpuk.** Log TEST2 pemilik berikutnya tidak memuat exception bake TEST1, tetapi masih melaporkan skill seperti kertas. Uji visual setelah pemulihan portal belum ada; shader legacy dan warning lain masih terbuka.
+
+## TEST 2 — baseline perbaikan kegagalan bake item
 
 **[ZIP dan panduan TEST 2](../../reports/CLIENT-TEST2-26.3.md)** · [Receipt](../../deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip.report.json).
 

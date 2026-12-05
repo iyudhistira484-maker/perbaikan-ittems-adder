@@ -1,0 +1,19 @@
+{
+  "provenance": "Technical observations manually extracted from the owner-provided TEST2 log and report in this conversation; no username, UUID, server address, chat or unrelated authentication URLs retained.",
+  "owner_report": "Envious Whisper evolution-stage skill effects still look like paper; check both 1.21.11 and 26.3.",
+  "client_version_in_supplied_log": "26.3",
+  "reload_time": "08:52:32",
+  "resource_pack_filename_in_reload": "file/ItemsAdder-CLIENT-TEST2-26.3.zip",
+  "test2_model_bake_bounds_exceptions_in_supplied_log": false,
+  "atlas_creation_reached": true,
+  "selected_retained_warning": {
+    "model": "minecraft:envy_evo_model/crossbow_of_envious_evo",
+    "missing_slot": "particle",
+    "warning_is_not_proof_of_vanilla_paper_dispatch": true
+  },
+  "skill_item_material_and_cmd_observed_in_log": false,
+  "client_archive_checksum_authenticated": false,
+  "new_1_21_11_client_log_supplied": false,
+  "post_portal_restore_game_test_available": false,
+  "full_component_runtime_acceptance": false
+}

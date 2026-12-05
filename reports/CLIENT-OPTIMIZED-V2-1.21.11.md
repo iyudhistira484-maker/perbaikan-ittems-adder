@@ -1,6 +1,8 @@
 # OPTIMIZED v2 — perbaikan konflik atlas world Java 1.21.11
 
-**Gunakan ZIP v2 ini untuk menggantikan OPTIMIZED v1.** Log client yang dikirim pemilik membuktikan v1 masih menolak model blok meskipun loading terasa lebih ringan. Rekomendasi lama “tetap gunakan file yang sama” **sudah tidak berlaku**.
+**Pembaruan:** pemilik kemudian melaporkan skill Envious Whisper Evolution masih seperti kertas. Tujuh mapping portal v2 dipulihkan tanpa mengubah artwork dalam **[ENVYFIX 1.21.11](CLIENT-ENVY-PORTAL-FIX.md)**; gunakan hasil itu untuk uji terbaru. V2 di bawah tetap baseline historis dan input rekonstruksi. Pemasangan otomatis sudah dibatalkan pemilik, bukan masih menunggu setup panel.
+
+**Pada rilis ini v2 menggantikan OPTIMIZED v1.** Log client yang dikirim pemilik membuktikan v1 masih menolak model blok meskipun loading terasa lebih ringan. Rekomendasi lama “tetap gunakan file yang sama” **sudah tidak berlaku**.
 
 **[Unduh ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip](../deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip)**
 

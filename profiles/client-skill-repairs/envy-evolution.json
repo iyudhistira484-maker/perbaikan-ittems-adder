@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "scope": "Restore only seven Envy Evolution portal leaves; never change original models/textures or historical builders.",
+  "paper_definition": "assets/minecraft/items/paper.json",
+  "paper_before_sha256": "0cbe9ff59dd090e5585a2c95e54964b0a516139bf144f3653cf88f72b14ffb92",
+  "legacy_paper_model": "assets/minecraft/models/item/paper.json",
+  "legacy_paper_sha256": "01bd069804533aba1797834e9777370004ae312715d8cf86fd8ef5c299cae885",
+  "historical_substitutions": "reports/fallback-v1/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip.changes.csv",
+  "historical_reason": "unresolved_texture_variable on #missing; all of these references belong to zero-area sides skipped before texture lookup in both target renderers.",
+  "portals": [
+    {
+      "stage": 1,
+      "cmd": 61011.0,
+      "entry_index": 734,
+      "next_threshold_exclusive": 61021.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_1",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_1.json",
+      "model_sha256": "56c787287007ab8d714a1c6e77a9fd5b74ec4a15decf548d5e1ae803d59a28f3",
+      "sprite": "minecraft:envy_evo_texture/void_portal_1",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_1.png",
+      "png_sha256": "6f133b6eea13cd1c7de51d7c9c9a19dc215b4de63b1ea0fcd078524254440388",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_1.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 2,
+      "cmd": 61021.0,
+      "entry_index": 735,
+      "next_threshold_exclusive": 61031.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_2",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_2.json",
+      "model_sha256": "dd27d7a2f4c7dc40531de3d289b9af8da47ba0d8b8fa2dcc10c062ca81a2a36e",
+      "sprite": "minecraft:envy_evo_texture/void_portal_2",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_2.png",
+      "png_sha256": "aa9b340772fa3125074fb6a4d9fb2c26af9b7440174d1b80f7f7c06b0e1a7fa4",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_2.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 3,
+      "cmd": 61031.0,
+      "entry_index": 736,
+      "next_threshold_exclusive": 61041.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_3",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_3.json",
+      "model_sha256": "ddde787dcee46e936dca98d4e4714ba902db3c96b3d9b9255ff28813ac43e267",
+      "sprite": "minecraft:envy_evo_texture/void_portal_3",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_3.png",
+      "png_sha256": "9db0eef4de38192018ba01bd74c424a7198bc2dff3d549c6d2d6c45949bad60f",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_3.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 4,
+      "cmd": 61041.0,
+      "entry_index": 737,
+      "next_threshold_exclusive": 61051.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_4",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_4.json",
+      "model_sha256": "d7203c2a12767da5fcd415b7b7b2569c49df96b2e4fad1b38dc589d133db429e",
+      "sprite": "minecraft:envy_evo_texture/void_portal_4",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_4.png",
+      "png_sha256": "20673f57c2dad105abcf5aaa33fab230fb66fb32e1265469a6fc568148d6d9dd",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_4.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 5,
+      "cmd": 61051.0,
+      "entry_index": 738,
+      "next_threshold_exclusive": 61061.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_5",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_5.json",
+      "model_sha256": "fd061a11d0a50fbd300f003ce5571f3f9b50b3a64da7f7673ed6e60e92be8cd6",
+      "sprite": "minecraft:envy_evo_texture/void_portal_5",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_5.png",
+      "png_sha256": "35d23883762d625c9e4976f39f9ada8129c1a3c21bffdb471d8a62324ba4142d",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_5.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 6,
+      "cmd": 61061.0,
+      "entry_index": 739,
+      "next_threshold_exclusive": 61071.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_6",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_6.json",
+      "model_sha256": "6a30c70d6574e4a7a7539adcf92a6a19b8bbe93e9a7b70df133262f21719add8",
+      "sprite": "minecraft:envy_evo_texture/void_portal_6",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_6.png",
+      "png_sha256": "dfd40904d55c03e2d48bc9b0b43b7edcbf9bb4587433aad592a04ab3957028ba",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_6.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    },
+    {
+      "stage": 7,
+      "cmd": 61071.0,
+      "entry_index": 740,
+      "next_threshold_exclusive": 100019.0,
+      "model": "minecraft:envy_evo_model/dimensional_portal_7",
+      "model_path": "assets/minecraft/models/envy_evo_model/dimensional_portal_7.json",
+      "model_sha256": "169158ad4c57f2586749d8d298f00b6a6b99f5449396164423089a3c532f1be5",
+      "sprite": "minecraft:envy_evo_texture/void_portal_7",
+      "png_path": "assets/minecraft/textures/envy_evo_texture/void_portal_7.png",
+      "png_sha256": "4d0fcb5f0ae79c335dfddb84ea6fd8138f13422828f87e4b84b259e395d877f7",
+      "source_model_path": "ItemsAdder/contents/sɪɴs ᴏғ ᴇɴᴠʏ ᴇᴠᴏ/resourcepack/assets/minecraft/models/envy_evo_model/dimensional_portal_7.json",
+      "geometry_elements": 3,
+      "authored_faces": 18,
+      "rendered_faces": 6,
+      "skipped_zero_area_missing_slot_faces": 12,
+      "png_size": [
+        128,
+        128
+      ]
+    }
+  ],
+  "geometry_reference": {
+    "1.21.11": {
+      "repository": "rrrRex1024/minecraft-1-21-11-source",
+      "commit": "fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18",
+      "path": "net/minecraft/client/renderer/block/model/SimpleUnbakedGeometry.java",
+      "git_blob": "1e37b578a3e4e9b2d50002122ba467bf85f1bc64",
+      "sha256": "816dc7d006acd13321280fc9ef2ec74c6cc1e05126b5e928183a9ab2a2775697",
+      "bytes": 2979,
+      "retained_gzip": "geometry-1.21.11.java.gz",
+      "gzip_sha256": "e257c0d70b38dda286261e89c6ce7ee0b353f2fa2e49b68c23f42472c618c646"
+    },
+    "26.3": {
+      "repository": "0khs/minecraft_source_26.3",
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "path": "net/minecraft/client/resources/model/cuboid/UnbakedCuboidGeometry.java",
+      "git_blob": "a105370835d78c167adcdbf35e0052a51ac157a2",
+      "sha256": "ee175fcba7d4117dba63923d4fc3c035d127137c53ca904b657cd3aea54e22a8",
+      "bytes": 3470,
+      "reuse_bundle": "profiles/client-26.3/reference/runtime-sources.json.gz"
+    }
+  },
+  "source_limit": "Verified third-party source mirrors, not authenticated Mojang client execution.",
+  "owner_fixture": "tests/fixtures/client-envy-paper-runtime.json",
+  "owner_fixture_sha256": "ee8dc2d317f107059df654d9befb8b38632d0dc328d27c921fd01ee03a589199"
+}

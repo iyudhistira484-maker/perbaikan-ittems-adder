@@ -1,6 +1,8 @@
 # CLIENT TEST 2 — perbaikan kegagalan bake item Java 26.3
 
-**Ganti TEST 1 dengan TEST 2 untuk percobaan berikutnya.** Log client pemilik membuktikan TEST 1 gagal membangun dua definisi item. Ini perbaikan terarah terhadap error tersebut, **bukan klaim semua komponen sudah sempurna**.
+**Pembaruan setelah tes pemilik:** log TEST2 reload 08:52:32 tidak lagi memuat exception bounds/item-bake TEST1, tetapi skill Envious Whisper Evolution masih dilaporkan seperti kertas. Tujuh mapping portal yang salah kemudian dipulihkan di **[TEST3 (dan ENVYFIX 1.21.11)](CLIENT-ENVY-PORTAL-FIX.md)**. Gunakan TEST3 untuk uji terbaru; angka/receipt TEST2 di bawah tetap historis.
+
+**Pada rilis ini TEST2 menggantikan TEST1.** Log client pemilik membuktikan TEST 1 gagal membangun dua definisi item. Ini perbaikan terarah terhadap error tersebut, **bukan klaim semua komponen sudah sempurna**.
 
 **[Unduh ItemsAdder-CLIENT-TEST2-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/31bda461d76e74ccb095feae4b5279fb6e806fee/deliverables/ItemsAdder-CLIENT-TEST2-26.3.zip)** — pack client lengkap, **20.433.791 byte / 5.669 file**, resource format **97.1**, khusus **Minecraft Java 26.3**. Bukan ZIP `SERVER-FILES`, bukan patch tambahan yang ditumpuk di atas TEST 1.
 
@@ -87,11 +89,11 @@ Ini menampilkan bagian model, **tidak menjalankan seluruh skill/animasi server**
 
 ## Yang tetap belum selesai
 
-- Belum ada hasil Minecraft/GPU pemilik untuk **TEST 2**. Visual, blending, animasi, seluruh skill, performa dan delivery server belum diterima.
+- Pemilik sudah mengirim log **TEST2**: exception bounds TEST1 tidak ada pada log tersebut, tetapi skill portal masih kertas. Ini bukti parsial, bukan penerimaan visual, blending, animasi, seluruh skill, performa atau delivery. Lihat pemulihan TEST3 di atas; agent tetap tidak menjalankan Minecraft/GPU.
 - Shader armor/emote legacy tetap unbound/unported. Ini tugas terpisah dari exception bake item yang sekarang teridentifikasi.
 - Sepuluh rujukan sound hilang, warning particle, dua unused-frame warning dan artwork/fallback lama tidak diperbaiki oleh patch ini. Tidak ada file/frame yang dihapus untuk membersihkan log.
 - Error autentikasi Realms, window minimized dan pesan update plugin bukan akar exception pembacaan tekstur tersebut; tidak ada perubahan akun/launcher/security/plugin untuk mengatasinya.
-- Atlas items pada log TEST 1 **16384×8192×0**, blocks **8192×4096×2**. Ini observasi TEST 1, bukan hasil ukur TEST 2; tidak ada janji FPS/VRAM/loading membaik.
+- Atlas items pada log TEST 1 **16384×8192×0**, blocks **8192×4096×2**. Ukuran yang sama juga muncul pada log TEST2 berikutnya; bukan pengukuran performa. Tidak ada janji FPS/VRAM/loading membaik.
 - Otomasi panel tetap dibatalkan; `enabled:false`. Sumber ItemsAdder, hosting, server dan world tidak diubah.
 
 ## Identitas / rekonstruksi offline
