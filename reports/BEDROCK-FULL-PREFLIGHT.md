@@ -6,7 +6,30 @@
 
 **Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap baru menambahkan **15 kandidat generated-item dengan ikon asli** pada 923 kandidat linker sebelumnya: **938 kandidat regular gabungan**. Ada pula **4 rig worn armor pemain / 16 rute set-slot** dan **15 definisi registrasi berbentuk source API Geyser**, belum JAR atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** masih pending. Semua output tetap bahan integrasi internal, bukan full pack siap pasang; tidak ada substitusi putih/fullbright/vanilla atau pemotongan model untuk menyembunyikan bagian yang belum ditangani.
 
-[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt terbaru: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
+[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
+
+## Sumber ModelEngine dari `main` kini tersedia
+
+Pada pemeriksaan `main` commit **`ed882010d282cd22a3f3dd505cc82b151c2c5f6a`**, ditemukan **[`archive-2026-12-05T101828Z.tar.gz`](../archive-2026-12-05T101828Z.tar.gz)**. Arsip 15.548.358 byte diambil melalui Git, diverifikasi Git blob/SHA256, dan dipertahankan byte-identik pada branch kerja. Ini berbeda dari tautan MediaFire sebelumnya yang tidak berhasil diunduh; bukan klaim isi kedua arsip sama.
+
+| Sumber baru yang diperiksa | Jumlah |
+|---|---:|
+| Proyek `.bbmodel` / kelompok ModelEngine TEST5 bernama sama | **312 / 312** |
+| Konteks generated item-piece Java yang terkait | **1.124**, bukan 1.124 entity utuh |
+| Bone / cuboid sumber | **1.737 / 4.379** |
+| Klip animasi / keyframe | **818 / 29.650** |
+| Entri PNG embedded, tidak harus unik | **632** |
+| Kandidat native atau registrasi baru dari pemeriksaan ini | **0** |
+
+**Permintaan sumber blueprint sudah teratasi. Jangan meminta ulang archive ini, kedua arsip ItemsAdder atau ZIP client lama.** Arsip dibaca tanpa ekstraksi; path/link/duplikasi dibatasi. Nested folder Unicode dan struktur group Blockbench 5 ditangani. Semua data asli tetap dalam arsip, bukan diubah menjadi rig tebakan.
+
+**TEST5 tetap baseline visual.** Dibanding seluruh PNG pack, 7 entri byte-identik, 602 sama hasil decode RGBA8 saja, 23 tidak sama dengan full image mana pun. Pembatasan ke kelompok Java yang sama menghasilkan **563 match / 69 belum match**, termasuk **22 entri yang dirujuk face blueprint**. Ini bukan 69 PNG hilang; ada entry editor/companion yang tidak dipakai face. Tidak ada overwrite atau pemilihan texture hanya berdasarkan nama/pixel di kelompok lain. Metadata warna/UV/material tetap perlu pemeriksaan.
+
+**59 animator UUID tidak ada pada outliner, 49 pasangan channel/waktu duplikat dan 4 marker timeline** dicatat sebagai kebutuhan review semantics, bukan otomatis error yang dibuang. Duplikat terdiri dari 39 data-points identik dan 10 berbeda. Interpolasi asli (linear/catmullrom/step/bezier) tetap utuh; tidak ada retarget berdasarkan nama, deduplikasi, pengubahan kurva atau eksekusi script.
+
+Bukti: [pin sumber](../profiles/bedrock-geyser-full/blueprint-source.json) · [audit rinci](bedrock-modelengine.blueprint-audit.json.gz) · [receipt 38 tes intake](bedrock-blueprint-source-verification.json) · [temuan runtime/sumber terkini](bedrock-runtime-source-audit.json) · [reproduksi](../profiles/bedrock-geyser-full/README.md#sumber-modelengine-baru-dari-main-permintaan-blueprint-sudah-terpenuhi). **38 tes / 161,056 detik** lulus, termasuk input eksplisit/offline identik dengan jaringan diblokir. Pemeriksaan TAR/ZIP terpisah **36,945 detik** mencocokkan payload serta 1.124 item-piece/leaf graph tanpa mengimpor tool intake. **828 tes pada bagian equipment tetap hasil historis**, tidak dijalankan ulang pada langkah intake ini.
+
+Source availability bukan exporter, runtime entity bridge, mapping/JAR atau penerimaan renderer. **938 kandidat / 1.270 konteks regular pending / 23 special tetap tidak berubah.** Tidak ada perubahan Java, `main`, plugin live, panel atau otomasi.
 
 ## Verifikasi versi, tanpa mengklaim telah memeriksa JAR live
 

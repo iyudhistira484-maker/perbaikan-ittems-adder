@@ -2,7 +2,7 @@
 
 ## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
 
-**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline empat tahap](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Hasil ikon/armor/API source](reports/bedrock-equipment-stage.json) · [Receipt terbaru: 828 tes](reports/bedrock-equipment-verification.json).
+**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline empat tahap](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Hasil ikon/armor/API source](reports/bedrock-equipment-stage.json) · [Receipt equipment: 828 tes](reports/bedrock-equipment-verification.json) · [Sumber ModelEngine baru: 312 blueprint](profiles/bedrock-geyser-full/README.md#sumber-modelengine-baru-dari-main-permintaan-blueprint-sudah-terpenuhi).
 
 Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
 
@@ -14,7 +14,13 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Belum ada `.mcpack` atau mapping Geyser siap pakai.** **1.270 konteks regular + 23 occurrence special** masih pending, termasuk 26 generated vanilla yang belum mendapat adapter. Dye/potion runtime, shade=false dan signed/overscan geometry tidak diganti putih/fullbright atau dipotong sebagian. Warna ikon dyeable, slot/camera dan worn rig, state/fallback Geyser, font/UI/efek, clock global serta material/alpha cutoff/glint/mip/GPU parity tetap perlu integrasi dan uji native. Arsip internal bukan full pack dan tidak diserahkan sebagai hasil siap pakai.
 
-**828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+**Pada milestone equipment, 828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+
+### Sumber ModelEngine baru sudah ditemukan dan diperiksa
+
+`main` commit **`ed882010`** menambahkan **[`archive-2026-12-05T101828Z.tar.gz`](archive-2026-12-05T101828Z.tar.gz)**: **312 `.bbmodel`, 1.737 bone, 818 klip animasi, 29.650 keyframe, 632 entri PNG tertanam**. Seluruh 312 kelompok ModelEngine TEST5 memiliki blueprint bernama sama; sumber disimpan byte-identik pada branch kerja. **Permintaan upload blueprint sudah terpenuhi**, tidak perlu meminta arsip yang sama lagi.
+
+[Temuan sumber/runtime diperbarui](reports/bedrock-runtime-source-audit.json) · [Audit sumber rinci](reports/bedrock-modelengine.blueprint-audit.json.gz) · [Receipt intake: 38 tes](reports/bedrock-blueprint-source-verification.json). **38 tes baru lulus**, termasuk rekonstruksi offline identik; 828 tes equipment tetap bukti historis, bukan klaim suite penuh baru telah dijalankan. Audit TAR/ZIP terpisah mencocokkan 1.124 item-piece/leaf graph. **Ini belum konversi atau registrasi native baru**: perbedaan tekstur, animator UUID dan waktu keyframe dicatat tanpa overwrite, retarget atau penghapusan. Jumlah kandidat/pending di atas tidak berubah. Tidak ada perubahan `main`, pack Java, atau server.
 
 ## Rilis Java terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 
@@ -147,7 +153,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam 639 regresi tahap Java (tetap termasuk dalam 828 tes repository terbaru), bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam 639 regresi tahap Java (tetap termasuk dalam suite 828 tes milestone equipment), bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 

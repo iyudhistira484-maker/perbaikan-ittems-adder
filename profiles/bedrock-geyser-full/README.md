@@ -9,7 +9,7 @@
 - [Laporan geometri](../../reports/bedrock-geometry-stage.json) · [Indeks model](../../reports/bedrock-geometry-model-index.json.gz) · [Receipt tahap geometri](../../reports/bedrock-geometry-verification.json)
 - [Laporan texture/frame/controller](../../reports/bedrock-texture-stage.json) · [Indeks texture/binding](../../reports/bedrock-texture-index.json.gz) · [Receipt tahap texture: 733 tes](../../reports/bedrock-texture-verification.json)
 - [Laporan linker attachable](../../reports/bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](../../reports/bedrock-attachable-index.json.gz) · [Receipt historis linker: 777 tes](../../reports/bedrock-attachable-verification.json)
-- [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt terkini: 828 tes](../../reports/bedrock-equipment-verification.json)
+- [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
 ## Acuan versi
@@ -36,6 +36,40 @@ Input eksplisit hanya menerima **TEST5 Java 26.3** dengan SHA256:
 `0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81`
 
 Tanpa `--input`, builder armor merekonstruksi TEST5 offline dari v2 yang tetap disimpan di repository. Source dibaca, bukan ditimpa. Pengujian memblokir socket pada kedua jalur build dan memastikan hasil input eksplisit/offline identik.
+
+## Sumber ModelEngine baru dari `main`: permintaan blueprint sudah terpenuhi
+
+Pemilik menambahkan **[`archive-2026-12-05T101828Z.tar.gz`](../../archive-2026-12-05T101828Z.tar.gz)** pada commit `main` **`ed882010d282cd22a3f3dd505cc82b151c2c5f6a`**. File diambil melalui Git, **bukan mengklaim unduhan MediaFire berhasil**. Arsip asli 15.548.358 byte disimpan byte-identik pada branch kerja, dengan [pin sumber/policy](blueprint-source.json); `main` dan sumber Java tidak diubah. File ini adalah **input pemilik**, bukan output pack atau duplikasi hasil build.
+
+**312 proyek `.bbmodel` cocok berdasarkan nama dengan seluruh 312 kelompok ModelEngine / 1.124 konteks item-piece TEST5.** Data asli memuat **1.737 bone, 4.379 cuboid, 818 klip, 29.650 keyframe, dan 632 entri PNG tertanam**. Angka PNG menghitung entri proyek, bukan jumlah artwork unik. Tidak perlu meminta ulang folder blueprints, kedua arsip ItemsAdder, atau ZIP client yang sama.
+
+[`audit_bedrock_blueprints.py`](../../tools/audit_bedrock_blueprints.py) adalah **intake/audit sumber, belum exporter native**. Ia membaca TAR tanpa ekstraksi, membatasi ukuran/depth, menolak path traversal/link/duplikasi, dan mendukung folder Unicode serta group definitions Blockbench 5. Path texture eksternal tidak dibuka; expression/NBT/timeline diperlakukan sebagai data dan tidak dijalankan. Arsip asli tetap menyimpan seluruh field/PNG/animasi, termasuk yang tidak dipakai atau perlu ditinjau.
+
+```sh
+# Baca TEST5 eksplisit. Output harus baru.
+.venv/bin/python tools/audit_bedrock_blueprints.py \
+  --input build/bedrock-conversion/source/ItemsAdder-CLIENT-TEST5-26.3.zip \
+  --output build/bedrock-work/modelengine.blueprint-audit.json.gz
+
+# Atau rekonstruksi TEST5 offline dari v2 yang tetap disimpan:
+.venv/bin/python tools/audit_bedrock_blueprints.py \
+  --output build/bedrock-work-offline/modelengine.blueprint-audit.json.gz
+```
+
+Output `.blueprint-audit.json.gz` berisi provenance/hash, hierarchy UUID, metadata tekstur, ringkasan setiap klip, semua konteks item-piece sumber dan diagnostic pointer. **Exit 0 berarti audit input selesai, bukan full-conversion PASS.** `.mcpack`/`.zip` dan penimpaan output ditolak. Tidak ada geometri/controller/registrasi baru dari tool ini.
+
+Hasil durable: [audit rinci](../../reports/bedrock-modelengine.blueprint-audit.json.gz) · [receipt pemeriksaan sumber](../../reports/bedrock-blueprint-source-verification.json) · [pembaruan temuan runtime/sumber](../../reports/bedrock-runtime-source-audit.json).
+
+### Perbedaan sumber tidak disembunyikan
+
+- Terhadap seluruh TEST5: **7 entri PNG byte-identik**, **602 hanya sama pixel RGBA8 hasil decode**, **23 tidak punya full-image match**. Kesamaan pixel bukan kesamaan file/metadata warna atau bukti UV tepat.
+- Jika dibatasi ke PNG yang benar-benar dirujuk **kelompok Java yang sama**, **563 entri cocok dan 69 belum cocok**; **22 dari 69** dirujuk face yang dideklarasikan di blueprint. Ini **bukan 69 file PNG hilang**: sebagian entri adalah artwork editor/companion yang tidak dirujuk face. Tidak ada substitusi berdasarkan nama mirip atau match pada kelompok lain. TEST5 tetap baseline visual, tanpa overwrite/crop/downscale otomatis.
+- **59 animator** menunjuk UUID bone yang tidak ada pada outliner proyeknya; **49 pasangan channel/waktu duplikat** tetap dicatat (**39 dengan data points identik, 10 berbeda**). Bukan otomatis dinyatakan rusak: semantics loader/plugin perlu ditinjau. Nama bone tidak dipakai untuk menebak retarget; keyframe tidak dihapus.
+- Interpolasi: **15.899 linear, 13.709 catmullrom, 41 step, 1 bezier**. Ada **4 marker timeline** yang membutuhkan runtime integration, tidak dieksekusi atau dianggap Molang yang siap dimainkan.
+
+**38 tes intake lulus / 161,056 detik**, termasuk hasil input eksplisit versus rekonstruksi offline byte-identik dengan socket diblokir. Audit terpisah **36,945 detik**, tanpa mengimpor tool baru, membaca TAR/ZIP mentah dan mencocokkan 312 proyek, 632 PNG, 818 klip serta **1.124 model item/leaf graph**. Suite penuh 828 pada milestone equipment adalah **bukti historis**; tidak dijalankan ulang atau diklaim sebagai suite 866 pada langkah intake ini.
+
+**Kendala upload sumber ModelEngine teratasi; full port belum selesai.** Kecocokan nama bukan bukti rig/UV/runtime parity. **938 kandidat, 1.270 konteks regular pending dan 23 special tetap tidak berubah** sampai exporter/bridge/entity-state/tint, adapter lain, registrasi terkompilasi dan uji native selesai. Tidak ada pemasangan/plugin/server yang diubah.
 
 ## Menjalankan tahap geometri
 
