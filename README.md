@@ -2,7 +2,7 @@
 
 ## Baru: ZIP resource pack client 26.3 dulu — TEST 1
 
-**Klarifikasi pemilik: buat pack seperti v2, tetapi versi 26.3 dulu; bukan upgrade server sekarang.** **[Unduh ZIP client TEST 1](deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip)** · **[Cara uji, perubahan dan batasan](reports/CLIENT-TEST1-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
+**Klarifikasi pemilik: buat pack seperti v2, tetapi versi 26.3 dulu; bukan upgrade server sekarang.** **[Unduh ZIP client TEST 1](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip)** · **[Cara uji, perubahan dan batasan](reports/CLIENT-TEST1-26.3.md)** · [Build ulang offline](profiles/client-26.3/README.md).
 
 Dibangun langsung dari **OPTIMIZED v2 yang sudah bekerja**, bukan dari ZIP sumber server lama. Tidak perlu output generator baru atau runtime Paper/ItemsAdder 26.3 untuk **membuat/mencoba pack client secara lokal**. Pack mempertahankan 30 graph item / 2.316 rentang CMD v2, bukan mapping named `item_model` source bundle yang berbeda.
 

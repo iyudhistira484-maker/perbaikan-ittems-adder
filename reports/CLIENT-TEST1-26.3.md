@@ -4,7 +4,7 @@
 
 ## Unduh dan coba
 
-**[Unduh ItemsAdder-CLIENT-TEST1-26.3.zip](../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip)** — ZIP client lengkap, **20.433.137 byte / 5.669 file**. Bukan ZIP `SERVER-FILES`, bukan patch yang harus ditumpuk dengan v2.
+**[Unduh ItemsAdder-CLIENT-TEST1-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip)** — ZIP client lengkap, **20.433.137 byte / 5.669 file**. Bukan ZIP `SERVER-FILES`, bukan patch yang harus ditumpuk dengan v2.
 
 1. Buka **Minecraft Java 26.3**. Jangan gunakan ZIP ini sebagai pack 1.20.1, 1.21.11, atau 26.4 RC.
 2. Masukkan ZIP tanpa diekstrak ke folder `resourcepacks` client, lewat **Options → Resource Packs → Open Pack Folder**.

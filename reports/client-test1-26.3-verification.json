@@ -200,7 +200,12 @@
     "world_files_changed": false
   },
   "publication": {
-    "verified": false,
-    "notice": "Full ZIP will be retained at its immutable publication commit; current tree retains the input, references, builder, tests and receipts for offline reconstruction."
+    "verified": true,
+    "immutable_commit": "5148cf11003244e6e9b93a23f5e02f9e7531f5ba",
+    "git_blob": "14652632c7d39850297703f4e5531d07479a06fa",
+    "url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "github_api_blob_bytes_equal_delivered_zip": true,
+    "anonymous_download_or_client_delivery_tested": false,
+    "current_tree_binary_storage": "ZIP remains in immutable Git history; current tree keeps a download descriptor plus the original v2, compact references, builder, tests and all sidecars for offline reconstruction. No original release ZIP removed."
   }
 }

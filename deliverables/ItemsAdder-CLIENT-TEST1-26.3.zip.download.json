@@ -1,0 +1,19 @@
+{
+  "artifact": "ItemsAdder-CLIENT-TEST1-26.3.zip",
+  "kind": "standalone-client-resource-pack-local-test-candidate",
+  "minecraft_version": "26.3",
+  "resource_format": [
+    97,
+    1
+  ],
+  "bytes": 20433137,
+  "sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70",
+  "sha1": "bab2b95d9986128d00e9bb69029955063b9ab1a7",
+  "immutable_commit": "5148cf11003244e6e9b93a23f5e02f9e7531f5ba",
+  "git_blob": "14652632c7d39850297703f4e5531d07479a06fa",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip",
+  "rebuild_command": ".venv/bin/python tools/client_pack_26_3.py build --output build/client-test1-rebuilt/ItemsAdder-CLIENT-TEST1-26.3.zip",
+  "rebuild_requires_server_or_network": false,
+  "runtime_certified": false,
+  "custom_armor_emote_shader_port_complete": false
+}

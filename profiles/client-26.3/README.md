@@ -4,6 +4,8 @@
 
 Ini **pack client mandiri**, sesuai klarifikasi pemilik: “buat pack kaya tadi, tapi versi 26.3 dulu”. Tidak memerlukan server 26.3/generator baru untuk dibangun. Profil `java-26.3` yang lama adalah migrasi **sumber server** dengan named `item_model`, bukan input build ini. Jangan mencampur kedua mapping.
 
+ZIP lengkap disimpan pada [commit rilis immutable `5148cf1`](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip). [Descriptor unduhan](../../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip.download.json) dan seluruh sidecar tetap ada di tree ini. Binary 20 MB tidak diduplikasi lagi di checkout agar tetap dalam batas penyimpanan; ZIP v2 asli tetap tersedia dan build ulang di bawah tidak memerlukan Git history/jaringan.
+
 ## Build ulang offline
 
 Dari root repo, gunakan Python 3.11+ dan dependensi di `requirements-dev.txt`:
