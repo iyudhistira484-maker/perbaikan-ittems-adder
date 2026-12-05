@@ -1,0 +1,542 @@
+{
+  "result": "FOUR_STATIC_WORN_ARMOR_SETS_BRIDGED_EIGHT_ICON_PNGS_STILL_MISSING_RUNTIME_PENDING",
+  "previous_head": "251c95ab51e6f3fadb5773cc872fe22de068689c",
+  "working_branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "latest_main_checked": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+  "outputs": {
+    "1.21.11": {
+      "filename": "ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+      "bytes": 20459823,
+      "sha1": "a8a1a22898928b6d8d8af19e99b1b7a5b317adfd",
+      "sha256": "f02b09676569f6f2819e4da335ad6b07ac505d3ab230d8b2b261cb487faa9a1f"
+    },
+    "26.3": {
+      "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+      "bytes": 20467595,
+      "sha1": "2e4e8850d0d03d1963d47681f3536a3ece23c839",
+      "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81"
+    }
+  },
+  "owner_decision": {
+    "question_id": "armor_problem_location",
+    "selected_option_id": "both",
+    "option": "Keduanya",
+    "description": "Periksa dan perbaiki tampilan di badan serta ikon yang aset aslinya tersedia."
+  },
+  "evidence_manifest": "profiles/client-armor-repair/review.json",
+  "evidence_manifest_sha256": "db51db3f7cd4d7c686b6019427c0b8db6f2e8f3c5ed56328428b0f76b8a12d8b",
+  "reference_bundle_sha256": "8e0b335e7c6b3870f97ad81fe0290d94e3b19bd135ac90c4a73761ff181c743c",
+  "source_searches": {
+    "build/armor-repair/main-generated-1.zip": {
+      "bytes": 20476488,
+      "sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6",
+      "entries": 5632,
+      "icon_name_matches": [],
+      "armor_texture_paths": []
+    },
+    "archive-2026-12-03T153809Z.tar.gz": {
+      "bytes": 16573420,
+      "sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
+      "entries": 4022,
+      "icon_name_matches": [],
+      "armor_texture_paths": [
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_2.png",
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_1.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_2.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_1.png"
+      ]
+    },
+    "build/weapon-restore/latest-main-source.tar.gz": {
+      "bytes": 16574012,
+      "sha256": "a5bd38c4c046218dac0ca5e5f7521867ea43e841f242343c3f0af630af0173bc",
+      "entries": 4022,
+      "icon_name_matches": [],
+      "armor_texture_paths": [
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_2.png",
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_1.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_2.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_1.png"
+      ]
+    }
+  },
+  "inventory_result": {
+    "available_null_darkness_icons_retained": 8,
+    "absent_dracula_starlight_icons_remaining": 8,
+    "inventory_icons_newly_restored": 0,
+    "new_or_substitute_artwork": false
+  },
+  "tests": {
+    "targeted": {
+      "command": ".venv/bin/python -m unittest discover -s tests -p 'test_*armor*.py' -v",
+      "tests": 55,
+      "seconds": 138.406,
+      "result": "OK",
+      "log_sha256": "782ba2614e73b525d520e6cd2feca5b375bb07efd4aa7f2a5f72e634b7a76ce9"
+    },
+    "full_suite": {
+      "command": ".venv/bin/python -m unittest discover -s tests",
+      "tests": 639,
+      "seconds": 580.146,
+      "result": "OK",
+      "log_sha256": "48ace4cf42a480478de9ab530f2d4864e2974a4bfca9871626dd75324f948f39"
+    },
+    "compileall": "PASS",
+    "git_diff_check": "PASS",
+    "offline_reconstruction": "Actual-pack tests prohibit socket.socket and rebuild both from retained v2; explicit-input CLI and test builds match exact byte/SHA256/SHA1 outputs.",
+    "compiler": {
+      "receipt": "reports/client-armor-glsl-verification.json.gz",
+      "sha256": "363e150bb2a13b298d17f487554a2b84e9d6eca6180757bedeb62722ed09f263",
+      "target_pipeline_configurations": 95,
+      "unique_define_shader_pairs": 66,
+      "compiled_linked_pairs_including_vanilla_controls": 132,
+      "non_armor_pairs_with_token_identical_preprocessing": 58,
+      "result": "PASS",
+      "new_active_uniform_or_sampler_interface": false,
+      "minecraft_gpu_execution": false
+    }
+  },
+  "environment": {
+    "python": "3.11.2",
+    "zlib": "1.2.13"
+  },
+  "independent_verification": {
+    "method": "Independent zipfile/json/hashlib/Pillow verification; imports no builder/auditor/repair manifest.",
+    "results": {
+      "1.21.11": {
+        "filename": "ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+        "bytes": 20459823,
+        "sha256": "f02b09676569f6f2819e4da335ad6b07ac505d3ab230d8b2b261cb487faa9a1f",
+        "sha1": "a8a1a22898928b6d8d8af19e99b1b7a5b317adfd",
+        "files": 5670,
+        "original_payloads_byte_identical_except_label": 5660,
+        "original_payloads_removed": 0,
+        "new_paths": [
+          "assets/ia_armor_repair/shaders/include/armor_bridge.glsl",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png",
+          "assets/minecraft/equipment/leather.json",
+          "assets/minecraft/shaders/core/entity.fsh",
+          "assets/minecraft/shaders/core/entity.vsh",
+          "assets/minecraft/shaders/core/rendertype_outline.fsh"
+        ],
+        "original_pixels_copied_without_resampling": 106496,
+        "all_pngs_verified_and_decoded": 2648,
+        "all_original_models_item_graphs_animations_pngs_sounds_shaders_identical": true,
+        "vanilla_horse_and_baby_layers_untouched": true,
+        "eight_missing_icon_fallbacks_retained": true,
+        "zip_crc_and_json_valid": true,
+        "minecraft_gpu_execution": false
+      },
+      "26.3": {
+        "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+        "bytes": 20467595,
+        "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+        "sha1": "2e4e8850d0d03d1963d47681f3536a3ece23c839",
+        "files": 5678,
+        "original_payloads_byte_identical_except_label": 5668,
+        "original_payloads_removed": 0,
+        "new_paths": [
+          "assets/ia_armor_repair/shaders/include/armor_bridge.glsl",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png",
+          "assets/minecraft/equipment/leather.json",
+          "assets/minecraft/shaders/core/entity.fsh",
+          "assets/minecraft/shaders/core/entity.vsh",
+          "assets/minecraft/shaders/core/rendertype_outline.fsh"
+        ],
+        "original_pixels_copied_without_resampling": 106496,
+        "all_pngs_verified_and_decoded": 2656,
+        "all_original_models_item_graphs_animations_pngs_sounds_shaders_identical": true,
+        "vanilla_horse_and_baby_layers_untouched": true,
+        "eight_missing_icon_fallbacks_retained": true,
+        "zip_crc_and_json_valid": true,
+        "minecraft_gpu_execution": false
+      }
+    }
+  },
+  "results": {
+    "1.21.11": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+        "bytes": 20430119,
+        "sha1": "8e9e7137f6f363e1fffb76f37d3556f1a6c0fe96",
+        "sha256": "697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03"
+      },
+      "before": {
+        "worn_sets_routed": 0,
+        "equipped_slots_covered": 0,
+        "original_inventory_icons_retained": 8,
+        "missing_icon_fallbacks_retained": 8,
+        "restored_inventory_icons": 0
+      },
+      "after": {
+        "worn_sets_routed": 4,
+        "equipped_slots_covered": 16,
+        "original_inventory_icons_retained": 8,
+        "missing_icon_fallbacks_retained": 8,
+        "restored_inventory_icons": 0
+      },
+      "new_resources": {
+        "assets/ia_armor_repair/shaders/include/armor_bridge.glsl": {
+          "bytes": 5213,
+          "sha256": "97ac846e8e30cee3a82bdba1ceb82653bda32873c7342cab85b6ee37e01109b2"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png": {
+          "bytes": 18647,
+          "sha256": "15e58dace1283ba2db8935417a926de9cad69b914ea50e0e40ca30f72d8d67b1"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png": {
+          "bytes": 260,
+          "sha256": "f456aa6d6dab197f008848ef34384859e6da4f6033afa9e28ae8842e2d7934b9"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png": {
+          "bytes": 5593,
+          "sha256": "88674cadfe139474a507deae353dbe59c6b8702017e6e81f0a97ad44e6c559f9"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png": {
+          "bytes": 262,
+          "sha256": "ad7b0637930653f2d40fb1d9c95d96679314293e10daba42bfeb93817cfd3ee9"
+        },
+        "assets/minecraft/equipment/leather.json": {
+          "bytes": 844,
+          "sha256": "03ca77fe681ef9dc1c75b18398f1be589a49317b8e3343049a2ae0acad71ef54"
+        },
+        "assets/minecraft/shaders/core/entity.fsh": {
+          "bytes": 1407,
+          "sha256": "4db72e964a434e18ea43de7fd63bfd1a2850ec08bc60b7577c0eddd7b7719dc2"
+        },
+        "assets/minecraft/shaders/core/entity.vsh": {
+          "bytes": 1598,
+          "sha256": "f824b77d0a0343da1cb1c41569e4223350d51039066d56a0a9bbe029063be40c"
+        },
+        "assets/minecraft/shaders/core/rendertype_outline.fsh": {
+          "bytes": 420,
+          "sha256": "32130af4ca4cdd5e1363b60ca4fc69179ea3676d98fabd625a1a1c67c3e5cdf1"
+        }
+      },
+      "preservation": {
+        "modified_entries": [
+          "pack.mcmeta"
+        ],
+        "added_entries": [
+          "assets/ia_armor_repair/shaders/include/armor_bridge.glsl",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png",
+          "assets/minecraft/equipment/leather.json",
+          "assets/minecraft/shaders/core/entity.fsh",
+          "assets/minecraft/shaders/core/entity.vsh",
+          "assets/minecraft/shaders/core/rendertype_outline.fsh"
+        ],
+        "removed_entries": [],
+        "unchanged_original_payloads": 5660,
+        "all_original_payloads_except_label_sha256": "904888d1a6c3c97efaf48f56b4a7bbb3a8c42a5f03cbe034083c9c89711146ca",
+        "unchanged_components": {
+          "original_pngs": 2644,
+          "models": 2252,
+          "png_metadata": 183,
+          "animation_metadata": 182,
+          "item_definitions": 30,
+          "legacy_shader_files": 6,
+          "ogg_files": 296
+        },
+        "all_original_geometry_uvs_png_alpha_animation_frame_timing_bytes_preserved": true,
+        "all_item_graphs_cmd_thresholds_and_controls_preserved": true,
+        "weapon_envy_atlas_world_test2_fixes_preserved": true
+      },
+      "pixel_validation": {
+        "method": "Complete decoded-pixel comparisons and source-driven CPU nearest-sampling oracle; not shader execution.",
+        "copied_original_pixels_compared": 106496,
+        "custom_set_pixels_routed": 65536,
+        "vanilla_leather_pixels_routed": 8192,
+        "baseline_outline_pixels_routed": 8192,
+        "original_images_resampled_to_make_carriers": false,
+        "all_complete_original_atlases_preserved": true
+      },
+      "weapon_summary": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 2,
+        "unresolved_rendered_faces": 0,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "envy_summary": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "projection_notice": "Only the four exact verified new shader files are excluded from the unchanged historical model/atlas/world/bake auditors. All textures/equipment/models remain. Historical shader and armor-limit fields apply to the projection, not this bridge. Actual new shaders must also pass the separate compiler verification.",
+      "glsl_receipt": "reports/client-armor-glsl-verification.json.gz#/versions/1.21.11",
+      "rendering_summary": {
+        "atlas": {
+          "known_atlases": 15,
+          "global_sprite_ids": 5639,
+          "cross_atlas_colliding_sprite_ids": 0,
+          "missing_atlas_sources": 0,
+          "effective_blockstate_definitions": 1168,
+          "block_model_roots": 2136,
+          "effective_item_definitions": 1505,
+          "regular_item_model_roots": 4023,
+          "special_base_roots": 64,
+          "unique_model_roots_examined": 5631,
+          "model_bodies_resolved": 5819,
+          "pack_item_definitions": 30,
+          "pack_cmd_ranges": 2316,
+          "rejected_block_model_roots": 0,
+          "mixed_atlas_item_model_roots": 0,
+          "item_definitions_with_mixed_atlas_leaves": 0,
+          "roots_with_missing_quad_dependencies": 0,
+          "retained_particle_slot_or_sprite_warnings": 1244,
+          "resolved_particle_icons_by_atlas": {
+            "blocks": 2353,
+            "items": 2034
+          }
+        },
+        "world": {
+          "block_families": 6,
+          "state_count": 1918,
+          "unmapped_states": 0,
+          "ambiguous_states": 0,
+          "states_with_dependency_findings": 0,
+          "vanilla_model_bodies_read": 29
+        },
+        "bake": null
+      }
+    },
+    "26.3": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-TEST4-26.3.zip",
+        "bytes": 20437148,
+        "sha1": "d2a399c27f9c7496d750e2419049dec9efe72457",
+        "sha256": "57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736"
+      },
+      "before": {
+        "worn_sets_routed": 0,
+        "equipped_slots_covered": 0,
+        "original_inventory_icons_retained": 8,
+        "missing_icon_fallbacks_retained": 8,
+        "restored_inventory_icons": 0
+      },
+      "after": {
+        "worn_sets_routed": 4,
+        "equipped_slots_covered": 16,
+        "original_inventory_icons_retained": 8,
+        "missing_icon_fallbacks_retained": 8,
+        "restored_inventory_icons": 0
+      },
+      "new_resources": {
+        "assets/ia_armor_repair/shaders/include/armor_bridge.glsl": {
+          "bytes": 5213,
+          "sha256": "97ac846e8e30cee3a82bdba1ceb82653bda32873c7342cab85b6ee37e01109b2"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png": {
+          "bytes": 18647,
+          "sha256": "15e58dace1283ba2db8935417a926de9cad69b914ea50e0e40ca30f72d8d67b1"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png": {
+          "bytes": 260,
+          "sha256": "f456aa6d6dab197f008848ef34384859e6da4f6033afa9e28ae8842e2d7934b9"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png": {
+          "bytes": 5593,
+          "sha256": "88674cadfe139474a507deae353dbe59c6b8702017e6e81f0a97ad44e6c559f9"
+        },
+        "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png": {
+          "bytes": 262,
+          "sha256": "ad7b0637930653f2d40fb1d9c95d96679314293e10daba42bfeb93817cfd3ee9"
+        },
+        "assets/minecraft/equipment/leather.json": {
+          "bytes": 1065,
+          "sha256": "7857066f2c1f03027a524bd4edeea51f03925dc73b5d19d813bc14a9879f1b09"
+        },
+        "assets/minecraft/shaders/core/entity.fsh": {
+          "bytes": 2946,
+          "sha256": "3cbdcc49e84a8b9f42472d97b77fb5f01777125da912322e4a0a1cc3430526b6"
+        },
+        "assets/minecraft/shaders/core/entity.vsh": {
+          "bytes": 2491,
+          "sha256": "074f5fb6167c382b600a6f0073c4c0e769690986311f6773699c3e8a8f0201a0"
+        },
+        "assets/minecraft/shaders/core/rendertype_outline.fsh": {
+          "bytes": 565,
+          "sha256": "20f3b090b249f166831d81079b62cf5f2416365d6d2ac858c56c0b96394aad08"
+        }
+      },
+      "preservation": {
+        "modified_entries": [
+          "pack.mcmeta"
+        ],
+        "added_entries": [
+          "assets/ia_armor_repair/shaders/include/armor_bridge.glsl",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid/legacy_overlay.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy.png",
+          "assets/ia_armor_repair/textures/entity/equipment/humanoid_leggings/legacy_overlay.png",
+          "assets/minecraft/equipment/leather.json",
+          "assets/minecraft/shaders/core/entity.fsh",
+          "assets/minecraft/shaders/core/entity.vsh",
+          "assets/minecraft/shaders/core/rendertype_outline.fsh"
+        ],
+        "removed_entries": [],
+        "unchanged_original_payloads": 5668,
+        "all_original_payloads_except_label_sha256": "3f380466a43e0767656491cabe8cb8cac2e75c05daa8cccabfb0e1af329e1692",
+        "unchanged_components": {
+          "original_pngs": 2652,
+          "models": 2252,
+          "png_metadata": 183,
+          "animation_metadata": 182,
+          "item_definitions": 30,
+          "legacy_shader_files": 6,
+          "ogg_files": 296
+        },
+        "all_original_geometry_uvs_png_alpha_animation_frame_timing_bytes_preserved": true,
+        "all_item_graphs_cmd_thresholds_and_controls_preserved": true,
+        "weapon_envy_atlas_world_test2_fixes_preserved": true
+      },
+      "pixel_validation": {
+        "method": "Complete decoded-pixel comparisons and source-driven CPU nearest-sampling oracle; not shader execution.",
+        "copied_original_pixels_compared": 106496,
+        "custom_set_pixels_routed": 65536,
+        "vanilla_leather_pixels_routed": 8192,
+        "baseline_outline_pixels_routed": 8192,
+        "original_images_resampled_to_make_carriers": false,
+        "all_complete_original_atlases_preserved": true
+      },
+      "weapon_summary": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 2,
+        "unresolved_rendered_faces": 0,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "envy_summary": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "projection_notice": "Only the four exact verified new shader files are excluded from the unchanged historical model/atlas/world/bake auditors. All textures/equipment/models remain. Historical shader and armor-limit fields apply to the projection, not this bridge. Actual new shaders must also pass the separate compiler verification.",
+      "glsl_receipt": "reports/client-armor-glsl-verification.json.gz#/versions/26.3",
+      "rendering_summary": {
+        "atlas": {
+          "known_atlases": 12,
+          "global_sprite_ids": 5326,
+          "cross_atlas_colliding_sprite_ids": 0,
+          "missing_atlas_sources": 0,
+          "effective_blockstate_definitions": 1288,
+          "block_model_roots": 2603,
+          "effective_item_definitions": 1658,
+          "regular_item_model_roots": 4208,
+          "special_base_roots": 48,
+          "unique_model_roots_examined": 6134,
+          "model_bodies_resolved": 6338,
+          "full_material_object_slots_parsed": 166,
+          "pack_item_definitions": 30,
+          "pack_cmd_ranges": 2316,
+          "rejected_block_model_roots": 0,
+          "mixed_atlas_item_model_roots": 0,
+          "roots_with_missing_quad_dependencies": 0,
+          "retained_particle_slot_or_sprite_warnings": 1244
+        },
+        "world": {
+          "target_summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+          "block_families": 6,
+          "state_count": 2118,
+          "failed_state_count": 0,
+          "blocks": [
+            {
+              "block": "brown_mushroom_block",
+              "state_count": 64,
+              "failed_state_count": 0,
+              "failure_examples": []
+            },
+            {
+              "block": "chorus_plant",
+              "state_count": 64,
+              "failed_state_count": 0,
+              "failure_examples": []
+            },
+            {
+              "block": "fire",
+              "state_count": 512,
+              "failed_state_count": 0,
+              "failure_examples": []
+            },
+            {
+              "block": "mushroom_stem",
+              "state_count": 64,
+              "failed_state_count": 0,
+              "failure_examples": []
+            },
+            {
+              "block": "note_block",
+              "state_count": 1350,
+              "failed_state_count": 0,
+              "failure_examples": []
+            },
+            {
+              "block": "red_mushroom_block",
+              "state_count": 64,
+              "failed_state_count": 0,
+              "failure_examples": []
+            }
+          ]
+        },
+        "bake": {
+          "geometry_roots_examined": 6086,
+          "authored_rendered_faces_examined": 92979,
+          "generated_roots_without_authored_cuboid_uvs": 1275,
+          "special_display_bases_not_geometry_baked": 48,
+          "outside_uv_faces_retained": 30,
+          "bake_failing_faces": 0,
+          "bake_failing_models": 0,
+          "item_definitions_invalidated": 0,
+          "forced_translucent_outside_uv_faces": 10,
+          "opaque_image_short_circuits": 20
+        }
+      }
+    }
+  },
+  "publication": {
+    "verified": false,
+    "pending": "Immutable release and authenticated Git blob download comparison"
+  },
+  "acceptance": {
+    "owner_post_fix_visual_test": false,
+    "agent_minecraft_execution": false,
+    "gpu_execution": false,
+    "full_component_runtime_acceptance": false,
+    "all_icons_restored": false,
+    "emissive_optifine_effects_ported": false,
+    "legacy_emote_shader_ported": false,
+    "custom_set_specific_glowing_cutout_restored": false,
+    "live_owner_item_dye_and_equippable_components_observed": false
+  },
+  "operations": {
+    "panel_access": false,
+    "server_or_plugin_modified": false,
+    "hosting_updated": false,
+    "world_or_inventory_modified": false,
+    "automation_enabled": false
+  },
+  "limits": [
+    "This is a client-only compatibility bridge for minecraft:leather equipment, with the four original RGB dye selectors. Worn-item CMD is not available to the shader. An ordinary leather item dyed to one of those exact four colors also selects that set, as in the legacy color scheme.",
+    "Four main worn armor sets (Null, Darkness, Dracula, Starlight) are routed. Eight available Null/Darkness inventory icons remain unchanged. Eight absent Dracula/Starlight icon PNGs remain explicit vanilla fallbacks; no new icons or borrowed artwork are claimed.",
+    "All original PNGs/models/UVs/CMD graphs/animation metadata/sound/particle/font/legacy shader bytes are retained. Four new carrier PNGs copy complete existing atlas and target vanilla pixels at integer offsets, without resampling. The bridge changes sampling, not model geometry or original image pixels.",
+    "Every reviewed armor tile has one frame and no vanilla-shader emissive flag. Unknown/multi-frame layouts are refused, not silently frozen. Existing OptiFine/emissive sidecars remain intact, but their mod-dependent effects and the legacy emote shader are not ported by this repair.",
+    "Ordinary leather keeps its separate dyed base and undyed overlay passes. Horse armor and 26.3 baby equipment layers remain target vanilla. Custom set-specific glowing/outline cutouts are not recoverable from the outline color stream; the baseline vanilla leather alpha masks are preserved there instead of sampling an entire carrier as one skin.",
+    "The target entity code keeps lightmap, per-face lighting, fog, trim and 26.3 glint/OIT logic. Source review, GLSL compilation and CPU pixel-routing checks are not Minecraft/GPU acceptance. Shader mods, actual equipped item components, glowing outlines and skill/cosmetic rendering still need an owner client test.",
+    "Previous axe/hoe, Envy, world/atlas and TEST2 bake fixes are retained. Missing Avarice Evolution 2 stays hoe per owner choice; 152 historical fallback ranges remain. TEST2's out-of-sprite UV/sorting risks remain.",
+    "No server/plugin/hosting/panel/world/inventory edits, installation, iazip or restart. Automation remains disabled. This pack does not change an item's equippable asset_id or dye component."
+  ]
+}

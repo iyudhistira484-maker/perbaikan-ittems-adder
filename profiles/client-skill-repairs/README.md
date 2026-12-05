@@ -1,6 +1,8 @@
 # Perbaikan skill dan senjata — client 1.21.11 dan 26.3
 
-## Terbaru: dua senjata tersedia diperbaiki, Evo2 tetap menunggu model asli
+**Pack terkini:** [ARMORFIX 1.21.11 / TEST5 26.3](../../reports/CLIENT-ARMOR-FIX.md), dengan [builder armor terpisah](../client-armor-repair/README.md). Mempertahankan seluruh perbaikan senjata/portal di bawah; builder historis tidak diubah.
+
+## Baseline senjata: dua model tersedia diperbaiki, Evo2 tetap menunggu sumber asli
 
 **[Unduh WEAPONFIX 1.21.11 / TEST4 26.3, bukti dan cara tes](../../reports/CLIENT-WEAPON-FIX.md)** · [Manifest model/bukti dan pilihan pemilik](axe-hoe.json) · [Receipt verifikasi](../../reports/client-weapon-verification.json).
 

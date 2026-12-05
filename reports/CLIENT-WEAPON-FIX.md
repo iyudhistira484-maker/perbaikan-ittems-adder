@@ -1,5 +1,7 @@
 # Perbaikan kapak/hoe vanilla — Doombringer Ultimate dan Avarice Evolution
 
+**Pembaruan:** kandidat client terkini adalah **[ARMORFIX 1.21.11 / TEST5 26.3](CLIENT-ARMOR-FIX.md)**. Perbaikan senjata/portal di bawah dipertahankan persis; WEAPONFIX/TEST4 tetap baseline immutable untuk rekonstruksi/rollback.
+
 ## Unduh pengganti lengkap
 
 | Client | File | Baseline |

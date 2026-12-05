@@ -1,6 +1,21 @@
-# Profil client Java 26.3 — TEST4, TEST3, TEST2 dan rekonstruksi TEST1
+# Profil client Java 26.3 — TEST5 dan rekonstruksi baseline sebelumnya
 
-## Terbaru: TEST4 — Doombringer Ultimate dan Avarice Evolution
+## Terbaru: TEST5 — armor di badan dan audit ikon
+
+**[ZIP, bukti, batasan dan cara tes](../../reports/CLIENT-ARMOR-FIX.md)** · [Build offline kedua versi dan compiler](../client-armor-repair/README.md).
+
+Penghubung berbasis dye memulihkan jalur texture badan **Null, Darkness, Dracula, Starlight**. Delapan ikon asli Null/Darkness tetap; **delapan PNG ikon Dracula/Starlight hilang dan masih vanilla**. Hanya label pack lama berubah, 9 resource ditambahkan; semua PNG/model/UV/animasi/CMD dan perbaikan lama utuh.
+
+```sh
+.venv/bin/python tools/repair_client_armor.py build --version 26.3 \
+  --output build/client-test5-rebuilt/ItemsAdder-CLIENT-TEST5-26.3.zip
+.venv/bin/python tools/repair_client_armor.py audit --version 26.3 \
+  build/client-test5-rebuilt/ItemsAdder-CLIENT-TEST5-26.3.zip
+```
+
+Tanpa `--input`, TEST4 direkonstruksi offline dari v2. **639 tes lulus**, termasuk 55 regresi baru. Shader aktual juga dikompilasi/link untuk varian target termasuk glint/OIT; tidak ada uji Minecraft/GPU. Mask outline tetap baseline vanilla, emissive mod/emote dan ikon hilang belum dipulihkan. TEST5 **menggantikan**, bukan ditumpuk di atas TEST4. Tidak ada perubahan server/panel/hosting/world.
+
+## TEST4 — baseline Doombringer Ultimate dan Avarice Evolution
 
 **[ZIP, bukti, keputusan Evo2 dan cara tes](../../reports/CLIENT-WEAPON-FIX.md)** · [Build offline kedua versi](../client-skill-repairs/README.md).
 
@@ -125,6 +140,6 @@ Identitas, jumlah, Git blob, ukuran dan SHA-256 berada di [`reference/sources.js
 
 **Agent belum menjalankan Minecraft/GPU; pemilik mencoba TEST 1 / 26.3 dan log berikutnya membuktikan kegagalan bake transparansi.** Bagian di atas dan [panduan TEST 2](../../reports/CLIENT-TEST2-26.3.md) menjelaskan perbaikannya. Penerimaan runtime setelah patch belum tercapai; hasil atlas-only TEST 1 tidak cukup untuk menerima rendering.
 
-Enam shader armor/emote legacy tetap byte-identik tetapi tidak dipakai pipeline vanilla 26.3 yang diperiksa. Port shader itu belum selesai; sengaja tidak diaktifkan dengan rename berisiko ke `core/entity`. Ini belum terbukti sebagai penyebab ikon senjata ungu-hitam. Warning particle/sound/artwork lama tetap terbuka. Lihat [panduan utama](../../reports/CLIENT-TEST1-26.3.md) sebelum mencoba.
+Pada baseline TEST1–TEST4, enam shader armor/emote legacy tetap byte-identik tetapi tidak dipakai pipeline vanilla 26.3 yang diperiksa. TEST5 menambah penghubung armor yang dibatasi dan diverifikasi compiler, bukan rename shader legacy ke `core/entity`; emote/efek lain serta penerimaan runtime tetap terbuka. Ini belum terbukti sebagai penyebab ikon senjata ungu-hitam. Warning particle/sound/artwork lama tetap terbuka. Lihat [panduan utama](../../reports/CLIENT-TEST1-26.3.md) sebelum mencoba.
 
 Tidak ada perubahan server, world, hosting atau request automation. Runtime/generator server baru baru dibutuhkan untuk integrasi/migrasi server berikutnya, **bukan untuk menghasilkan kandidat client ini**.
