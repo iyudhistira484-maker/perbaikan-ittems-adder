@@ -2,6 +2,8 @@
 
 **Nomor versi sudah diterima; tidak perlu mengulang perintah versi atau mengunggah blueprint lagi.** Ini tindak lanjut pemeriksaan compatibility, **bukan `.mcpack`, plugin siap pasang, atau bukti penerimaan runtime**.
 
+**Pembaruan setelah milestone ini:** pemilik mengunggah **`ModelEngine-4.0.6.jar` ke `main` commit `3b49fff`**. [Audit binary aktual](MODELENGINE-R406.md) kini memverifikasi hash dan 18 type API terpilih, termasuk generic tracker dan parser yang berbeda. **Jangan meminta ulang JAR tersebut.** Halaman/receipt di bawah merekam tahap sebelum upload; Geyser JAR masih belum ada dalam upload yang diperiksa.
+
 ## Yang diketahui dari pemilik
 
 | Komponen | Bukti yang diberikan |
@@ -16,7 +18,7 @@ Lihat [observasi pemilik yang dinormalisasi](../../profiles/bedrock-geyser-full/
 
 Awalan `dad26db` cocok dengan source acuan yang **sudah** dipin: `dad26db885a0a5ef53f244a4e1b635b5f275d7a2`. Console pemilik tidak mencetak seluruh 40 karakter itu. Ini kecocokan **laporan versi dengan source**, bukan autentikasi hash JAR terpasang. `Java: 26.3` pada `/geyser version` adalah versi protokol yang didukung; **bukan** bukti Paper atau JVM server sudah di-upgrade. `No updates available` juga bukan tes pack.
 
-`target.json` dan receipt geometri/display terdahulu sengaja **tidak ditulis ulang**. Mereka dipin oleh builder deterministik dan merekam bukti yang tersedia pada saat milestone itu dibuat. Label source `2.12.1-SNAPSHOT` tetap benar walaupun versi distribusi dilaporkan sebagai `2.12.1-b1318`. **Untuk intake runtime saat ini gunakan `runtime-observation.json` dan qualifier baru**, bukan field unknown-build pada receipt historis.
+`target.json` dan receipt geometri/display terdahulu sengaja **tidak ditulis ulang**. Mereka dipin oleh builder deterministik dan merekam bukti yang tersedia pada saat milestone itu dibuat. Label source `2.12.1-SNAPSHOT` tetap benar walaupun versi distribusi dilaporkan sebagai `2.12.1-b1318`. **Untuk identitas console gunakan `runtime-observation.json` dan qualifier ini**, bukan field unknown-build pada receipt historis. Untuk salinan ModelEngine yang kemudian diunggah, gunakan [referensi binary R4.0.6 aktual](../../profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json).
 
 ## Mengapa kontrak R4.1.0 tidak boleh langsung dipakai
 
@@ -76,7 +78,7 @@ Tes qualifier meliputi observasi tepat, pemisahan protokol/JVM, kedua bentuk API
 
 [Receipt tes dan audit preservasi](../../reports/bedrock-runtime-qualification-verification.json) · [Evidence](../../reports/bedrock-runtime-qualification-evidence.json.gz).
 
-**Yang masih memerlukan bukti binary:** bentuk API R4.0.6 aktual dan hash salinan JAR. Output versi yang sudah diberikan cukup untuk identitas yang dilaporkan; mengulangnya tidak menjawab pertanyaan ABI tersebut.
+**Pada milestone ini** bentuk API R4.0.6 dan hash salinan JAR masih diperlukan. **Permintaan itu kini terpenuhi** oleh upload `main`; [audit langsung](MODELENGINE-R406.md) menyimpan hash dan 18 API surfaces beserta generic signatures. Tidak perlu mengulang upload/perintah versi. Autentikasi vendor, instalasi aktual, binary Geyser serta semantics/runtime tetap belum dibuktikan.
 
 **Yang masih memerlukan implementasi/uji terpisah:** producer/transport Geyser, lifecycle viewer, Java display interpolation, modifier, native materials/clock/rendering/performa, geometry holds dan sistem item/armor/UI/particle/audio lainnya. Source Geyser acuan tetap tidak menyediakan translator Java `item_display`; mencocokkan binary atau mendaftarkan Bedrock custom entity tidak menambahkan translator itu.
 

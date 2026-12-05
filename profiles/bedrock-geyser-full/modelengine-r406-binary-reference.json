@@ -1,0 +1,3269 @@
+{
+  "absent_modern_api_types": [
+    "com/ticxo/modelengine/api/model/render/DisplayBone",
+    "com/ticxo/modelengine/api/model/render/DisplayBone$BoneData",
+    "com/ticxo/modelengine/api/utils/math/Transform"
+  ],
+  "limits": {
+    "binary_is_owner_supplied_not_authenticated_by_inspector": true,
+    "class_headers_and_generic_signatures_are_not_method_implementation_semantics": true,
+    "do_not_request_this_modelengine_jar_or_versions_or_blueprints_again": true,
+    "fixture_tests_are_not_modelengine_implementations": true,
+    "full_conversion_complete": false,
+    "geyser_binary_supplied_in_this_main_upload": false,
+    "geyser_source_commit_already_matches_owner_report": true,
+    "live_installation_authorized": false,
+    "main_branch_modified": false,
+    "native_client_tested": false,
+    "only_selected_public_api_surface_is_verified": true,
+    "plugin_classes_loaded_or_jar_executed": false,
+    "plugin_implementation_or_binary_bodies_vendored": false,
+    "server_modified": false
+  },
+  "observed_contract_facts": {
+    "bone_layout": "DisplayRenderer.Bone, with a single ItemStack tracker per bone; not DisplayBone/BoneData",
+    "bone_model_tracker_generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/bukkit/inventory/ItemStack;>;",
+    "bone_step_tracker_generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+    "both_left_and_right_quaternion_trackers_present": true,
+    "brightness_and_glow_color_are_integer_trackers": true,
+    "full_update_argument_is_bukkit_player_not_uuid": true,
+    "java_17_classfile_label_is_not_a_server_jvm_or_minecraft_version_observation": true,
+    "model_item_is_not_an_integer_model_hash_or_cmd": true,
+    "native_packet_interpolation_or_viewer_lifecycle_semantics_not_inferred_from_types": true,
+    "r4_0_4_layout_match_does_not_mean_identical_complete_r4_0_4_api": true,
+    "register_model_parser_descriptor": "(Ljava/util/function/Predicate;Lcom/ticxo/modelengine/api/model/render/ModelRendererParser;)V",
+    "register_model_parser_takes_parser_instance_not_r4_1_0_supplier": true,
+    "render_parsers_is_present_in_r4_0_6_unlike_old_r4_0_4_doc_tree": true,
+    "render_visibility_glowing_are_boolean_trackers": true,
+    "signed_nonuniform_scale_must_not_be_averaged": true,
+    "step_tracker_is_boolean_not_integer_interpolation_duration": true
+  },
+  "public_api_surface": {
+    "com/ticxo/modelengine/api/ModelEngineAPI": {
+      "bytes": 17596,
+      "fields": [],
+      "generic_signature": null,
+      "interface": false,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/NMSHandler;",
+          "generic_signature": null,
+          "name": "getNMSHandler",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/entity/EntityHandler;",
+          "generic_signature": null,
+          "name": "getEntityHandler",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/network/NetworkHandler;",
+          "generic_signature": null,
+          "name": "getNetworkHandler",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/interaction/InteractionTracker;",
+          "generic_signature": null,
+          "name": "getInteractionTracker",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/mount/MountPairManager;",
+          "generic_signature": null,
+          "name": "getMountPairManager",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/mount/MountControllerTypeRegistry;",
+          "generic_signature": null,
+          "name": "getMountControllerTypeRegistry",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/AnimationHandlerRegistry;",
+          "generic_signature": null,
+          "name": "getAnimationHandlerRegistry",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/AnimationPropertyRegistry;",
+          "generic_signature": null,
+          "name": "getAnimationPropertyRegistry",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/vfx/VFXUpdater;",
+          "generic_signature": null,
+          "name": "getVFXUpdater",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "createModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "createModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "createModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "createModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getOrCreateModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "getOrCreateModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;Ljava/util/function/Supplier;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Ljava/util/UUID;Ljava/util/function/Supplier<Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "getOrCreateModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;Ljava/util/function/Supplier;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Ljava/util/UUID;Ljava/util/function/Supplier<Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "getOrCreateModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Z",
+          "generic_signature": null,
+          "name": "isModeledEntity",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/String;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": null,
+          "name": "createActiveModel",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": "(Ljava/lang/String;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;>;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "name": "createActiveModel",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": null,
+          "name": "createActiveModel",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;>;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "name": "createActiveModel",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;)Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;",
+          "generic_signature": null,
+          "name": "createPriorityHandler",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;)Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;",
+          "generic_signature": null,
+          "name": "createStateMachineHandler",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": null,
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/vfx/VFX;>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer;Ljava/util/function/Function;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lorg/bukkit/entity/Entity;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/vfx/VFX;>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/vfx/VFX;Lcom/ticxo/modelengine/api/vfx/render/VFXRenderer;>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/vfx/VFX;>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Ljava/util/function/Consumer;Ljava/util/function/Function;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/vfx/VFX;>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/vfx/VFX;Lcom/ticxo/modelengine/api/vfx/render/VFXRenderer;>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/entity/Entity;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": null,
+          "name": "getVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": null,
+          "name": "getVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": null,
+          "name": "getVFX",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/String;)Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;",
+          "generic_signature": null,
+          "name": "getBlueprint",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(IZ)V",
+          "generic_signature": null,
+          "name": "setRenderCanceled",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Z",
+          "generic_signature": null,
+          "name": "isRenderCanceled",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/event/Event;)V",
+          "generic_signature": null,
+          "name": "callEvent",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)I",
+          "generic_signature": null,
+          "name": "getPlayerProtocolVersion",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "name": "createModeledEntityImpl",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/model/ActiveModel;Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;>;)Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "name": "createActiveModelImpl",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Ljava/util/function/Function;Ljava/util/function/Consumer;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Ljava/util/function/Function<Lcom/ticxo/modelengine/api/vfx/VFX;Lcom/ticxo/modelengine/api/vfx/render/VFXRenderer;>;Ljava/util/function/Consumer<Lcom/ticxo/modelengine/api/vfx/VFX;>;)Lcom/ticxo/modelengine/api/vfx/VFX;",
+          "name": "createVFXImpl",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/util/UUID;)Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getDisguiseRelayOrDefault",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;)Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;",
+          "generic_signature": null,
+          "name": "getPriorityHandler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;)Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;",
+          "generic_signature": null,
+          "name": "getStateMachineHandler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/util/UUID;)I",
+          "generic_signature": null,
+          "name": "playerProtocolVersion",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/Set;",
+          "generic_signature": "()Ljava/util/Set<Ljava/lang/Integer;>;",
+          "name": "getRenderCanceled",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/config/ConfigManager;",
+          "generic_signature": null,
+          "name": "getConfigManager",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/google/gson/Gson;",
+          "generic_signature": null,
+          "name": "getGson",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/scheduling/PlatformScheduler;",
+          "generic_signature": null,
+          "name": "getScheduler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/ModelRegistry;",
+          "generic_signature": null,
+          "name": "getModelRegistry",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/generator/ModelGenerator;",
+          "generic_signature": null,
+          "name": "getModelGenerator",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/keyframe/KeyframeTypeRegistry;",
+          "generic_signature": null,
+          "name": "getKeyframeTypeRegistry",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/keyframe/data/KeyframeReaderRegistry;",
+          "generic_signature": null,
+          "name": "getKeyframeReaderRegistry",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/script/ScriptReaderRegistry;",
+          "generic_signature": null,
+          "name": "getScriptReaderRegistry",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorRegistry;",
+          "generic_signature": null,
+          "name": "getBoneBehaviorRegistry",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/ticker/DualTicker;",
+          "generic_signature": null,
+          "name": "getTicker",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/ModelUpdaters;",
+          "generic_signature": null,
+          "name": "getModelUpdaters",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/EntityDataTrackers;",
+          "generic_signature": null,
+          "name": "getDataTrackers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/CompatibilityManager;",
+          "generic_signature": null,
+          "name": "getCompatibilityManager",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/menu/ScreenManager;",
+          "generic_signature": null,
+          "name": "getScreenManager",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/ModelEngineAPI;",
+          "generic_signature": null,
+          "name": "getAPI",
+          "public": true,
+          "static": true
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/ModelEngineAPI",
+      "public": true,
+      "sha256": "24aff57d4ccbcbc43778662f4e72733946a6f49a2a8b42afc3105c3a64451a0d",
+      "superclass": "org/bukkit/plugin/java/JavaPlugin"
+    },
+    "com/ticxo/modelengine/api/entity/BaseEntity": {
+      "bytes": 5148,
+      "fields": [],
+      "generic_signature": "<T:Ljava/lang/Object;>Ljava/lang/Object;Lcom/ticxo/modelengine/api/utils/data/io/DataIO;",
+      "interface": true,
+      "interfaces": [
+        "com/ticxo/modelengine/api/utils/data/io/DataIO"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Object;",
+          "generic_signature": "()TT;",
+          "name": "getOriginal",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/data/IEntityData;",
+          "generic_signature": null,
+          "name": "getData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isRemoved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isAlive",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isForcedAlive",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setForcedAlive",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getEntityId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getUUID",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lorg/bukkit/Location;",
+          "generic_signature": null,
+          "name": "getLocation",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/List;",
+          "generic_signature": "()Ljava/util/List<Lorg/bukkit/entity/Entity;>;",
+          "name": "getPassengers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()D",
+          "generic_signature": null,
+          "name": "getMaxStepHeight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(D)V",
+          "generic_signature": null,
+          "name": "setMaxStepHeight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getRenderRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(I)V",
+          "generic_signature": null,
+          "name": "setRenderRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/entity/Entity;Z)V",
+          "generic_signature": null,
+          "name": "setCollidableWith",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/entity/wrapper/BodyRotationController;",
+          "generic_signature": null,
+          "name": "getBodyRotationController",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/entity/wrapper/MoveController;",
+          "generic_signature": null,
+          "name": "getMoveController",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/entity/wrapper/LookController;",
+          "generic_signature": null,
+          "name": "getLookController",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getGlowColor",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/entity/HumanEntity;Ljava/lang/Object;F)Z",
+          "generic_signature": null,
+          "name": "hurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/entity/HumanEntity;Lorg/bukkit/inventory/EquipmentSlot;)Lcom/ticxo/modelengine/api/nms/entity/EntityHandler$InteractionResult;",
+          "generic_signature": null,
+          "name": "interact",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getXHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYBodyRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isWalking",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isStrafing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isJumping",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isFlying",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/utils/data/io/SavedData;)V",
+          "generic_signature": null,
+          "name": "save",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/utils/data/io/SavedData;)V",
+          "generic_signature": null,
+          "name": "load",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/entity/BaseEntity",
+      "public": true,
+      "sha256": "1ed9882eca6e0e4d9d32e8d3b354478ddc68ae0f4b1baebfefacaed16785c2c9",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/entity/data/IEntityData": {
+      "bytes": 8047,
+      "fields": [
+        {
+          "abstract": false,
+          "descriptor": "Lcom/ticxo/modelengine/api/utils/data/io/SavedData$DataSaver;",
+          "generic_signature": "Lcom/ticxo/modelengine/api/utils/data/io/SavedData$DataSaver<Lcom/ticxo/modelengine/api/entity/CullType;>;",
+          "name": "CULL_TYPE_DATA_SAVER",
+          "public": true,
+          "static": true
+        },
+        {
+          "abstract": false,
+          "descriptor": "Lcom/ticxo/modelengine/api/utils/data/io/SavedData$DataLoader;",
+          "generic_signature": "Lcom/ticxo/modelengine/api/utils/data/io/SavedData$DataLoader<Lcom/ticxo/modelengine/api/entity/CullType;>;",
+          "name": "CULL_TYPE_DATA_LOADER",
+          "public": true,
+          "static": true
+        }
+      ],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [
+        "com/ticxo/modelengine/api/utils/data/io/DataIO"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "asyncUpdate",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "syncUpdate",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "cullUpdate",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "cleanup",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "destroy",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isDataValid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lorg/bukkit/Location;",
+          "generic_signature": null,
+          "name": "getLocation",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/List;",
+          "generic_signature": "()Ljava/util/List<Lorg/bukkit/entity/Entity;>;",
+          "name": "getPassengers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Set;",
+          "generic_signature": "()Ljava/util/Set<Lorg/bukkit/entity/Player;>;",
+          "name": "getStartTracking",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Lorg/bukkit/entity/Player;Lcom/ticxo/modelengine/api/entity/CullType;>;",
+          "name": "getTracking",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Set;",
+          "generic_signature": "()Ljava/util/Set<Lorg/bukkit/entity/Player;>;",
+          "name": "getStopTracking",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/Hitbox;",
+          "generic_signature": null,
+          "name": "getCullHitbox",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/Hitbox;)V",
+          "generic_signature": null,
+          "name": "setCullHitbox",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Integer;",
+          "generic_signature": null,
+          "name": "getCullInterval",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Integer;)V",
+          "generic_signature": null,
+          "name": "setCullInterval",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "cullInterval",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Boolean;",
+          "generic_signature": null,
+          "name": "getVerticalCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Boolean;)V",
+          "generic_signature": null,
+          "name": "setVerticalCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "verticalCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Double;",
+          "generic_signature": null,
+          "name": "getVerticalCullDistance",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Double;)V",
+          "generic_signature": null,
+          "name": "setVerticalCullDistance",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()D",
+          "generic_signature": null,
+          "name": "verticalCullDistance",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "getVerticalCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/CullType;)V",
+          "generic_signature": null,
+          "name": "setVerticalCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "verticalCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Boolean;",
+          "generic_signature": null,
+          "name": "getBackCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Boolean;)V",
+          "generic_signature": null,
+          "name": "setBackCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "backCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Double;",
+          "generic_signature": null,
+          "name": "getBackCullAngle",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Double;)V",
+          "generic_signature": null,
+          "name": "setBackCullAngle",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()D",
+          "generic_signature": null,
+          "name": "backCullAngle",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Double;",
+          "generic_signature": null,
+          "name": "getBackCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Double;)V",
+          "generic_signature": null,
+          "name": "setBackCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()D",
+          "generic_signature": null,
+          "name": "backCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "getBackCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/CullType;)V",
+          "generic_signature": null,
+          "name": "setBackCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "backCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Boolean;",
+          "generic_signature": null,
+          "name": "getBlockedCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Boolean;)V",
+          "generic_signature": null,
+          "name": "setBlockedCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "blockedCull",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/lang/Double;",
+          "generic_signature": null,
+          "name": "getBlockedCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Double;)V",
+          "generic_signature": null,
+          "name": "setBlockedCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()D",
+          "generic_signature": null,
+          "name": "blockedCullIgnoreRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "getBlockedCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/CullType;)V",
+          "generic_signature": null,
+          "name": "setBlockedCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/CullType;",
+          "generic_signature": null,
+          "name": "blockedCullType",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;Z)V",
+          "generic_signature": null,
+          "name": "markModelGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/ModelBone;Z)V",
+          "generic_signature": null,
+          "name": "markBoneGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isModelGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/utils/data/io/SavedData;)V",
+          "generic_signature": null,
+          "name": "save",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/utils/data/io/SavedData;)V",
+          "generic_signature": null,
+          "name": "load",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/entity/data/IEntityData",
+      "public": true,
+      "sha256": "fa731f5f82164c19dbe81e1a04231e9595db557facebf36996c252b6a2d4540b",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/ActiveModel": {
+      "bytes": 5850,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [
+        "com/ticxo/modelengine/api/utils/data/io/DataIO"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ModeledEntity;)V",
+          "generic_signature": null,
+          "name": "setModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/generator/blueprint/ModelBlueprint;",
+          "generic_signature": null,
+          "name": "getBlueprint",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/render/ModelRenderer;",
+          "generic_signature": null,
+          "name": "getModelRenderer",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/animation/handler/AnimationHandler;",
+          "generic_signature": null,
+          "name": "getAnimationHandler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Ljava/lang/String;Lcom/ticxo/modelengine/api/model/bone/ModelBone;>;",
+          "name": "getBones",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<*>;Lcom/ticxo/modelengine/api/model/bone/manager/BehaviorManager<*>;>;",
+          "name": "getBehaviorManagers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<*>;Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;>;",
+          "name": "getBehaviorRenderers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isMainHitbox",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setMainHitbox",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lorg/joml/Vector3f;",
+          "generic_signature": null,
+          "name": "getScale",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(D)V",
+          "generic_signature": null,
+          "name": "setScale",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lorg/joml/Vector3f;",
+          "generic_signature": null,
+          "name": "getHitboxScale",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(D)V",
+          "generic_signature": null,
+          "name": "setHitboxScale",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "tick",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "destroy",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isDestroyed",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isRemoved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setRemoved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setAutoRendererInitialization",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isHitboxVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setHitboxVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isShadowVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setShadowVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "initializeRenderer",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "generateModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/String;Ljava/lang/String;Lcom/ticxo/modelengine/api/generator/blueprint/BlueprintBone;)V",
+          "generic_signature": null,
+          "name": "forceGenerateBone",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/String;)V",
+          "generic_signature": null,
+          "name": "removeBone",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setCanHurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "canHurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lorg/bukkit/Color;",
+          "generic_signature": null,
+          "name": "getDefaultTint",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/Color;)V",
+          "generic_signature": null,
+          "name": "setDefaultTint",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lorg/bukkit/Color;",
+          "generic_signature": null,
+          "name": "getDamageTint",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/Color;)V",
+          "generic_signature": null,
+          "name": "setDamageTint",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "wasMarkedHurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isMarkedHurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Boolean;)V",
+          "generic_signature": null,
+          "name": "setGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getGlowColor",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Integer;)V",
+          "generic_signature": null,
+          "name": "setGlowColor",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getBlockLight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(I)V",
+          "generic_signature": null,
+          "name": "setBlockLight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getSkyLight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(I)V",
+          "generic_signature": null,
+          "name": "setSkyLight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getXHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isLockPitch",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setLockPitch",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isLockYaw",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setLockYaw",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;",
+          "generic_signature": "(Ljava/lang/String;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/bone/ModelBone;>;",
+          "name": "getBone",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;)Ljava/util/Optional;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehavior;>(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<TT;>;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/bone/manager/BehaviorManager<TT;>;>;",
+          "name": "getBehaviorManager",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;)Ljava/util/Optional;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<*>;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;>;",
+          "name": "getBehaviorRenderer",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/Optional;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/manager/MountManager;:Lcom/ticxo/modelengine/api/model/bone/manager/BehaviorManager<+Lcom/ticxo/modelengine/api/model/bone/type/Mount;>;>()Ljava/util/Optional<TT;>;",
+          "name": "getMountManager",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/Optional;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/manager/LeashManager;:Lcom/ticxo/modelengine/api/model/bone/manager/BehaviorManager<+Lcom/ticxo/modelengine/api/model/bone/type/Leash;>;>()Ljava/util/Optional<TT;>;",
+          "name": "getLeashManager",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/ActiveModel",
+      "public": true,
+      "sha256": "f6c6cf5564a22644cf2b8675d7ee93d8d3e54fa5681edf06b01cbdf9910fa549",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/ModelUpdaters": {
+      "bytes": 9902,
+      "fields": [],
+      "generic_signature": "Lcom/ticxo/modelengine/api/utils/ticker/AbstractLoadBalancer<Ljava/util/UUID;Lcom/ticxo/modelengine/api/model/ModelUpdaters$Updater;>;",
+      "interface": false,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "(Lorg/bukkit/plugin/java/JavaPlugin;Lcom/ticxo/modelengine/api/utils/scheduling/PlatformScheduler;)V",
+          "generic_signature": null,
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/ModelUpdaters$Updater;",
+          "generic_signature": null,
+          "name": "supply",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "start",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "end",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Lcom/ticxo/modelengine/api/model/ModeledEntity;)Ljava/util/Optional;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Lcom/ticxo/modelengine/api/model/ModeledEntity;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;",
+          "name": "registerModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ModeledEntity;)V",
+          "generic_signature": null,
+          "name": "forceRemoveModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "saveAllModels",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/ticker/LoadBalancer$Server;",
+          "generic_signature": null,
+          "name": "supply",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/ModelUpdaters",
+      "public": true,
+      "sha256": "6e0948bd4d19fc9de541dd25c7b8f727ff58d202c4c9dfd40d02e5d8664bcb9a",
+      "superclass": "com/ticxo/modelengine/api/utils/ticker/AbstractLoadBalancer"
+    },
+    "com/ticxo/modelengine/api/model/ModelUpdaters$Updater": {
+      "bytes": 9246,
+      "fields": [],
+      "generic_signature": null,
+      "interface": false,
+      "interfaces": [
+        "com/ticxo/modelengine/api/utils/ticker/LoadBalancer$Server"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ModelUpdaters;)V",
+          "generic_signature": null,
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "updateAllModels",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/entity/BaseEntity;Lcom/ticxo/modelengine/api/model/ModeledEntity;)Ljava/util/Optional;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;Lcom/ticxo/modelengine/api/model/ModeledEntity;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/ModeledEntity;>;",
+          "name": "registerModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "getModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(I)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/UUID;)Lcom/ticxo/modelengine/api/model/ModeledEntity;",
+          "generic_signature": null,
+          "name": "removeModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ModeledEntity;)V",
+          "generic_signature": null,
+          "name": "forceRemoveModeledEntity",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/Set;",
+          "generic_signature": "()Ljava/util/Set<Ljava/util/UUID;>;",
+          "name": "getAllModeledEntityUUID",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "saveAllModels",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getLoad",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/lang/String;",
+          "generic_signature": null,
+          "name": "getId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/String;)V",
+          "generic_signature": null,
+          "name": "setId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()J",
+          "generic_signature": null,
+          "name": "getTimings",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/ModelUpdaters$Updater",
+      "public": true,
+      "sha256": "a12bc0e7ff94879e9fb2afb681c900103363153fa27f1c789006e9614065294a",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/ModeledEntity": {
+      "bytes": 4416,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [
+        "com/ticxo/modelengine/api/utils/data/io/DataIO"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/entity/BaseEntity;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/entity/BaseEntity<*>;",
+          "name": "getBase",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getTick",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "tick",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "destroy",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isInitialized",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isDestroyed",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "markRemoved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "restore",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/Runnable;)V",
+          "generic_signature": null,
+          "name": "queuePostInitTask",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isBaseEntityVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setBaseEntityVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "markHurt",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getHurtTick",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "shouldBeSaved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setSaved",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isModelRotationLocked",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Z)V",
+          "generic_signature": null,
+          "name": "setModelRotationLocked",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getGlowColor",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getXHeadRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()F",
+          "generic_signature": null,
+          "name": "getYBodyRot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/ActiveModel;Z)Ljava/util/Optional;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/model/ActiveModel;Z)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/ActiveModel;>;",
+          "name": "addModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;",
+          "generic_signature": "(Ljava/lang/String;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/ActiveModel;>;",
+          "name": "removeModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;",
+          "generic_signature": "(Ljava/lang/String;)Ljava/util/Optional<Lcom/ticxo/modelengine/api/model/ActiveModel;>;",
+          "name": "getModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Ljava/lang/String;Lcom/ticxo/modelengine/api/model/ActiveModel;>;",
+          "name": "getModels",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;Ljava/util/function/Supplier;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehavior;>(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<TT;>;Ljava/util/function/Supplier<Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;>;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "name": "getOrCreateGlobalBehaviorData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehavior;>(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<TT;>;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "name": "getGlobalBehaviorData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehavior;>(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<TT;>;)Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "name": "removeGlobalBehaviorData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType;)Ljava/util/Map;",
+          "generic_signature": "(Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<*>;)Ljava/util/Map<Lcom/ticxo/modelengine/api/model/bone/behavior/BoneBehaviorType<*>;Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;>;",
+          "name": "getAllGlobalBehaviorData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/behavior/GlobalBehaviorData;:Lcom/ticxo/modelengine/api/model/bone/manager/MountData;>()TT;",
+          "name": "getMountData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "registerSelf",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/ModeledEntity",
+      "public": true,
+      "sha256": "24c29e41d7fbf46f98d97f8e74f8a822484ea66256e06fd2033da445779ffaa1",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues": {
+      "bytes": 380,
+      "fields": [],
+      "generic_signature": "<T:Ljava/lang/Object;>Ljava/lang/Object;",
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Ljava/lang/String;TT;>;",
+          "name": "getSpawnQueue",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Ljava/lang/String;TT;>;",
+          "name": "getRendered",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/Map;",
+          "generic_signature": "()Ljava/util/Map<Ljava/lang/String;TT;>;",
+          "name": "getDestroyQueue",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues",
+      "public": true,
+      "sha256": "3088aeca29cd77e5a321e25fa5a0d88a2c823fb338046750ae3dea8033f5f9eb",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/DisplayRenderer": {
+      "bytes": 1117,
+      "fields": [],
+      "generic_signature": "Ljava/lang/Object;Lcom/ticxo/modelengine/api/model/render/ModelRenderer;Lcom/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues<Lcom/ticxo/modelengine/api/model/render/DisplayRenderer$Bone;>;",
+      "interface": true,
+      "interfaces": [
+        "com/ticxo/modelengine/api/model/render/ModelRenderer",
+        "com/ticxo/modelengine/api/model/bone/render/renderer/RenderQueues"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getTick",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/render/DisplayRenderer$Pivot;",
+          "generic_signature": null,
+          "name": "getPivot",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/render/DisplayRenderer$Hitbox;",
+          "generic_signature": null,
+          "name": "getHitbox",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/entity/Player;)V",
+          "generic_signature": null,
+          "name": "pushFullUpdate",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lorg/bukkit/entity/Player;)Z",
+          "generic_signature": null,
+          "name": "pollFullUpdate",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/DisplayRenderer",
+      "public": true,
+      "sha256": "ec46ab1dcd28b229838a0e06a8e88bd7699631d0351d55b41655088eb488adf7",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/DisplayRenderer$Bone": {
+      "bytes": 2476,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getUuid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isTransformDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isRenderDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "clearDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getRender",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getStep",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Vector3f;>;",
+          "name": "getPosition",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Quaternionf;>;",
+          "name": "getLeftRotation",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Vector3f;>;",
+          "name": "getScale",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Quaternionf;>;",
+          "name": "getRightRotation",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/bukkit/inventory/ItemStack;>;",
+          "name": "getModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/bukkit/entity/ItemDisplay$ItemDisplayTransform;>;",
+          "name": "getDisplay",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getVisibility",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getGlowing",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Integer;>;",
+          "name": "getGlowColor",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Integer;>;",
+          "name": "getBrightness",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/DisplayRenderer$Bone",
+      "public": true,
+      "sha256": "0129c7f4974d2ee291e3c7cd16a56ae4645711a0e37049305f5d4ce4360cac77",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/DisplayRenderer$Hitbox": {
+      "bytes": 1753,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getPivotId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getPivotUuid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getHitboxId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getHitboxUuid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getShadowId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getShadowUuid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "clearDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Vector3f;>;",
+          "name": "getPosition",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Float;>;",
+          "name": "getWidth",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Float;>;",
+          "name": "getHeight",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Float;>;",
+          "name": "getShadowRadius",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getHitboxVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/lang/Boolean;>;",
+          "name": "getShadowVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isHitboxDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isHitboxVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isShadowVisible",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isPivotVisible",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/DisplayRenderer$Hitbox",
+      "public": true,
+      "sha256": "e995707220528daa8afe3991c5c0bd8fe21782541f58f58c329dfb4b821e99a1",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/DisplayRenderer$Pivot": {
+      "bytes": 750,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "getId",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Ljava/util/UUID;",
+          "generic_signature": null,
+          "name": "getUuid",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "clearDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Lorg/joml/Vector3f;>;",
+          "name": "getPosition",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/utils/data/tracker/CollectionDataTracker;",
+          "generic_signature": "()Lcom/ticxo/modelengine/api/utils/data/tracker/CollectionDataTracker<Ljava/lang/Integer;>;",
+          "name": "getPassengers",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/DisplayRenderer$Pivot",
+      "public": true,
+      "sha256": "8ef6d215dd5bb78a8b29555a552096ba135dbe24a0af78353d7f535a3efc2d6c",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/ModelRenderer": {
+      "bytes": 448,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/model/ActiveModel;",
+          "generic_signature": null,
+          "name": "getActiveModel",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isInitialized",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "initialize",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "readModelData",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/nms/RenderParsers;)V",
+          "generic_signature": null,
+          "name": "sendToClient",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/nms/RenderParsers;)V",
+          "generic_signature": null,
+          "name": "destroy",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "createRealEntities",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "pollFirstSpawn",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/ModelRenderer",
+      "public": true,
+      "sha256": "256f84d9b13e4c55204e91b0610ae7300583adcda98b6d4b6c6244ec80d46637",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/model/render/ModelRendererParser": {
+      "bytes": 385,
+      "fields": [],
+      "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>Ljava/lang/Object;",
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)V",
+          "generic_signature": "(TT;)V",
+          "name": "sendToClients",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)V",
+          "generic_signature": "(TT;)V",
+          "name": "destroy",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/model/render/ModelRendererParser",
+      "public": true,
+      "sha256": "b1bd71611e98a68b811701a43497b786a3957d9b7706068f2d898affccec29cb",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/nms/NMSHandler": {
+      "bytes": 1308,
+      "fields": [],
+      "generic_signature": null,
+      "interface": true,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/entity/EntityHandler;",
+          "generic_signature": null,
+          "name": "getEntityHandler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/network/NetworkHandler;",
+          "generic_signature": null,
+          "name": "getNetworkHandler",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/RenderParsers;",
+          "generic_signature": null,
+          "name": "getGlobalParsers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "()Lcom/ticxo/modelengine/api/nms/RenderParsers;",
+          "generic_signature": null,
+          "name": "createParsers",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)Lcom/ticxo/modelengine/api/model/render/ModelRendererParser;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>(TT;)Lcom/ticxo/modelengine/api/model/render/ModelRendererParser<TT;>;",
+          "name": "getModelRendererParser",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;)Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;>(TT;)Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser<TT;>;",
+          "name": "getBehaviorRendererParser",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": true,
+          "descriptor": "(Lcom/ticxo/modelengine/api/vfx/render/VFXRenderer;)Lcom/ticxo/modelengine/api/vfx/render/VFXRendererParser;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/vfx/render/VFXRenderer;>(TT;)Lcom/ticxo/modelengine/api/vfx/render/VFXRendererParser<TT;>;",
+          "name": "getVFXRendererParser",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/nms/NMSHandler",
+      "public": true,
+      "sha256": "5adf3f3e0cf06a81001844ad8c779daa6f76fba720ca396c22106a0226fded4f",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/nms/RenderParsers": {
+      "bytes": 4148,
+      "fields": [],
+      "generic_signature": null,
+      "interface": false,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/function/Predicate;Lcom/ticxo/modelengine/api/model/render/ModelRendererParser;)V",
+          "generic_signature": "(Ljava/util/function/Predicate<Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>;Lcom/ticxo/modelengine/api/model/render/ModelRendererParser<*>;)V",
+          "name": "registerModelParser",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/function/Predicate;Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser;)V",
+          "generic_signature": "(Ljava/util/function/Predicate<Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;>;Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser<*>;)V",
+          "name": "registerBehaviorParser",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/render/ModelRenderer;)Lcom/ticxo/modelengine/api/model/render/ModelRendererParser;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/render/ModelRenderer;>(TT;)Lcom/ticxo/modelengine/api/model/render/ModelRendererParser<TT;>;",
+          "name": "getModelParser",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;)Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser;",
+          "generic_signature": "<T::Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRenderer;>(TT;)Lcom/ticxo/modelengine/api/model/bone/render/BehaviorRendererParser<TT;>;",
+          "name": "getBehaviorParser",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/nms/RenderParsers",
+      "public": true,
+      "sha256": "43af9abe659a9b259494ead77df5d0c8bb12745277224f0fadede79dd3984836",
+      "superclass": "java/lang/Object"
+    },
+    "com/ticxo/modelengine/api/utils/data/tracker/CollectionDataTracker": {
+      "bytes": 3529,
+      "fields": [],
+      "generic_signature": "<T:Ljava/lang/Object;>Lcom/ticxo/modelengine/api/utils/data/tracker/DataTracker<Ljava/util/Collection<TT;>;>;Ljava/util/Collection<TT;>;",
+      "interface": false,
+      "interfaces": [
+        "java/util/Collection"
+      ],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/Collection;)V",
+          "generic_signature": "(Ljava/util/Collection<TT;>;)V",
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()I",
+          "generic_signature": null,
+          "name": "size",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isEmpty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;)Z",
+          "generic_signature": null,
+          "name": "contains",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/util/Iterator;",
+          "generic_signature": "()Ljava/util/Iterator<TT;>;",
+          "name": "iterator",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()[Ljava/lang/Object;",
+          "generic_signature": null,
+          "name": "toArray",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "([Ljava/lang/Object;)[Ljava/lang/Object;",
+          "generic_signature": "<T1:Ljava/lang/Object;>([TT1;)[TT1;",
+          "name": "toArray",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;)Z",
+          "generic_signature": "(TT;)Z",
+          "name": "add",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;)Z",
+          "generic_signature": null,
+          "name": "remove",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/Collection;)Z",
+          "generic_signature": "(Ljava/util/Collection<*>;)Z",
+          "name": "containsAll",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/Collection;)Z",
+          "generic_signature": "(Ljava/util/Collection<+TT;>;)Z",
+          "name": "addAll",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/Collection;)Z",
+          "generic_signature": "(Ljava/util/Collection<*>;)Z",
+          "name": "removeAll",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/Collection;)Z",
+          "generic_signature": "(Ljava/util/Collection<*>;)Z",
+          "name": "retainAll",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "clear",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/utils/data/tracker/CollectionDataTracker",
+      "public": true,
+      "sha256": "ba252102b45329dc1f26a8e2f17cec22b4ce723bb5ede4c0498b419b2066330e",
+      "superclass": "com/ticxo/modelengine/api/utils/data/tracker/DataTracker"
+    },
+    "com/ticxo/modelengine/api/utils/data/tracker/DataTracker": {
+      "bytes": 3201,
+      "fields": [],
+      "generic_signature": "<T:Ljava/lang/Object;>Ljava/lang/Object;",
+      "interface": false,
+      "interfaces": [],
+      "java_release": 17,
+      "major": 61,
+      "methods": [
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;)V",
+          "generic_signature": "(TT;)V",
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/function/BiPredicate;)V",
+          "generic_signature": "(Ljava/util/function/BiPredicate<TT;TT;>;)V",
+          "name": "<init>",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "markDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()V",
+          "generic_signature": null,
+          "name": "clearDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/function/Consumer;)V",
+          "generic_signature": "(Ljava/util/function/Consumer<TT;>;)V",
+          "name": "ifDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/util/function/Consumer;Z)V",
+          "generic_signature": "(Ljava/util/function/Consumer<TT;>;Z)V",
+          "name": "ifDirty",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;)V",
+          "generic_signature": "(TT;)V",
+          "name": "set",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Runnable;)V",
+          "generic_signature": "(TT;Ljava/lang/Runnable;)V",
+          "name": "set",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Ljava/lang/Object;",
+          "generic_signature": "()TT;",
+          "name": "get",
+          "public": true,
+          "static": false
+        },
+        {
+          "abstract": false,
+          "descriptor": "()Z",
+          "generic_signature": null,
+          "name": "isDirty",
+          "public": true,
+          "static": false
+        }
+      ],
+      "minor": 0,
+      "name": "com/ticxo/modelengine/api/utils/data/tracker/DataTracker",
+      "public": true,
+      "sha256": "91ea89da3a61253d280e4fc8d42537d6936015f99d432c646f87144ca1e2563f",
+      "superclass": "java/lang/Object"
+    }
+  },
+  "schema": 1,
+  "scope": "Selected PUBLIC API/generic-signature surface read directly from one owner-supplied R4.0.6 JAR. Not plugin implementation, Java execution, carrier/bootstrap or runtime acceptance.",
+  "source": {
+    "authority": "owner uploaded to main and explicitly requested offline inspection; not independently authenticated or verified installed",
+    "bytes": 2333728,
+    "git_blob": "b186a8e77a99a02518195530032d0b844254e9bf",
+    "path": "ModelEngine-4.0.6.jar",
+    "plugin_metadata": {
+      "main": "com.ticxo.modelengine.core.ModelEngine",
+      "name": "ModelEngine",
+      "version": "R4.0.6"
+    },
+    "repository": "iyudhistira484-maker/perbaikan-ittems-adder",
+    "sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0",
+    "source_branch": "main",
+    "source_commit": "3b49fff2d72b73db331b1fbe063f55a5c3b571f5",
+    "version": "R4.0.6"
+  }
+}

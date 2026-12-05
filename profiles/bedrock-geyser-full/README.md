@@ -1,6 +1,6 @@
 # Full Java → Bedrock port — data native, equipment dan runtime support
 
-**Target pemilik:** Bedrock **26.66**, melalui **Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**, dengan **ModelEngine R4.0.6**. Versi tepat, mode Geyser dan blueprint sudah diberikan—tidak perlu ditanyakan ulang. Awalan commit Geyser cocok dengan source yang sudah dipin. Hash/ABI binary aktual serta perangkat/mode grafis dan native acceptance belum diperiksa.
+**Target pemilik:** Bedrock **26.66**, melalui **Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**, dengan **ModelEngine R4.0.6**. Versi tepat, mode Geyser dan blueprint sudah diberikan—tidak perlu ditanyakan ulang. Awalan commit Geyser cocok dengan source yang sudah dipin. **JAR ModelEngine dari `main` kini sudah diperiksa untuk hash dan 18 type API terpilih**; [detail R4.0.6 aktual](../../bridge/display/MODELENGINE-R406.md). Binary Geyser, instalasi aktual, perangkat/grafis dan native acceptance tetap belum diperiksa. JAR ModelEngine tidak perlu diunggah ulang.
 
 **Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap ikon/equipment menambah **15 kandidat** pada 923 kandidat linker: **938 kandidat regular gabungan**, serta **4 rig worn armor pemain / 16 rute set-slot**. Ada **15 definisi registrasi API Geyser yang kini dikompilasi ke library pendukung**, bukan extension siap pakai atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** tetap pending, tanpa substitusi putih/fullbright/vanilla atau mesh sebagian. Runtime tint, warna GUI dyeable, native slot/camera/rig, registration/state dan integrasi lainnya belum lengkap. Output tidak boleh dipasang sebagai pack, diberi label full port, atau diganti ekstensi menjadi `.mcpack`.
 
@@ -12,11 +12,21 @@
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
-## Terbaru: target R4.0.6 / b1318 dan qualifier binary read-only
+## Terbaru: binary ModelEngine dari `main` sudah diterima
+
+Upload **`ModelEngine-4.0.6.jar`** pada `main` **`3b49fff2d72b73db331b1fbe063f55a5c3b571f5`** dibaca offline, tanpa merge/switch branch atau eksekusi plugin. **18 public API types / 361 methods / 91 generic method signatures** tercatat dari file aktual, bukan ditebak dari Javadoc. [Temuan/reproduksi](../../bridge/display/MODELENGINE-R406.md) · [Referensi binary](modelengine-r406-binary-reference.json) · [Laporan](../../reports/bedrock-modelengine.r406-binary-audit.json) · [Receipt](../../reports/bedrock-modelengine-r406-verification.json).
+
+Single-item `DisplayRenderer.Bone`, `getStep()` **Boolean**, serta `RenderParsers.registerModelParser(Predicate, ModelRendererParser)` terverifikasi sebagai API file itu. `DisplayBone/BoneData` R4.1.0 tidak ada. **Kecocokan nested-bone dengan acuan lama tidak berarti seluruh R4.0.6 identik dengan R4.0.4.** Tidak perlu meminta ulang JAR ModelEngine, versi atau blueprint.
+
+**92 tes terpilih lulus / 5,590 detik / 0 skip/error/failure** (25 baru + 67 regresi), termasuk tiga tes pada JAR pemilik yang benar-benar tersedia. Audit independen 0,737 detik memverifikasi raw classfile dan menjaga 4.361 file non-Markdown lama byte-identik. Bukan rerun full suite/native runtime.
+
+JAR tidak ditambahkan ke branch kerja, hanya metadata/signature fakta tanpa implementasi. Binary Geyser tidak ada pada upload yang diperiksa; source pin yang cocok dengan b1318 tetap acuan. Tidak ada compiler/runtime/producer/transport/native acceptance yang diklaim dari pemeriksaan header ini, atau perubahan coverage/full-pack gate.
+
+## Milestone sebelumnya: target R4.0.6 / b1318 dan qualifier binary read-only
 
 [Observasi pemilik](runtime-observation.json) · [Konfirmasi ModelEngine](modelengine-runtime-target.json) · [Referensi dua bentuk API dan build Geyser](runtime-compatibility-references.json) · [Panduan qualifier](../../bridge/display/RUNTIME-QUALIFICATION.md) · [Laporan current intake](../../reports/bedrock-owner.runtime-qualification.json) · [Receipt tes](../../reports/bedrock-runtime-qualification-verification.json).
 
-Versi tepat kini diketahui. Pemeriksa baru membaca kedua kandidat API yang berbeda pada dokumentasi R4.0.4/R4.1.0, **tanpa menebak salah satunya adalah R4.0.6**, serta lima konstanta core Geyser untuk build 1318/commit penuh. Tidak menjalankan JAR/plugin, tidak meminta ulang versi/blueprint, dan tidak mengubah server. Binary aktual belum disediakan/diperiksa; kecocokan fixture bukan bukti runtime. **Tidak menambah coverage atau menghasilkan pack.** `target.json` tetap input historis yang dipin untuk rekonstruksi; observasi baru di atas adalah current runtime intake.
+Versi tepat kini diketahui. Pemeriksa baru membaca kedua kandidat API yang berbeda pada dokumentasi R4.0.4/R4.1.0, **tanpa menebak salah satunya adalah R4.0.6**, serta lima konstanta core Geyser untuk build 1318/commit penuh. Tidak menjalankan JAR/plugin, tidak meminta ulang versi/blueprint, dan tidak mengubah server. **Pada milestone e846704 ini** binary aktual belum disediakan/diperiksa; audit salinan ModelEngine sekarang dijelaskan di bagian terbaru. Kecocokan fixture bukan bukti runtime. **Tidak menambah coverage atau menghasilkan pack.** `target.json` dan observasi console tetap input historis yang dipin untuk rekonstruksi; referensi binary baru melengkapi, bukan menulis ulang, bukti tersebut.
 
 **125 tes terpilih lulus / 248,069 detik / 0 skip/error/failure**, terdiri dari 32 qualifier baru + 35 probe lama + 37 target/geometri + 21 display. Ini bukan rerun seluruh suite. Source tools/references tidak berubah sepanjang run; rekonstruksi display eksplisit/offline tetap identik.
 

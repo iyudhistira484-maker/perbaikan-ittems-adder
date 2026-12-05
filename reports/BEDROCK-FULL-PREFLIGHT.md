@@ -8,11 +8,23 @@
 
 [Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
-## Terbaru: qualifier R4.0.6 / b1318 tanpa menebak ABI
+## Terbaru: file ModelEngine R4.0.6 dari `main` diperiksa langsung
+
+**Permintaan JAR ModelEngine terpenuhi.** File **2.333.728 byte** dari `main` commit **`3b49fff`** memiliki metadata R4.0.6 dan SHA256 `5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0`. Tidak di-merge/dijalankan/disalin sebagai file tracked pada branch kerja.
+
+**18 public API types / 361 methods / 91 generic method signatures** diperiksa. File memakai nested `DisplayRenderer.Bone` dan satu `ItemStack` tracker per bone; `getStep()` **Boolean**, bukan durasi integer. `RenderParsers` **ada** dengan argumen instance `ModelRendererParser`, bukan `Supplier` R4.1.0. Maka kandidat bentuk lama tidak boleh diartikan seluruh API sama dengan R4.0.4. Tracking viewer bertipe `Player`, bukan UUID yang ditebak.
+
+[Temuan/rincian reproduksi](../bridge/display/MODELENGINE-R406.md) · [Pin source/API aktual](../profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json) · [Audit](bedrock-modelengine.r406-binary-audit.json) · [Receipt](bedrock-modelengine-r406-verification.json).
+
+**92 tes terpilih lulus / 5,590 detik / 0 skip/error/failure**: 25 baru + 35 probe + 32 qualifier, termasuk tiga tes yang membaca JAR pemilik. Audit independen 0,737 detik memverifikasi classfile/Signature/Git blob serta **4.361 file non-Markdown lama byte-identik**, tanpa mengimpor tool proyek. Tidak ada rerun seluruh suite atau tes visual.
+
+API terpilih dari salinan binary kini diketahui; autentikasi vendor, instalasi aktual, semantics parser/thread/timing, producer/transport dan native acceptance belum terbukti. **Jangan meminta ulang file/versi/blueprint yang sudah ada.** Main upload ini belum menyertakan Geyser JAR, tetapi source b1318/dad26db tetap dapat dipakai offline. Semua receipt sebelumnya tetap historis, tidak ditulis ulang. **Tidak ada `.mcpack`/registrasi baru atau perubahan server/main/asset Java.**
+
+## Milestone sebelumnya: qualifier R4.0.6 / b1318 tanpa menebak ABI
 
 [Observasi yang dinormalisasi](../profiles/bedrock-geyser-full/runtime-observation.json) · [Laporan offline](bedrock-owner.runtime-qualification.json) · [Panduan](../bridge/display/RUNTIME-QUALIFICATION.md) · [Referensi](../profiles/bedrock-geyser-full/runtime-compatibility-references.json) · [Receipt tes](bedrock-runtime-qualification-verification.json).
 
-Pemeriksa baru memilih kandidat **berdasarkan classfile yang benar-benar diberikan**, bukan nomor mayor/minor: dokumentasi R4.0.4 memakai `DisplayRenderer.Bone`/satu item tracker; R4.1.0 memakai `DisplayBone`/beberapa `BoneData`, dengan parser/full-update API berbeda. Tidak ada yang otomatis dianggap ABI R4.0.6. Hash/ABI JAR pemilik **belum** diperiksa; tidak ada plugin dijalankan atau registry/queue server disentuh.
+Pemeriksa baru memilih kandidat **berdasarkan classfile yang benar-benar diberikan**, bukan nomor mayor/minor: dokumentasi R4.0.4 memakai `DisplayRenderer.Bone`/satu item tracker; R4.1.0 memakai `DisplayBone`/beberapa `BoneData`, dengan parser/full-update API berbeda. Tidak ada yang otomatis dianggap ABI R4.0.6. **Pada milestone e846704 ini** hash/ABI JAR pemilik belum diperiksa; tindak lanjut upload aktual ada di atas. Tidak ada plugin dijalankan atau registry/queue server disentuh.
 
 Untuk Geyser, qualifier memeriksa API dan lima `BuildData` constants termasuk build **1318** dan commit penuh; label SNAPSHOT saja tidak cukup. Exit 0 hanya jika **dua** file cocok sebagai kandidat review, bukan full-port PASS. Tanpa file hanya observasi/source alignment, exit 2. Receipt terdahulu dan `target.json` tetap historis/pinned agar rekonstruksi deterministik tidak berubah. **Tidak ada coverage baru, registrasi aktif atau `.mcpack`.**
 
