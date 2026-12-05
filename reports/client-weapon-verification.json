@@ -1,0 +1,431 @@
+{
+  "result": "TWO_AVAILABLE_WEAPONS_REPAIRED_MISSING_EVO2_RETAINED_STATIC_PASS_VISUAL_PENDING",
+  "previous_head": "ca5dff9385ce3fd3e6349104ae82e52e45aa31f4",
+  "working_branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "latest_main_checked": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+  "archives": {
+    "1.21.11": {
+      "filename": "ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+      "bytes": 20430119,
+      "sha1": "8e9e7137f6f363e1fffb76f37d3556f1a6c0fe96",
+      "sha256": "697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03"
+    },
+    "26.3": {
+      "filename": "ItemsAdder-CLIENT-TEST4-26.3.zip",
+      "bytes": 20437148,
+      "sha1": "d2a399c27f9c7496d750e2419049dec9efe72457",
+      "sha256": "57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736"
+    }
+  },
+  "owner_decision": {
+    "question_id": "missing_avarice_evo2",
+    "selected_option_id": "repair_available_only",
+    "request": "Fix remaining axe and hoe appearances.",
+    "decision": "Repair Doombringer Ultimate and Avarice Evolution in both client versions; leave Evolution 2 as vanilla hoe until its original model is supplied."
+  },
+  "blocked_missing_model": {
+    "material": "minecraft:diamond_hoe",
+    "cmd": 3,
+    "next_threshold_exclusive": 4,
+    "item_definition": "assets/minecraft/items/diamond_hoe.json",
+    "entry_index": 2,
+    "missing_model": "reaper:reaper_model/avarice_scythe_evo_2",
+    "missing_path": "assets/reaper/models/reaper_model/avarice_scythe_evo_2.json",
+    "retained_node": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_hoe"
+    },
+    "copy_of_evolution_1_not_authorized": true
+  },
+  "evidence_manifest": "profiles/client-skill-repairs/axe-hoe.json",
+  "evidence_sha256": "b006e893707bbd905a0d78554fc9b3d10c3d898270d6ad50f5cfaa095ecb1ae0",
+  "diagnosis": {
+    "original_two_fallbacks_had_real_rendered_missing_slots": true,
+    "not_the_same_false_positive_as_envy_portals": true,
+    "axe_texture_bindings_repaired": 24,
+    "axe_uv_layout_and_decoded_pixel_identity_witness": true,
+    "scythe_caps_reconstructed_from_same_model_congruent_segment": 2,
+    "scythe_numeric_uv_rectangles_intentionally_changed": 2,
+    "scythe_original_author_intent_recovered": false,
+    "geometry_or_png_or_animation_edits": false,
+    "remaining_historical_fallback_ranges": 152,
+    "live_owner_item_cmds_observed": false
+  },
+  "tests": {
+    "full_suite": {
+      "command": ".venv/bin/python -m unittest discover -s tests",
+      "tests": 584,
+      "seconds": 433.904,
+      "result": "OK",
+      "log_sha256": "76264c26381b543188a4d407e111036765b3b727228c847cc8d7aebbc0ec434a"
+    },
+    "targeted": {
+      "command": ".venv/bin/python -m unittest discover -s tests -p 'test_restore_axe_hoe_models.py' -v",
+      "tests": 34,
+      "seconds": 78.032,
+      "result": "OK",
+      "log_sha256": "791b366e3bb7da13ffc87b125abba0117da62551533598d79246291952780687"
+    },
+    "compileall": "PASS",
+    "git_diff_check": "PASS",
+    "offline_rebuild": "Both actual-pack regressions reconstruct exact ENVYFIX/TEST3 from retained v2 with socket.socket forbidden, build new ZIPs and verify exact SHA1/SHA256/bytes matching explicit-input CLI builds.",
+    "local_documentation_links_before_publication": {
+      "checked": 93,
+      "result": "PASS"
+    }
+  },
+  "independent_verification": {
+    "method": "Independent zipfile/json/hashlib/Pillow verification. Imports no patch/auditor or repair manifest.",
+    "python": "3.11.2",
+    "pillow": "13.0.0",
+    "zlib": "1.2.13",
+    "results": {
+      "1.21.11": {
+        "filename": "ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+        "bytes": 20430119,
+        "input_sha256": "be54ae2a4ae6d18c338b4465e31e08d40e295d961143dd2f7fa5422f9ae1cd56",
+        "sha256": "697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03",
+        "sha1": "8e9e7137f6f363e1fffb76f37d3556f1a6c0fe96",
+        "files": 5661,
+        "changed_entries": [
+          "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "assets/minecraft/items/diamond_axe.json",
+          "assets/minecraft/items/diamond_hoe.json",
+          "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "pack.mcmeta"
+        ],
+        "unchanged_payloads": 5656,
+        "new_or_removed_files": 0,
+        "restored_item_leaves": 2,
+        "repaired_face_bindings": 26,
+        "reconstructed_uv_rectangles": 2,
+        "all_other_model_semantics_identical": true,
+        "all_numeric_geometry_and_display_fields_preserved": true,
+        "pngs_decoded_and_byte_identical": 2644,
+        "animation_metadata_unchanged": 182,
+        "unchanged_model_json_files": 2250,
+        "paper_graph_with_seven_envy_fixes_byte_identical": true,
+        "missing_evo2_still_absent_and_cmd3_vanilla_hoe_retained": true,
+        "axe_witness_png_decoded_pixels_equal": true,
+        "crc_valid": true,
+        "all_json_valid": true,
+        "minecraft_gpu_executed": false
+      },
+      "26.3": {
+        "filename": "ItemsAdder-CLIENT-TEST4-26.3.zip",
+        "bytes": 20437148,
+        "input_sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2",
+        "sha256": "57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736",
+        "sha1": "d2a399c27f9c7496d750e2419049dec9efe72457",
+        "files": 5669,
+        "changed_entries": [
+          "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "assets/minecraft/items/diamond_axe.json",
+          "assets/minecraft/items/diamond_hoe.json",
+          "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "pack.mcmeta"
+        ],
+        "unchanged_payloads": 5664,
+        "new_or_removed_files": 0,
+        "restored_item_leaves": 2,
+        "repaired_face_bindings": 26,
+        "reconstructed_uv_rectangles": 2,
+        "all_other_model_semantics_identical": true,
+        "all_numeric_geometry_and_display_fields_preserved": true,
+        "pngs_decoded_and_byte_identical": 2652,
+        "animation_metadata_unchanged": 182,
+        "unchanged_model_json_files": 2250,
+        "paper_graph_with_seven_envy_fixes_byte_identical": true,
+        "missing_evo2_still_absent_and_cmd3_vanilla_hoe_retained": true,
+        "axe_witness_png_decoded_pixels_equal": true,
+        "crc_valid": true,
+        "all_json_valid": true,
+        "minecraft_gpu_executed": false
+      }
+    }
+  },
+  "results": {
+    "1.21.11": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+        "bytes": 20426810,
+        "sha1": "a97b40b801d17689f69eec556ca24b029c0fd621",
+        "sha256": "be54ae2a4ae6d18c338b4465e31e08d40e295d961143dd2f7fa5422f9ae1cd56"
+      },
+      "before": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 0,
+        "unresolved_rendered_faces": 26,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "after": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 2,
+        "unresolved_rendered_faces": 0,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "weapon_audit_result": "STATIC_TWO_WEAPONS_REPAIRED_WITH_EVO2_FALLBACK_RUNTIME_PENDING",
+      "retained_envy_summary": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "atlas_summary": {
+        "known_atlases": 15,
+        "global_sprite_ids": 5639,
+        "cross_atlas_colliding_sprite_ids": 0,
+        "missing_atlas_sources": 0,
+        "effective_blockstate_definitions": 1168,
+        "block_model_roots": 2136,
+        "effective_item_definitions": 1505,
+        "regular_item_model_roots": 4023,
+        "special_base_roots": 64,
+        "unique_model_roots_examined": 5631,
+        "model_bodies_resolved": 5819,
+        "pack_item_definitions": 30,
+        "pack_cmd_ranges": 2316,
+        "rejected_block_model_roots": 0,
+        "mixed_atlas_item_model_roots": 0,
+        "item_definitions_with_mixed_atlas_leaves": 0,
+        "roots_with_missing_quad_dependencies": 0,
+        "retained_particle_slot_or_sprite_warnings": 1244,
+        "resolved_particle_icons_by_atlas": {
+          "blocks": 2353,
+          "items": 2034
+        }
+      },
+      "world_states": {
+        "block_families": 6,
+        "state_count": 1918,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "vanilla_model_bodies_read": 29
+      },
+      "model_bake_summary": {
+        "only_applicable_to_26_3": true
+      },
+      "preservation": {
+        "modified_entries": [
+          "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "assets/minecraft/items/diamond_axe.json",
+          "assets/minecraft/items/diamond_hoe.json",
+          "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "pack.mcmeta"
+        ],
+        "added_entries": [],
+        "removed_entries": [],
+        "unchanged_entry_payloads": 5656,
+        "unchanged_component_counts": {
+          "png_files": 2644,
+          "png_metadata_files": 183,
+          "animation_metadata_files": 182,
+          "unchanged_model_json_files": 2250,
+          "ogg_files": 296,
+          "shader_files": 6,
+          "untouched_item_definition_files": 28
+        },
+        "unchanged_payload_manifest_sha256": "85825372986b6a2784ecdcaba6c555c89b57e0e464339cfdbb2de4f5c054e10f",
+        "repaired_face_texture_bindings": 26,
+        "intentionally_reconstructed_uv_rectangles": 2,
+        "all_geometry_elements_faces_rotations_and_display_preserved": true,
+        "all_png_alpha_animation_frame_timing_sound_particle_font_shader_bytes_preserved": true,
+        "all_cmd_thresholds_controls_unrelated_leaves_and_missing_evo2_fallback_preserved": true,
+        "envy_portal_and_world_atlas_and_test2_bake_fixes_retained": true
+      }
+    },
+    "26.3": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-TEST3-26.3.zip",
+        "bytes": 20433836,
+        "sha1": "66a882953e83a8aff5b489472598586462a4497a",
+        "sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2"
+      },
+      "before": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 0,
+        "unresolved_rendered_faces": 26,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "after": {
+        "reviewed_weapons": 2,
+        "repaired_and_selected_weapons": 2,
+        "unresolved_rendered_faces": 0,
+        "reviewed_rendered_faces": 1892,
+        "missing_evolution_2_fallbacks_intentionally_retained": 1
+      },
+      "weapon_audit_result": "STATIC_TWO_WEAPONS_REPAIRED_WITH_EVO2_FALLBACK_RUNTIME_PENDING",
+      "retained_envy_summary": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "atlas_summary": {
+        "known_atlases": 12,
+        "global_sprite_ids": 5326,
+        "cross_atlas_colliding_sprite_ids": 0,
+        "missing_atlas_sources": 0,
+        "effective_blockstate_definitions": 1288,
+        "block_model_roots": 2603,
+        "effective_item_definitions": 1658,
+        "regular_item_model_roots": 4208,
+        "special_base_roots": 48,
+        "unique_model_roots_examined": 6134,
+        "model_bodies_resolved": 6338,
+        "full_material_object_slots_parsed": 166,
+        "pack_item_definitions": 30,
+        "pack_cmd_ranges": 2316,
+        "rejected_block_model_roots": 0,
+        "mixed_atlas_item_model_roots": 0,
+        "roots_with_missing_quad_dependencies": 0,
+        "retained_particle_slot_or_sprite_warnings": 1244
+      },
+      "world_states": {
+        "target_summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+        "block_families": 6,
+        "state_count": 2118,
+        "failed_state_count": 0,
+        "blocks": [
+          {
+            "block": "brown_mushroom_block",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "chorus_plant",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "fire",
+            "state_count": 512,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "mushroom_stem",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "note_block",
+            "state_count": 1350,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "red_mushroom_block",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          }
+        ]
+      },
+      "model_bake_summary": {
+        "geometry_roots_examined": 6086,
+        "authored_rendered_faces_examined": 92979,
+        "generated_roots_without_authored_cuboid_uvs": 1275,
+        "special_display_bases_not_geometry_baked": 48,
+        "outside_uv_faces_retained": 30,
+        "bake_failing_faces": 0,
+        "bake_failing_models": 0,
+        "item_definitions_invalidated": 0,
+        "forced_translucent_outside_uv_faces": 10,
+        "opaque_image_short_circuits": 20
+      },
+      "preservation": {
+        "modified_entries": [
+          "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "assets/minecraft/items/diamond_axe.json",
+          "assets/minecraft/items/diamond_hoe.json",
+          "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "pack.mcmeta"
+        ],
+        "added_entries": [],
+        "removed_entries": [],
+        "unchanged_entry_payloads": 5664,
+        "unchanged_component_counts": {
+          "png_files": 2652,
+          "png_metadata_files": 183,
+          "animation_metadata_files": 182,
+          "unchanged_model_json_files": 2250,
+          "ogg_files": 296,
+          "shader_files": 6,
+          "untouched_item_definition_files": 28
+        },
+        "unchanged_payload_manifest_sha256": "6dfc86dbc888d7ee928cb907ed3955cd8107ba17acaf94d55a160bd56a7bf5fc",
+        "repaired_face_texture_bindings": 26,
+        "intentionally_reconstructed_uv_rectangles": 2,
+        "all_geometry_elements_faces_rotations_and_display_preserved": true,
+        "all_png_alpha_animation_frame_timing_sound_particle_font_shader_bytes_preserved": true,
+        "all_cmd_thresholds_controls_unrelated_leaves_and_missing_evo2_fallback_preserved": true,
+        "envy_portal_and_world_atlas_and_test2_bake_fixes_retained": true
+      }
+    }
+  },
+  "publication": {
+    "verified": true,
+    "immutable_release_commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+    "archives": {
+      "1.21.11": {
+        "commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+        "git_blob": "f713af8b0bc75ff406261a67379630bf7506f004",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip.download.json"
+      },
+      "26.3": {
+        "commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+        "git_blob": "3121d2efe7e5afe39c18ab7edd3948dbc1e960b5",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip.download.json"
+      }
+    }
+  },
+  "acceptance": {
+    "agent_minecraft_or_gpu_execution": false,
+    "owner_post_fix_visual_test": false,
+    "full_component_runtime_acceptance": false,
+    "evolution_2_restored": false,
+    "custom_armor_emote_shader_port_complete": false
+  },
+  "operations": {
+    "panel_access": false,
+    "server_modified": false,
+    "hosting_updated": false,
+    "world_or_inventory_modified": false,
+    "automation_enabled": false,
+    "protected_inputs_source_files_historical_builders_references_unchanged": true
+  },
+  "limits": [
+    "Only DIAMOND_AXE CMD 2 (Doombringer Ultimate) and DIAMOND_HOE CMD 2 (Avarice Evolution) are restored. No other vanilla resets or fallback leaves are changed.",
+    "DIAMOND_HOE CMD 3 (Avarice Evolution 2) intentionally remains vanilla hoe: the model is absent in the packs and both original/latest main source archives. Owner chose repair_available_only, not reuse of Evolution 1.",
+    "24 axe face bindings use proven matching UV layouts and a pixel-identical healthy material. Two scythe cap bindings AND UV rectangles are reconstructed from a congruent healthy shaft segment in the same model; this is a constrained repair, not recovery of lost original author intent.",
+    "All PNG/alpha/animation/frame/timing bytes, geometry, elements/faces, display transforms, slash/particle/sound/font/shader assets and existing Envy/world/atlas/TEST2 fixes are preserved. No new artwork, downscale or effect disabling.",
+    "File-level and source-driven validation only; live item CMDs and post-fix Minecraft/GPU visual/skill acceptance are not established. Legacy armor/emote shaders, old warnings and 152 other fallback ranges remain unresolved.",
+    "The 26.3 TEST2 translucent-material workaround retains its original out-of-sprite UV/sorting risks. This repair adds no such workaround and does not port the server, plugins, hosting, panel or worlds."
+  ]
+}

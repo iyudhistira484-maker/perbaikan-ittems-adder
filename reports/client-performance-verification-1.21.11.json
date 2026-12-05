@@ -1,0 +1,77 @@
+{
+  "kind": "read_only_pack_performance_audit_verification",
+  "base_commit": "c05ad9152babea4582bd416c82b5cfb88adebebe",
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "count": 319,
+    "new_performance_tests": 34,
+    "seconds": 84.349,
+    "result": "PASS",
+    "log_sha256": "6bca3b79bae4e2691c72a7a43361640ca299a5225c6bdf15bef5b05fb73e1058"
+  },
+  "compileall_pass": true,
+  "deliverables": {
+    "ItemsAdder-CLIENT-RECOVERY-1.21.11.zip": {
+      "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd",
+      "bytes": 20461265,
+      "crc_pass": true
+    },
+    "ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip": {
+      "sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4",
+      "bytes": 20429458,
+      "crc_pass": true
+    },
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": {
+      "sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+      "bytes": 17390886,
+      "crc_pass": true
+    },
+    "ItemsAdder-SERVER-FILES-26.3.zip": {
+      "sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+      "bytes": 16602795,
+      "crc_pass": true
+    }
+  },
+  "reports": {
+    "reports/client-performance-1.21.11.json": {
+      "sha256": "b08bf77dbbf90975557f55f38ccc6965ed17699771e2abd24a1a0bf51d44d38b",
+      "bytes": 129359,
+      "independent_reproduction_identical": true
+    },
+    "reports/client-performance-1.21.11.textures.csv": {
+      "sha256": "8550ed930679b33c56dd7b2db3a96f7b78b58fcaf6c954b4cf3d4f2ec9670372",
+      "bytes": 503995,
+      "independent_reproduction_identical": true
+    },
+    "reports/client-performance-1.21.11.models.csv": {
+      "sha256": "ba080703ad8ec39d42bb5633a4c650737f46d5bbf0b91156d25af86bc305ec2c",
+      "bytes": 316389,
+      "independent_reproduction_identical": true
+    }
+  },
+  "original_block_atlas_preserved_byte_for_byte": true,
+  "original_generated_blob": "e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679",
+  "fallback_to_worldfix_changed_members": [
+    "assets/minecraft/blockstates/brown_mushroom_block.json",
+    "assets/minecraft/blockstates/chorus_plant.json",
+    "assets/minecraft/blockstates/mushroom_stem.json",
+    "assets/minecraft/blockstates/note_block.json",
+    "assets/minecraft/blockstates/red_mushroom_block.json",
+    "pack.mcmeta"
+  ],
+  "fallback_to_worldfix_unchanged_members": 5655,
+  "pack_bytes_changed_this_audit": false,
+  "slash_model_animation_particle_font_sound_asset_changes": 0,
+  "new_optimized_pack_created": false,
+  "minecraft_client_tested": false,
+  "runtime_freeze_cause_proven": false,
+  "gpu_or_peak_memory_measured": false,
+  "user_log_for_this_freeze_available": false,
+  "server_hosting_panel_or_world_modified": false,
+  "limits": [
+    "PNG header/frame/alpha, atlas registration and geometry audit; not a Minecraft benchmark.",
+    "319 passing tests prove tool behavior and preservation, not rendering or performance acceptance.",
+    "POT/RGBA8 capacity and 20-tick animation figures are explicit scenarios, not observed allocations or transfer rates."
+  ]
+}

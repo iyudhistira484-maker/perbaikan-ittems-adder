@@ -1,0 +1,67 @@
+info:
+  namespace: sanguinity
+items:
+  bow_of_light:
+    display_name: "bow_of_light"
+    permission: bow_of_light
+    resource:
+      material: STICK
+      model_id: 2007
+      generate: false
+      model_path: sanguinity_model/bow_of_light
+  light_shot:
+    display_name: "light_shot"
+    permission: light_shot
+    resource:
+      material: PAPER
+      model_id: 7001
+      model_path: sanguinity_model/light_shot
+  light_shot_barrage:
+    display_name: "light_shot_barrage"
+    permission: light_shot_barrage
+    resource:
+      material: PAPER
+      model_id: 7002
+      model_path: sanguinity_model/light_shot_barrage
+  charge_of_light_arrow:
+    display_name: "charge_of_light_arrow"
+    permission: charge_of_light_arrow
+    resource:
+      material: PAPER
+      model_id: 7003
+      model_path: sanguinity_model/charge_of_light_arrow
+  backdash_1:
+    display_name: "backdash_1"
+    permission: backdash_1
+    resource:
+      material: PAPER
+      model_id: 7004
+      model_path: sanguinity_model/backdash_1
+  backdash_2:
+    display_name: "backdash_2"
+    permission: backdash_2
+    resource:
+      material: PAPER
+      model_id: 7005
+      model_path: sanguinity_model/backdash_2
+  backdash_3:
+    display_name: "backdash_3"
+    permission: backdash_3
+    resource:
+      material: PAPER
+      model_id: 7006
+      model_path: sanguinity_model/backdash_3
+  backdash_4:
+    display_name: "backdash_4"
+    permission: backdash_4
+    resource:
+      material: PAPER
+      model_id: 7007
+      model_path: sanguinity_model/backdash_4
+  backdash_5:
+    display_name: "backdash_5"
+    permission: backdash_5
+    resource:
+      material: PAPER
+      model_id: 7008
+      model_path: sanguinity_model/backdash_5

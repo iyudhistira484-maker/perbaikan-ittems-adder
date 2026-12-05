@@ -1,0 +1,71 @@
+{
+  "compiler": {
+    "bytes": 3376609,
+    "file": "org.eclipse.jdt.core.compiler.batch_3.46.100.v20260624-0231.jar",
+    "integrity": "sha512-FcqK2Fe0fWBX44XVAUdvUTKsc4F5p6vL/i+8Vxagm1Sw+tbZul4MPieZ22EInpGDGLuPVm5kdwMPUhrnsFOv5g==",
+    "package": "coc-java@1.56.0",
+    "package_path": "package/server/plugins/org.eclipse.jdt.core.compiler.batch_3.46.100.v20260624-0231.jar",
+    "packaged_in_deliverable": false,
+    "sha256": "ecc2a3108bd75ccab6bcd9df90bffbf4ffe36c1f036562da2ae0e860fef3dee3",
+    "tarball": "https://registry.npmjs.org/coc-java/-/coc-java-1.56.0.tgz"
+  },
+  "equipment_registration_input": {
+    "definitions": 15,
+    "generated_java_sha256": "491faba653dde5a0084e2b7be9cf6391c6c284e899edddb391616c09fdf05866",
+    "index_file": "reports/bedrock-equipment-index.json.gz",
+    "index_sha256": "fc331812b5cc2479dcfd675765c66903306e3f8da9efa9ec987c461f307c0f56",
+    "scope": "Original 15 equipment/icon candidates only; no new item coverage or installed registrations."
+  },
+  "java_runtime": {
+    "bytes": 33794570,
+    "filename": "jdk4py-21.0.8.2-py3-none-manylinux_2_17_x86_64.whl",
+    "packaged_in_bridge": false,
+    "platform": "Linux x86_64",
+    "sha256": "85addfcb57c7051dad6145b9f816fc519337e9a0c705ef01edc9dc7818ee0356",
+    "url": "https://files.pythonhosted.org/packages/a2/61/f3b5936908ff6de66c61aef69bf1074cb468fb883f5a0bb9e15e67a6b484/jdk4py-21.0.8.2-py3-none-manylinux_2_17_x86_64.whl",
+    "version": "21.0.8",
+    "wheel_prefix": "jdk4py/java-runtime/"
+  },
+  "jsr305": {
+    "bytes": 33031,
+    "commit": "12e4730bbf2416c5736b031466f3cbe25f5d963a",
+    "filename": "jsr305.jar",
+    "git_blob": "cc39b7383d8c3c891114e0e4f23d4d1ef3af7a55",
+    "packaged_in_bridge": false,
+    "path": "findbugs/lib/jsr305.jar",
+    "repository": "findbugsproject/findbugs",
+    "sha256": "bec0b24dcb23f9670172724826584802b80ae6cbdaba03bdebdef9327b962f6a"
+  },
+  "limits": {
+    "complete_backend_modelengine_producer": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_binary_tested": false,
+    "native_client_tested": false,
+    "scripts_or_server_automation": false,
+    "source_api_compilation_is_not_snapshot_binary_acceptance": true
+  },
+  "public_api_contract": {
+    "backend": "In-process sink only. ModelEngine producer, verified TEST5 actor catalog/native controllers and lifecycle wiring are still required. No guessed custom-payload channel or user installation.",
+    "colors": "Three separate 0..255 integer properties, no 6-bit packing or dominant-color merge",
+    "maximum_properties_per_entity_type": 32,
+    "properties_per_independent_actor": 13,
+    "spawn": "Exact connection object identity, Java ID, entity UUID and Java type required; custom definition set on ServerSpawnEntityEvent and complete initial properties in preSpawnConsumer",
+    "threading": "Pinned Entity.updatePropertiesBatched marshals callback onto the session event loop. Callback rechecks route lifetime and current revision. Uses public boolean-immediate overload with false; no pre-spawn packet injection.",
+    "transforms": "Nine finite float32 values; all nonuniform/signed scales retained; no centi-unit integer quantization"
+  },
+  "schema": 1,
+  "source_bundle": {
+    "bytes": 427524,
+    "file": "runtime-api-sources.json.gz",
+    "sha256": "e80faddde0654f0343c5918d67fb8a6c002dca4ac5af4f24881badba9ac92ff6"
+  },
+  "threading_reference": {
+    "body_bundled": false,
+    "bytes": 42712,
+    "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "git_blob": "1ba52c635f7b648cd0265944d8e450d60e36a5fb",
+    "path": "core/src/main/java/org/geysermc/geyser/entity/type/Entity.java",
+    "repository": "GeyserMC/Geyser",
+    "sha256": "dccec10103852bf038e09b31003aedbe1baa23e51cd1558425cfd907a5f59f3c"
+  }
+}

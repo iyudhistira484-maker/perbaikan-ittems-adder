@@ -1,0 +1,4058 @@
+{
+  "operation": "explicit_temporary_vanilla_fallback_for_broken_item_leaves",
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "custom_appearance_restored": false,
+  "minecraft_client_tested": false,
+  "all_textures_verified_loaded": false,
+  "live_server_modified": false,
+  "hosting_updated": false,
+  "pack_description_before": [
+    {
+      "text": "Vyne`s ",
+      "color": "white"
+    },
+    {
+      "text": "Clusive",
+      "color": "blue"
+    },
+    {
+      "text": "\nLow-Product.",
+      "color": "red"
+    }
+  ],
+  "pack_description_after": "ItemsAdder | TEMPORARY VANILLA FALLBACK | Java 1.21.11\nMissing custom models use vanilla; artwork is NOT restored.",
+  "modified_entries": [
+    "assets/minecraft/items/coal.json",
+    "assets/minecraft/items/diamond_axe.json",
+    "assets/minecraft/items/diamond_hoe.json",
+    "assets/minecraft/items/golden_apple.json",
+    "assets/minecraft/items/leather_boots.json",
+    "assets/minecraft/items/leather_chestplate.json",
+    "assets/minecraft/items/leather_helmet.json",
+    "assets/minecraft/items/leather_leggings.json",
+    "assets/minecraft/items/paper.json",
+    "assets/minecraft/items/stone_sword.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "unchanged_entries": 5650,
+  "all_non_definition_asset_bytes_preserved": true,
+  "all_png_font_sound_model_and_atlas_bytes_preserved": true,
+  "cmd_thresholds_preserved": true,
+  "healthy_subgraphs_preserved": true,
+  "summary": {
+    "material_definitions": 30,
+    "cmd_ranges": 2316,
+    "substituted_cmd_ranges": 161,
+    "untouched_cmd_ranges": 2155,
+    "replaced_leaf_occurrences": 161,
+    "substituted_ranges_by_material": {
+      "minecraft:coal": 123,
+      "minecraft:diamond_axe": 1,
+      "minecraft:diamond_hoe": 2,
+      "minecraft:golden_apple": 3,
+      "minecraft:leather_boots": 2,
+      "minecraft:leather_chestplate": 2,
+      "minecraft:leather_helmet": 2,
+      "minecraft:leather_leggings": 2,
+      "minecraft:paper": 21,
+      "minecraft:stone_sword": 3
+    }
+  },
+  "substitutions": [
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 34.0,
+      "next_threshold_exclusive": 35.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/32/model",
+          "original_model": "magiccosmetics:item/topeng/true_leviathan",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "magiccosmetics:item/topeng/true_leviathan"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/magiccosmetics/models/item/topeng/true_leviathan.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2028.0,
+      "next_threshold_exclusive": 2029.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/36/model",
+          "original_model": "minecraft:null_model/icon_blackhole_shot",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_blackhole_shot"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_blackhole_shot.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2029.0,
+      "next_threshold_exclusive": 2030.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/37/model",
+          "original_model": "minecraft:null_model/icon_gravitational_boost",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_gravitational_boost"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_gravitational_boost.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2030.0,
+      "next_threshold_exclusive": 2031.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/38/model",
+          "original_model": "minecraft:null_model/icon_pulse_mode",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_pulse_mode"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_pulse_mode.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2031.0,
+      "next_threshold_exclusive": 2032.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/39/model",
+          "original_model": "minecraft:null_model/icon_retreat",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_retreat"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_retreat.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2032.0,
+      "next_threshold_exclusive": 2033.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/40/model",
+          "original_model": "minecraft:null_model/icon_void_arrow",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_void_arrow"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_void_arrow.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2033.0,
+      "next_threshold_exclusive": 2034.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/41/model",
+          "original_model": "minecraft:null_model/icon_void_rain",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:null_model/icon_void_rain"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/null_model/icon_void_rain.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2034.0,
+      "next_threshold_exclusive": 2035.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/42/model",
+          "original_model": "assassin:assassin_model/icon_assassins_blade",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_assassins_blade"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_assassins_blade.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2035.0,
+      "next_threshold_exclusive": 2036.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/43/model",
+          "original_model": "assassin:assassin_model/icon_blade_dance",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_blade_dance"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_blade_dance.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2036.0,
+      "next_threshold_exclusive": 2037.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/44/model",
+          "original_model": "assassin:assassin_model/icon_blade_slash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_blade_slash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_blade_slash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2037.0,
+      "next_threshold_exclusive": 2038.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/45/model",
+          "original_model": "assassin:assassin_model/icon_dagger_throw",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_dagger_throw"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_dagger_throw.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2038.0,
+      "next_threshold_exclusive": 2039.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/46/model",
+          "original_model": "assassin:assassin_model/icon_dash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_dash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_dash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2039.0,
+      "next_threshold_exclusive": 2052.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/47/model",
+          "original_model": "assassin:assassin_model/icon_shadow_walk",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "assassin:assassin_model/icon_shadow_walk"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/assassin/models/assassin_model/icon_shadow_walk.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2052.0,
+      "next_threshold_exclusive": 2053.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/48/model",
+          "original_model": "warrior:warrior_model/icon_brutal_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_brutal_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_brutal_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2053.0,
+      "next_threshold_exclusive": 2054.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/49/model",
+          "original_model": "warrior:warrior_model/icon_chain_hook",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_chain_hook"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_chain_hook.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2054.0,
+      "next_threshold_exclusive": 2055.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/50/model",
+          "original_model": "warrior:warrior_model/icon_charge",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_charge"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_charge.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2055.0,
+      "next_threshold_exclusive": 2056.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/51/model",
+          "original_model": "warrior:warrior_model/icon_judgement",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_judgement"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_judgement.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2056.0,
+      "next_threshold_exclusive": 2057.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/52/model",
+          "original_model": "warrior:warrior_model/icon_rampage",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_rampage"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_rampage.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2057.0,
+      "next_threshold_exclusive": 2058.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/53/model",
+          "original_model": "warrior:warrior_model/icon_shield_barrier",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "warrior:warrior_model/icon_shield_barrier"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/warrior/models/warrior_model/icon_shield_barrier.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2058.0,
+      "next_threshold_exclusive": 2059.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/54/model",
+          "original_model": "archer:archer_model/icon_backstep",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archer:archer_model/icon_backstep"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archer/models/archer_model/icon_backstep.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2059.0,
+      "next_threshold_exclusive": 2060.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/55/model",
+          "original_model": "archer:archer_model/icon_deadly_javelin",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archer:archer_model/icon_deadly_javelin"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archer/models/archer_model/icon_deadly_javelin.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2060.0,
+      "next_threshold_exclusive": 2061.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/56/model",
+          "original_model": "archer:archer_model/icon_dragon_piercer",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archer:archer_model/icon_dragon_piercer"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archer/models/archer_model/icon_dragon_piercer.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2061.0,
+      "next_threshold_exclusive": 2062.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/57/model",
+          "original_model": "archer:archer_model/icon_hunters_focus",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archer:archer_model/icon_hunters_focus"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archer/models/archer_model/icon_hunters_focus.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2064.0,
+      "next_threshold_exclusive": 2065.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/60/model",
+          "original_model": "mage:mage_model/icon_arcane_missile",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_arcane_missile"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_arcane_missile.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2065.0,
+      "next_threshold_exclusive": 2066.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/61/model",
+          "original_model": "mage:mage_model/icon_blink",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_blink"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_blink.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2066.0,
+      "next_threshold_exclusive": 2067.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/62/model",
+          "original_model": "mage:mage_model/icon_fireball",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_fireball"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_fireball.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2067.0,
+      "next_threshold_exclusive": 2068.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/63/model",
+          "original_model": "mage:mage_model/icon_frost_nova",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_frost_nova"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_frost_nova.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2068.0,
+      "next_threshold_exclusive": 2069.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/64/model",
+          "original_model": "mage:mage_model/icon_inferno_chains",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_inferno_chains"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_inferno_chains.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2069.0,
+      "next_threshold_exclusive": 2076.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/65/model",
+          "original_model": "mage:mage_model/icon_meteor",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "mage:mage_model/icon_meteor"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/mage/models/mage_model/icon_meteor.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2076.0,
+      "next_threshold_exclusive": 2077.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/66/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragon_breath",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragon_breath"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_breath.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2077.0,
+      "next_threshold_exclusive": 2078.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/67/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragon_dash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragon_dash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_dash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2078.0,
+      "next_threshold_exclusive": 2079.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/68/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragon_skin",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragon_skin"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_skin.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2079.0,
+      "next_threshold_exclusive": 2080.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/69/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragon_slash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragon_slash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_slash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2080.0,
+      "next_threshold_exclusive": 2081.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/70/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragon_zone",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragon_zone"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_zone.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2081.0,
+      "next_threshold_exclusive": 2082.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/71/model",
+          "original_model": "dragon_warrior:dragon_warrior_model/icon_dragonborn",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "dragon_warrior:dragon_warrior_model/icon_dragonborn"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragonborn.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2082.0,
+      "next_threshold_exclusive": 2083.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/72/model",
+          "original_model": "druid:druid_model/icon_bear_form",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_bear_form"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_bear_form.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2083.0,
+      "next_threshold_exclusive": 2084.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/73/model",
+          "original_model": "druid:druid_model/icon_hawk_form",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_hawk_form"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_hawk_form.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2084.0,
+      "next_threshold_exclusive": 2085.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/74/model",
+          "original_model": "druid:druid_model/icon_healing_wisp",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_healing_wisp"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_healing_wisp.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2085.0,
+      "next_threshold_exclusive": 2086.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/75/model",
+          "original_model": "druid:druid_model/icon_poison_thorns",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_poison_thorns"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_poison_thorns.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2086.0,
+      "next_threshold_exclusive": 2087.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/76/model",
+          "original_model": "druid:druid_model/icon_vine_wave",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_vine_wave"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_vine_wave.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2087.0,
+      "next_threshold_exclusive": 2088.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/77/model",
+          "original_model": "druid:druid_model/icon_wolf_form",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/icon_wolf_form"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/druid/models/druid_model/icon_wolf_form.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2088.0,
+      "next_threshold_exclusive": 2089.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/78/model",
+          "original_model": "martial_artist:martial_artist_model/icon_agile_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_agile_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_agile_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2089.0,
+      "next_threshold_exclusive": 2090.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/79/model",
+          "original_model": "martial_artist:martial_artist_model/icon_deadly_squash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_deadly_squash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_deadly_squash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2090.0,
+      "next_threshold_exclusive": 2091.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/80/model",
+          "original_model": "martial_artist:martial_artist_model/icon_double_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_double_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_double_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2091.0,
+      "next_threshold_exclusive": 2092.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/81/model",
+          "original_model": "martial_artist:martial_artist_model/icon_evasion",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_evasion"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_evasion.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2092.0,
+      "next_threshold_exclusive": 2093.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/82/model",
+          "original_model": "martial_artist:martial_artist_model/icon_multi_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_multi_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_multi_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2093.0,
+      "next_threshold_exclusive": 2100.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/83/model",
+          "original_model": "martial_artist:martial_artist_model/icon_uppercut",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "martial_artist:martial_artist_model/icon_uppercut"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/martial_artist/models/martial_artist_model/icon_uppercut.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2100.0,
+      "next_threshold_exclusive": 2101.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/84/model",
+          "original_model": "summoner:summoner_model/icon_guardians_defense",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_guardians_defense"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_guardians_defense.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2101.0,
+      "next_threshold_exclusive": 2102.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/85/model",
+          "original_model": "summoner:summoner_model/icon_magical_blades",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_magical_blades"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_magical_blades.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2102.0,
+      "next_threshold_exclusive": 2103.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/86/model",
+          "original_model": "summoner:summoner_model/icon_soul_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_soul_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_soul_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2103.0,
+      "next_threshold_exclusive": 2104.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/87/model",
+          "original_model": "summoner:summoner_model/icon_spirit_guardian",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_spirit_guardian"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_spirit_guardian.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2104.0,
+      "next_threshold_exclusive": 2105.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/88/model",
+          "original_model": "summoner:summoner_model/icon_summon_horse",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_summon_horse"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_summon_horse.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2105.0,
+      "next_threshold_exclusive": 2106.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/89/model",
+          "original_model": "summoner:summoner_model/icon_summon_phoenix",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "summoner:summoner_model/icon_summon_phoenix"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/summoner/models/summoner_model/icon_summon_phoenix.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2106.0,
+      "next_threshold_exclusive": 2107.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/90/model",
+          "original_model": "paladin:paladin_model/icon_bound_seal",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_bound_seal"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_bound_seal.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2107.0,
+      "next_threshold_exclusive": 2108.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/91/model",
+          "original_model": "paladin:paladin_model/icon_hammer_of_justice",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_hammer_of_justice"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_hammer_of_justice.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2108.0,
+      "next_threshold_exclusive": 2109.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/92/model",
+          "original_model": "paladin:paladin_model/icon_heavenly_shield",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_heavenly_shield"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_heavenly_shield.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2109.0,
+      "next_threshold_exclusive": 2110.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/93/model",
+          "original_model": "paladin:paladin_model/icon_holy_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_holy_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_holy_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2110.0,
+      "next_threshold_exclusive": 2111.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/94/model",
+          "original_model": "paladin:paladin_model/icon_last_stand",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_last_stand"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_last_stand.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2111.0,
+      "next_threshold_exclusive": 2112.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/95/model",
+          "original_model": "paladin:paladin_model/icon_radiant_aura",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_radiant_aura"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_radiant_aura.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2112.0,
+      "next_threshold_exclusive": 2132.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/96/model",
+          "original_model": "paladin:paladin_model/icon_unbreakable_will",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "paladin:paladin_model/icon_unbreakable_will"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/paladin/models/paladin_model/icon_unbreakable_will.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2132.0,
+      "next_threshold_exclusive": 2133.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/97/model",
+          "original_model": "archmage:archmage_model/icon_arcane_devastation",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_arcane_devastation"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_arcane_devastation.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2133.0,
+      "next_threshold_exclusive": 2134.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/98/model",
+          "original_model": "archmage:archmage_model/icon_arcane_shield",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_arcane_shield"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_arcane_shield.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2134.0,
+      "next_threshold_exclusive": 2135.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/99/model",
+          "original_model": "archmage:archmage_model/icon_arcane_slash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_arcane_slash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_arcane_slash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2135.0,
+      "next_threshold_exclusive": 2136.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/100/model",
+          "original_model": "archmage:archmage_model/icon_blizzard",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_blizzard"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_blizzard.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2136.0,
+      "next_threshold_exclusive": 2137.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/101/model",
+          "original_model": "archmage:archmage_model/icon_chains_of_void",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_chains_of_void"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_chains_of_void.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2137.0,
+      "next_threshold_exclusive": 2138.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/102/model",
+          "original_model": "archmage:archmage_model/icon_cloak_of_hastur",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_cloak_of_hastur"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_cloak_of_hastur.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2138.0,
+      "next_threshold_exclusive": 2139.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/103/model",
+          "original_model": "archmage:archmage_model/icon_meteor_storm",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "archmage:archmage_model/icon_meteor_storm"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/archmage/models/archmage_model/icon_meteor_storm.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2139.0,
+      "next_threshold_exclusive": 2140.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/104/model",
+          "original_model": "cleric:cleric_model/icon_dawnbringer_angel",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_dawnbringer_angel"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_dawnbringer_angel.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2140.0,
+      "next_threshold_exclusive": 2141.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/105/model",
+          "original_model": "cleric:cleric_model/icon_divine_immolation",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_divine_immolation"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_divine_immolation.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2141.0,
+      "next_threshold_exclusive": 2142.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/106/model",
+          "original_model": "cleric:cleric_model/icon_luminous_wave",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_luminous_wave"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_luminous_wave.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2142.0,
+      "next_threshold_exclusive": 2143.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/107/model",
+          "original_model": "cleric:cleric_model/icon_blessing_of_the_white_lantern",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_blessing_of_the_white_lantern"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_blessing_of_the_white_lantern.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2143.0,
+      "next_threshold_exclusive": 2144.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/108/model",
+          "original_model": "cleric:cleric_model/icon_divine_cross",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_divine_cross"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_divine_cross.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2144.0,
+      "next_threshold_exclusive": 2145.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/109/model",
+          "original_model": "cleric:cleric_model/icon_tears_of_god",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_tears_of_god"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_tears_of_god.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2145.0,
+      "next_threshold_exclusive": 2153.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/110/model",
+          "original_model": "cleric:cleric_model/icon_divine_punishment",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "cleric:cleric_model/icon_divine_punishment"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/cleric/models/cleric_model/icon_divine_punishment.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2153.0,
+      "next_threshold_exclusive": 2154.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/111/model",
+          "original_model": "reaper:reaper_model/icon_death_spin",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_death_spin"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_death_spin.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2154.0,
+      "next_threshold_exclusive": 2155.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/112/model",
+          "original_model": "reaper:reaper_model/icon_god_of_death",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_god_of_death"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_god_of_death.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2155.0,
+      "next_threshold_exclusive": 2156.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/113/model",
+          "original_model": "reaper:reaper_model/icon_reaping_claw",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_reaping_claw"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_reaping_claw.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2156.0,
+      "next_threshold_exclusive": 2157.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/114/model",
+          "original_model": "reaper:reaper_model/icon_soul_collector",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_soul_collector"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_soul_collector.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2157.0,
+      "next_threshold_exclusive": 2158.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/115/model",
+          "original_model": "reaper:reaper_model/icon_soul_scythe",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_soul_scythe"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_soul_scythe.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2158.0,
+      "next_threshold_exclusive": 2159.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/116/model",
+          "original_model": "reaper:reaper_model/icon_soul_slice",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_soul_slice"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_soul_slice.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2159.0,
+      "next_threshold_exclusive": 2160.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/117/model",
+          "original_model": "reaper:reaper_model/icon_surge",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/icon_surge"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/icon_surge.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2160.0,
+      "next_threshold_exclusive": 2161.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/118/model",
+          "original_model": "illusionist:illusionist_model/icon_card_throw",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_card_throw"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_card_throw.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2161.0,
+      "next_threshold_exclusive": 2162.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/119/model",
+          "original_model": "illusionist:illusionist_model/icon_mirage_slot",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_mirage_slot"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_mirage_slot.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2162.0,
+      "next_threshold_exclusive": 2163.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/120/model",
+          "original_model": "illusionist:illusionist_model/icon_mirror_dimension",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_mirror_dimension"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_mirror_dimension.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2163.0,
+      "next_threshold_exclusive": 2164.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/121/model",
+          "original_model": "illusionist:illusionist_model/icon_mirror_needles",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_mirror_needles"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_mirror_needles.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2164.0,
+      "next_threshold_exclusive": 2165.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/122/model",
+          "original_model": "illusionist:illusionist_model/icon_mirror_shuriken",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_mirror_shuriken"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_mirror_shuriken.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2165.0,
+      "next_threshold_exclusive": 2166.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/123/model",
+          "original_model": "illusionist:illusionist_model/icon_phantom_blink",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_phantom_blink"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_phantom_blink.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2166.0,
+      "next_threshold_exclusive": 2179.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/124/model",
+          "original_model": "illusionist:illusionist_model/icon_queen_tarot",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "illusionist:illusionist_model/icon_queen_tarot"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/illusionist/models/illusionist_model/icon_queen_tarot.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2179.0,
+      "next_threshold_exclusive": 2180.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/125/model",
+          "original_model": "barbarian:babarian_model/icon_bloodlust",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_bloodlust"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_bloodlust.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2180.0,
+      "next_threshold_exclusive": 2181.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/126/model",
+          "original_model": "barbarian:babarian_model/icon_double_edge",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_double_edge"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_double_edge.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2181.0,
+      "next_threshold_exclusive": 2182.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/127/model",
+          "original_model": "barbarian:babarian_model/icon_eternal_fury",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_eternal_fury"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_eternal_fury.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2182.0,
+      "next_threshold_exclusive": 2183.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/128/model",
+          "original_model": "barbarian:babarian_model/icon_primal_axe",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_primal_axe"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_primal_axe.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2183.0,
+      "next_threshold_exclusive": 2184.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/129/model",
+          "original_model": "barbarian:babarian_model/icon_rageblade",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_rageblade"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_rageblade.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2184.0,
+      "next_threshold_exclusive": 2185.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/130/model",
+          "original_model": "barbarian:babarian_model/icon_relentless_leap",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_relentless_leap"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_relentless_leap.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2185.0,
+      "next_threshold_exclusive": 2186.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/131/model",
+          "original_model": "barbarian:babarian_model/icon_war_cry",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "barbarian:babarian_model/icon_war_cry"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/barbarian/models/babarian_model/icon_war_cry.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2186.0,
+      "next_threshold_exclusive": 2187.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/132/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_arctic_charge",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_arctic_charge"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_arctic_charge.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2187.0,
+      "next_threshold_exclusive": 2188.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/133/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_frost_strike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_frost_strike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_frost_strike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2188.0,
+      "next_threshold_exclusive": 2189.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/134/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_frostbite",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_frostbite"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_frostbite.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2189.0,
+      "next_threshold_exclusive": 2190.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/135/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_frozen_shield",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_frozen_shield"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_frozen_shield.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2190.0,
+      "next_threshold_exclusive": 2191.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/136/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_glacial_impalement",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_glacial_impalement"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_glacial_impalement.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2191.0,
+      "next_threshold_exclusive": 2192.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/137/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_glacier_smash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_glacier_smash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_glacier_smash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2192.0,
+      "next_threshold_exclusive": 2193.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/138/model",
+          "original_model": "arctic_knight:arctic_knight_model/icon_permafrost_lance",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "arctic_knight:arctic_knight_model/icon_permafrost_lance"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/arctic_knight/models/arctic_knight_model/icon_permafrost_lance.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2193.0,
+      "next_threshold_exclusive": 2194.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/139/model",
+          "original_model": "monk:monk_model/icon_beads_of_karma",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_beads_of_karma"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_beads_of_karma.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2194.0,
+      "next_threshold_exclusive": 2195.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/140/model",
+          "original_model": "monk:monk_model/icon_chi_blast",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_chi_blast"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_chi_blast.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2195.0,
+      "next_threshold_exclusive": 2196.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/141/model",
+          "original_model": "monk:monk_model/icon_counterstrike",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_counterstrike"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_counterstrike.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2196.0,
+      "next_threshold_exclusive": 2197.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/142/model",
+          "original_model": "monk:monk_model/icon_dragon_fists",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_dragon_fists"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_dragon_fists.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2197.0,
+      "next_threshold_exclusive": 2198.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/143/model",
+          "original_model": "monk:monk_model/icon_focus_chi",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_focus_chi"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_focus_chi.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2198.0,
+      "next_threshold_exclusive": 2199.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/144/model",
+          "original_model": "monk:monk_model/icon_swift_strikes",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_swift_strikes"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_swift_strikes.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2199.0,
+      "next_threshold_exclusive": 2200.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/145/model",
+          "original_model": "monk:monk_model/icon_zen_throw",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/icon_zen_throw"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/icon_zen_throw.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2200.0,
+      "next_threshold_exclusive": 2201.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/146/model",
+          "original_model": "artificer:artificer_model/icon_arcane_blast",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_arcane_blast"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_arcane_blast.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2201.0,
+      "next_threshold_exclusive": 2202.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/147/model",
+          "original_model": "artificer:artificer_model/icon_arcane_mecha",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_arcane_mecha"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_arcane_mecha.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2202.0,
+      "next_threshold_exclusive": 2203.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/148/model",
+          "original_model": "artificer:artificer_model/icon_arcane_turret",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_arcane_turret"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_arcane_turret.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2203.0,
+      "next_threshold_exclusive": 2204.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/149/model",
+          "original_model": "artificer:artificer_model/icon_chrono_cataclysm",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_chrono_cataclysm"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_chrono_cataclysm.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2204.0,
+      "next_threshold_exclusive": 2205.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/150/model",
+          "original_model": "artificer:artificer_model/icon_engine_glide",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_engine_glide"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_engine_glide.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2205.0,
+      "next_threshold_exclusive": 2206.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/151/model",
+          "original_model": "artificer:artificer_model/icon_flamethrower",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_flamethrower"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_flamethrower.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2206.0,
+      "next_threshold_exclusive": 2216.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/152/model",
+          "original_model": "artificer:artificer_model/icon_magical_tinkering",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/icon_magical_tinkering"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/icon_magical_tinkering.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2216.0,
+      "next_threshold_exclusive": 2217.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/153/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_windrune_blade",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_windrune_blade"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_windrune_blade.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2217.0,
+      "next_threshold_exclusive": 2218.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/154/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_gale_slash",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_gale_slash"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_gale_slash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2218.0,
+      "next_threshold_exclusive": 2219.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/155/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_vault",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_vault"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_vault.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2219.0,
+      "next_threshold_exclusive": 2220.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/156/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_dancing_blade",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_dancing_blade"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_dancing_blade.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2220.0,
+      "next_threshold_exclusive": 2221.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/157/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_torrent",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_torrent"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_torrent.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2221.0,
+      "next_threshold_exclusive": 2222.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/158/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_cloudpiercer",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_cloudpiercer"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_cloudpiercer.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:coal",
+      "definition_path": "assets/minecraft/items/coal.json",
+      "cmd_threshold": 2222.0,
+      "next_threshold_exclusive": 2223.0,
+      "replacement_definition": "minecraft:coal",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/159/model",
+          "original_model": "gale_glaive:gale_glaive_model/icon_windbound_fury",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "gale_glaive:gale_glaive_model/icon_windbound_fury"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/gale_glaive/models/gale_glaive_model/icon_windbound_fury.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:diamond_axe",
+      "definition_path": "assets/minecraft/items/diamond_axe.json",
+      "cmd_threshold": 2.0,
+      "next_threshold_exclusive": 3.0,
+      "replacement_definition": "minecraft:diamond_axe",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "doombringer_axe:doombringer_axe_model/doombringer_axe_ultimate",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_ultimate"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:diamond_hoe",
+      "definition_path": "assets/minecraft/items/diamond_hoe.json",
+      "cmd_threshold": 2.0,
+      "next_threshold_exclusive": 3.0,
+      "replacement_definition": "minecraft:diamond_hoe",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "reaper:reaper_model/avarice_scythe_evo",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/avarice_scythe_evo"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/reaper/models/reaper_model/avarice_scythe_evo.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:diamond_hoe",
+      "definition_path": "assets/minecraft/items/diamond_hoe.json",
+      "cmd_threshold": 3.0,
+      "next_threshold_exclusive": 4.0,
+      "replacement_definition": "minecraft:diamond_hoe",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/2/model",
+          "original_model": "reaper:reaper_model/avarice_scythe_evo_2",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "reaper:reaper_model/avarice_scythe_evo_2"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/reaper/models/reaper_model/avarice_scythe_evo_2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:golden_apple",
+      "definition_path": "assets/minecraft/items/golden_apple.json",
+      "cmd_threshold": 1000.0,
+      "next_threshold_exclusive": 1001.0,
+      "replacement_definition": "minecraft:golden_apple",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/0/model",
+          "original_model": "minecraft:miner_sandwitch",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:miner_sandwitch"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/miner_sandwitch.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:golden_apple",
+      "definition_path": "assets/minecraft/items/golden_apple.json",
+      "cmd_threshold": 1001.0,
+      "next_threshold_exclusive": 1002.0,
+      "replacement_definition": "minecraft:golden_apple",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "minecraft:weed_leaf",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:weed_leaf"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/weed_leaf.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:golden_apple",
+      "definition_path": "assets/minecraft/items/golden_apple.json",
+      "cmd_threshold": 1002.0,
+      "next_threshold_exclusive": null,
+      "replacement_definition": "minecraft:golden_apple",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/2/model",
+          "original_model": "minecraft:grape",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:grape"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/minecraft/models/grape.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_boots",
+      "definition_path": "assets/minecraft/items/leather_boots.json",
+      "cmd_threshold": 2008.0,
+      "next_threshold_exclusive": 8003.0,
+      "replacement_definition": "minecraft:leather_boots",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "draculaset:ia_auto_gen/draculaboots",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "draculaset:ia_auto_gen/draculaboots",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/draculaset/textures/armor/dracula_boots_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_boots",
+      "definition_path": "assets/minecraft/items/leather_boots.json",
+      "cmd_threshold": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "replacement_definition": "minecraft:leather_boots",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/3/model",
+          "original_model": "starlight:ia_auto_gen/starlightboots",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "starlight:ia_auto_gen/starlightboots",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/starlight/textures/armor/starlight_boots_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_chestplate",
+      "definition_path": "assets/minecraft/items/leather_chestplate.json",
+      "cmd_threshold": 2008.0,
+      "next_threshold_exclusive": 8001.0,
+      "replacement_definition": "minecraft:leather_chestplate",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "draculaset:ia_auto_gen/draculachestplate",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "draculaset:ia_auto_gen/draculachestplate",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/draculaset/textures/armor/dracula_chestplate_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_chestplate",
+      "definition_path": "assets/minecraft/items/leather_chestplate.json",
+      "cmd_threshold": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "replacement_definition": "minecraft:leather_chestplate",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/3/model",
+          "original_model": "starlight:ia_auto_gen/starlightchestplate",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "starlight:ia_auto_gen/starlightchestplate",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/starlight/textures/armor/starlight_chestplate_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_helmet",
+      "definition_path": "assets/minecraft/items/leather_helmet.json",
+      "cmd_threshold": 2008.0,
+      "next_threshold_exclusive": 8000.0,
+      "replacement_definition": "minecraft:leather_helmet",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "draculaset:ia_auto_gen/draculahelmet",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "draculaset:ia_auto_gen/draculahelmet",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/draculaset/textures/armor/dracula_helmet_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_helmet",
+      "definition_path": "assets/minecraft/items/leather_helmet.json",
+      "cmd_threshold": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "replacement_definition": "minecraft:leather_helmet",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/3/model",
+          "original_model": "starlight:ia_auto_gen/starlighthelmet",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "starlight:ia_auto_gen/starlighthelmet",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/starlight/textures/armor/starlight_helmet_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_leggings",
+      "definition_path": "assets/minecraft/items/leather_leggings.json",
+      "cmd_threshold": 2008.0,
+      "next_threshold_exclusive": 8002.0,
+      "replacement_definition": "minecraft:leather_leggings",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/1/model",
+          "original_model": "draculaset:ia_auto_gen/draculaleggings",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "draculaset:ia_auto_gen/draculaleggings",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/draculaset/textures/armor/dracula_leggings_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:leather_leggings",
+      "definition_path": "assets/minecraft/items/leather_leggings.json",
+      "cmd_threshold": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "replacement_definition": "minecraft:leather_leggings",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/3/model",
+          "original_model": "starlight:ia_auto_gen/starlightleggings",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "starlight:ia_auto_gen/starlightleggings",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                "default": -6265536
+              }
+            ]
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/starlight/textures/armor/starlight_leggings_icon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2366.0,
+      "next_threshold_exclusive": 2367.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/207/model",
+          "original_model": "druid:druid_model/crack_1",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_1"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_1.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2367.0,
+      "next_threshold_exclusive": 2368.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/208/model",
+          "original_model": "druid:druid_model/crack_2",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_2"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_2.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2368.0,
+      "next_threshold_exclusive": 2369.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/209/model",
+          "original_model": "druid:druid_model/crack_3",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_3"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_3.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2369.0,
+      "next_threshold_exclusive": 2370.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/210/model",
+          "original_model": "druid:druid_model/crack_4",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_4"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_4.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2370.0,
+      "next_threshold_exclusive": 2371.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/211/model",
+          "original_model": "druid:druid_model/crack_5",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_5"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_5.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2371.0,
+      "next_threshold_exclusive": 2372.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/212/model",
+          "original_model": "druid:druid_model/crack_6",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/crack_6"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/crack_6.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2372.0,
+      "next_threshold_exclusive": 2373.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/213/model",
+          "original_model": "druid:druid_model/scratch_1",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_1"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch1.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2373.0,
+      "next_threshold_exclusive": 2374.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/214/model",
+          "original_model": "druid:druid_model/scratch_2",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_2"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch2.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2374.0,
+      "next_threshold_exclusive": 2375.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/215/model",
+          "original_model": "druid:druid_model/scratch_3",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_3"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch3.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2375.0,
+      "next_threshold_exclusive": 2376.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/216/model",
+          "original_model": "druid:druid_model/scratch_4",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_4"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch4.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2376.0,
+      "next_threshold_exclusive": 2377.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/217/model",
+          "original_model": "druid:druid_model/scratch_5",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_5"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch5.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2377.0,
+      "next_threshold_exclusive": 2378.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/218/model",
+          "original_model": "druid:druid_model/scratch_6",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_6"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch6.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 2378.0,
+      "next_threshold_exclusive": 2379.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/219/model",
+          "original_model": "druid:druid_model/scratch_7",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/scratch_7"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/scratch7.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 28577.0,
+      "next_threshold_exclusive": 28588.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/679/model",
+          "original_model": "surthar:surthar_model/hellrider_slash_1",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "surthar:surthar_model/hellrider_slash_1"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/surthar/models/surthar_model/hellrider_slash_1.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61011.0,
+      "next_threshold_exclusive": 61021.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/734/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_1",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_1"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_1.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61021.0,
+      "next_threshold_exclusive": 61031.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/735/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_2",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_2"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_2.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61031.0,
+      "next_threshold_exclusive": 61041.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/736/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_3",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_3"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_3.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61041.0,
+      "next_threshold_exclusive": 61051.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/737/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_4",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_4"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_4.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61051.0,
+      "next_threshold_exclusive": 61061.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/738/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_5",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_5"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_5.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61061.0,
+      "next_threshold_exclusive": 61071.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/739/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_6",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_6"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_6.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:paper",
+      "definition_path": "assets/minecraft/items/paper.json",
+      "cmd_threshold": 61071.0,
+      "next_threshold_exclusive": 100019.0,
+      "replacement_definition": "minecraft:paper",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/740/model",
+          "original_model": "minecraft:envy_evo_model/dimensional_portal_7",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "minecraft:envy_evo_model/dimensional_portal_7"
+          },
+          "reasons": [
+            {
+              "code": "unresolved_texture_variable",
+              "resource": "assets/minecraft/models/envy_evo_model/dimensional_portal_7.json#missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:stone_sword",
+      "definition_path": "assets/minecraft/items/stone_sword.json",
+      "cmd_threshold": 2028.0,
+      "next_threshold_exclusive": 2029.0,
+      "replacement_definition": "minecraft:stone_sword",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/16/model",
+          "original_model": "druid:druid_model/druid_staff_shiny",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "druid:druid_model/druid_staff_shiny"
+          },
+          "reasons": [
+            {
+              "code": "missing_texture",
+              "resource": "assets/druid/textures/druid_texture/druid_staff_shiny.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:stone_sword",
+      "definition_path": "assets/minecraft/items/stone_sword.json",
+      "cmd_threshold": 2061.0,
+      "next_threshold_exclusive": 2062.0,
+      "replacement_definition": "minecraft:stone_sword",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/30/model",
+          "original_model": "monk:monk_model/monk_gauntlet_shiny",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "monk:monk_model/monk_gauntlet_shiny"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/monk/models/monk_model/monk_gauntlet_shiny.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "material": "minecraft:stone_sword",
+      "definition_path": "assets/minecraft/items/stone_sword.json",
+      "cmd_threshold": 2063.0,
+      "next_threshold_exclusive": 2068.0,
+      "replacement_definition": "minecraft:stone_sword",
+      "replacement_policy": "Full pinned vanilla material graph; only broken leaves substituted",
+      "replaced_leaves": [
+        {
+          "json_pointer": "/model/entries/32/model",
+          "original_model": "artificer:artificer_model/artificer_blaster_shiny",
+          "original_node": {
+            "type": "minecraft:model",
+            "model": "artificer:artificer_model/artificer_blaster_shiny"
+          },
+          "reasons": [
+            {
+              "code": "missing_model",
+              "resource": "assets/artificer/models/artificer_model/artificer_blaster_shiny.json"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Explicit temporary appearance downgrade, not restored custom artwork. Skills/effects using a broken model can now look like the underlying vanilla item.",
+    "Only modern CMD item graphs are redirected. Unused damaged model files and legacy override references remain intact for future restoration.",
+    "All input PNG/model/font/sound/atlas files are unchanged. This does not reduce atlas/GPU memory pressure or port worn armor/emote shaders.",
+    "Server protocol translation must still supply numeric CustomModelData as float index 0. Server item IDs, behavior and storage are not edited.",
+    "No Minecraft/GPU, live download or deployment test. Use a clean vanilla 1.21.11 client before hosting these exact bytes.",
+    "This is separate from the standing server-and-client 26.3 migration. A subsequent /iazip requires recovery then fallback on the new build."
+  ],
+  "explicit_vanilla_fallback_accepted": true,
+  "input": {
+    "path": "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip",
+    "bytes": 20461265,
+    "sha1": "dfc4f0d8fd2b96b66cc53e966bf4659dd3b71247",
+    "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd"
+  },
+  "input_audit_summary": {
+    "modern_material_definitions": 30,
+    "material_definitions_with_findings": 10,
+    "cmd_ranges": 2316,
+    "cmd_ranges_with_findings": 161,
+    "pack_models_audited": 2252,
+    "vanilla_model_bodies_read": 57,
+    "png_files_decoded_including_pack_icon": 2644,
+    "invalid_png_or_animation": 0,
+    "unique_findings": 172,
+    "findings_by_code": {
+      "missing_model": 129,
+      "missing_texture": 23,
+      "unresolved_texture_variable": 20
+    },
+    "findings_reached_by_cmd_ranges": 161,
+    "item_atlas_missing_sprite_findings": 0,
+    "remaining_shader_files": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ]
+  },
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip",
+    "bytes": 20429523,
+    "sha1": "cf24a91e28867ffca51cfa6adadfb24d04d3cc6e",
+    "sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53"
+  },
+  "output_audit_summary": {
+    "modern_material_definitions": 30,
+    "material_definitions_with_findings": 0,
+    "cmd_ranges": 2316,
+    "cmd_ranges_with_findings": 0,
+    "pack_models_audited": 2252,
+    "vanilla_model_bodies_read": 57,
+    "png_files_decoded_including_pack_icon": 2644,
+    "invalid_png_or_animation": 0,
+    "unique_findings": 44,
+    "findings_by_code": {
+      "missing_model": 1,
+      "missing_texture": 23,
+      "unresolved_texture_variable": 20
+    },
+    "findings_reached_by_cmd_ranges": 0,
+    "item_atlas_missing_sprite_findings": 0,
+    "remaining_shader_files": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ]
+  },
+  "active_item_dependencies": "STATIC_PASS_WITH_EXPLICIT_VANILLA_SUBSTITUTIONS",
+  "all_assets_inventory_result": "FAIL",
+  "original_recovery_unchanged": true,
+  "zip_crc_and_preserved_member_bytes_verified": true
+}

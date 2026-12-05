@@ -1,0 +1,83 @@
+{
+  "operation": "repair_reviewed_vanilla_world_blockstate_coverage",
+  "base_commit": "e580acea2512495361270f687179c23897440fb8",
+  "user_observation": {
+    "previous_pack_reload_reported_successful": true,
+    "world_missing_texture_pattern_reported": true,
+    "exact_screenshot_block_id_confirmed": false,
+    "new_worldfix_client_acceptance_reported": false,
+    "new_client_log_supplied": false
+  },
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "input": {
+    "historical_commit": "e580acea2512495361270f687179c23897440fb8",
+    "historical_repository_path": "deliverables/ItemsAdder-CLIENT-FALLBACK-1.21.11.zip",
+    "sha1": "cf24a91e28867ffca51cfa6adadfb24d04d3cc6e",
+    "sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53"
+  },
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-WORLDFIX-1.21.11.zip",
+    "bytes": 20429458,
+    "sha1": "75263701f19b69f218c7d89bdf2e90a4d67dc3c6",
+    "sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4"
+  },
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "passed": 285,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 84.287,
+    "new_world_block_tests": 27
+  },
+  "compileall_passed": true,
+  "independent_byte_identical_rebuild_test_passed": true,
+  "archived_v1_matches_git_commit_bytes": true,
+  "entries": 5661,
+  "changed_entries": [
+    "assets/minecraft/blockstates/brown_mushroom_block.json",
+    "assets/minecraft/blockstates/chorus_plant.json",
+    "assets/minecraft/blockstates/mushroom_stem.json",
+    "assets/minecraft/blockstates/note_block.json",
+    "assets/minecraft/blockstates/red_mushroom_block.json",
+    "pack.mcmeta"
+  ],
+  "unchanged_member_bytes": 5655,
+  "png_count_preserved": 2644,
+  "crc_all_entries_passed": true,
+  "world_or_server_files_modified": false,
+  "block_state_coverage_before": {
+    "block_families": 6,
+    "state_count": 1918,
+    "unmapped_states": 1169,
+    "ambiguous_states": 0,
+    "states_with_dependency_findings": 0,
+    "vanilla_model_bodies_read": 18
+  },
+  "block_state_coverage_after": {
+    "block_families": 6,
+    "state_count": 1918,
+    "unmapped_states": 0,
+    "ambiguous_states": 0,
+    "states_with_dependency_findings": 0,
+    "vanilla_model_bodies_read": 29
+  },
+  "modern_item_cmd_ranges": 2316,
+  "modern_item_cmd_ranges_with_dependency_findings": 0,
+  "other_item_inventory_findings_preserved": 44,
+  "panel_api_used": false,
+  "hosting_updated": false,
+  "main_branch_modified": false,
+  "minecraft_client_tested_by_agent": false,
+  "new_output_rendering_certified": false,
+  "standing_26_3_migration_completed": false,
+  "previous_deliverables_unchanged": {
+    "ItemsAdder-CLIENT-RECOVERY-1.21.11.zip": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd",
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+    "ItemsAdder-SERVER-FILES-26.3.zip": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1"
+  },
+  "acceptance": "Proven blockstate coverage defects repaired; user must re-test the same location with this exact new ZIP. Not a full-world renderer certification."
+}

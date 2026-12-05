@@ -1,0 +1,197 @@
+{
+  "all_source_payload_hashes_unchanged": true,
+  "artifact_publication_tested_with_failure_rollback": true,
+  "automation_enabled": false,
+  "durable_model_index_copy": {
+    "built_filename": "geometry-stage.model-index.json.gz",
+    "identical_to_build_output": true,
+    "path": "reports/bedrock-geometry-model-index.json.gz"
+  },
+  "evidence_files": {
+    "profiles/bedrock-geyser-full/references.json": {
+      "bytes": 8483,
+      "sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba"
+    },
+    "profiles/bedrock-geyser-full/target-references.json.gz": {
+      "bytes": 18221,
+      "sha256": "9615424ead4b263c9cf221270667fa19785a41c2e55091fe5906dfd673ea8051"
+    },
+    "profiles/bedrock-geyser-full/target.json": {
+      "bytes": 1892,
+      "sha256": "f3443f4cf1c2607f563573dfe510a928eea4f73867460445e4f2d32640a83afe"
+    },
+    "reports/bedrock-geometry-model-index.json.gz": {
+      "bytes": 287474,
+      "sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c"
+    },
+    "reports/bedrock-geometry-stage.json": {
+      "bytes": 12083,
+      "sha256": "47506a67ffa40f82750cdfe816a1ffe54f4d5dca8067597d2fb884c35f7302f6"
+    },
+    "reports/bedrock-target-verification.json": {
+      "bytes": 1442,
+      "sha256": "4c47d0d35978b6cb3e29e6532ec9d41d430bf6bb24737f2d60cbbe237b9ec8eb"
+    },
+    "reports/bedrock-workspace-recovery.json": {
+      "bytes": 2372,
+      "sha256": "e44459de02acc44f1cf2480346f8a0ef23da34eee9b326d60dbea4a70fdb8197"
+    },
+    "tests/test_bedrock_geometry.py": {
+      "bytes": 23183,
+      "sha256": "c6564b17518bd619c849442d127f4f8e120cc9b401c25d5a64b0640a0f9cc4f6"
+    },
+    "tools/bedrock_geometry.py": {
+      "bytes": 27400,
+      "sha256": "a0fdaa96357bb18d15309689823f0561ca28ee3321cc5f5c68f3b97c87ccfb01"
+    },
+    "tools/bedrock_target.py": {
+      "bytes": 5345,
+      "sha256": "415691b85c29e946dc2deafe1f7cdb8a5f4df3d02de4c3e3c6b31f83c148471e"
+    }
+  },
+  "geometry_summary": {
+    "cmd_ranges": 2316,
+    "converted_authored_geometry_models": 2118,
+    "item_graphs": 30,
+    "material_geometry_parts": 2832,
+    "maximum_cpu_roundtrip_error": 0.0,
+    "model_conversion_failures": 0,
+    "model_statuses": {
+      "CONVERTED_AUTHORED_GEOMETRY_ONLY": 2118,
+      "PENDING_EMPTY_OR_SPECIAL_BASE_CONTEXT_REVIEW": 15,
+      "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER": 41
+    },
+    "models_with_outside_sprite_uv_needing_review": 4,
+    "models_with_signed_sizes_needing_native_test": 51,
+    "nonzero_uv_rotations_converted": 18420,
+    "reached_pack_models": 2174,
+    "source_degenerate_face_declarations_not_rendered_by_java": 13190,
+    "source_payloads": 5678,
+    "tinted_faces_preserved_in_binding_plan": 18814,
+    "visible_source_faces_converted_and_roundtrip_checked": 66682
+  },
+  "installed_geyser_jar_identity_verified": false,
+  "java_source_release_configs_and_automation_diff_clean_against_saved_baseline": true,
+  "limitations": [
+    "These are CPU/source conversion regressions, not native Bedrock/Geyser acceptance.",
+    "37 current target/geometry tests are included in 676; the earlier conversation preflight 45/684 result is not reused as current proof.",
+    "The geometry stage does not emit a resource pack, attachable, material/controller, inventory renderer or live Geyser registration.",
+    "Source-derived signed cube sizes and outside-sprite UVs still require native validation; none were silently clamped."
+  ],
+  "native_bedrock_render_or_texture_binding_tested": false,
+  "offline_reconstruction_and_explicit_input_bundle_report_index_identical": true,
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "mcpack_created": false,
+    "remaining": [
+      "generated-layer item extrusion and GUI icons",
+      "empty/special renderer contexts and vanilla reference models",
+      "texture/frame/interpolation bindings and native render controllers",
+      "display transforms, attachables, equipment and tint/material rendering",
+      "all CMD/state/fallback Geyser registrations",
+      "font/UI, sound and plugin effect integration",
+      "native Bedrock/Geyser validation"
+    ],
+    "source_files_modified": false,
+    "source_images_resampled": false
+  },
+  "result": "GEOMETRY_STAGE_TESTS_PASSED_FULL_BEDROCK_PORT_PENDING",
+  "schema": 1,
+  "server_modified": false,
+  "socket_forbidden_in_offline_geometry_build_tests": true,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "target": {
+    "bedrock_version_explicitly_registered": "26.66",
+    "client_login_tested": false,
+    "codec_class": "Bedrock_v2225",
+    "full_conversion_complete": false,
+    "geometry_format": "1.21.0",
+    "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_identity_verified": false,
+    "limitations": [
+      "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+      "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+      "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+    ],
+    "owner_reported": {
+      "bedrock_client_version": "26.66",
+      "device_and_graphics_mode": null,
+      "geyser_build_number_or_commit": null,
+      "geyser_distribution": "Geyser-Spigot",
+      "geyser_version_label": "2.12.1-SNAPSHOT",
+      "installed_jar_sha256": null,
+      "usage": "geyser",
+      "version_command": "version geyser-spigot",
+      "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+    },
+    "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+    "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+    "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+    "sample_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "server_modified": false
+  },
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "historical_java_and_other_regressions": 639,
+    "log_is_reproducible_scratch": true,
+    "log_location": "build/bedrock-conversion/tests/full-suite.log",
+    "log_sha256": "6c4a44a85765d2b9892e9efc9e0abf6817d61b2a5130e436c63704f2b7eeb613",
+    "new_target_geometry_tests": 37,
+    "new_test_names": [
+      "test_all_reached_models_are_converted_or_explicitly_pending (test_bedrock_geometry.ActualGeometryStageTests.test_all_reached_models_are_converted_or_explicitly_pending)",
+      "test_atomic_publication_failure_rolls_back_only_new_output (test_bedrock_geometry.ActualGeometryStageTests.test_atomic_publication_failure_rolls_back_only_new_output)",
+      "test_compact_index_matches_real_geometry_not_claimed_item_registration (test_bedrock_geometry.ActualGeometryStageTests.test_compact_index_matches_real_geometry_not_claimed_item_registration)",
+      "test_no_runtime_pack_mapping_or_material_success_claim (test_bedrock_geometry.ActualGeometryStageTests.test_no_runtime_pack_mapping_or_material_success_claim)",
+      "test_offline_source_reconstruction_and_explicit_input_are_identical (test_bedrock_geometry.ActualGeometryStageTests.test_offline_source_reconstruction_and_explicit_input_are_identical)",
+      "test_repaired_weapons_preserved_and_evo2_not_aliased (test_bedrock_geometry.ActualGeometryStageTests.test_repaired_weapons_preserved_and_evo2_not_aliased)",
+      "test_seven_restored_envy_portals_keep_all_42_visible_faces (test_bedrock_geometry.ActualGeometryStageTests.test_seven_restored_envy_portals_keep_all_42_visible_faces)",
+      "test_source_payload_hashes_geometry_and_png_bytes_not_changed (test_bedrock_geometry.ActualGeometryStageTests.test_source_payload_hashes_geometry_and_png_bytes_not_changed)",
+      "test_test2_material_flags_preserved_and_uv_risks_still_reported (test_bedrock_geometry.ActualGeometryStageTests.test_test2_material_flags_preserved_and_uv_risks_still_reported)",
+      "test_visible_faces_uv_rotations_tints_and_degenerate_declarations (test_bedrock_geometry.ActualGeometryStageTests.test_visible_faces_uv_rotations_tints_and_degenerate_declarations)",
+      "test_archive_or_mcpack_output_forbidden (test_bedrock_geometry.GeometrySafetyTests.test_archive_or_mcpack_output_forbidden)",
+      "test_existing_bundle_sidecar_or_symlink_not_overwritten (test_bedrock_geometry.GeometrySafetyTests.test_existing_bundle_sidecar_or_symlink_not_overwritten)",
+      "test_stage_exit_two_is_not_full_conversion_success (test_bedrock_geometry.GeometrySafetyTests.test_stage_exit_two_is_not_full_conversion_success)",
+      "test_wrong_source_refused_before_output (test_bedrock_geometry.GeometrySafetyTests.test_wrong_source_refused_before_output)",
+      "test_auditor_rejects_numeric_shape_uv_rotation_tint_and_basis_tamper (test_bedrock_geometry.GeometryUnitTests.test_auditor_rejects_numeric_shape_uv_rotation_tint_and_basis_tamper)",
+      "test_conservative_bounds_enclose_rotating_corners (test_bedrock_geometry.GeometryUnitTests.test_conservative_bounds_enclose_rotating_corners)",
+      "test_degenerate_side_slots_are_not_resurrected (test_bedrock_geometry.GeometryUnitTests.test_degenerate_side_slots_are_not_resurrected)",
+      "test_each_rotation_axis_and_pivot_roundtrips (test_bedrock_geometry.GeometryUnitTests.test_each_rotation_axis_and_pivot_roundtrips)",
+      "test_empty_and_generated_models_not_called_converted (test_bedrock_geometry.GeometryUnitTests.test_empty_and_generated_models_not_called_converted)",
+      "test_geometry_ids_include_full_model_path_not_just_basename (test_bedrock_geometry.GeometryUnitTests.test_geometry_ids_include_full_model_path_not_just_basename)",
+      "test_inherited_elements_settings_and_texture_overrides (test_bedrock_geometry.GeometryUnitTests.test_inherited_elements_settings_and_texture_overrides)",
+      "test_outside_sprite_uv_explicitly_flagged_not_repaired_by_guess (test_bedrock_geometry.GeometryUnitTests.test_outside_sprite_uv_explicitly_flagged_not_repaired_by_guess)",
+      "test_rescale_never_silently_ignored (test_bedrock_geometry.GeometryUnitTests.test_rescale_never_silently_ignored)",
+      "test_shade_false_is_separate_binding_intent_not_discarded (test_bedrock_geometry.GeometryUnitTests.test_shade_false_is_separate_binding_intent_not_discarded)",
+      "test_signed_size_retained_instead_of_abs_or_clamp (test_bedrock_geometry.GeometryUnitTests.test_signed_size_retained_instead_of_abs_or_clamp)",
+      "test_simple_cube_has_expected_native_coordinates (test_bedrock_geometry.GeometryUnitTests.test_simple_cube_has_expected_native_coordinates)",
+      "test_source_single_axis_xyz_is_supported_but_unknown_order_is_not (test_bedrock_geometry.GeometryUnitTests.test_source_single_axis_xyz_is_supported_but_unknown_order_is_not)",
+      "test_texture_tint_and_material_splitting_does_not_flatten_faces (test_bedrock_geometry.GeometryUnitTests.test_texture_tint_and_material_splitting_does_not_flatten_faces)",
+      "test_unknown_fields_and_invalid_numeric_data_fail_closed (test_bedrock_geometry.GeometryUnitTests.test_unknown_fields_and_invalid_numeric_data_fail_closed)",
+      "test_uv_rotation_is_kept_for_all_six_directions (test_bedrock_geometry.GeometryUnitTests.test_uv_rotation_is_kept_for_all_six_directions)",
+      "test_exact_version_explicitly_registered_in_pinned_source (test_bedrock_geometry.TargetTests.test_exact_version_explicitly_registered_in_pinned_source)",
+      "test_owner_versions_recorded_without_reasking_family (test_bedrock_geometry.TargetTests.test_owner_versions_recorded_without_reasking_family)",
+      "test_protocol_parser_not_substring_match_or_interval_guess (test_bedrock_geometry.TargetTests.test_protocol_parser_not_substring_match_or_interval_guess)",
+      "test_reference_body_hashes_and_license_verified_offline (test_bedrock_geometry.TargetTests.test_reference_body_hashes_and_license_verified_offline)",
+      "test_same_snapshot_label_never_certifies_installed_binary (test_bedrock_geometry.TargetTests.test_same_snapshot_label_never_certifies_installed_binary)",
+      "test_tampered_profile_and_bundle_fail_closed (test_bedrock_geometry.TargetTests.test_tampered_profile_and_bundle_fail_closed)",
+      "test_unregistered_client_and_other_version_label_refused (test_bedrock_geometry.TargetTests.test_unregistered_client_and_other_version_label_refused)"
+    ],
+    "result": "OK",
+    "seconds": 712.647,
+    "total": 676
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "owner_reported": {
+    "plugin": "ModelEngine",
+    "major_version": 4,
+    "version_label": "R4.0.6",
+    "confirmation": "Owner supplied console output: ModelEngine version R4.0.6; Author: Ticxo",
+    "exact_version_or_build": "R4.0.6",
+    "installed_jar_sha256": null
+  },
+  "constraints": {
+    "do_not_repeat_major_version_or_blueprint_request": true,
+    "do_not_repeat_exact_modelengine_or_geyser_version_commands": true,
+    "do_not_assume_r4_1_0_from_a_third_party_build_file": true,
+    "do_not_apply_r4_1_0_displaybone_or_renderparsers_abi_to_r4_0_6_without_binary_shape_evidence": true,
+    "do_not_use_modelengine3_armorstand_contract_for_modelengine4": true,
+    "both_display_quaternions_and_signed_nonuniform_scale_required": true,
+    "read_all_entities_of_the_selected_display_layout_not_only_first": true,
+    "read_all_display_bone_data_entries_when_that_layout_is_actually_present": true,
+    "do_not_poll_or_clear_modelengine_queues_or_dirty_flags_in_a_read_only_probe": true,
+    "original_test5_items_and_textures_remain_authoritative": true,
+    "live_installation_authorized": false,
+    "source_blueprints_reupload_required": false,
+    "full_conversion_complete": false
+  },
+  "latest_runtime_observation": "profiles/bedrock-geyser-full/runtime-observation.json",
+  "remaining_binary_evidence": [
+    "R4.0.6 is known from owner console output; actual API classfile shape/JAR hash is not yet inspected",
+    "Geyser 2.12.1-b1318 git-master-dad26db is known from owner console output and matches the existing source pin; core/API binary execution remains untested",
+    "A provided JAR identity is not by itself evidence that this is the currently installed binary"
+  ]
+}

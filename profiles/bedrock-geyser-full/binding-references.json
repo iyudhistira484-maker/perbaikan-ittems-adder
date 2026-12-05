@@ -1,0 +1,252 @@
+{
+  "conversion_policy": {
+    "candidate_slots": [
+      "firstperson_righthand",
+      "firstperson_lefthand",
+      "thirdperson_righthand",
+      "thirdperson_lefthand",
+      "head"
+    ],
+    "display_pose_matrix_checks": "CPU local-space convention check only; actor bones/camera/engine not executed",
+    "full_pack_or_geyser_registration_created": false,
+    "local_pose": "nested single-axis bones preserve Java XYZ composition; model center is shifted by -8 on native Y before scale/rotation; signs follow the earlier pinned geometry convention",
+    "native_alpha_cutoff_matches_java": false,
+    "native_material_lighting_alpha_cutoff_oit_mip_glint_parity_verified": false,
+    "native_slot_alignment_or_handedness_verified": false,
+    "no_forced_dynamic_tint_defaults": true,
+    "no_fullbright_for_shade_false": true,
+    "pending_model_reasons": [
+      "runtime dye/potion or unreviewed tint provider",
+      "shade=false directional lighting adapter",
+      "source signed cuboid sizes",
+      "source UV outside sprite",
+      "source negative display scale",
+      "generated/special/vanilla contexts"
+    ],
+    "worn_armor_rig_adapter_implemented": false
+  },
+  "files": [
+    {
+      "body_bundled": false,
+      "bytes": 4246,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "3f4c19f23654f6d16957c080b9c35d48449274d9",
+      "path": "net/minecraft/client/resources/model/cuboid/ItemTransform.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "1c11316c684ef7df59dd1dc57743b734b5cf9454e1e19342f21f753adff4a606",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/ItemTransform.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 4304,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "0f1e7a582c49e37d242da330b17249236f725860",
+      "path": "net/minecraft/client/resources/model/cuboid/ItemTransforms.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "e20a9e1ae0d1c808bdde2b0b5b49bbc728cb1b1dcae08c1a0d28af3a04913eda",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/ItemTransforms.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 5355,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "b79141ba3d11b0bc66076b94add9612cda68194d",
+      "path": "net/minecraft/client/renderer/feature/ItemFeatureRenderer.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "99f70357e184a4e80b35f1b32d66867b984ed380a7eed07d51064ad9a73acd91",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/feature/ItemFeatureRenderer.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 1404,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "b2b5edc68ddc99168c1bdea988202c69717b60b7",
+      "path": "net/minecraft/client/color/item/Dye.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "e57d553daeccd06a8f145516e48f3b997a33189453e0e253d511ab7ce6a39517",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/color/item/Dye.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 1725,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "2c1a5df4a98cb6658b39a122c17c1a9729c2dd9a",
+      "path": "net/minecraft/client/color/item/Potion.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "eadaf36f8fbbddc9ed49d398cd4ccf80cfa8e57ffd33ad3e9fc4641ac8a687b7",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/color/item/Potion.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 5570,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "git_blob": "1bdb28bd7759acdbc7b2f255d06f4de44093d7a0",
+      "path": "net/minecraft/client/resources/model/ResolvedModel.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "30f30bea760b8c00c631402b0708bfd7e16090a642493a49f40afb5b39c171e1",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/ResolvedModel.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 7534,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "git_blob": "ea58988461f7f9a8ef8cd19d4e6009db64850e04",
+      "path": "net/minecraft/client/renderer/item/CuboidItemModelWrapper.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "dc4b5affea6a4d7e7b24ae5e0e42a8f27e98d92b64b8842b5af6e235c844e9d7",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/item/CuboidItemModelWrapper.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 62634,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "git_blob": "0f20b2b22b5a40fb2399c26cb68c7d43b6359ecd",
+      "path": "net/minecraft/client/renderer/RenderPipelines.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "4470d532ffdcd83fdf506140e970306740b644caa28a949d76c9f5a070f0d282",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/RenderPipelines.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10056,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "git_blob": "49974e4441aa24e74bf04014b14872de87ffbbf3",
+      "path": "net/minecraft/client/resources/model/cuboid/FaceBakery.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "6f5e4bb1de60e094952e5803bbceb5e827c69235ec24bd00a82284c82ad613cf",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/cuboid/FaceBakery.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 17902,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "git_blob": "2b2561e5463008f9dd7a7499fe8af8275e5abe14",
+      "path": "net/minecraft/client/renderer/texture/SpriteContents.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "a2ef8926581b0d826ec890b3757e0f9bba2edf4b2854c78f8f68c4a78f7cddcc",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/texture/SpriteContents.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 23576,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "existing_body_reused": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "git_blob": "bdaa2aa092f728f90c582967fe1773e608663152",
+      "path": "com/mojang/blaze3d/platform/NativeImage.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "dbaa1fe39794edddf667f71793bbfbe8c1b03c4c47472063e4269f2cf8260f83",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/com/mojang/blaze3d/platform/NativeImage.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 14949,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "60fa29514b2dee6c34e0c694684830ebb0f1ab61",
+      "path": "creator/Documents/attachables.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "64fd5ad81145ace8a20d926a43f1386a8ccf21d8cb66d2dbedc6c846ce69ab15",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Documents/attachables.md"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 16934,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "132a5080b7d3ddb56e8656e756f1a4182300879d",
+      "path": "creator/Documents/material-files.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "ae5acfd68500e555f89a248c7feaaadc22cb1d572fdb1cda50d9f09f1a7b2115",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Documents/material-files.md"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 1389,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "23153c6bc5ddaf96193ef03c3b802b65eb710cef",
+      "path": "resource_pack/attachables/bow.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "61507948e0c109d74f1120bbf7188f0ff39a982846362b61c19ec481c49e0b1a",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/bow.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 872,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "87ddd8fafe3c2a0cc7655a6e395d0f701c93e3e7",
+      "path": "resource_pack/attachables/leather_chestplate.player.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "23af1c9e011ec4d7effb4dc86fe2bb0554316acfba3254f64f5ed494c5c73880",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/attachables/leather_chestplate.player.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 1023,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "c96825b155fe06c776c63edafab3a029941ed5d4",
+      "path": "resource_pack/models/entity/trident.geo.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "8be960e07e87f228e33fa08621843dcd5b2ccaae4fd934a2dad776640e5fad05",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/models/entity/trident.geo.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 842,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "208b0b1bac0350d1d59cc4a69b690bc5bf6002af",
+      "path": "resource_pack/render_controllers/bow.render_controllers.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "b9dc5d9715f0d001d5337610cbd7b318aabfa4ec701ad698f0e2953189a98c62",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/render_controllers/bow.render_controllers.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 4138,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "93bfdfbcb0f0121f1844b1bec7783bfb8f1fce32",
+      "path": "net/minecraft/client/resources/model/geometry/BakedQuad.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "6fe8343412b6b5de596f70dc789b029a45328548dab095def1824fdf7261ac9b",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/geometry/BakedQuad.java"
+    }
+  ],
+  "java_facts": {
+    "alpha_classification": "per face UV rectangle, not just whole-sheet alpha; forced/opaque/full-sprite short circuits precede region scan",
+    "display_inheritance": "per context: each model applies left-to-right hand fallback locally before searching its parent",
+    "display_matrix_order": "T * Rx * Ry * Rz * S * T(-0.5,-0.5,-0.5)",
+    "display_scale": "clamp to [-4,4] after float32 decode",
+    "display_translation": "float32 source / 16, then clamp to [-5,5] blocks",
+    "dye": "dynamic minecraft:dyed_color, source default retained; not a constant paint color",
+    "intermediate_animation_frames_do_not_reclassify_baked_material": true,
+    "item_alpha_cutoff": 0.1,
+    "item_render_routing": "Every non-translucent item face, including alpha-opaque faces, uses the item cutout pipeline. Merge opaque and binary faces sharing the same part/pipeline; do not use an opaque entity material.",
+    "left_hand_fix": "negate translation X, rotation Y and Z; retain rotation X and scale",
+    "potion": "dynamic minecraft:potion_contents color with opaque alpha; source default retained",
+    "unprovided_tint_index": "white ARGB -1; do not infer dye from a model tintindex alone"
+  },
+  "native_facts": {
+    "attachable_format": "1.10.0",
+    "binding": "query.item_slot_to_bone_name(context.item_slot)",
+    "built_in_materials": [
+      "entity",
+      "entity_glint",
+      "entity_alphatest",
+      "entity_alphatest_glint",
+      "entity_alphablend"
+    ],
+    "custom_blend_glint": "ia_port_blend_glint inherits entity_alphablend and adds GLINT; minimal documented inheritance, requires native-version validation",
+    "enchantment_flag": "variable.is_enchanted as used by pinned bow controller",
+    "engine_texture_allowlist": {
+      "textures/misc/enchanted_item_glint": {
+        "bytes": 477,
+        "git_blob": "076440c41996ec7163a03c2ae648b18a0570933e",
+        "path": "resource_pack/textures/misc/enchanted_item_glint.png"
+      }
+    }
+  },
+  "schema": 1,
+  "scope": "Source-level material classification, tint resolution, local display transforms and experimental attachable linking. NOT native render/slot anchoring parity. No new upstream source or shader body is vendored."
+}

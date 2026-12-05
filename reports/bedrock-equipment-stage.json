@@ -1,0 +1,83 @@
+{
+  "artifact_files": 8140,
+  "artifact_uncompressed_bytes": 101326402,
+  "equipment_index": {
+    "bytes": 15113,
+    "file": "icons-armor.equipment-stage.index.json.gz",
+    "sha256": "fc331812b5cc2479dcfd675765c66903306e3f8da9efa9ec987c461f307c0f56"
+  },
+  "internal_archive": {
+    "file": "icons-armor.equipment-stage.tar.gz",
+    "kind": "internal_equipment_stage_not_installable",
+    "sha1": "2ab8cea4da9dffd9b6b3db26e74f6cd072aac9eb",
+    "sha256": "2ac7a9ce9e812219ef8ae9478fa66a86fa77a3bdd98ca93c47ae796b84567b33"
+  },
+  "limits": [
+    "Static/source/CPU checks are not Bedrock rendering or Geyser registration acceptance.",
+    "Only 15 static original generated icons are newly linked; authored 3D models are not flattened to bitmap icons.",
+    "Transparent layer draws are disabled only after proving every sheet pixel alpha zero; their original geometry/artwork/tint intent remains recorded.",
+    "Player armor uses source dimensions and original worn-atlas tile pixels; native bone/material/dye/trim behavior still requires client tests.",
+    "Four reserved colors also affect ordinary leather, as in the retained Java bridge. Eight absent icons are not generated from worn sheets.",
+    "Geyser dyeable definitions fall back to the default icon when no dyed icon is supplied; unchanged PNG bytes do not prove native UI is untinted. No grayscale/repainted replacement is invented.",
+    "GeneratedItems.java is bounded API source, not a compiled extension, complete mapping, live registration or installation."
+  ],
+  "prior_index_sha256": "ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2",
+  "reference_sha256": "94bcfe4b4f8ce3cb72bfde1af657f7e67ffecfa1f335b3e4f80b983398223bf3",
+  "release_gate": {
+    "all_wearer_types_supported": false,
+    "full_conversion_complete": false,
+    "geyser_extension_compiled_or_loaded": false,
+    "geyser_mapping_ready": false,
+    "java_source_modified": false,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "native_dyeable_gui_color_parity_verified": false,
+    "native_material_trim_pose_parity_verified": false,
+    "remaining": [
+      "1270 regular contexts and special models require additional adapters/routing",
+      "full Geyser CMD/state/fallback registration and runtime component reconciliation",
+      "compile/integrate registration extension; installed snapshot compatibility",
+      "native import, hand/worn switching, slim-player/trim/dye/material/camera/pose tests",
+      "dyeable item UI must retain untinted source icon while transmitting dye to worn armor; default-icon fallback is not color-parity proof",
+      "non-player equipment carriers, generated vanilla delegation and authored GUI rendering",
+      "resource-global animation phase/mips, font/UI/audio/effects and client performance"
+    ],
+    "runtime_arbitrary_held_tint_bridge_implemented": false,
+    "server_modified": false
+  },
+  "result": "GENERATED_ICON_PLAYER_ARMOR_API_SOURCE_STAGE_FULL_PORT_BLOCKED",
+  "schema": 1,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "summary": {
+    "bounded_geyser_api_source_registrations": 15,
+    "combined_authored_and_generated_source_faces": 67940,
+    "combined_regular_attachable_candidates": 938,
+    "dyeable_registration_gui_color_acceptance_pending": 8,
+    "generated_layers": 23,
+    "generated_pixel_edge_faces": 1212,
+    "generated_surface_faces": 46,
+    "generated_total_faces_retained": 1258,
+    "missing_armor_inventory_originals_not_invented": 8,
+    "new_generated_attachable_and_original_icon_candidates": 15,
+    "new_generated_part_controllers": 23,
+    "new_generated_pose_animations": 75,
+    "pending_generated_vanilla_contexts": 26,
+    "pending_regular_contexts": 1270,
+    "prior_2656_original_pngs_retained_byte_identically": 2656,
+    "prior_artifact_files_retained_byte_identically": 8055,
+    "prior_attachable_candidates": 923,
+    "source_zero_alpha_layer_draws_disabled_with_tint_intent_retained": 8,
+    "special_occurrences_pending": 23,
+    "worn_atlas_tiles_cropped_losslessly": 8,
+    "worn_player_slot_rigs": 4,
+    "worn_set_slot_routes": 16
+  }
+}

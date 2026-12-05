@@ -1,0 +1,32 @@
+{
+  "brutal.honor_dash": {
+    "category": "master",
+    "sounds": [
+      "honor:brutal/honor/honor_dash"
+    ]
+  },
+  "brutal.honor_impact": {
+    "category": "master",
+    "sounds": [
+      "honor:brutal/honor/honor_impact"
+   ]
+  },
+  "brutal.antares_slash": {
+    "category": "master",
+    "sounds": [
+      "honor:brutal/honor/antares_slash1"
+   ]
+  },
+  "brutal.antares_slash1": {
+    "category": "master",
+    "sounds": [
+      "honor:brutal/honor/antares_slash1"
+    ]
+  },
+  "brutal.honor_despawn": {
+    "category": "master",
+    "sounds": [
+      "honor:brutal/honor/honor_despawn"
+    ]
+  }
+}

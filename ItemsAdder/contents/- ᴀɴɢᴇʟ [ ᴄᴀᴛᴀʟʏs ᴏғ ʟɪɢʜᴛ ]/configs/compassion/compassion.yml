@@ -1,0 +1,32 @@
+info:
+  namespace: compassion
+items:
+  star_of_light:
+    display_name: "star_of_light"
+    permission: star_of_light
+    resource:
+      material:  STICK
+      model_id: 2055
+      generate: false
+      model_path: compassion_model/star_of_light
+  star_slash:
+    display_name: "star_slash"
+    permission: star_slash
+    resource:
+      material: PAPER
+      model_id: 50001
+      model_path: compassion_model/star_slash
+  star_slash_1:
+    display_name: "star_slash_1"
+    permission: star_slash_1
+    resource:
+      material: PAPER
+      model_id: 50002
+      model_path: compassion_model/star_slash_1
+  star_slash_2:
+    display_name: "star_slash_2"
+    permission: star_slash_2
+    resource:
+      material: PAPER
+      model_id: 50003
+      model_path: compassion_model/star_slash_2

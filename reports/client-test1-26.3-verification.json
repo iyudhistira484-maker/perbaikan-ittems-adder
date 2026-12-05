@@ -1,0 +1,211 @@
+{
+  "result": "CLIENT_TEST1_26_3_BUILT_AND_STATICALLY_VERIFIED_RUNTIME_PENDING",
+  "scope": {
+    "owner_clarification": "buat pack kaya tadi, tapi versi 26.3 dulu",
+    "immediate_deliverable": "standalone client resource pack from working v2",
+    "server_upgrade_prerequisite": false,
+    "new_server_generated_zip_prerequisite_for_this_build": false,
+    "panel_automation": "CANCELLED_BY_OWNER"
+  },
+  "input": {
+    "filename": "ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe"
+  },
+  "output": {
+    "filename": "ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "bytes": 20433137,
+    "sha1": "bab2b95d9986128d00e9bb69029955063b9ab1a7",
+    "sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70"
+  },
+  "automated_tests": {
+    "full_suite_tests": 467,
+    "full_suite_seconds": 232.617,
+    "full_suite_result": "PASS",
+    "new_target_regressions": 48,
+    "final_log_sha256": "d927c7894db4b22ac863c77a0cf3696ae21f9ab261138eddcd4f26a743dc3656",
+    "after_reference_storage_deduplication": true,
+    "python_compileall_tools_and_tests": "PASS",
+    "initial_environment_issue": "First full attempt had a missing cryptography test dependency (432 reported tests, one import error). Installed the existing hash-pinned requirements-automation.txt; final complete rerun passed. No live panel test/access."
+  },
+  "build_environment": {
+    "python": "3.11.2",
+    "zlib_compile_version": "1.2.13",
+    "zlib_runtime_version": "1.2.13",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.4"
+  },
+  "fresh_offline_rebuild_zip_identical": true,
+  "independent_archive_verification": {
+    "result": "INDEPENDENT_ARCHIVE_PRESERVATION_AND_RELOCATION_CHECK_PASS",
+    "source_sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "output_sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70",
+    "zip_crc_pass": true,
+    "original_files": 5661,
+    "output_files": 5669,
+    "modified_original_paths": [
+      "assets/minecraft/atlases/blocks.json",
+      "assets/minecraft/items/player_head.json",
+      "assets/minecraft/items/shield.json",
+      "assets/minecraft/items/skeleton_skull.json",
+      "pack.mcmeta"
+    ],
+    "original_payloads_identical": 5656,
+    "compatibility_pngs_added": 8,
+    "removed_original_paths": [],
+    "relocated_vanilla_images_verified_from_actual_target_tarball": 72,
+    "relocated_image_hashes_equal_old_version_git_blobs": true,
+    "relocated_images_have_no_old_or_new_animation_metadata": true,
+    "all_30_item_definitions_equal_original_after_undoing_only_23_special_renderer_transforms": true,
+    "unmodified_item_definitions": 27,
+    "special_renderer_leaf_transform_counts": {
+      "assets/minecraft/items/player_head.json": 16,
+      "assets/minecraft/items/shield.json": 5,
+      "assets/minecraft/items/skeleton_skull.json": 2
+    },
+    "minecraft_client_tested": false,
+    "full_component_runtime_acceptance": false,
+    "scope": "Independent standard-library byte/payload/relocation check, not a second renderer implementation or shader port."
+  },
+  "target_reference": {
+    "asset_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+    "runtime_source_commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+    "summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+    "vanilla_consumer_json_bodies": 7318,
+    "target_verified_reused_bodies": 6083,
+    "new_or_changed_json_bodies": 1235,
+    "runtime_source_bodies": 27,
+    "source_notice": "Third-party decompilation, not an authenticated Mojang client JAR or actual runtime execution. Atlas/material semantics are checked against these pinned sources, not assumed unchanged from 1.21.11.",
+    "bundle_sha256": "f201544c021551fdf3c13af3505aa22e9a10b4adcf6be4c0d3574f0dba060453"
+  },
+  "target_audit_summary": {
+    "known_atlases": 12,
+    "global_sprite_ids": 5326,
+    "cross_atlas_colliding_sprite_ids": 0,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1288,
+    "block_model_roots": 2603,
+    "effective_item_definitions": 1658,
+    "regular_item_model_roots": 4199,
+    "special_base_roots": 48,
+    "unique_model_roots_examined": 6125,
+    "model_bodies_resolved": 6329,
+    "full_material_object_slots_parsed": 163,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 0,
+    "mixed_atlas_item_model_roots": 0,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244
+  },
+  "target_world_states": {
+    "target_summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+    "block_families": 6,
+    "state_count": 2118,
+    "failed_state_count": 0,
+    "blocks": [
+      {
+        "block": "brown_mushroom_block",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "chorus_plant",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "fire",
+        "state_count": 512,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "mushroom_stem",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "note_block",
+        "state_count": 1350,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "red_mushroom_block",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      }
+    ]
+  },
+  "source_preservation": {
+    "unchanged_original_payloads": 5656,
+    "original_component_counts": {
+      "png_files": 2644,
+      "model_json_files": 2252,
+      "png_metadata_files": 183,
+      "animation_metadata_files": 182,
+      "ogg_files": 296,
+      "font_json_files": 3,
+      "blockstate_json_files": 6,
+      "legacy_shader_files": 6
+    },
+    "modified_paths": [
+      "assets/minecraft/atlases/blocks.json",
+      "assets/minecraft/items/player_head.json",
+      "assets/minecraft/items/shield.json",
+      "assets/minecraft/items/skeleton_skull.json",
+      "pack.mcmeta"
+    ],
+    "added_legacy_vanilla_pngs": [
+      "assets/minecraft/textures/entity/rabbit/black.png",
+      "assets/minecraft/textures/entity/rabbit/brown.png",
+      "assets/minecraft/textures/entity/rabbit/caerbannog.png",
+      "assets/minecraft/textures/entity/rabbit/gold.png",
+      "assets/minecraft/textures/entity/rabbit/salt.png",
+      "assets/minecraft/textures/entity/rabbit/toast.png",
+      "assets/minecraft/textures/entity/rabbit/white.png",
+      "assets/minecraft/textures/entity/rabbit/white_splotched.png"
+    ],
+    "removed_paths": [],
+    "all_original_artwork_geometry_frame_data_and_cmd_ids_preserved": true
+  },
+  "unresolved_limits": [
+    "Static file/graph checks against pinned extracted assets and third-party decompiled sources, not Mojang runtime execution.",
+    "Legacy armor/emote shader effects are unported/unbound on vanilla 26.3. Preserving files is not proof these effects work.",
+    "Missing particle slots, absent custom artwork/vanilla fallbacks and sound warnings from v2 are not claimed repaired.",
+    "Special renderer internals, actual animation playback, textures on GPU, skills and delivery need a client test.",
+    "The client keeps the v2 CMD scheme; it is not the matching generated pack for the separate named-item SERVER-FILES bundle."
+  ],
+  "runtime": {
+    "minecraft_client_tested": false,
+    "gpu_tested": false,
+    "custom_armor_emote_shader_port_complete": false,
+    "server_or_plugin_executed": false,
+    "hosting_delivery_tested": false,
+    "full_component_acceptance": false
+  },
+  "safety": {
+    "working_v2_changed": false,
+    "old_server_bundles_changed": false,
+    "source_itemsadder_files_changed": false,
+    "live_panel_or_secret_access": false,
+    "deployment_workflow_run": false,
+    "old_readonly_request_enabled": false,
+    "world_files_changed": false
+  },
+  "publication": {
+    "verified": true,
+    "immutable_commit": "5148cf11003244e6e9b93a23f5e02f9e7531f5ba",
+    "git_blob": "14652632c7d39850297703f4e5531d07479a06fa",
+    "url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/5148cf11003244e6e9b93a23f5e02f9e7531f5ba/deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "github_api_blob_bytes_equal_delivered_zip": true,
+    "anonymous_download_or_client_delivery_tested": false,
+    "current_tree_binary_storage": "ZIP remains in immutable Git history; current tree keeps a download descriptor plus the original v2, compact references, builder, tests and all sidecars for offline reconstruction. No original release ZIP removed."
+  }
+}

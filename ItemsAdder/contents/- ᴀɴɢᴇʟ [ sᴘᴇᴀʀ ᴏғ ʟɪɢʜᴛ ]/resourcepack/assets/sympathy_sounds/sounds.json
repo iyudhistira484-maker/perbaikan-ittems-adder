@@ -1,0 +1,38 @@
+{
+  "brutal.judgement_slash": {
+    "category": "master",
+    "sounds": [
+      "sympathy:brutal/sympathy/judgement_slash"
+    ]
+  }, 
+  "brutal.judgement_slash_2": {
+    "category": "master",
+    "sounds": [
+      "sympathy:brutal/sympathy/judgement_slash_2"
+    ]
+  }, 
+  "brutal.judgement_heaven_rage_slash": {
+    "category": "master",
+    "sounds": [
+      "sympathy:brutal/sympathy/judgement_heaven_rage_slash"
+    ]
+  }, 
+  "brutal.judgement_heaven_rage_pierce": {
+    "category": "master",
+    "sounds": [
+      "sympathy:brutal/sympathy/judgement_heaven_rage_pierce"
+    ]
+  }, 
+  "brutal.dash": {
+    "category": "master",
+    "sounds": [
+      "sympathy:brutal/sympathy/dash"
+    ]
+  }, 
+  "brutal.judgement_pierce": {
+    "category": "master", 
+    "sounds": [
+      "sympathy:brutal/sympathy/judgement_pierce"
+    ]
+  }
+}

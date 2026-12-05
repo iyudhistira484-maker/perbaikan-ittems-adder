@@ -1,0 +1,3306 @@
+{
+  "result": "STATIC_PERFORMANCE_INVENTORY_NOT_RUNTIME_PROOF",
+  "target_client": "1.21.11",
+  "vanilla_asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "read_only": true,
+  "minecraft_client_tested": false,
+  "gpu_allocations_measured": false,
+  "user_freeze_cause_proven": false,
+  "assets_removed": 0,
+  "assets_resized": 0,
+  "animation_schedules_changed": 0,
+  "pack_modified": false,
+  "deployment_performed": false,
+  "textures": {
+    "png_files": 2644,
+    "png_encoded_bytes": 14842024,
+    "all_png_sheet_pixels_inventory_only": 209397704,
+    "all_png_sheet_rgba8_bytes_inventory_only": 837590816,
+    "animation_metadata_files": 182,
+    "unique_paths_in_audited_atlases": 1645,
+    "unique_atlas_backed_sheet_pixels": 149034823,
+    "unique_atlas_backed_sheet_rgba8_bytes": 596139292,
+    "paths_not_in_audited_atlases_not_necessarily_unused": 999,
+    "largest_all_png_sheets": [
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi_api.png",
+        "width": 1024,
+        "height": 13312,
+        "sheet_pixels": 13631488,
+        "png_bytes": 422905,
+        "sha256": "d51149127b320a9f0d5e6654b807794e107e92ec90c49f9a376665d0d0589e5c",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 13,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 13,
+        "schedule_entries": 13,
+        "cycle_ticks": 13,
+        "interpolate": false,
+        "frame_changes_per_cycle": 13,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 83886080.0,
+        "alpha_nonzero_pixels": 424071,
+        "alpha_nonzero_percent": 3.110966315636268
+      },
+      {
+        "path": "assets/mage/textures/mage_texture/3.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 801790,
+        "sha256": "36e6c044272c9e8ea5dfc83e0fd3315a2ad147e83a718af44a8694590ad464b1",
+        "metadata_sha256": "1944b07e8b74ed8c08d581fbac1ad3100452d1ad005a5f43e479de67777f2413",
+        "atlases": [],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 131072000.0
+      },
+      {
+        "path": "assets/mage/textures/mage_texture/3_e.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 801790,
+        "sha256": "36e6c044272c9e8ea5dfc83e0fd3315a2ad147e83a718af44a8694590ad464b1",
+        "metadata_sha256": "1944b07e8b74ed8c08d581fbac1ad3100452d1ad005a5f43e479de67777f2413",
+        "atlases": [],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 131072000.0
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/satanno12.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 801591,
+        "sha256": "5906ede12ce5a397945c3f5ec3b2dcd0a7d15bf63474a0f665059ca49dfbd405",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 131072000.0,
+        "alpha_nonzero_pixels": 2266390,
+        "alpha_nonzero_percent": 27.6658935546875
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/satanno12_e.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 518523,
+        "sha256": "52fb3b7b8fc8c7c143b9e4d382a5c25436b2498ea833c0c02b67218779c54112",
+        "metadata_sha256": "7154837559a0f1d6c47d06d6632fc105b1fa2ee346d23d0d5f1763f0cb43f917",
+        "atlases": [],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 15,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 6.666666666666667,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 43690666.666666664
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1.png",
+        "width": 2496,
+        "height": 2496,
+        "sheet_pixels": 6230016,
+        "png_bytes": 246141,
+        "sha256": "f6ee36c7ba1e61cf418e78550fce49ea0562a2620fa33893e3401c5b5c00275a",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2496,
+        "frame_height": 2496,
+        "frame_pixels": 6230016,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 481136,
+        "alpha_nonzero_percent": 7.7228694115713346
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1_e.png",
+        "width": 2496,
+        "height": 2496,
+        "sheet_pixels": 6230016,
+        "png_bytes": 246141,
+        "sha256": "f6ee36c7ba1e61cf418e78550fce49ea0562a2620fa33893e3401c5b5c00275a",
+        "metadata_sha256": null,
+        "atlases": [
+          "blocks"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2496,
+        "frame_height": 2496,
+        "frame_pixels": 6230016,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 481136,
+        "alpha_nonzero_percent": 7.7228694115713346
+      },
+      {
+        "path": "assets/barbarian/textures/babarian_texture/semuatexture.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 92002,
+        "sha256": "63b7d07e2b27a61e7c307363f92a486a785cf385c280fecf48b71eaa3060428b",
+        "metadata_sha256": null,
+        "atlases": [],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/pasted.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 26896,
+        "sha256": "f8b6c8d0e5a8f2122b58f0e2fbb141e6f008dd58fac5e075d382460b95375aae",
+        "metadata_sha256": null,
+        "atlases": [
+          "blocks"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 77385,
+        "alpha_nonzero_percent": 1.8450021743774414
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/redspike.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 18372,
+        "sha256": "99562940a96aed5aa45893c17994a988da9d65c9e4242fcb2a291a99b91673d7",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 2281,
+        "alpha_nonzero_percent": 0.054383277893066406
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/spike1.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 33640,
+        "sha256": "c47a46f63837662b88ecb7808f1a57dadc067928fc4c2c6b76aa0e6b5d9e4339",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 15175,
+        "alpha_nonzero_percent": 0.3618001937866211
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/stuff.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 29042,
+        "sha256": "51f81816f44c20e84a04e04bf78ad9d18b7d4a894f0d03686499e029e64c1ffd",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 8989,
+        "alpha_nonzero_percent": 0.21431446075439453
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 45128,
+        "sha256": "661eb988a70641d1d67f67c010d261cd5fc50901a0a962368cb16f8ecab29f3e",
+        "metadata_sha256": "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring_e.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 48535,
+        "sha256": "b980d65e39ed42535a62c4c1db1d0ed938a579d31caccbd79d5bf60b93ca51dd",
+        "metadata_sha256": "d59b2e9ec5a41a397dbba9555bdafb68ad2668567d68c1397e44a78a479dd9e1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 46673,
+        "sha256": "24ca793169a1be6b75feb5813f4cb3eb58155c56cdeb01866b19de09458a4460",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/modelengine/textures/entity/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 63548,
+        "sha256": "c276b3273a183cb89f7f1a4d6bd6dbeb18c0184b243c7598b178a572e3c2ef94",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/type3.png",
+        "width": 512,
+        "height": 4096,
+        "sheet_pixels": 2097152,
+        "png_bytes": 59296,
+        "sha256": "c454daf846fcc764c6fe1bbedd944622a4061495b53cce4cc66641b9ad35d0e5",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 8,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 8,
+        "schedule_entries": 8,
+        "cycle_ticks": 8,
+        "interpolate": false,
+        "frame_changes_per_cycle": 8,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 22472,
+        "alpha_nonzero_percent": 1.0715484619140625
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/type3_e.png",
+        "width": 512,
+        "height": 4096,
+        "sheet_pixels": 2097152,
+        "png_bytes": 59296,
+        "sha256": "c454daf846fcc764c6fe1bbedd944622a4061495b53cce4cc66641b9ad35d0e5",
+        "metadata_sha256": "7154837559a0f1d6c47d06d6632fc105b1fa2ee346d23d0d5f1763f0cb43f917",
+        "atlases": [],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 8,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 8,
+        "schedule_entries": 8,
+        "cycle_ticks": 24,
+        "interpolate": false,
+        "frame_changes_per_cycle": 8,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 6.666666666666667,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 6990506.666666667
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/gagang_hd.png",
+        "width": 1280,
+        "height": 1280,
+        "sheet_pixels": 1638400,
+        "png_bytes": 74784,
+        "sha256": "0393edff5bd634f73c1a9d4d71823d2ff7afc558c0a88b83220dbb9d24ba83ff",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 68842,
+        "alpha_nonzero_percent": 4.2017822265625
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/naga_yoku.png",
+        "width": 1280,
+        "height": 1280,
+        "sheet_pixels": 1638400,
+        "png_bytes": 122853,
+        "sha256": "63e2bf7167ac417cc69cbbe7528e48b278431739b70f31d9508430dc32702a9d",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 172062,
+        "alpha_nonzero_percent": 10.5018310546875
+      }
+    ],
+    "largest_atlas_backed_sheets": [
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi_api.png",
+        "width": 1024,
+        "height": 13312,
+        "sheet_pixels": 13631488,
+        "png_bytes": 422905,
+        "sha256": "d51149127b320a9f0d5e6654b807794e107e92ec90c49f9a376665d0d0589e5c",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 13,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 13,
+        "schedule_entries": 13,
+        "cycle_ticks": 13,
+        "interpolate": false,
+        "frame_changes_per_cycle": 13,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 83886080.0,
+        "alpha_nonzero_pixels": 424071,
+        "alpha_nonzero_percent": 3.110966315636268
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/satanno12.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 801591,
+        "sha256": "5906ede12ce5a397945c3f5ec3b2dcd0a7d15bf63474a0f665059ca49dfbd405",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 131072000.0,
+        "alpha_nonzero_pixels": 2266390,
+        "alpha_nonzero_percent": 27.6658935546875
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1.png",
+        "width": 2496,
+        "height": 2496,
+        "sheet_pixels": 6230016,
+        "png_bytes": 246141,
+        "sha256": "f6ee36c7ba1e61cf418e78550fce49ea0562a2620fa33893e3401c5b5c00275a",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2496,
+        "frame_height": 2496,
+        "frame_pixels": 6230016,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 481136,
+        "alpha_nonzero_percent": 7.7228694115713346
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1_e.png",
+        "width": 2496,
+        "height": 2496,
+        "sheet_pixels": 6230016,
+        "png_bytes": 246141,
+        "sha256": "f6ee36c7ba1e61cf418e78550fce49ea0562a2620fa33893e3401c5b5c00275a",
+        "metadata_sha256": null,
+        "atlases": [
+          "blocks"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2496,
+        "frame_height": 2496,
+        "frame_pixels": 6230016,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 481136,
+        "alpha_nonzero_percent": 7.7228694115713346
+      },
+      {
+        "path": "assets/modelengine/textures/entity/pasted.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 26896,
+        "sha256": "f8b6c8d0e5a8f2122b58f0e2fbb141e6f008dd58fac5e075d382460b95375aae",
+        "metadata_sha256": null,
+        "atlases": [
+          "blocks"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 77385,
+        "alpha_nonzero_percent": 1.8450021743774414
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/redspike.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 18372,
+        "sha256": "99562940a96aed5aa45893c17994a988da9d65c9e4242fcb2a291a99b91673d7",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 2281,
+        "alpha_nonzero_percent": 0.054383277893066406
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/spike1.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 33640,
+        "sha256": "c47a46f63837662b88ecb7808f1a57dadc067928fc4c2c6b76aa0e6b5d9e4339",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 15175,
+        "alpha_nonzero_percent": 0.3618001937866211
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/stuff.png",
+        "width": 2048,
+        "height": 2048,
+        "sheet_pixels": 4194304,
+        "png_bytes": 29042,
+        "sha256": "51f81816f44c20e84a04e04bf78ad9d18b7d4a894f0d03686499e029e64c1ffd",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 2048,
+        "frame_height": 2048,
+        "frame_pixels": 4194304,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 8989,
+        "alpha_nonzero_percent": 0.21431446075439453
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 45128,
+        "sha256": "661eb988a70641d1d67f67c010d261cd5fc50901a0a962368cb16f8ecab29f3e",
+        "metadata_sha256": "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring_e.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 48535,
+        "sha256": "b980d65e39ed42535a62c4c1db1d0ed938a579d31caccbd79d5bf60b93ca51dd",
+        "metadata_sha256": "d59b2e9ec5a41a397dbba9555bdafb68ad2668567d68c1397e44a78a479dd9e1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 46673,
+        "sha256": "24ca793169a1be6b75feb5813f4cb3eb58155c56cdeb01866b19de09458a4460",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/modelengine/textures/entity/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 63548,
+        "sha256": "c276b3273a183cb89f7f1a4d6bd6dbeb18c0184b243c7598b178a572e3c2ef94",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/type3.png",
+        "width": 512,
+        "height": 4096,
+        "sheet_pixels": 2097152,
+        "png_bytes": 59296,
+        "sha256": "c454daf846fcc764c6fe1bbedd944622a4061495b53cce4cc66641b9ad35d0e5",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 8,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 8,
+        "schedule_entries": 8,
+        "cycle_ticks": 8,
+        "interpolate": false,
+        "frame_changes_per_cycle": 8,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 22472,
+        "alpha_nonzero_percent": 1.0715484619140625
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/gagang_hd.png",
+        "width": 1280,
+        "height": 1280,
+        "sheet_pixels": 1638400,
+        "png_bytes": 74784,
+        "sha256": "0393edff5bd634f73c1a9d4d71823d2ff7afc558c0a88b83220dbb9d24ba83ff",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 68842,
+        "alpha_nonzero_percent": 4.2017822265625
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/naga_yoku.png",
+        "width": 1280,
+        "height": 1280,
+        "sheet_pixels": 1638400,
+        "png_bytes": 122853,
+        "sha256": "63e2bf7167ac417cc69cbbe7528e48b278431739b70f31d9508430dc32702a9d",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 172062,
+        "alpha_nonzero_percent": 10.5018310546875
+      },
+      {
+        "path": "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_wings_a.png",
+        "width": 512,
+        "height": 2560,
+        "sheet_pixels": 1310720,
+        "png_bytes": 11013,
+        "sha256": "b24e440e5a4ab21847523d7112ce9404929d7447e50375371c27829d6589de0a",
+        "metadata_sha256": "87d8bd77c364dc3a7057d19e8e7c5eb53d6e031c4e2c2173859fd4d907898cd7",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 10,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 10.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 10485760.0,
+        "alpha_nonzero_pixels": 6789,
+        "alpha_nonzero_percent": 0.5179595947265625
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/shuriken_blade_a.png",
+        "width": 512,
+        "height": 2560,
+        "sheet_pixels": 1310720,
+        "png_bytes": 6740,
+        "sha256": "29726bb792038682cd681a1cb84dc9443517f04c54edb1a040617cec0d13c877",
+        "metadata_sha256": "57d8e3ce5c1161fa87cc621c292c57db7fd0fa7ea30ebb3f35e5cdf211740cb0",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 1209,
+        "alpha_nonzero_percent": 0.0922393798828125
+      },
+      {
+        "path": "assets/pride/textures/pride_texture/bladepride.png",
+        "width": 256,
+        "height": 4864,
+        "sheet_pixels": 1245184,
+        "png_bytes": 55676,
+        "sha256": "20f396284fd0dabf2ecb1286d26f5325e7691ceafce95ab0a41576ca3293ec09",
+        "metadata_sha256": "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 19,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 19,
+        "schedule_entries": 19,
+        "cycle_ticks": 114,
+        "interpolate": false,
+        "frame_changes_per_cycle": 19,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 873813.3333333334,
+        "alpha_nonzero_pixels": 48830,
+        "alpha_nonzero_percent": 3.9215087890625
+      },
+      {
+        "path": "assets/artificer/textures/artificer_texture/texture.png",
+        "width": 512,
+        "height": 2048,
+        "sheet_pixels": 1048576,
+        "png_bytes": 162148,
+        "sha256": "e385be3cbabb9f6d99c9f3eb2e5353e02c16b59a06d686a16c26adcca2f64eb0",
+        "metadata_sha256": "1e5c106a3c2166a7af3a6c91133b6ed13a1dedbba866e21d2357b13de6643bd6",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 24,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 3495253.3333333335,
+        "alpha_nonzero_pixels": 64732,
+        "alpha_nonzero_percent": 6.1733245849609375
+      },
+      {
+        "path": "assets/compassion/textures/compassion_texture/kaira_main.png",
+        "width": 1024,
+        "height": 1024,
+        "sheet_pixels": 1048576,
+        "png_bytes": 61764,
+        "sha256": "8719ceebbe9ebfde59fddb197fea810c65156647940240308468e0940808ca9e",
+        "metadata_sha256": null,
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 1,
+        "animation_declared": false,
+        "distinct_scheduled_frames": 1,
+        "schedule_entries": 0,
+        "cycle_ticks": 0,
+        "interpolate": false,
+        "frame_changes_per_cycle": 0,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 0.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 0.0,
+        "alpha_nonzero_pixels": 157750,
+        "alpha_nonzero_percent": 15.044212341308594
+      }
+    ],
+    "atlas_backed_sheet_pixels_by_namespace": {
+      "modelengine": 46713600,
+      "wrath": 31488416,
+      "minecraft": 20821504,
+      "diligence": 10727424,
+      "gluttony_evo": 4887552,
+      "martial_artist": 3358720,
+      "michael": 3227648,
+      "surthar": 2936832,
+      "pride": 2836480,
+      "honor": 2539520,
+      "sympathy": 2498560,
+      "compassion": 2375680,
+      "knowledge": 2244608,
+      "dragon_warrior": 1806336,
+      "magiccosmetics": 1603472,
+      "artificer": 1589248,
+      "reaper": 908032,
+      "doombringer_axe": 775680,
+      "flamos": 692224,
+      "righteousness": 546816,
+      "druid": 458752,
+      "starlight": 400896,
+      "vladimir_pack": 395543,
+      "sanguinity": 354304,
+      "monk": 344064,
+      "principality": 327680,
+      "warrior": 303104,
+      "forest_skills": 262144,
+      "draculaset": 249088,
+      "archer": 247808,
+      "paladin": 210432,
+      "assassin": 209920,
+      "cleric": 209920,
+      "archmage": 181248,
+      "mage": 108544,
+      "barbarian": 86016,
+      "illusionist": 30720,
+      "ender": 24576,
+      "envy": 10752,
+      "summoner": 9216,
+      "arctic_knight": 8192,
+      "gale_glaive": 8192,
+      "shark_anchor": 7680,
+      "darkness_armor": 4096,
+      "_iainternal": 2560,
+      "null_armor": 1024
+    }
+  },
+  "atlases": {
+    "blocks": {
+      "registered_sprites_including_vanilla": 1905,
+      "pack_source_count": 785,
+      "pack_source_types": {
+        "single": 785
+      },
+      "pack_directory_sources": [],
+      "pack_backed_sprites": 179,
+      "unique_pack_png_paths": 179,
+      "pack_sprite_frame_pixels": 15689216,
+      "pack_sheet_pixels_per_registration": 16245248,
+      "decoded_sheet_rgba8_bytes_per_registration": 64980992,
+      "capacity_bounds_pack_only": {
+        "sprite_rgba8_bytes": 62756864,
+        "power_of_two_area_floor_pixels": 16777216,
+        "power_of_two_rgba8_level0_floor_bytes": 67108864,
+        "minimum_possible_max_side_if_power_of_two": 4096,
+        "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 89391104
+      },
+      "animated_sprite_registrations": 8,
+      "animated_sheet_pixels_per_registration": 696320,
+      "animated_frame_pixels_per_registration": 140288,
+      "interpolated_sprite_registrations": 0,
+      "scheduled_base_rgba_upload_bytes_per_second_20tps": 11059200.0,
+      "non_16_divisible_frames": [],
+      "namespace_frame_pixels": {
+        "modelengine": 15688960,
+        "minecraft": 256
+      },
+      "largest_frames": [
+        {
+          "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1_e.png",
+          "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1_e",
+          "frame_width": 2496,
+          "frame_height": 2496,
+          "frame_pixels": 6230016
+        },
+        {
+          "path": "assets/modelengine/textures/entity/pasted.png",
+          "sprite": "modelengine:entity/pasted",
+          "frame_width": 2048,
+          "frame_height": 2048,
+          "frame_pixels": 4194304
+        },
+        {
+          "path": "assets/modelengine/textures/entity/gloves.png",
+          "sprite": "modelengine:entity/gloves",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/modelengine/textures/entity/gloves_e.png",
+          "sprite": "modelengine:entity/gloves_e",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/modelengine/textures/entity/diligence_wings_e.png",
+          "sprite": "modelengine:entity/diligence_wings_e",
+          "frame_width": 1024,
+          "frame_height": 768,
+          "frame_pixels": 786432
+        },
+        {
+          "path": "assets/modelengine/textures/entity/arcane_magic_circle_e.png",
+          "sprite": "modelengine:entity/arcane_magic_circle_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/circle_of_compassion_blue_e.png",
+          "sprite": "modelengine:entity/circle_of_compassion_blue_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/circle_of_compassion_e.png",
+          "sprite": "modelengine:entity/circle_of_compassion_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/circle_of_honor_e.png",
+          "sprite": "modelengine:entity/circle_of_honor_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/ergeox_e.png",
+          "sprite": "modelengine:entity/ergeox_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/meteor_storm_magic_circle_e.png",
+          "sprite": "modelengine:entity/meteor_storm_magic_circle_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/pasted1.png",
+          "sprite": "modelengine:entity/pasted1",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/phoenix_e.png",
+          "sprite": "modelengine:entity/phoenix_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/shadow_dragon_e.png",
+          "sprite": "modelengine:entity/shadow_dragon_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/type1_e.png",
+          "sprite": "modelengine:entity/type1_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/vfx_gale_spear_e.png",
+          "sprite": "modelengine:entity/vfx_gale_spear_e",
+          "frame_width": 256,
+          "frame_height": 256,
+          "frame_pixels": 65536
+        },
+        {
+          "path": "assets/modelengine/textures/entity/wings_texture_e.png",
+          "sprite": "modelengine:entity/wings_texture_e",
+          "frame_width": 192,
+          "frame_height": 192,
+          "frame_pixels": 36864
+        },
+        {
+          "path": "assets/modelengine/textures/entity/bound_crack_e.png",
+          "sprite": "modelengine:entity/bound_crack_e",
+          "frame_width": 128,
+          "frame_height": 128,
+          "frame_pixels": 16384
+        },
+        {
+          "path": "assets/modelengine/textures/entity/cone_rupture_e.png",
+          "sprite": "modelengine:entity/cone_rupture_e",
+          "frame_width": 128,
+          "frame_height": 128,
+          "frame_pixels": 16384
+        },
+        {
+          "path": "assets/modelengine/textures/entity/dash_gale_10_e.png",
+          "sprite": "modelengine:entity/dash_gale_10_e",
+          "frame_width": 128,
+          "frame_height": 128,
+          "frame_pixels": 16384
+        }
+      ],
+      "scope": "Registrations, not live GPU residency. Vanilla pixels, final stitching and actual mip level unknown."
+    },
+    "items": {
+      "registered_sprites_including_vanilla": 2332,
+      "pack_source_count": 1493,
+      "pack_source_types": {
+        "single": 1493
+      },
+      "pack_directory_sources": [],
+      "pack_backed_sprites": 1467,
+      "unique_pack_png_paths": 1467,
+      "pack_sprite_frame_pixels": 85544158,
+      "pack_sheet_pixels_per_registration": 132789831,
+      "decoded_sheet_rgba8_bytes_per_registration": 531159324,
+      "capacity_bounds_pack_only": {
+        "sprite_rgba8_bytes": 342176632,
+        "power_of_two_area_floor_pixels": 134217728,
+        "power_of_two_rgba8_level0_floor_bytes": 536870912,
+        "minimum_possible_max_side_if_power_of_two": 16384,
+        "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 715128832
+      },
+      "animated_sprite_registrations": 134,
+      "animated_sheet_pixels_per_registration": 56917587,
+      "animated_frame_pixels_per_registration": 9671914,
+      "interpolated_sprite_registrations": 8,
+      "scheduled_base_rgba_upload_bytes_per_second_20tps": 490005502.1004566,
+      "non_16_divisible_frames": [
+        {
+          "path": "assets/magiccosmetics/textures/item/token.png",
+          "width": 20,
+          "height": 20
+        },
+        {
+          "path": "assets/vladimir_pack/textures/vladimir_pack/vladimir_light_eff.png",
+          "width": 25,
+          "height": 25
+        },
+        {
+          "path": "assets/vladimir_pack/textures/vladimir_pack/vladimir_light_shovel_eff.png",
+          "width": 19,
+          "height": 19
+        },
+        {
+          "path": "assets/vladimir_pack/textures/vladimir_pack/vladimir_light_sword_eff.png",
+          "width": 100,
+          "height": 100
+        },
+        {
+          "path": "assets/vladimir_pack/textures/vladimir_pack/vladimir_wings.png",
+          "width": 78,
+          "height": 78
+        },
+        {
+          "path": "assets/wrath/textures/wrath_texture/wings.png",
+          "width": 645,
+          "height": 800
+        }
+      ],
+      "namespace_frame_pixels": {
+        "modelengine": 23801600,
+        "wrath": 22303904,
+        "diligence": 6451200,
+        "minecraft": 5038592,
+        "gluttony_evo": 3777536,
+        "surthar": 2936832,
+        "martial_artist": 2572288,
+        "compassion": 2375680,
+        "knowledge": 2244608,
+        "honor": 2211840,
+        "sympathy": 1712128,
+        "michael": 1654784,
+        "pride": 870400,
+        "reaper": 831232,
+        "magiccosmetics": 783248,
+        "doombringer_axe": 755968,
+        "artificer": 688128,
+        "dragon_warrior": 626688,
+        "righteousness": 400384,
+        "sanguinity": 354304,
+        "monk": 344064,
+        "principality": 327680,
+        "warrior": 303104,
+        "forest_skills": 262144,
+        "archer": 247808,
+        "paladin": 202240,
+        "starlight": 188672,
+        "archmage": 181248,
+        "flamos": 164864,
+        "vladimir_pack": 162478,
+        "cleric": 152576,
+        "assassin": 145408,
+        "draculaset": 106240,
+        "mage": 99328,
+        "druid": 98304,
+        "barbarian": 86016,
+        "illusionist": 30720,
+        "envy": 10752,
+        "summoner": 9216,
+        "arctic_knight": 8192,
+        "gale_glaive": 8192,
+        "darkness_armor": 4096,
+        "ender": 4096,
+        "_iainternal": 2560,
+        "shark_anchor": 1792,
+        "null_armor": 1024
+      },
+      "largest_frames": [
+        {
+          "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1.png",
+          "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1",
+          "frame_width": 2496,
+          "frame_height": 2496,
+          "frame_pixels": 6230016
+        },
+        {
+          "path": "assets/wrath/textures/wrath_texture/redspike.png",
+          "sprite": "wrath:wrath_texture/redspike",
+          "frame_width": 2048,
+          "frame_height": 2048,
+          "frame_pixels": 4194304
+        },
+        {
+          "path": "assets/wrath/textures/wrath_texture/spike1.png",
+          "sprite": "wrath:wrath_texture/spike1",
+          "frame_width": 2048,
+          "frame_height": 2048,
+          "frame_pixels": 4194304
+        },
+        {
+          "path": "assets/wrath/textures/wrath_texture/stuff.png",
+          "sprite": "wrath:wrath_texture/stuff",
+          "frame_width": 2048,
+          "frame_height": 2048,
+          "frame_pixels": 4194304
+        },
+        {
+          "path": "assets/gluttony_evo/textures/gluttony_evo_texture/gagang_hd.png",
+          "sprite": "gluttony_evo:gluttony_evo_texture/gagang_hd",
+          "frame_width": 1280,
+          "frame_height": 1280,
+          "frame_pixels": 1638400
+        },
+        {
+          "path": "assets/gluttony_evo/textures/gluttony_evo_texture/naga_yoku.png",
+          "sprite": "gluttony_evo:gluttony_evo_texture/naga_yoku",
+          "frame_width": 1280,
+          "frame_height": 1280,
+          "frame_pixels": 1638400
+        },
+        {
+          "path": "assets/wrath/textures/wrath_texture/satanno12.png",
+          "sprite": "wrath:wrath_texture/satanno12",
+          "frame_width": 1280,
+          "frame_height": 1280,
+          "frame_pixels": 1638400
+        },
+        {
+          "path": "assets/compassion/textures/compassion_texture/kaira_main.png",
+          "sprite": "compassion:compassion_texture/kaira_main",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/compassion/textures/compassion_texture/kaira_wings.png",
+          "sprite": "compassion:compassion_texture/kaira_wings",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/electric_handle.png",
+          "sprite": "diligence:diligence_texture/electric_handle",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/electric_handle_e.png",
+          "sprite": "diligence:diligence_texture/electric_handle_e",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/electric_ring.png",
+          "sprite": "diligence:diligence_texture/electric_ring",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/electric_ring_e.png",
+          "sprite": "diligence:diligence_texture/electric_ring_e",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/handle.png",
+          "sprite": "diligence:diligence_texture/handle",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/diligence/textures/diligence_texture/main.png",
+          "sprite": "diligence:diligence_texture/main",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/honor/textures/honor_texture/fx_aether_strike_normal.png",
+          "sprite": "honor:honor_texture/fx_aether_strike_normal",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/honor/textures/honor_texture/mefelz_scythe.png",
+          "sprite": "honor:honor_texture/mefelz_scythe",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/knowledge/textures/knowledge_texture/pegang.png",
+          "sprite": "knowledge:knowledge_texture/pegang",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/knowledge/textures/knowledge_texture/pegangan.png",
+          "sprite": "knowledge:knowledge_texture/pegangan",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        },
+        {
+          "path": "assets/martial_artist/textures/martial_artist_texture/gloves.png",
+          "sprite": "martial_artist:martial_artist_texture/gloves",
+          "frame_width": 1024,
+          "frame_height": 1024,
+          "frame_pixels": 1048576
+        }
+      ],
+      "scope": "Registrations, not live GPU residency. Vanilla pixels, final stitching and actual mip level unknown."
+    }
+  },
+  "atlas_totals": {
+    "pack_frame_pixels_per_registration": 101233374,
+    "decoded_sheet_rgba8_bytes_per_registration_not_peak": 596140316,
+    "power_of_two_rgba8_level0_floor_bytes": 603979776
+  },
+  "animations": {
+    "unique_atlas_backed_ticking_pngs": 142,
+    "sprite_registrations": 142,
+    "scheduled_base_rgba_upload_bytes_per_second_20tps": 501064702.1004566,
+    "largest_scheduled_uploads_per_unique_png": [
+      {
+        "path": "assets/wrath/textures/wrath_texture/satanno12.png",
+        "width": 1280,
+        "height": 6400,
+        "sheet_pixels": 8192000,
+        "png_bytes": 801591,
+        "sha256": "5906ede12ce5a397945c3f5ec3b2dcd0a7d15bf63474a0f665059ca49dfbd405",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1280,
+        "frame_height": 1280,
+        "frame_pixels": 1638400,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 131072000.0,
+        "alpha_nonzero_pixels": 2266390,
+        "alpha_nonzero_percent": 27.6658935546875
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi_api.png",
+        "width": 1024,
+        "height": 13312,
+        "sheet_pixels": 13631488,
+        "png_bytes": 422905,
+        "sha256": "d51149127b320a9f0d5e6654b807794e107e92ec90c49f9a376665d0d0589e5c",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 13,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 13,
+        "schedule_entries": 13,
+        "cycle_ticks": 13,
+        "interpolate": false,
+        "frame_changes_per_cycle": 13,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 83886080.0,
+        "alpha_nonzero_pixels": 424071,
+        "alpha_nonzero_percent": 3.110966315636268
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/shuriken_blade_a.png",
+        "width": 512,
+        "height": 2560,
+        "sheet_pixels": 1310720,
+        "png_bytes": 6740,
+        "sha256": "29726bb792038682cd681a1cb84dc9443517f04c54edb1a040617cec0d13c877",
+        "metadata_sha256": "57d8e3ce5c1161fa87cc621c292c57db7fd0fa7ea30ebb3f35e5cdf211740cb0",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 5,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 1209,
+        "alpha_nonzero_percent": 0.0922393798828125
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 46673,
+        "sha256": "24ca793169a1be6b75feb5813f4cb3eb58155c56cdeb01866b19de09458a4460",
+        "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/modelengine/textures/entity/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "sheet_pixels": 3145728,
+        "png_bytes": 63548,
+        "sha256": "c276b3273a183cb89f7f1a4d6bd6dbeb18c0184b243c7598b178a572e3c2ef94",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 12,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 12,
+        "schedule_entries": 12,
+        "cycle_ticks": 12,
+        "interpolate": false,
+        "frame_changes_per_cycle": 12,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 593235,
+        "alpha_nonzero_percent": 18.85843276977539
+      },
+      {
+        "path": "assets/modelengine/textures/entity/envy_evo_hole.png",
+        "width": 512,
+        "height": 2048,
+        "sheet_pixels": 1048576,
+        "png_bytes": 157947,
+        "sha256": "e5819bbd7828e7f61526e44e9fc892c15976292168a40805196fac4e11c70d64",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 4,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0
+      },
+      {
+        "path": "assets/sympathy/textures/sympathy_texture/particle.png",
+        "width": 512,
+        "height": 2048,
+        "sheet_pixels": 1048576,
+        "png_bytes": 20170,
+        "sha256": "100f6341c172089cffa3f0d2dc361ae9a33fff90b84addad2e2442edf5212998",
+        "metadata_sha256": "e6b3806b0d2638b597afe056bf354a9222d7c03326b05d01250860963e0aaf5f",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 16,
+        "interpolate": true,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 12,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/type3.png",
+        "width": 512,
+        "height": 4096,
+        "sheet_pixels": 2097152,
+        "png_bytes": 59296,
+        "sha256": "c454daf846fcc764c6fe1bbedd944622a4061495b53cce4cc66641b9ad35d0e5",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 8,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 8,
+        "schedule_entries": 8,
+        "cycle_ticks": 8,
+        "interpolate": false,
+        "frame_changes_per_cycle": 8,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 20971520.0,
+        "alpha_nonzero_pixels": 22472,
+        "alpha_nonzero_percent": 1.0715484619140625
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 45128,
+        "sha256": "661eb988a70641d1d67f67c010d261cd5fc50901a0a962368cb16f8ecab29f3e",
+        "metadata_sha256": "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring_e.png",
+        "width": 1024,
+        "height": 3072,
+        "sheet_pixels": 3145728,
+        "png_bytes": 48535,
+        "sha256": "b980d65e39ed42535a62c4c1db1d0ed938a579d31caccbd79d5bf60b93ca51dd",
+        "metadata_sha256": "d59b2e9ec5a41a397dbba9555bdafb68ad2668567d68c1397e44a78a479dd9e1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 1024,
+        "frame_height": 1024,
+        "frame_pixels": 1048576,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 18,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 13981013.333333334,
+        "alpha_nonzero_pixels": 10000,
+        "alpha_nonzero_percent": 0.3178914388020833
+      },
+      {
+        "path": "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_wings_a.png",
+        "width": 512,
+        "height": 2560,
+        "sheet_pixels": 1310720,
+        "png_bytes": 11013,
+        "sha256": "b24e440e5a4ab21847523d7112ce9404929d7447e50375371c27829d6589de0a",
+        "metadata_sha256": "87d8bd77c364dc3a7057d19e8e7c5eb53d6e031c4e2c2173859fd4d907898cd7",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 5,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 5,
+        "schedule_entries": 5,
+        "cycle_ticks": 10,
+        "interpolate": false,
+        "frame_changes_per_cycle": 5,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 10.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 10485760.0,
+        "alpha_nonzero_pixels": 6789,
+        "alpha_nonzero_percent": 0.5179595947265625
+      },
+      {
+        "path": "assets/modelengine/textures/entity/aura.png",
+        "width": 512,
+        "height": 2048,
+        "sheet_pixels": 1048576,
+        "png_bytes": 20170,
+        "sha256": "100f6341c172089cffa3f0d2dc361ae9a33fff90b84addad2e2442edf5212998",
+        "metadata_sha256": "4a9cfaec6e2e42ce26c15369ac9f04e18425ac77f92ab0aefa4cfffe0c58a860",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 8,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 10.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 10485760.0
+      },
+      {
+        "path": "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_spin.png",
+        "width": 256,
+        "height": 768,
+        "sheet_pixels": 196608,
+        "png_bytes": 3378,
+        "sha256": "e323b4df51d3e28adeb05fdeca65e758758f024ed50cdc9778db45fe27439407",
+        "metadata_sha256": "9ccc2a9f587ea3ae38b7d09092a317d1ee0306a500f2dc3aa46df1c4dc500cb5",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 3,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/1.png",
+        "width": 256,
+        "height": 1024,
+        "sheet_pixels": 262144,
+        "png_bytes": 30676,
+        "sha256": "114412a25a379230bf5b4d1295e8a2d0350bbd57646e0db94c5184656e8fe212",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 4,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/4.png",
+        "width": 256,
+        "height": 1024,
+        "sheet_pixels": 262144,
+        "png_bytes": 13248,
+        "sha256": "58e23fc24dd1ba69b2f042dc0c8b62c0a0422f445df339741d0c9f192f30a2af",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 4,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/5.png",
+        "width": 256,
+        "height": 1536,
+        "sheet_pixels": 393216,
+        "png_bytes": 30415,
+        "sha256": "b2f5f23490852345b3c534a5631e5067872c42f6a9c239229544ea2d1f2c56e7",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 6,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 6,
+        "schedule_entries": 6,
+        "cycle_ticks": 6,
+        "interpolate": false,
+        "frame_changes_per_cycle": 6,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/glacia_ice_circle_a.png",
+        "width": 256,
+        "height": 1024,
+        "sheet_pixels": 262144,
+        "png_bytes": 7984,
+        "sha256": "b469c06c261c10a1e54efb4c186fbb78e2eb5288fb4e28720d39efa98798223f",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 4,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/type1.png",
+        "width": 256,
+        "height": 768,
+        "sheet_pixels": 196608,
+        "png_bytes": 32616,
+        "sha256": "25006da226d67370985665c10947b25929b7297d1843aee4519318e62bb76ce8",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 3,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/modelengine/textures/entity/type1_e.png",
+        "width": 256,
+        "height": 768,
+        "sheet_pixels": 196608,
+        "png_bytes": 32616,
+        "sha256": "25006da226d67370985665c10947b25929b7297d1843aee4519318e62bb76ce8",
+        "metadata_sha256": "288b3f440aab96ee770f7d6ecfdaa90f51aaae32b881c965cdabc14fc3b82cc1",
+        "atlases": [
+          "blocks"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 256,
+        "frame_height": 256,
+        "frame_pixels": 65536,
+        "sheet_frame_slots": 3,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 3,
+        "schedule_entries": 3,
+        "cycle_ticks": 3,
+        "interpolate": false,
+        "frame_changes_per_cycle": 3,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 20.0,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 5242880.0
+      },
+      {
+        "path": "assets/artificer/textures/artificer_texture/texture.png",
+        "width": 512,
+        "height": 2048,
+        "sheet_pixels": 1048576,
+        "png_bytes": 162148,
+        "sha256": "e385be3cbabb9f6d99c9f3eb2e5353e02c16b59a06d686a16c26adcca2f64eb0",
+        "metadata_sha256": "1e5c106a3c2166a7af3a6c91133b6ed13a1dedbba866e21d2357b13de6643bd6",
+        "atlases": [
+          "items"
+        ],
+        "bitmap_provider_uses": 0,
+        "frame_width": 512,
+        "frame_height": 512,
+        "frame_pixels": 262144,
+        "sheet_frame_slots": 4,
+        "animation_declared": true,
+        "distinct_scheduled_frames": 4,
+        "schedule_entries": 4,
+        "cycle_ticks": 24,
+        "interpolate": false,
+        "frame_changes_per_cycle": 4,
+        "intermediate_uploads_per_cycle": 0,
+        "scheduled_uploads_per_second_20tps": 3.3333333333333335,
+        "scheduled_base_rgba_upload_bytes_per_second_20tps": 3495253.3333333335,
+        "alpha_nonzero_pixels": 64732,
+        "alpha_nonzero_percent": 6.1733245849609375
+      }
+    ],
+    "scope": "20-tick/s full-frame upload arithmetic, not measured bus traffic/FPS. Mips, visible sprites, driver behavior and tick rate can differ."
+  },
+  "duplicates": {
+    "identical_png_and_metadata_groups": 829,
+    "extra_files_in_identical_groups": 1099,
+    "largest_identical_groups": [
+      {
+        "paths": [
+          "assets/mage/textures/mage_texture/3.png",
+          "assets/mage/textures/mage_texture/3_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "36e6c044272c9e8ea5dfc83e0fd3315a2ad147e83a718af44a8694590ad464b1",
+          "1944b07e8b74ed8c08d581fbac1ad3100452d1ad005a5f43e479de67777f2413"
+        ],
+        "extra_file_sheet_pixels": 8192000,
+        "members_in_audited_atlases": 0
+      },
+      {
+        "paths": [
+          "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1.png",
+          "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "f6ee36c7ba1e61cf418e78550fce49ea0562a2620fa33893e3401c5b5c00275a",
+          null
+        ],
+        "extra_file_sheet_pixels": 6230016,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/compassion/textures/compassion_texture/kaira_main.png",
+          "assets/minecraft/optifine/cit/kaira_main.png",
+          "assets/modelengine/textures/entity/kaira_main.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "8719ceebbe9ebfde59fddb197fea810c65156647940240308468e0940808ca9e",
+          null
+        ],
+        "extra_file_sheet_pixels": 2097152,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/compassion/textures/compassion_texture/kaira_wings.png",
+          "assets/minecraft/optifine/cit/kaira_wings.png",
+          "assets/modelengine/textures/entity/kaira_wings.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "98fa9685ac316a0d920145b22cc16c2fccf4ae3562f9096504748b0e46fa4809",
+          null
+        ],
+        "extra_file_sheet_pixels": 2097152,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/martial_artist/textures/martial_artist_texture/gloves_e.png",
+          "assets/martial_artist/textures/martial_artist_texture/glowgloves.png",
+          "assets/michael/textures/michael_texture/glowgloves.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "46ea0b4435fe95192ce941ae8f19bcde91f0cddde72096c65107aadcecb77dd5",
+          null
+        ],
+        "extra_file_sheet_pixels": 2097152,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/michael/textures/michael_texture/gloves.png",
+          "assets/modelengine/textures/entity/gloves.png",
+          "assets/modelengine/textures/entity/gloves_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "99805a748a45879d02ace7f37ab18b8e61adcc7b43153c2e2e4411901e95da25",
+          null
+        ],
+        "extra_file_sheet_pixels": 2097152,
+        "members_in_audited_atlases": 3
+      },
+      {
+        "paths": [
+          "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_wings_a.png",
+          "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_wings_a_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "b24e440e5a4ab21847523d7112ce9404929d7447e50375371c27829d6589de0a",
+          "87d8bd77c364dc3a7057d19e8e7c5eb53d6e031c4e2c2173859fd4d907898cd7"
+        ],
+        "extra_file_sheet_pixels": 1310720,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/diligence/textures/diligence_texture/electric_handle.png",
+          "assets/diligence/textures/diligence_texture/electric_handle_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "46a01d6989a83f2d80651c2eb20bc15af065130ef3cec9fbd3500cbc0e05f1c1",
+          "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a"
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/honor/textures/honor_texture/fx_aether_strike_normal.png",
+          "assets/honor/textures/honor_texture/mefelz_scythe.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "0da8d4024fa93202948d4d6a82ff500690a0a82d61272bf7a3a59a1d62b32913",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/knowledge/textures/knowledge_texture/pegang.png",
+          "assets/mage/textures/mage_texture/texture2.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "7f15d121647aadbe60627c673c3d20022f7c40c9b21200d1e0de77bdaee076b9",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/martial_artist/textures/martial_artist_texture/glowgloves_e.png",
+          "assets/michael/textures/michael_texture/glowgloves_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "b6963b093a31429805f191689b942306ad15c08b16aa4f6a39516d0e5ee55682",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 0
+      },
+      {
+        "paths": [
+          "assets/michael/textures/michael_texture/animat1.png",
+          "assets/michael/textures/michael_texture/animat1_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "6857fb7cf4b2db1a084a945302a41ba5b7ef30e612dd1e1af879b012722dc6ba",
+          "d59b2e9ec5a41a397dbba9555bdafb68ad2668567d68c1397e44a78a479dd9e1"
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/minecraft/optifine/cit/surthar/handle.png",
+          "assets/surthar/textures/surthar_texture/handle.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "8c2a74a15a28bfa3b41ada7c2a84bf878d7c467d1cf29487251e1228b949bae9",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/minecraft/optifine/cit/surthar/spear.png",
+          "assets/surthar/textures/surthar_texture/spear.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "541dacdcd34bfcc8ed50f12e32f9beab2bc05af2a1101d68d97bfe8931d650da",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/pride/textures/pride_texture/texture.png",
+          "assets/pride/textures/pride_texture/texture_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "973428d655aeb80f3edc0ec9cf8135ce7afe9e3e22061f78327c6d899504c46d",
+          "2392a1ae53316b785da19d9b6aeb5b53d499e0e504ee5457779e9298c78a864a"
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 1
+      },
+      {
+        "paths": [
+          "assets/wrath/textures/wrath_texture/glow.png",
+          "assets/wrath/textures/wrath_texture/glow_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "cb7e6d2c9da1e9f7b90df89432d1a0e53b8af7736a9a6a30e5a70dd857d717d4",
+          null
+        ],
+        "extra_file_sheet_pixels": 1048576,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/artificer/textures/artificer_texture/aurahytam.png",
+          "assets/monk/textures/monk_texture/aurahytam.png",
+          "assets/pride/textures/pride_texture/aura.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "049f1df1c4095a899dfa9deda737b362c86790385a3e318fc0ba40ffaf1e0675",
+          null
+        ],
+        "extra_file_sheet_pixels": 524288,
+        "members_in_audited_atlases": 3
+      },
+      {
+        "paths": [
+          "assets/compassion/textures/compassion_texture/kaira_fx.png",
+          "assets/minecraft/optifine/cit/kaira_fx.png",
+          "assets/modelengine/textures/entity/kaira_fx.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "39f32a547e0059a9621decb3c7009af34d0a73e5001a611462b9c3488d1b0591",
+          null
+        ],
+        "extra_file_sheet_pixels": 524288,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/wrath/textures/wrath_texture/aninanu.png",
+          "assets/wrath/textures/wrath_texture/aninanu_e.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "bf81e0e9cc4bfa4fb58f8f6ce65ff7d32b6f23c5168155c6f174d0e8a5b09d68",
+          "4a9cfaec6e2e42ce26c15369ac9f04e18425ac77f92ab0aefa4cfffe0c58a860"
+        ],
+        "extra_file_sheet_pixels": 327680,
+        "members_in_audited_atlases": 2
+      },
+      {
+        "paths": [
+          "assets/minecraft/textures/lostassets/spark.png",
+          "assets/paladin/textures/paladin_texture/spark.png",
+          "assets/starlight/textures/spark.png"
+        ],
+        "same_png_and_metadata_sha256": [
+          "6148a77ae99be07d3c3cb38350007f99c862dd8e202c202536dbadfbe3a0110d",
+          "37ca1f757a42143edbc722b8933dc7ccb1b797ee3eaa4278783583d79858937d"
+        ],
+        "extra_file_sheet_pixels": 262144,
+        "members_in_audited_atlases": 2
+      }
+    ],
+    "paths_registered_in_both_atlases": 1,
+    "shared_frame_pixels": 256,
+    "shared_sheet_pixels": 256,
+    "scope": "Identical bytes/metadata are not permission to merge sprite IDs, emissive roles or renderer bindings. No removal suggested by reachability alone."
+  },
+  "models": {
+    "pack_model_files": 2252,
+    "declared_elements": 15679,
+    "declared_faces": 83586,
+    "models_reached_from_modern_item_graph": 2165,
+    "declared_elements_in_reached_pack_model_files": 14677,
+    "declared_faces_in_reached_pack_model_files": 77648,
+    "legacy_override_entries_stored_not_counted_as_modern_branches": 2340,
+    "modern_item_definitions": 30,
+    "modern_graph_nodes": 2618,
+    "modern_root_model_ids": 2216,
+    "max_reached_parent_depth": 3,
+    "unresolved_reached_model_bodies": [],
+    "largest_models": [
+      {
+        "path": "assets/gluttony_evo/models/gluttony_evo_model/sin_of_gluttony_evo.json",
+        "json_bytes": 587705,
+        "sha256": "697a0fa138b2acebfe4f1cd9da379445a7453995f7a3d6a3fa46040d5fdb2386",
+        "declared_elements": 1089,
+        "declared_faces": 6534,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+        "json_bytes": 112077,
+        "sha256": "453216d80ca0150405837d0ad3f4fdc090bb22b0a5283f2144f169c11f39b2b1",
+        "declared_elements": 238,
+        "declared_faces": 1428,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": false
+      },
+      {
+        "path": "assets/summoner/models/summoner_model/nitirintou_himejima2.json",
+        "json_bytes": 72202,
+        "sha256": "d50202d3d2b5ace7ab8b40bd2275decb446be4bae56d82e6fa4b76c54b5d20a9",
+        "declared_elements": 149,
+        "declared_faces": 894,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/modelengine/models/fx_permafrost_lance/group.json",
+        "json_bytes": 83984,
+        "sha256": "5053d788c6bfe3e97b27ca1c1067c2ecaabc8769bfb693c1f19d99321999bed9",
+        "declared_elements": 141,
+        "declared_faces": 778,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/wrath/models/wrath_model/doombringer_evo.json",
+        "json_bytes": 50410,
+        "sha256": "9cabfedaf1849b0b3555e5285863f0f7a8e0daff51f8540d30b4944c65e0f66b",
+        "declared_elements": 106,
+        "declared_faces": 636,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/modelengine/models/lostassets_revenant/doombringer_greatsword_brutal_legends.json",
+        "json_bytes": 65496,
+        "sha256": "b03e78f21bfcb8e5df81d98f7ebf67f82ffe0882cd076e3a3d4da5a671fffb2f",
+        "declared_elements": 105,
+        "declared_faces": 622,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/modelengine/models/spirit_guardian/doombringer_greatsword_brutal_legends.json",
+        "json_bytes": 65556,
+        "sha256": "eff6dd0d345b3417887f080804d3694b3bbd740a92bcd207d11c638ceff43f62",
+        "declared_elements": 105,
+        "declared_faces": 622,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/wrath/models/wrath_model/doombringer_axe_awakened.json",
+        "json_bytes": 45295,
+        "sha256": "e5c622d98310fd9a6974a72dea816ad3e6150a9a03f63fd76e0c77f37f9ee2bf",
+        "declared_elements": 105,
+        "declared_faces": 598,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+        "json_bytes": 45070,
+        "sha256": "1aa31cf68ca90b612a323dc610ff27c272c2de6ac8f0472520caa07ef3971c9b",
+        "declared_elements": 97,
+        "declared_faces": 582,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": false
+      },
+      {
+        "path": "assets/vladimir_pack/models/vladimir_pack/vladimir_bow_0.json",
+        "json_bytes": 57676,
+        "sha256": "58dfc4322833f0a4092f9f9cd58ef886ea1116edd8b3973e89804f905577cca2",
+        "declared_elements": 89,
+        "declared_faces": 534,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/vladimir_pack/models/vladimir_pack/vladimir_bow_1.json",
+        "json_bytes": 57625,
+        "sha256": "ef62fd064443b4045f23f49baaef58593085b1ba0523bc7b1324a266764c3919",
+        "declared_elements": 89,
+        "declared_faces": 534,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/vladimir_pack/models/vladimir_pack/vladimir_bow_2.json",
+        "json_bytes": 57546,
+        "sha256": "6dd8b376c010c55d211b3afd963cbea09477e4edc114ae9282ad43cc1e6bc48a",
+        "declared_elements": 89,
+        "declared_faces": 534,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/vladimir_pack/models/vladimir_pack/vladimir_bow.json",
+        "json_bytes": 45198,
+        "sha256": "4e923756a04bd15f24a1b6c3847beced5905f701545b6f9a8c0c24ed6ca8f7a7",
+        "declared_elements": 87,
+        "declared_faces": 522,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe.json",
+        "json_bytes": 36819,
+        "sha256": "669013705fe762a1a54c9c26041c72df74f46e6e525625bdb6f33d8c3f88c101",
+        "declared_elements": 78,
+        "declared_faces": 468,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/magiccosmetics/models/item/hotdog.json",
+        "json_bytes": 29422,
+        "sha256": "f24328153e92a5883d6fed320500be6d903238bc811c06545d7ff64dcd46af22",
+        "declared_elements": 76,
+        "declared_faces": 456,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/vladimir_pack/models/vladimir_pack/vladimir_chest.json",
+        "json_bytes": 38219,
+        "sha256": "96a9a342d020f9b0e4dbfab530d2fd0e446a0436b2bfb8655b70c980d8c6cf2c",
+        "declared_elements": 76,
+        "declared_faces": 456,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/starlight/models/chest.json",
+        "json_bytes": 37085,
+        "sha256": "57a1c60699acb007c53b817d1dbf30400b070fc10f9a8aa1a07d9f9f6d8ba02d",
+        "declared_elements": 79,
+        "declared_faces": 450,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/minecraft/models/envy_evo_model/crossbow_of_envious_evo.json",
+        "json_bytes": 40499,
+        "sha256": "093279339726bb4bba7da0a473e47113f3d00e1c8a0fb6fad17bb4fff1407e02",
+        "declared_elements": 73,
+        "declared_faces": 438,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/modelengine/models/vfx_bloodborne_scythe/madebylispixel.json",
+        "json_bytes": 44823,
+        "sha256": "da66bcd0cdae8d131ebc3ec517194d5b55c7d3dffcf2bb344f9e8d6d737a1aef",
+        "declared_elements": 70,
+        "declared_faces": 420,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      },
+      {
+        "path": "assets/modelengine/models/vfx_bloodborne_scythe_spin/madebylispixel.json",
+        "json_bytes": 44823,
+        "sha256": "da66bcd0cdae8d131ebc3ec517194d5b55c7d3dffcf2bb344f9e8d6d737a1aef",
+        "declared_elements": 70,
+        "declared_faces": 420,
+        "parent": "",
+        "legacy_override_entries": 0,
+        "reached_from_modern_item_graph": true
+      }
+    ],
+    "largest_item_graphs": [
+      {
+        "path": "assets/minecraft/items/leather_horse_armor.json",
+        "json_bytes": 345837,
+        "nodes": 1137,
+        "top_level_cmd_ranges": 1135,
+        "node_types": {
+          "model": 1136,
+          "range_dispatch": 1
+        }
+      },
+      {
+        "path": "assets/minecraft/items/paper.json",
+        "json_bytes": 145932,
+        "nodes": 841,
+        "top_level_cmd_ranges": 839,
+        "node_types": {
+          "model": 840,
+          "range_dispatch": 1
+        }
+      },
+      {
+        "path": "assets/minecraft/items/coal.json",
+        "json_bytes": 25376,
+        "nodes": 163,
+        "top_level_cmd_ranges": 161,
+        "node_types": {
+          "model": 162,
+          "range_dispatch": 1
+        }
+      },
+      {
+        "path": "assets/minecraft/items/leather_boots.json",
+        "json_bytes": 19318,
+        "nodes": 55,
+        "top_level_cmd_ranges": 5,
+        "node_types": {
+          "model": 50,
+          "range_dispatch": 1,
+          "select": 4
+        }
+      },
+      {
+        "path": "assets/minecraft/items/leather_chestplate.json",
+        "json_bytes": 19568,
+        "nodes": 55,
+        "top_level_cmd_ranges": 5,
+        "node_types": {
+          "model": 50,
+          "range_dispatch": 1,
+          "select": 4
+        }
+      },
+      {
+        "path": "assets/minecraft/items/leather_helmet.json",
+        "json_bytes": 19368,
+        "nodes": 55,
+        "top_level_cmd_ranges": 5,
+        "node_types": {
+          "model": 50,
+          "range_dispatch": 1,
+          "select": 4
+        }
+      },
+      {
+        "path": "assets/minecraft/items/leather_leggings.json",
+        "json_bytes": 19468,
+        "nodes": 55,
+        "top_level_cmd_ranges": 5,
+        "node_types": {
+          "model": 50,
+          "range_dispatch": 1,
+          "select": 4
+        }
+      },
+      {
+        "path": "assets/minecraft/items/stone_sword.json",
+        "json_bytes": 7234,
+        "nodes": 42,
+        "top_level_cmd_ranges": 40,
+        "node_types": {
+          "model": 41,
+          "range_dispatch": 1
+        }
+      }
+    ],
+    "scope": "Declared JSON geometry only, not baked/generated quads, instance counts or draw calls. Parent closure excludes legacy override arrays; non-reached does not mean unused."
+  },
+  "fonts": {
+    "documents": [
+      {
+        "path": "assets/_iainternal/font/gui.json",
+        "providers": 3,
+        "types": {
+          "bitmap": 3
+        }
+      },
+      {
+        "path": "assets/minecraft/font/default.json",
+        "providers": 84,
+        "types": {
+          "bitmap": 84
+        }
+      },
+      {
+        "path": "assets/minecraft/font/uniform.json",
+        "providers": 84,
+        "types": {
+          "bitmap": 84
+        }
+      }
+    ],
+    "pack_bitmap_provider_uses": 171,
+    "unique_pack_bitmap_pngs": 38,
+    "unique_bitmap_sheet_pixels": 473441,
+    "provider_weighted_sheet_pixels": 2264167,
+    "scope": "Bitmap declarations only; glyph cache allocation and inherited vanilla providers not measured."
+  },
+  "alpha_footprints": {
+    "sampled_pngs": 28,
+    "samples": [
+      {
+        "path": "assets/artificer/textures/artificer_texture/texture.png",
+        "width": 512,
+        "height": 2048,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 64732,
+        "nontransparent_percent": 6.1733245849609375,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          6,
+          92,
+          1920
+        ]
+      },
+      {
+        "path": "assets/compassion/textures/compassion_texture/kaira_main.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 157750,
+        "nontransparent_percent": 15.044212341308594,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          553,
+          553
+        ]
+      },
+      {
+        "path": "assets/compassion/textures/compassion_texture/kaira_wings.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 37272,
+        "nontransparent_percent": 3.554534912109375,
+        "nontransparent_bbox_across_whole_sheet": [
+          8,
+          12,
+          368,
+          498
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_handle.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 758,
+        "nontransparent_percent": 0.07228851318359375,
+        "nontransparent_bbox_across_whole_sheet": [
+          491,
+          62,
+          514,
+          214
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_handle_e.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 758,
+        "nontransparent_percent": 0.07228851318359375,
+        "nontransparent_bbox_across_whole_sheet": [
+          491,
+          62,
+          514,
+          214
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring.png",
+        "width": 1024,
+        "height": 3072,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 10000,
+        "nontransparent_percent": 0.3178914388020833,
+        "nontransparent_bbox_across_whole_sheet": [
+          451,
+          220,
+          548,
+          2361
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/electric_ring_e.png",
+        "width": 1024,
+        "height": 3072,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 10000,
+        "nontransparent_percent": 0.3178914388020833,
+        "nontransparent_bbox_across_whole_sheet": [
+          451,
+          220,
+          548,
+          2361
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/handle.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 3460,
+        "nontransparent_percent": 0.3299713134765625,
+        "nontransparent_bbox_across_whole_sheet": [
+          496,
+          11,
+          618,
+          191
+        ]
+      },
+      {
+        "path": "assets/diligence/textures/diligence_texture/main.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 30626,
+        "nontransparent_percent": 2.9207229614257812,
+        "nontransparent_bbox_across_whole_sheet": [
+          7,
+          0,
+          563,
+          608
+        ]
+      },
+      {
+        "path": "assets/dragon_warrior/textures/dragon_warrior_texture/dragon_wings_a.png",
+        "width": 512,
+        "height": 2560,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 6789,
+        "nontransparent_percent": 0.5179595947265625,
+        "nontransparent_bbox_across_whole_sheet": [
+          10,
+          3,
+          504,
+          2236
+        ]
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/gagang_hd.png",
+        "width": 1280,
+        "height": 1280,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 68842,
+        "nontransparent_percent": 4.2017822265625,
+        "nontransparent_bbox_across_whole_sheet": [
+          522,
+          525,
+          672,
+          1204
+        ]
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/naga_yoku.png",
+        "width": 1280,
+        "height": 1280,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 172062,
+        "nontransparent_percent": 10.5018310546875,
+        "nontransparent_bbox_across_whole_sheet": [
+          361,
+          313,
+          753,
+          1184
+        ]
+      },
+      {
+        "path": "assets/gluttony_evo/textures/gluttony_evo_texture/shuriken_blade_a.png",
+        "width": 512,
+        "height": 2560,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 1209,
+        "nontransparent_percent": 0.0922393798828125,
+        "nontransparent_bbox_across_whole_sheet": [
+          1,
+          0,
+          465,
+          2253
+        ]
+      },
+      {
+        "path": "assets/honor/textures/honor_texture/fx_aether_strike_normal.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 96652,
+        "nontransparent_percent": 9.217453002929688,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          579,
+          574
+        ]
+      },
+      {
+        "path": "assets/honor/textures/honor_texture/mefelz_scythe.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 96652,
+        "nontransparent_percent": 9.217453002929688,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          579,
+          574
+        ]
+      },
+      {
+        "path": "assets/knowledge/textures/knowledge_texture/pegang.png",
+        "width": 1024,
+        "height": 1024,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 210928,
+        "nontransparent_percent": 20.11566162109375,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          592,
+          448
+        ]
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 593235,
+        "nontransparent_percent": 18.85843276977539,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          3,
+          192,
+          6016
+        ]
+      },
+      {
+        "path": "assets/minecraft/textures/envy_evo_texture/animasi_api.png",
+        "width": 1024,
+        "height": 13312,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 424071,
+        "nontransparent_percent": 3.110966315636268,
+        "nontransparent_bbox_across_whole_sheet": [
+          61,
+          281,
+          382,
+          13099
+        ]
+      },
+      {
+        "path": "assets/modelengine/textures/entity/animasi2.png",
+        "width": 512,
+        "height": 6144,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 593235,
+        "nontransparent_percent": 18.85843276977539,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          3,
+          192,
+          6016
+        ]
+      },
+      {
+        "path": "assets/modelengine/textures/entity/pasted.png",
+        "width": 2048,
+        "height": 2048,
+        "atlases": [
+          "blocks"
+        ],
+        "nontransparent_pixels": 77385,
+        "nontransparent_percent": 1.8450021743774414,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          1142,
+          1095
+        ]
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1.png",
+        "width": 2496,
+        "height": 2496,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 481136,
+        "nontransparent_percent": 7.7228694115713346,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          2493,
+          2496
+        ]
+      },
+      {
+        "path": "assets/modelengine/textures/entity/ps_ec_soul_demonic_vfx_1_e.png",
+        "width": 2496,
+        "height": 2496,
+        "atlases": [
+          "blocks"
+        ],
+        "nontransparent_pixels": 481136,
+        "nontransparent_percent": 7.7228694115713346,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          2493,
+          2496
+        ]
+      },
+      {
+        "path": "assets/pride/textures/pride_texture/bladepride.png",
+        "width": 256,
+        "height": 4864,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 48830,
+        "nontransparent_percent": 3.9215087890625,
+        "nontransparent_bbox_across_whole_sheet": [
+          21,
+          48,
+          64,
+          4864
+        ]
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/redspike.png",
+        "width": 2048,
+        "height": 2048,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 2281,
+        "nontransparent_percent": 0.054383277893066406,
+        "nontransparent_bbox_across_whole_sheet": [
+          147,
+          146,
+          1992,
+          624
+        ]
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/satanno12.png",
+        "width": 1280,
+        "height": 6400,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 2266390,
+        "nontransparent_percent": 27.6658935546875,
+        "nontransparent_bbox_across_whole_sheet": [
+          0,
+          0,
+          841,
+          5941
+        ]
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/spike1.png",
+        "width": 2048,
+        "height": 2048,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 15175,
+        "nontransparent_percent": 0.3618001937866211,
+        "nontransparent_bbox_across_whole_sheet": [
+          13,
+          49,
+          1992,
+          624
+        ]
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/stuff.png",
+        "width": 2048,
+        "height": 2048,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 8989,
+        "nontransparent_percent": 0.21431446075439453,
+        "nontransparent_bbox_across_whole_sheet": [
+          13,
+          146,
+          1992,
+          569
+        ]
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/type3.png",
+        "width": 512,
+        "height": 4096,
+        "atlases": [
+          "items"
+        ],
+        "nontransparent_pixels": 22472,
+        "nontransparent_percent": 1.0715484619140625,
+        "nontransparent_bbox_across_whole_sheet": [
+          54,
+          65,
+          156,
+          3719
+        ]
+      }
+    ],
+    "skipped": [],
+    "scope": "Union of top 20 atlas-backed sheets and top 20 frames; PNG alpha>0 only, not UV usage or visibility. Transparent area still occupies the full sprite. No cropping/resizing performed."
+  },
+  "other_components": {
+    "standard_particle_json_definitions": 0,
+    "slash_named_model_files": 218,
+    "slash_named_png_files": 465,
+    "particle_named_png_files": 3,
+    "ogg_files": 296,
+    "ogg_encoded_bytes": 4828788,
+    "shader_files": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ],
+    "shader_bytes": 10305,
+    "optifine_files": 94,
+    "scope": "Name hints are not an effects inventory. Skill/particle rates, model instances, server TPS and active shader pipelines are not available in this ZIP."
+  },
+  "limits": [
+    "Static registrations/geometry only; actual reload time, atlas dimensions/mips, RAM/VRAM and FPS require client logs/profiling.",
+    "RGBA8 counts assume 4 bytes/pixel. Whole-sheet sums are accounting totals, not simultaneous memory peaks.",
+    "Power-of-two capacity bounds exclude vanilla PNG bodies, packing holes, padding and driver overhead; not a stitch simulation.",
+    "Only blocks/items atlases plus direct pack bitmap-font declarations are inventoried. Other renderer consumers can exist.",
+    "No texture/model/frame/particle/font/sound/ID was modified, aliased, resized or removed."
+  ],
+  "input": {
+    "name": "ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip",
+    "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+    "sha1": "4b8ec692c3baa9423f04b0932f864ca0e3f93613",
+    "bytes": 20428650,
+    "entries": 5661
+  },
+  "input_sha256_after_audit": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+  "comparison_to_worldfix": {
+    "before": {
+      "atlases": {
+        "blocks": {
+          "pack_backed_sprites": 1547,
+          "pack_sprite_frame_pixels": 100516686,
+          "decoded_sheet_rgba8_bytes_per_registration": 590002908,
+          "animated_sprite_registrations": 125,
+          "scheduled_base_rgba_upload_bytes_per_second_20tps": 499366568.7671233,
+          "capacity_bounds_pack_only": {
+            "sprite_rgba8_bytes": 402066744,
+            "power_of_two_area_floor_pixels": 134217728,
+            "power_of_two_rgba8_level0_floor_bytes": 536870912,
+            "minimum_possible_max_side_if_power_of_two": 16384,
+            "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 715128832
+          }
+        },
+        "items": {
+          "pack_backed_sprites": 1467,
+          "pack_sprite_frame_pixels": 85544158,
+          "decoded_sheet_rgba8_bytes_per_registration": 531159324,
+          "animated_sprite_registrations": 134,
+          "scheduled_base_rgba_upload_bytes_per_second_20tps": 490005502.1004566,
+          "capacity_bounds_pack_only": {
+            "sprite_rgba8_bytes": 342176632,
+            "power_of_two_area_floor_pixels": 134217728,
+            "power_of_two_rgba8_level0_floor_bytes": 536870912,
+            "minimum_possible_max_side_if_power_of_two": 16384,
+            "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 715128832
+          }
+        }
+      },
+      "cross_atlas_shared_pack_png_paths": 1369,
+      "combined_frame_pixels": 186060844,
+      "scheduled_animation_base_rgba_bytes_per_second_20tps": 989372070.8675799,
+      "scope": "Registration/area/schedule calculations only, not measured runtime speed or memory."
+    },
+    "after": {
+      "atlases": {
+        "blocks": {
+          "pack_backed_sprites": 179,
+          "pack_sprite_frame_pixels": 15689216,
+          "decoded_sheet_rgba8_bytes_per_registration": 64980992,
+          "animated_sprite_registrations": 8,
+          "scheduled_base_rgba_upload_bytes_per_second_20tps": 11059200.0,
+          "capacity_bounds_pack_only": {
+            "sprite_rgba8_bytes": 62756864,
+            "power_of_two_area_floor_pixels": 16777216,
+            "power_of_two_rgba8_level0_floor_bytes": 67108864,
+            "minimum_possible_max_side_if_power_of_two": 4096,
+            "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 89391104
+          }
+        },
+        "items": {
+          "pack_backed_sprites": 1467,
+          "pack_sprite_frame_pixels": 85544158,
+          "decoded_sheet_rgba8_bytes_per_registration": 531159324,
+          "animated_sprite_registrations": 134,
+          "scheduled_base_rgba_upload_bytes_per_second_20tps": 490005502.1004566,
+          "capacity_bounds_pack_only": {
+            "sprite_rgba8_bytes": 342176632,
+            "power_of_two_area_floor_pixels": 134217728,
+            "power_of_two_rgba8_level0_floor_bytes": 536870912,
+            "minimum_possible_max_side_if_power_of_two": 16384,
+            "power_of_two_rgba8_levels_0_to_4_ideal_floor_bytes": 715128832
+          }
+        }
+      },
+      "cross_atlas_shared_pack_png_paths": 1,
+      "combined_frame_pixels": 101233374,
+      "scheduled_animation_base_rgba_bytes_per_second_20tps": 501064702.1004566,
+      "scope": "Registration/area/schedule calculations only, not measured runtime speed or memory."
+    }
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "kind": "verification_of_log_driven_atlas_ownership_repair",
+  "result": "STATIC_ATLAS_OWNERSHIP_PASS_WITH_RETAINED_WARNINGS",
+  "supersedes_runtime_recommendation_from": "reports/CLIENT-OPTIMIZED-RECHECK-1.21.11.md",
+  "historical_recheck_receipt_left_unchanged": true,
+  "input_runtime_log_supplied": true,
+  "v2_runtime_log_supplied": false,
+  "input_runtime_fixture": {
+    "path": "tests/fixtures/client-atlas-runtime-1.21.11.json",
+    "bytes": 3633,
+    "sha256": "b38fc20d986ff02e53fc4ec80069efa36d811aefe5b3579e04041f21aaf71f07",
+    "sha1": "1860f738d23afb74bd8baefcd256bce99e26961d"
+  },
+  "runtime_rules_provenance": {
+    "path": "profiles/client-1.21.11/atlas-reference/runtime-rules.json",
+    "bytes": 6313,
+    "sha256": "d52f1111f3d770e44d7b4d167ce564288d4d175e14309bc45e99eacf249779ed",
+    "sha1": "fa089e049fbac9f71f4deb95f24e91fb28c6d2be"
+  },
+  "runtime_rules_provenance_limit": "Pinned third-party decompilation corroborates the log; not verified against an authenticated official client JAR.",
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243"
+  },
+  "output_sidecars": [
+    {
+      "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip.atlas-audit.json.gz",
+      "bytes": 18662,
+      "sha256": "8a0e9bbb9fc0bae70723f261a8e68decec5f5ef29da9319076d0c0d2265a860e",
+      "sha1": "58ed00fdc736d2d0e036288321801bc479ac8a74"
+    },
+    {
+      "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip.atlas-changes.csv",
+      "bytes": 23313,
+      "sha256": "586fd07835e1bc7f9b8d6dbaed6b7226e39d6a9a217771812bd331e07d7e03df",
+      "sha1": "bbbfd57e76ff41d272106755034170fd172b96ff"
+    },
+    {
+      "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip.report.json",
+      "bytes": 59472,
+      "sha256": "c3be15bf98e679aa671417dc689327adb6e0ca86dd8e87b0d0f116d4e9348d3d",
+      "sha1": "b2e512f6798fe62734b3a12cd7d4f121117f631c"
+    },
+    {
+      "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip.sha1",
+      "bytes": 85,
+      "sha256": "9b56392f13c077c488eb6cd3f9d16ecfb296bd4c68319c7a21387c531ee81d9b",
+      "sha1": "961d5a6562401ee5c457c7c9aea16137faa2f965"
+    },
+    {
+      "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip.sha256",
+      "bytes": 109,
+      "sha256": "dd3418e8eb7a3c50174ec2636bd503a79163204092a8afa21e260c3c0a0fd8c3",
+      "sha1": "668406352abc6c8edd0827cdb6ae2826d8dbef30"
+    }
+  ],
+  "before": {
+    "known_atlases": 15,
+    "global_sprite_ids": 5639,
+    "cross_atlas_colliding_sprite_ids": 204,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1168,
+    "block_model_roots": 2136,
+    "effective_item_definitions": 1505,
+    "regular_item_model_roots": 4014,
+    "special_base_roots": 64,
+    "unique_model_roots_examined": 5622,
+    "model_bodies_resolved": 5810,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 35,
+    "mixed_atlas_item_model_roots": 2,
+    "item_definitions_with_mixed_atlas_leaves": 2,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244,
+    "resolved_particle_icons_by_atlas": {
+      "blocks": 2314,
+      "items": 2064
+    }
+  },
+  "after": {
+    "known_atlases": 15,
+    "global_sprite_ids": 5639,
+    "cross_atlas_colliding_sprite_ids": 0,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1168,
+    "block_model_roots": 2136,
+    "effective_item_definitions": 1505,
+    "regular_item_model_roots": 4014,
+    "special_base_roots": 64,
+    "unique_model_roots_examined": 5622,
+    "model_bodies_resolved": 5810,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 0,
+    "mixed_atlas_item_model_roots": 0,
+    "item_definitions_with_mixed_atlas_leaves": 0,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244,
+    "resolved_particle_icons_by_atlas": {
+      "blocks": 2353,
+      "items": 2025
+    }
+  },
+  "changed_members": [
+    "assets/minecraft/atlases/blocks.json",
+    "assets/minecraft/atlases/items.json",
+    "pack.mcmeta"
+  ],
+  "unchanged_member_payloads": 5658,
+  "unchanged_component_counts": {
+    "png_files": 2644,
+    "model_json_files": 2252,
+    "png_metadata_files": 183,
+    "animation_metadata_files": 182,
+    "ogg_files": 296,
+    "font_json_files": 3,
+    "item_definition_files": 30
+  },
+  "unchanged_payload_manifest_sha256": "8deaab29294c2c577723120bc35654ecd88a5f86550cb963576518202e9bb13f",
+  "all_global_sprite_ids_and_physical_dependencies_preserved": true,
+  "all_canonical_default_registrations_preserved": true,
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2644,
+    "png_metadata_files_checked": 182
+  },
+  "worldfix_1918_state_check": {
+    "result": "STATIC_BLOCKSTATE_DEPENDENCIES_PASS",
+    "summary": {
+      "block_families": 6,
+      "state_count": 1918,
+      "unmapped_states": 0,
+      "ambiguous_states": 0,
+      "states_with_dependency_findings": 0,
+      "vanilla_model_bodies_read": 29
+    },
+    "scope": "Earlier exhaustive six-family state coverage plus the separate new ownership check of every effective blockstate"
+  },
+  "fresh_full_test_suite": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "tests": 419,
+    "seconds": 222.128,
+    "result": "PASS",
+    "log_sha256": "245728d48a5c34ce0ddd92fb39242ad4107bdbb0b57f5f71f2567b46e77816c6",
+    "timing_is_not_a_minecraft_benchmark": true
+  },
+  "targeted_new_tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -p test_atlas_ownership.py",
+    "tests": 59,
+    "seconds": 76.945,
+    "result": "PASS",
+    "log_sha256": "69c0719ad064a964db4f364f0f40a574dc8548366ce7a6ae91ea4a3997681297",
+    "timing_is_not_a_minecraft_benchmark": true
+  },
+  "compileall_pass": true,
+  "python_version": "3.11.2",
+  "dependency_versions": {
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.4",
+    "cryptography": "51.0.0",
+    "cffi": "2.1.1",
+    "pycparser": "3.12"
+  },
+  "independent_payload_and_ownership_check": {
+    "result": "INDEPENDENT_V2_ATLAS_OWNERSHIP_AND_PAYLOAD_CHECK_PASS",
+    "script_sha256": "d808ef73c6c893bf4f7acffd66979aa658b75ae49b7b9f23fd66d37b692e5e65",
+    "input_sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+    "output_sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "output_sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "zip_entries": 5661,
+    "changed": [
+      "assets/minecraft/atlases/blocks.json",
+      "assets/minecraft/atlases/items.json",
+      "pack.mcmeta"
+    ],
+    "unchanged_payloads": 5658,
+    "fully_decoded_pngs": 2644,
+    "preserved_models": 2252,
+    "preserved_animation_metadata": 182,
+    "reference_json_bodies": 6465,
+    "canonical_atlases": 15,
+    "global_sprite_ids_preserved": 5639,
+    "before_collisions": 204,
+    "after_collisions": 0,
+    "blockstate_definitions": 1168,
+    "item_definitions": 1505,
+    "model_roots_examined": 5622,
+    "results": {
+      "before": {
+        "rejected_models": {
+          "minecraft:block/chorus_flower_dead": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/chorus_plant_noside2": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/spawner": [
+            "minecraft:block/spawner"
+          ],
+          "minecraft:block/chorus_flower": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/dark_oak_fence_gate": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_stairs_outer": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/chorus_plant_noside3": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/dark_oak_fence_post": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_planks": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/red_mushroom_block": [
+            "minecraft:block/red_mushroom_block"
+          ],
+          "minecraft:block/chorus_plant_side": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/bell_wall": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/mushroom_stem": [
+            "minecraft:block/mushroom_stem"
+          ],
+          "minecraft:block/note_block": [
+            "minecraft:block/note_block"
+          ],
+          "minecraft:block/dark_oak_stairs": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_slab": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_fence_gate_wall_open": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/brown_mushroom_block": [
+            "minecraft:block/brown_mushroom_block"
+          ],
+          "minecraft:block/dark_oak_slab_top": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_pressure_plate": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_fence_gate_open": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_button_pressed": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/bell_floor": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/sea_lantern": [
+            "minecraft:block/sea_lantern"
+          ],
+          "minecraft:block/dark_oak_fence_side": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/chorus_plant_noside": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/dark_oak_pressure_plate_down": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_stairs_inner": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/chorus_plant_noside1": [
+            "minecraft:block/chorus_plant"
+          ],
+          "minecraft:block/dark_oak_button": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/cartography_table": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/dark_oak_fence_gate_wall": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/bell_between_walls": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/bell_ceiling": [
+            "minecraft:block/dark_oak_planks"
+          ],
+          "minecraft:block/soul_sand": [
+            "minecraft:block/soul_sand"
+          ]
+        },
+        "mixed_item_models": {
+          "minecraft:block/chorus_flower": [
+            "assets/minecraft/items/chorus_flower.json"
+          ],
+          "minecraft:block/cartography_table": [
+            "assets/minecraft/items/cartography_table.json"
+          ]
+        },
+        "missing_quad_dependencies": [],
+        "particle_slot_warnings": 1244
+      },
+      "after": {
+        "rejected_models": {},
+        "mixed_item_models": {},
+        "missing_quad_dependencies": [],
+        "particle_slot_warnings": 1244
+      }
+    },
+    "minecraft_gpu_executed": false,
+    "server_or_hosting_modified": false,
+    "implementation": "One-shot independent checker in excluded build/atlas-ownership-1.21.11/independent_check.py; script hash recorded, not a shipped general-purpose validator.",
+    "imports_any_project_tool_or_test": false,
+    "same_input_assets_and_pinned_vanilla_reference": true
+  },
+  "fresh_offline_pipeline_rebuild": {
+    "fallback.zip": {
+      "bytes": 20429523,
+      "sha256": "a4771db56b6a613cad3de706feb43bebba5bf890c922319e7abce554d58d1f53",
+      "expected_historical_or_delivered_hash_matches": true,
+      "tool": "fallback_client_1_21_11.py"
+    },
+    "worldfix.zip": {
+      "bytes": 20429458,
+      "sha256": "5306baf8fdbf0c83650f695883de6f8e0d1f5a2bc2ded11d8fa9b9ef6570c6b4",
+      "expected_historical_or_delivered_hash_matches": true,
+      "tool": "fix_world_blocks_1_21_11.py"
+    },
+    "optimized-v1.zip": {
+      "bytes": 20428650,
+      "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+      "expected_historical_or_delivered_hash_matches": true,
+      "tool": "optimize_atlases_1_21_11.py"
+    },
+    "optimized-v2.zip": {
+      "bytes": 20426800,
+      "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+      "expected_historical_or_delivered_hash_matches": true,
+      "tool": "fix_atlas_ownership_1_21_11.py"
+    },
+    "v2_zip_identical_to_delivery": true,
+    "v2_compressed_audit_and_registration_csv_identical": true,
+    "requires_network_or_git_history": false
+  },
+  "preserved_unrelated_deliverable_zips": {
+    "ItemsAdder-CLIENT-RECOVERY-1.21.11.zip": {
+      "path": "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip",
+      "bytes": 20461265,
+      "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd",
+      "sha1": "dfc4f0d8fd2b96b66cc53e966bf4659dd3b71247",
+      "byte_identical_to_previous_commit": true
+    },
+    "ItemsAdder-SERVER-FILES-1.20.1.zip": {
+      "path": "deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip",
+      "bytes": 17390886,
+      "sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+      "sha1": "86d2a55fad4cf96243cf77da0f774e78bf2174f2",
+      "byte_identical_to_previous_commit": true
+    },
+    "ItemsAdder-SERVER-FILES-26.3.zip": {
+      "path": "deliverables/ItemsAdder-SERVER-FILES-26.3.zip",
+      "bytes": 16602795,
+      "sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+      "sha1": "53f1fd2d5beb9596927192686973c994abfe8c24",
+      "byte_identical_to_previous_commit": true
+    }
+  },
+  "archived_v1_sidecars": [
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.atlas-changes.csv",
+      "bytes": 230676,
+      "sha256": "ededd813bf01e96384b7f5ae6c9797103e75732c3bdc3590cbd84399aec1f004",
+      "sha1": "aed269108ed746dbe7c0b6d64807ea4cb00d744a",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.atlas-changes.csv",
+      "original_bytes_unchanged": true
+    },
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.items-audit.json",
+      "bytes": 367783,
+      "sha256": "496704bd8a3c5711351c8cac188ea4eef7e583123cd055fc54e107d8ba627f2a",
+      "sha1": "a9e27c414268427760ae2b7b38edada41af4c534",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.items-audit.json",
+      "original_bytes_unchanged": true
+    },
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.performance.json",
+      "bytes": 116075,
+      "sha256": "e0e04ea34a640be315476ffe08f9f1c128f5725fb8aba66b3804add6b9a0a6dc",
+      "sha1": "4ac3f94916e0c7ca92b99d331f07ce70f0c5791d",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.performance.json",
+      "original_bytes_unchanged": true
+    },
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.report.json",
+      "bytes": 418993,
+      "sha256": "0ff191be527d25da638e0a8c44ea007d3c3be766b999d3432e7469e437eb0188",
+      "sha1": "67a0f3de8af28f4a0389d8cf97271e83a42b64f2",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.report.json",
+      "original_bytes_unchanged": true
+    },
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.sha1",
+      "bytes": 82,
+      "sha256": "26d6f94ae4c806bc55d319313ba73991ebd9bb4639b811e1208070b673d2e69e",
+      "sha1": "58060608564a13ea9da5d4c71bceeb8a045a07b9",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.sha1",
+      "original_bytes_unchanged": true
+    },
+    {
+      "path": "reports/optimized-v1/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.sha256",
+      "bytes": 106,
+      "sha256": "9ac579ca4e5d1c1ef2be7478dec11739c569aa8f6e48dc24384071e834860b13",
+      "sha1": "a9dc3cfd8da86d5a02c4c51cfef3710483b08451",
+      "original_path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip.sha256",
+      "original_bytes_unchanged": true
+    }
+  ],
+  "v1_zip_immutable_commit": "85951aea414608e906246fc6d4d38f79c0c5131c",
+  "v1_zip_sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+  "v1_zip_still_present_in_latest_deliverables_tree": false,
+  "v1_offline_reconstruction_test": "tests/client_stage_fixtures.py:optimized_v1",
+  "tool_and_regression_test_identities": [
+    {
+      "path": "tools/audit_atlas_ownership_1_21_11.py",
+      "bytes": 16896,
+      "sha256": "abfe389865568df3d82b90539fdd01883a37c46663cc10e2ad5af88c654b5370",
+      "sha1": "671cf815d64c7b0caf28e09b310357c01c2c858d"
+    },
+    {
+      "path": "tools/fix_atlas_ownership_1_21_11.py",
+      "bytes": 15362,
+      "sha256": "d4e82f01462841bdf86c642123ef8435be1ec4ca298a9e283177477db87d9e7a",
+      "sha1": "e0da5d1925580aa4d0b660187e5a91c14ced6811"
+    },
+    {
+      "path": "tests/test_atlas_ownership.py",
+      "bytes": 28574,
+      "sha256": "51d80e9f13ca4c0b08231200bb60167f7171c368bd966b83441e0fc703242832",
+      "sha1": "3fdbbeefd81094555302570739ef8e1cfc28bf65"
+    },
+    {
+      "path": "tests/client_stage_fixtures.py",
+      "bytes": 2521,
+      "sha256": "3e7f0ddd0564a4162f554cf86d8c3e1fbf79cca9b398d1409b459ec6dbd2c153",
+      "sha1": "0118ca85f72f5fa01f96a3240596c3b2427d304f"
+    },
+    {
+      "path": "tests/test_atlas_optimization.py",
+      "bytes": 23675,
+      "sha256": "e2952ff08283f89589d179525b27fbf6cd8a8fd02c8a59174f3a659de5452dee",
+      "sha1": "060faaf576d776f4a7120c41c5d622c0beafb498"
+    }
+  ],
+  "minecraft_client_or_gpu_run_after_fix": false,
+  "runtime_world_rendering_confirmed_fixed": false,
+  "runtime_performance_gain_measured": false,
+  "live_server_panel_world_or_hosting_modified": false,
+  "no_additional_image_geometry_frame_timing_or_effect_reduction": true,
+  "limits": [
+    "The user's v1 runtime log proves the failure; v2 has source-driven static checks, not a new client run.",
+    "Historical v1 per-atlas checks missed item-first sprite selection; 360 passing tests did not certify rendering.",
+    "Existing missing particle slots, missing sound references and unrepaired inventory artwork remain explicit, not fixed by this atlas-only change.",
+    "Special renderer execution, shader compatibility, hosting, anticheat and network/skin authentication are separate and unchanged.",
+    "All prior optimization removals remain; atlas item memory is still large. No FPS, reload or stitched-size improvement is promised.",
+    "The standing server + client 26.3 migration is not completed by this 1.21.11 repair."
+  ],
+  "next_acceptance": "Local v2 only in Java 1.21.11, same world location plus affected block/item cases; fresh screenshot and client log. Server delivery and 26.3 migration remain separate."
+}

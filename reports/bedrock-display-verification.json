@@ -1,0 +1,278 @@
+{
+  "artifacts": {
+    "archive": {
+      "bytes": 7392693,
+      "excluded_build_cache": true,
+      "sha256": "75413196c8e062894cea357183bcf8b587ae1756c36f3a6c273464c4b84c868b"
+    },
+    "evidence": {
+      "bytes": 8500,
+      "file": "reports/bedrock-display-evidence.json.gz",
+      "files": 8,
+      "sha256": "62281212a164f07129c6982e54d5dca81164a78b53cd511420d4314f5d5a062b"
+    },
+    "index": {
+      "bytes": 249032,
+      "file": "reports/bedrock-display-index.json.gz",
+      "sha256": "93c2544c9386d87f5c069c741978933acc81e0debfeac6a10e82160f87a6031d"
+    },
+    "report": {
+      "bytes": 18993,
+      "file": "reports/bedrock-display-stage.json",
+      "sha256": "f7babc69ef7d31811dd4cf3a1c669b2ccae059aaaa6e9cb8d8f7083580bb457c"
+    }
+  },
+  "base_commit": "d44d76ed6013a77ff2adfcdddf4708478c0527c5",
+  "binary_probe_acceptance": {
+    "actual_owner_plugin_jars_audited": false,
+    "classes_loaded_or_plugin_jars_executed_by_probe": false,
+    "exact_installed_geyser_commit": null,
+    "exact_installed_modelengine_build": null,
+    "modelengine_javadoc_is_not_installed_binary": true,
+    "owner_reported_major": 4
+  },
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "documentation": {
+    "files": [
+      "README.md",
+      "bridge/actors/README.md",
+      "bridge/display/README.md",
+      "bridge/display/THIRD-PARTY.md",
+      "profiles/bedrock-geyser-full/README.md",
+      "reports/BEDROCK-FULL-PREFLIGHT.md"
+    ],
+    "local_links_checked": 213
+  },
+  "final_build": {
+    "command": [
+      "/home/user/perbaikan-ittems-adder/.venv/bin/python",
+      "tools/bedrock_display_transforms.py",
+      "--actors",
+      "build/bedrock-conversion/final/test5-native-actors.actor-stage.tar.gz",
+      "--output",
+      "/home/user/perbaikan-ittems-adder/build/bedrock-conversion/final/test5-dual-rotation.display-stage.tar.gz"
+    ],
+    "exit_code": 2,
+    "full_conversion_complete": false,
+    "intentional_internal_stage_exit_2": true,
+    "log_sha256": "2ca2282d402c2ef3e73b183eb688b32270188b3817353c213e9924080299de20",
+    "seconds": 14.347
+  },
+  "fingerprints": {
+    "bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java": {
+      "bytes": 6918,
+      "sha256": "3e94a4ceab1f2688ed9f30125b60fa817c7940666556b211b5bdd73527ac5a1f"
+    },
+    "bridge/display/src/main/java/org/itemsadder/port/display/DisplayProperties.java": {
+      "bytes": 4422,
+      "sha256": "9d87ddf07f8f820c6ba366b8d2f6ab3893fb87f59214ecddf0d6c526be91ebef"
+    },
+    "profiles/bedrock-geyser-full/display-math-sources.json.gz": {
+      "bytes": 661438,
+      "sha256": "4029f4e5dbc631a44dc8355992f8b24fb83a0cccc2dca72f23ce37f684d8137c"
+    },
+    "profiles/bedrock-geyser-full/display-references.json": {
+      "bytes": 6263,
+      "sha256": "71861783d47b09f7054158ea209ec31ff7b27180e0a2bf4b8e78ac6b6312dfa6"
+    },
+    "profiles/bedrock-geyser-full/modelengine-runtime-target.json": {
+      "bytes": 1275,
+      "sha256": "cd88eb8a2b04670b5dd00ef46f8c713c479953cb0f5170c6ab37fd189f9e5581"
+    },
+    "profiles/bedrock-geyser-full/modelengine4-api-contract.json": {
+      "bytes": 19821,
+      "sha256": "51c7b4dd9fc8670ae3c11f262886dc5c80ce162400b0b403f6e4123581cb5f83"
+    },
+    "tests/java/org/itemsadder/port/display/DisplayPoseSelfTest.java": {
+      "bytes": 17085,
+      "sha256": "8603c17382a03415fc518dd889fdb5ca0f8762aa3dfd6f6589957a389b12db8b"
+    },
+    "tests/test_audit_bedrock_runtime_jars.py": {
+      "bytes": 19448,
+      "sha256": "c3fe63eaa97c05b7d6b91d1c07682e77c361579a24ed09d7688a6d002e4dc748"
+    },
+    "tests/test_bedrock_display_transforms.py": {
+      "bytes": 18054,
+      "sha256": "158c786672ccbcf447c06ef3fb583846e5cafd2c9bd181a52790257c71782518"
+    },
+    "tools/audit_bedrock_runtime_jars.py": {
+      "bytes": 17326,
+      "sha256": "3159cae5138e492a267c3deee7da269e56978ec3be2805c9d4e9f0cf4eeef55d"
+    },
+    "tools/bedrock_display_transforms.py": {
+      "bytes": 21461,
+      "sha256": "e9af698312ebcad679923e44433b89d80e1a93d85abd59237e4c01166687e72e"
+    }
+  },
+  "historical_separate_receipts": {
+    "actor_milestone": {
+      "file": "reports/bedrock-actor-verification.json",
+      "tests_run": 48
+    },
+    "combined_full_repository_suite_run_this_step": false,
+    "repository_suite": {
+      "file": "reports/bedrock-modelengine-verification.json",
+      "tests_run": 927
+    }
+  },
+  "independent_raw_audit": {
+    "archive_bytes": 7392693,
+    "archive_sha256": "75413196c8e062894cea357183bcf8b587ae1756c36f3a6c273464c4b84c868b",
+    "audit_script_sha256": "54f7c352b3a6a815d34396ca1d0290164b1d4d1da0a982fdc7cea46fff151b2c",
+    "converter_or_builder_imported": false,
+    "counts": {
+      "active_texture_schedules_preserved": 41,
+      "all_cmd_graph_entries_preserved": 1135,
+      "independent_dual_rotation_hierarchies_checked": 1185,
+      "lossless_original_frame_slots_checked": 558,
+      "native_actor_renderers_checked": 1075,
+      "original_test5_pngs_byte_identical": 359,
+      "output_artifact_hashes_checked": 4999,
+      "own_java21_classes_checked": 6,
+      "png_metadata_byte_identical": 42,
+      "prior_artifacts_byte_identical": 1770,
+      "raw_test5_faces_and_uv_checked": 14923,
+      "source_models_byte_identical": 1124,
+      "whole_actor_holds": 49
+    },
+    "jar_sha256": "9c63d74faa89b941e2696ac8027ec671e6c1052f5ee0d1fb7f5d3152f74efe5d",
+    "jvm_reexecuted_by_this_audit": false,
+    "maximum_raw_geometry_numeric_error": 0.0,
+    "native_client_or_live_plugins_executed": false,
+    "result": "RAW_TEST5_DUAL_ROTATION_HIERARCHY_TEXTURE_UV_AND_LIBRARY_MATCHED_NOT_NATIVE_ACCEPTANCE",
+    "schema": 1,
+    "seconds": 2.667
+  },
+  "jvm_self_test": {
+    "bedrock_evaluator": "CPU single-axis convention only, not native",
+    "cases": 11,
+    "checks": 661505,
+    "maximum_linear_coefficient_error": 1.7888592935833003e-06,
+    "maximum_pixel_error_on_test_points": 0.00028363651540530554,
+    "points": 160336,
+    "result": "DUAL_ROTATION_SAMPLE_AND_PUBLIC_API_TESTS_PASSED_NOT_NATIVE_OR_LIVE",
+    "samples": 20042,
+    "source_arithmetic": "original JOML 1.10.8 rotate/scale chain, compile-only test reference"
+  },
+  "new_test_ids": [
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_class_and_interface_kind_mismatch_is_not_an_abi_match",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_duplicate_method_signature_rejected",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_magic_versions_trailing_and_all_short_truncations_rejected",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_nonpublic_class_and_missing_class_are_not_matches",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_overloads_compared_by_descriptor_not_only_method_name",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_oversized_class_and_nonascii_symbols_refused",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_private_static_or_wrong_return_type_does_not_match",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_public_interface_header_and_descriptor_parsed_without_java",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_unknown_constant_pool_tag_and_invalid_typed_reference_rejected",
+    "test_audit_bedrock_runtime_jars.ClassFileTests.test_unused_modified_utf8_string_is_not_decoded_as_a_symbol_or_reported",
+    "test_audit_bedrock_runtime_jars.GenuinePublicApiClassfileTests.test_genuine_api_only_jar_is_not_misidentified_as_geyser_spigot",
+    "test_audit_bedrock_runtime_jars.GenuinePublicApiClassfileTests.test_parse_all_399_original_source_compiled_api_reference_classes",
+    "test_audit_bedrock_runtime_jars.GenuinePublicApiClassfileTests.test_pinned_geyser_public_api_descriptors_match_real_compiled_originals",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_actual_report_writes_only_a_fresh_audit_with_false_runtime_gates",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_api_without_plugin_metadata_not_an_installable_plugin",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_cli_candidate_zero_still_not_runtime_acceptance_and_missing_shape_two",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_duplicate_noncanonical_traversal_and_symlink_members_rejected",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_fifo_directory_and_hidden_nul_member_names_are_refused",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_file_and_archive_budgets_and_source_links_refused",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_growing_or_changed_source_during_inspection_refused",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_inspection_is_read_only_offline_and_never_proves_installed_or_functional",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_metadata_alone_not_an_api_match",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_metadata_mismatch_or_conflict_is_not_silently_selected",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_modelengine3_metadata_does_not_satisfy_owner_modelengine4",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_multi_release_required_class_is_explicitly_ambiguous",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_nested_jars_counted_not_executed_or_recursively_extracted",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_output_suffix_existing_symlink_and_missing_inputs_refused",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_reference_hash_and_factual_4x_contract_not_an_installed_version_guess",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_required_metadata_and_class_read_budgets_enforced",
+    "test_audit_bedrock_runtime_jars.JarInspectionTests.test_wrong_internal_class_name_refused",
+    "test_audit_bedrock_runtime_jars.MetadataTests.test_manifest_continuations_and_main_section_only",
+    "test_audit_bedrock_runtime_jars.MetadataTests.test_manifest_duplicate_or_orphan_continuation_refused",
+    "test_audit_bedrock_runtime_jars.MetadataTests.test_only_identity_fields_returned_and_numeric_looking_version_preserved",
+    "test_audit_bedrock_runtime_jars.MetadataTests.test_yaml_depth_byte_budget_and_missing_fields_refused",
+    "test_audit_bedrock_runtime_jars.MetadataTests.test_yaml_duplicates_aliases_tags_and_complex_keys_refused",
+    "test_bedrock_display_transforms.DisplayContractTests.test_all_mesh_uv_culling_materials_tints_and_texture_clocks_are_unchanged",
+    "test_bedrock_display_transforms.DisplayContractTests.test_animation_uses_twelve_independent_float_channels_with_no_multi_axis_rotation",
+    "test_bedrock_display_transforms.DisplayContractTests.test_cli_distinguishes_successful_internal_stage_from_failed_build",
+    "test_bedrock_display_transforms.DisplayContractTests.test_distinct_actor_geometry_controller_and_animation_names_prevent_old_abi_alias",
+    "test_bedrock_display_transforms.DisplayContractTests.test_each_source_part_gets_its_own_full_hierarchy_not_merged_geometry",
+    "test_bedrock_display_transforms.DisplayContractTests.test_invalid_context_old_identifier_or_unreviewed_bone_shape_rejected",
+    "test_bedrock_display_transforms.DisplayContractTests.test_native_hierarchy_has_scale_between_two_separate_rotation_chains",
+    "test_bedrock_display_transforms.DisplayContractTests.test_original_math_bundle_retains_git_blob_identity_and_license",
+    "test_bedrock_display_transforms.DisplayContractTests.test_output_suffix_and_existing_sidecars_refused_before_expensive_work",
+    "test_bedrock_display_transforms.DisplayContractTests.test_reference_is_pinned_and_explicit_about_sample_and_native_limits",
+    "test_bedrock_display_transforms.DisplayContractTests.test_source_preprocessor_refuses_unknown_or_unbalanced_grammar",
+    "test_bedrock_display_transforms.DisplayContractTests.test_source_preprocessor_respects_nested_conditions_and_else",
+    "test_bedrock_display_transforms.DisplayContractTests.test_unpinned_parent_refused_without_extracting_files",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_all_1075_hierarchies_keep_each_cube_and_uv_byte_numeric_identical",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_all_49_whole_holds_and_all_source_graph_leaves_preserved",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_every_carried_original_texture_frame_model_and_runtime_file_identical",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_exact_artifact_ledger_and_release_gates_are_not_pack_acceptance",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_explicit_parent_and_offline_reconstruction_are_byte_identical",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_jar_has_only_own_six_classes_no_modelengine_joml_or_api_doubles",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_real_compiler_joml_reference_and_public_api_tests_pass",
+    "test_bedrock_display_transforms.FullSourceDisplayTests.test_renderer_links_resolve_without_claiming_global_texture_clock_parity"
+  ],
+  "new_tests": {
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "d525d5495c6aa1b8b41e1021e7fc88bb223f64313eb2f92fca33bd773b05f2ab",
+    "scope": "New read-only JAR probe and dual-rotation display tests; historical actor 48 / repository 927 suites are separate receipts, not rerun as a combined full suite",
+    "seconds": 120.563,
+    "skipped": 0,
+    "successful": true,
+    "tests_discovered": 56,
+    "tests_run": 56
+  },
+  "protection": {
+    "actual_preexisting_changes": [
+      "README.md",
+      "bridge/actors/README.md",
+      "profiles/bedrock-geyser-full/README.md",
+      "reports/BEDROCK-FULL-PREFLIGHT.md"
+    ],
+    "all_preexisting_tracked_files_except_listed_docs_unchanged_from_base": true,
+    "allowed_documentation_changes": [
+      "README.md",
+      "bridge/actors/README.md",
+      "profiles/bedrock-geyser-full/README.md",
+      "reports/BEDROCK-FULL-PREFLIGHT.md"
+    ],
+    "automation_enabled": false,
+    "main_branch_modified": false,
+    "preexisting_tracked_file_count": 4370,
+    "server_modified": false
+  },
+  "release_gate": {
+    "blueprint_to_test5_rig_binding_inferred": false,
+    "display_sample_adapter_implemented": true,
+    "full_conversion_complete": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_tested": false,
+    "java_interpolation_timing_implemented": false,
+    "java_source_modified": false,
+    "mcpack_created": false,
+    "modelengine_producer_complete": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "prior_item_candidates_unchanged": 938,
+    "prior_pending_regular_unchanged": 1270,
+    "prior_pending_special_unchanged": 23,
+    "registered_item_or_entity_instances": 0,
+    "remaining": [
+      "This adapts individual evaluated samples, not Java quaternion slerp timing or ModelEngine renderer callbacks. Never interpolate output Euler channels as a substitute.",
+      "Outer entity/pivot world position and billboard/camera orientation, actual viewer/multi-display lifecycle and transport remain unbound.",
+      "Only identity item transforms for NONE/FIXED are asserted against TEST5. GUI, other display contexts, brightness/glow/glint/hurt overlays are not silently ignored by a producer.",
+      "Floating-point error is measured against a pinned JOML CPU reference; no bitwise GPU or native parity claim.",
+      "49 whole geometry holds, resource-global texture phase, material/lighting/alpha/OIT and client performance remain open.",
+      "A supported Geyser carrier/transport/bootstrap and authoritative ModelEngine snapshots/lifecycle",
+      "All previous item/armor/GUI/special/font/audio/registration/full-pack gates remain unchanged"
+    ],
+    "server_modified": false
+  },
+  "result": "MODELENGINE4_READ_ONLY_API_PROBE_AND_DUAL_ROTATION_SAMPLE_LAYER_VERIFIED_NOT_FULL_PORT",
+  "schema": 1,
+  "scope_counts": {
+    "display_transform_and_full_source_tests": 21,
+    "read_only_jar_probe_tests": 35
+  }
+}

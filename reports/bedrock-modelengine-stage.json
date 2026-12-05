@@ -1,0 +1,95 @@
+{
+  "blueprint_intake_sha256": "2e0cd6cffb19f85483fda0bfb2d64762ff5378cd28458e123f8ffc285b566974",
+  "blueprint_source": {
+    "bytes": 15548358,
+    "commit": "ed882010d282cd22a3f3dd505cc82b151c2c5f6a",
+    "downloaded_from": "main_commit_not_mediafire",
+    "filename": "archive-2026-12-05T101828Z.tar.gz",
+    "git_blob": "21008216234db142559e0c763bf216e8ea71d3e2",
+    "repository": "iyudhistira484-maker/perbaikan-ittems-adder",
+    "sha256": "6c65049b8ba2ee46c233d4668dfed4a3aa7848fb605f3cd548219405bc87f640",
+    "user_supplied_originals": true
+  },
+  "internal_archive": {
+    "file": "rigs-clips.modelengine-stage.tar.gz",
+    "kind": "skeletal_geometry_clip_stage_not_installable",
+    "sha1": "83d468feafe3dd6103eb325e8183b0965ed71d32",
+    "sha256": "e7a801bc0895d9400d362c465cec71a7478b2fd59792ef90b7e5e1e69b90e9c3"
+  },
+  "java_source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "limits": [
+    "This converts actual source rig/UV/keyframe data, but does not replace the existing TEST5 item geometry or increase accepted item coverage.",
+    "UUID-derived names preserve hierarchy without sanitized-name collisions. They need runtime UUID/name registration; no guessed name-based retargeting.",
+    "Every embedded original texture is copied byte-identically, including unused/differing artwork. TEST5 texture matches are candidates only, not substitutions.",
+    "Per-face UV axes/rotation, signed extents, multi-axis rotations, inflate and logical UV dimensions are retained. Material/shader/utility-bone/editor-visibility semantics are still external.",
+    "All-or-nothing clip refusal preserves full originals. No orphan/duplicate key removal, curve baking, frame-rate reduction, automatic effect execution or four-decimal timestamp rounding.",
+    "Native interpolation endpoints, float32 rounding, source runtime blend rules and renderer/culling behavior are not verified by source-file/CPU tests.",
+    "Bounds enclose source bind and individual numeric clip control envelopes, not arbitrary concurrent/manual runtime transformations.",
+    "No compiled Geyser registration, live server installation or full .mcpack is included."
+  ],
+  "model_index": {
+    "bytes": 773109,
+    "file": "rigs-clips.modelengine-stage.index.json.gz",
+    "sha256": "f710891c0cf1cd8ffddd682ddf521fd5786e162b46c589b412f1795b0bbac805"
+  },
+  "pending_clip_reason_counts": {
+    "Bezier/unknown interpolation needs lossless runtime adapter": 1,
+    "Global/quaternion source track needs a verified adapter": 2,
+    "Keyframe extends beyond authored clip length": 5,
+    "Orphan bone animator UUID; no name-based retargeting": 23,
+    "Runtime effect animator cannot be executed as native Molang": 4,
+    "Step-to-catmull discontinuity requires a verified segment adapter": 1
+  },
+  "reference_sha256": "ce67a53d93c3a01cd0f0a26f8ffb9949ff28dcd54b2e6189dfa130863515f743",
+  "release_gate": {
+    "full_conversion_complete": false,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "new_registered_items_or_entities": 0,
+    "prior_equipment_candidates_unchanged": 938,
+    "prior_pending_regular_contexts_unchanged": 1270,
+    "prior_pending_special_occurrences_unchanged": 23,
+    "remaining": [
+      "Source-to-TEST5 geometry/UV/material and source bone-to-Java piece correspondence",
+      "Held item versus entity runtime state, full per-bone color/visibility/head/transform and trigger routing",
+      "Pending whole clips, runtime overrides/blending/phases and live culling bounds",
+      "Full native entity/controller/texture bindings and compiled Geyser registration",
+      "Other item GUI/equipment/special/font/audio adapters and native client acceptance"
+    ],
+    "runtime_entity_ready": false,
+    "scripts_executed": false,
+    "server_modified": false,
+    "source_assets_modified": false,
+    "source_rgba_repainted_or_resized": false
+  },
+  "result": "NATIVE_MODELENGINE_RIG_CLIP_STAGE_NOT_RUNTIME_ENTITY_OR_FULL_PACK",
+  "schema": 1,
+  "summary": {
+    "authored_export_false_elements_not_drawn": 8,
+    "converted_animation_clips": 782,
+    "converted_keyframes": 27764,
+    "converted_skeletal_projects": 312,
+    "converted_source_bones": 1737,
+    "native_geometry_parts": 430,
+    "native_part_cubes": 4306,
+    "native_transform_tracks": 7350,
+    "original_animation_clips": 818,
+    "original_embedded_texture_entries": 632,
+    "original_keyframes": 29650,
+    "pending_animation_clips": 36,
+    "pending_keyframes": 1886,
+    "same_group_test5_texture_candidates": 563,
+    "source_face_declarations_in_native_parts": 24231,
+    "source_projects": 312,
+    "unassigned_texture_faces_not_drawn": 1995,
+    "unique_original_png_bodies_retained": 397
+  }
+}

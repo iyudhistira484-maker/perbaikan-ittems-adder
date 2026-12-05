@@ -1,0 +1,109 @@
+{
+  "operation": "repair_two_available_weapon_models_and_restore_two_cmd_leaves",
+  "target_client": "26.3",
+  "status": "TWO_WEAPONS_REPAIRED_ONE_MISSING_VARIANT_RETAINED_RUNTIME_PENDING",
+  "resource_format": [
+    97,
+    1
+  ],
+  "review_sha256": "b006e893707bbd905a0d78554fc9b3d10c3d898270d6ad50f5cfaa095ecb1ae0",
+  "owner_choice": {
+    "question_id": "missing_avarice_evo2",
+    "selected_option_id": "repair_available_only",
+    "request": "Fix remaining axe and hoe appearances.",
+    "decision": "Repair Doombringer Ultimate and Avarice Evolution in both client versions; leave Evolution 2 as vanilla hoe until its original model is supplied."
+  },
+  "blocked": {
+    "material": "minecraft:diamond_hoe",
+    "cmd": 3,
+    "next_threshold_exclusive": 4,
+    "item_definition": "assets/minecraft/items/diamond_hoe.json",
+    "entry_index": 2,
+    "missing_model": "reaper:reaper_model/avarice_scythe_evo_2",
+    "missing_path": "assets/reaper/models/reaper_model/avarice_scythe_evo_2.json",
+    "retained_node": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_hoe"
+    },
+    "copy_of_evolution_1_not_authorized": true
+  },
+  "modified_entries": [
+    "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+    "assets/minecraft/items/diamond_axe.json",
+    "assets/minecraft/items/diamond_hoe.json",
+    "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "unchanged_entry_payloads": 5664,
+  "unchanged_component_counts": {
+    "png_files": 2652,
+    "png_metadata_files": 183,
+    "animation_metadata_files": 182,
+    "unchanged_model_json_files": 2250,
+    "ogg_files": 296,
+    "shader_files": 6,
+    "untouched_item_definition_files": 28
+  },
+  "unchanged_payload_manifest_sha256": "6dfc86dbc888d7ee928cb907ed3955cd8107ba17acaf94d55a160bd56a7bf5fc",
+  "repaired_face_texture_bindings": 26,
+  "intentionally_reconstructed_uv_rectangles": 2,
+  "axe_numeric_uvs_unchanged": true,
+  "all_other_scythe_uvs_unchanged": true,
+  "all_geometry_elements_faces_rotations_and_display_preserved": true,
+  "all_png_alpha_animation_frame_timing_sound_particle_font_shader_bytes_preserved": true,
+  "all_cmd_thresholds_controls_unrelated_leaves_and_missing_evo2_fallback_preserved": true,
+  "envy_portal_and_world_atlas_and_test2_bake_fixes_retained": true,
+  "new_vanilla_fallbacks": false,
+  "historical_fallback_ranges_remaining": 152,
+  "before": {
+    "reviewed_weapons": 2,
+    "repaired_and_selected_weapons": 0,
+    "unresolved_rendered_faces": 26,
+    "reviewed_rendered_faces": 1892,
+    "missing_evolution_2_fallbacks_intentionally_retained": 1
+  },
+  "after": {
+    "reviewed_weapons": 2,
+    "repaired_and_selected_weapons": 2,
+    "unresolved_rendered_faces": 0,
+    "reviewed_rendered_faces": 1892,
+    "missing_evolution_2_fallbacks_intentionally_retained": 1
+  },
+  "layered_audit_result": "STATIC_TWO_WEAPONS_REPAIRED_WITH_EVO2_FALLBACK_RUNTIME_PENDING",
+  "minecraft_client_tested_after_fix": false,
+  "full_component_runtime_acceptance": false,
+  "custom_armor_emote_shader_port_complete": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "panel_access_performed": false,
+  "world_or_inventory_modified": false,
+  "limits": [
+    "Only DIAMOND_AXE CMD 2 (Doombringer Ultimate) and DIAMOND_HOE CMD 2 (Avarice Evolution) are restored. No other vanilla resets or fallback leaves are changed.",
+    "DIAMOND_HOE CMD 3 (Avarice Evolution 2) intentionally remains vanilla hoe: the model is absent in the packs and both original/latest main source archives. Owner chose repair_available_only, not reuse of Evolution 1.",
+    "24 axe face bindings use proven matching UV layouts and a pixel-identical healthy material. Two scythe cap bindings AND UV rectangles are reconstructed from a congruent healthy shaft segment in the same model; this is a constrained repair, not recovery of lost original author intent.",
+    "All PNG/alpha/animation/frame/timing bytes, geometry, elements/faces, display transforms, slash/particle/sound/font/shader assets and existing Envy/world/atlas/TEST2 fixes are preserved. No new artwork, downscale or effect disabling.",
+    "File-level and source-driven validation only; live item CMDs and post-fix Minecraft/GPU visual/skill acceptance are not established. Legacy armor/emote shaders, old warnings and 152 other fallback ranges remain unresolved.",
+    "The 26.3 TEST2 translucent-material workaround retains its original out-of-sprite UV/sorting risks. This repair adds no such workaround and does not port the server, plugins, hosting, panel or worlds."
+  ],
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2652,
+    "png_metadata_files_checked": 182
+  },
+  "input": {
+    "filename": "ItemsAdder-CLIENT-TEST3-26.3.zip",
+    "bytes": 20433836,
+    "sha1": "66a882953e83a8aff5b489472598586462a4497a",
+    "sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2"
+  },
+  "offline_baseline_reconstruction_used": false,
+  "output": {
+    "filename": "ItemsAdder-CLIENT-TEST4-26.3.zip",
+    "bytes": 20437148,
+    "sha1": "d2a399c27f9c7496d750e2419049dec9efe72457",
+    "sha256": "57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736"
+  },
+  "input_bytes_unchanged": true,
+  "crc_and_all_member_payloads_verified": true
+}

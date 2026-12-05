@@ -1,0 +1,20 @@
+{
+  "brutal.mana_sphere": {
+    "category": "master",
+    "sounds": [
+      "arcana_codex:brutal/arcana_codex/mana_sphere"
+    ]
+  },
+  "brutal.buster": {
+    "category": "master",
+    "sounds": [
+      "arcana_codex:brutal/arcana_codex/buster"
+    ]
+  },
+  "brutal.mana_stride": {
+    "category": "master",
+    "sounds": [
+      "arcana_codex:brutal/arcana_codex/mana_stride"
+    ]
+  }
+}

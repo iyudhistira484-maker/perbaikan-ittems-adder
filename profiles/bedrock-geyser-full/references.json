@@ -1,0 +1,159 @@
+{
+  "bedrock_format_facts": {
+    "geometry_format": "1.21.0",
+    "per_face_uv_origin_and_size": true,
+    "sample_manifest_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "scope": "Schema and sample manifest facts only, not a guarantee that an item/attachable render context behaves identically. Mojang bodies are not vendored; their repository refers to the Minecraft EULA.",
+    "source_commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+    "source_repository": "Mojang/bedrock-samples",
+    "uv_rotation_degrees": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "bundle": {
+    "bytes": 18221,
+    "path": "target-references.json.gz",
+    "sha256": "9615424ead4b263c9cf221270667fa19785a41c2e55091fe5906dfd673ea8051"
+  },
+  "files": [
+    {
+      "body_bundled": true,
+      "bytes": 336,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "64c85b3371bc858596fcb5349d9e023ef4b2bc51",
+      "key": "GeyserMC/Geyser/gradle.properties",
+      "path": "gradle.properties",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "7dcc70d0cb9549955d19d88c56557e1c7bfad2b901b07a1905b2ac6954d5de9c",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/gradle.properties"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 1095,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "c434c134ff67477be7efc0f0abb4665fa1548169",
+      "key": "GeyserMC/Geyser/LICENSE",
+      "path": "LICENSE",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "7421fa1da9de486b73147a11a0facdc7994c03b3d502720a2e269d944055595a",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/LICENSE"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 7381,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "6de5d46c9fb01d917aa4959e1af10648cd6ed120",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/network/bedrock/GameProtocol.java",
+      "path": "core/src/main/java/org/geysermc/geyser/network/bedrock/GameProtocol.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "998a58901293d249534d39ce4442bb347641786be1f2dd744402d2ca30e6f808",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/network/bedrock/GameProtocol.java"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 10982,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "647ee47037d2adbade3d3bd9e27946a5f7a22b96",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/registry/mappings/definition/SingleDefinitionReader.java",
+      "path": "core/src/main/java/org/geysermc/geyser/registry/mappings/definition/SingleDefinitionReader.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "6d8df7c5def35280e609370b86f81cf2472558b257a8a6aeb5b6820c81522d53",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/registry/mappings/definition/SingleDefinitionReader.java"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 4127,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "b3c78fbe42429057dcf5855fc9e4c9342b1b1886",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/registry/mappings/predicate/ItemRangeDispatchProperty.java",
+      "path": "core/src/main/java/org/geysermc/geyser/registry/mappings/predicate/ItemRangeDispatchProperty.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "2a075640376641f0ee06c996b8322e0251c88ce9c33e2a7d1099753dae6d022c",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/registry/mappings/predicate/ItemRangeDispatchProperty.java"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 5053,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "cdb3e83aa5bcdc7ebafdcb17cb864f90f2f660d4",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/item/custom/impl/predicates/GeyserRangeDispatchPredicate.java",
+      "path": "core/src/main/java/org/geysermc/geyser/item/custom/impl/predicates/GeyserRangeDispatchPredicate.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "9a5aa8408e14c7415d52226370a14f155f0da3d89706d70aa27e71b25991e6c1",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/item/custom/impl/predicates/GeyserRangeDispatchPredicate.java"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 55747,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "ce1f43e13653dd30ce93280b478717dee97d7319",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/registry/populator/ItemRegistryPopulator.java",
+      "path": "core/src/main/java/org/geysermc/geyser/registry/populator/ItemRegistryPopulator.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "d5c7b6e44a823427946bb53634cb3e6fc82de3db21f779594c1fc73bb7cd3368",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/registry/populator/ItemRegistryPopulator.java"
+    },
+    {
+      "body_bundled": true,
+      "bytes": 5446,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "8a009e8f51a48a1f2efe5cbfd7f80f8bedca84db",
+      "key": "GeyserMC/Geyser/core/src/main/java/org/geysermc/geyser/translator/item/CustomItemTranslator.java",
+      "path": "core/src/main/java/org/geysermc/geyser/translator/item/CustomItemTranslator.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "1ce33f377d58d04a7d7dd07813e1d92e872ccc1b48b03504e1961b549835ae4a",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/translator/item/CustomItemTranslator.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 128341,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "b4fc0340a77fa974e5298ed84cc38c327c8b16d0",
+      "key": "Mojang/bedrock-samples/metadata/doc_modules/schemas.json",
+      "path": "metadata/doc_modules/schemas.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "8d4981ec1ebd5259c95874c36ad611c997597223f85f1bd1cc1f2dff159bf18e",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/metadata/doc_modules/schemas.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 507,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "5c1d23340f4291d3b04d20654c1b6306d502c694",
+      "key": "Mojang/bedrock-samples/resource_pack/manifest.json",
+      "path": "resource_pack/manifest.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "b995cb995d8607a3b9ddbfefa63bf5cfd0c6cda806d1c7eda8621a533933709a",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/manifest.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 222,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "ed3f1b782fb19fbc5d69f5b1343b056fc23c61fd",
+      "key": "Mojang/bedrock-samples/LICENSE.md",
+      "path": "LICENSE.md",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "ca18c0dede68ce24ea1cd6f9df0813579b6f9f979787983a50baec99345f975d",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/LICENSE.md"
+    }
+  ],
+  "geometry_convention_review": {
+    "commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+    "git_blob": "f27d89e774003486b1161b0578971f686fece0a8",
+    "path": "js/formats/bedrock/bedrock.js",
+    "repository": "JannisX11/blockbench",
+    "scope": "Read-only comparison of coordinate/UV conventions. No GPL implementation copied into this project.",
+    "sha256": "d77fa9edfaaa042cd5f72211aea34cce19ff88ec477364d9bbc237355374d347",
+    "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/formats/bedrock/bedrock.js"
+  },
+  "purpose": "Offline Geyser MIT reference witnesses, with LICENSE, plus provenance/factual review of Bedrock formats. No upstream implementation is executed or incorporated as a converter.",
+  "schema": 1
+}

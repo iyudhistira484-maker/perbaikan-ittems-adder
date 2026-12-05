@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "source": {
+    "repository": "iyudhistira484-maker/perbaikan-ittems-adder",
+    "commit": "ed882010d282cd22a3f3dd505cc82b151c2c5f6a",
+    "filename": "archive-2026-12-05T101828Z.tar.gz",
+    "bytes": 15548358,
+    "sha256": "6c65049b8ba2ee46c233d4668dfed4a3aa7848fb605f3cd548219405bc87f640",
+    "git_blob": "21008216234db142559e0c763bf216e8ea71d3e2",
+    "user_supplied_originals": true,
+    "downloaded_from": "main_commit_not_mediafire"
+  },
+  "policy": {
+    "java_test5_remains_visual_baseline": true,
+    "archive_is_read_not_extracted": true,
+    "external_texture_paths_are_not_followed": true,
+    "timeline_and_expression_strings_are_data_not_executed": true,
+    "no_name_based_retargeting_of_orphan_animators": true,
+    "no_texture_replacement_from_filename_similarity": true,
+    "unused_and_differing_original_artwork_is_retained": true,
+    "source_inventory_is_not_native_conversion_acceptance": true,
+    "server_modified": false
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "actor_index": {
+    "bytes": 561033,
+    "file": "test5-native-actors.actor-stage.index.json.gz",
+    "sha256": "3b94f1adcc2e51f2def5f4fedce74baf9fe6dadef8f6a591f423bab10d93073b"
+  },
+  "artifact_files": 4998,
+  "artifact_uncompressed_bytes": 31405012,
+  "compilation": {
+    "actor_reference_sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b",
+    "api_reference_classes": 399,
+    "boundary_vectors_sha256": "2010c25e267a33c0cd7abcf326a7ab1ca786ee8dc2f92efa54a28129f9f7025a",
+    "dependencies_packaged": false,
+    "entries": {
+      "META-INF/MANIFEST.MF": {
+        "bytes": 128,
+        "sha256": "a7a26b32f8e8165f852aaf328527df067d6c6a6f8ab254f6c5cf0ef33567ad0b"
+      },
+      "NOT-INSTALLABLE.txt": {
+        "bytes": 205,
+        "sha256": "2be30da3a11b99dfe30df7ac1d064da300648033e9757422d3cb7a3b043191bb"
+      },
+      "compile-contract.json": {
+        "bytes": 1531,
+        "sha256": "fd4e98458d43e4c5834ebd4cefeba6c037337f908de114a7c9c488a72846641b"
+      },
+      "org/itemsadder/port/actors/ActorCatalog$Entry.class": {
+        "bytes": 2440,
+        "sha256": "777e60a0cad4008553febbf9d83e1b2e4b38c31e391ceccdbb4018437e510157"
+      },
+      "org/itemsadder/port/actors/ActorCatalog$Piece.class": {
+        "bytes": 2968,
+        "sha256": "6620e5fb4d64395a85fb8fd90b330a2d070bf781272d396c92f7f730533ad95a"
+      },
+      "org/itemsadder/port/actors/ActorCatalog$Selection.class": {
+        "bytes": 2068,
+        "sha256": "1e4e62560d69d69992ac71fdb0696df12dd2b569d0e536c3ebfcf3540d124fc0"
+      },
+      "org/itemsadder/port/actors/ActorCatalog.class": {
+        "bytes": 6840,
+        "sha256": "8db149f159248be8616eadc7cac45acb81b3790aebf33b533ce14d2836b91c21"
+      },
+      "org/itemsadder/port/actors/GeneratedActorCatalog.class": {
+        "bytes": 273091,
+        "sha256": "48de70802d5fad8528493071385d6bff1f05b4ef678ac5be0f0d4fc8a856fb71"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$ActorType.class": {
+        "bytes": 2475,
+        "sha256": "a51179a08d1219016747611ec69336e75a6453e6e0a298f269f9b813a7e93c1a"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Key.class": {
+        "bytes": 1793,
+        "sha256": "4ba93db922817797d10f0558db2e7b8dc84327bafd46b2bf3a5b145a8adcd94d"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Phase.class": {
+        "bytes": 1280,
+        "sha256": "bf9fffbe462eadcaa84148ab327cb53407e53846b6d4fd809c39786e05d07f3b"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Registered.class": {
+        "bytes": 2096,
+        "sha256": "756b81c61069333588650edbbf2c957bcbde97615ab70913fef81db6cceaf261"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Route.class": {
+        "bytes": 4699,
+        "sha256": "ec85f4aeb155a38572a02a19841f6fa59d27ccf1d24693c9918c95da10e8dfe5"
+      },
+      "org/itemsadder/port/runtime/PoseBridge.class": {
+        "bytes": 10005,
+        "sha256": "b128e40588915d96487f65c7e62528e55184e02880cf13546481d0e954eeb366"
+      },
+      "org/itemsadder/port/runtime/PoseFrame$Vec3.class": {
+        "bytes": 1907,
+        "sha256": "23f495f350f31a50d674349cc02e1d900471c631d0e89b64acf2a7b8e340569b"
+      },
+      "org/itemsadder/port/runtime/PoseFrame.class": {
+        "bytes": 2657,
+        "sha256": "885eacf877c83bcfe8ae380f8a80c63021a73dadbe4f0ef108ee96d21c41cfd0"
+      },
+      "org/itemsadder/port/runtime/PoseProperties$Limits.class": {
+        "bytes": 2626,
+        "sha256": "07b6d11464c42c9ff4cde714033fee3ddacf1c7a8123294ca588cf29355fd27d"
+      },
+      "org/itemsadder/port/runtime/PoseProperties.class": {
+        "bytes": 7676,
+        "sha256": "32454a5b90ab8b0b591075f4c30b7f36fc1fee4db4db244376c488f7626ec4b1"
+      }
+    },
+    "generated_catalog_sha256": "51cbb8e6fcb40528ff5ede3af169af876ec038fca52c12ac742ed7015488f185",
+    "installable_plugin_or_extension": false,
+    "jar_bytes": 142904,
+    "jar_sha256": "fb100809d5ded6fcebd1d9e24a3fa928361bdb9efd78f433c22544883f517e77",
+    "java_bytecode_release": 21,
+    "library_classes": 15,
+    "live_runtime_tested": false,
+    "public_api_reference_sha256": "5bedda632e48aab96f705430de612ff0708fa4db8933efbc46b268b60613165f",
+    "self_test": {
+      "boundary_vectors": 6823,
+      "cases": 13,
+      "checks": 228477,
+      "result": "ACTOR_CATALOG_AND_POSE_DATA_TESTS_PASSED_NOT_NATIVE_OR_LIVE"
+    },
+    "source_hashes": {
+      "bridge/actors/src/main/java/org/itemsadder/port/actors/ActorCatalog.java": "6f9ea11fb9d8142021a35405961918a078b756aa25767fb15f4fb3c2b3cd5007",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseBridge.java": "6edbda75f374e2bfc784439905fd6799a4078ed635e54ad547c3a543b90848d1",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseFrame.java": "779211bf300fe35de2048c80824cfeba60cd1ca6cb9972f758171ccfd0cb2fc9",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseProperties.java": "479635fcb1f1c367b4af3f520be3cb6a43858127730453488b3150eeb7c4de7d",
+      "tests/java/org/itemsadder/port/actors/ActorCatalogSelfTest.java": "dfcb3e5f4c3a372accc87407a8bddbe4634507e98e8d5e63579048a51c4c4ef6"
+    }
+  },
+  "held_reason_counts_overlapping": {
+    "PENDING_OUTSIDE_SPRITE_SAMPLING": 2,
+    "PENDING_SIGNED_CUBE_NATIVE_VALIDATION": 47
+  },
+  "internal_archive": {
+    "file": "test5-native-actors.actor-stage.tar.gz",
+    "kind": "actor_data_not_installable",
+    "sha1": "3a91ac8c8b06d2108b7a7d5414b0ff8ab026f9ee",
+    "sha256": "ce6ec070ee397e180bdb9d852a60b121947cd004dfc719ac0b3c0f829fec4817"
+  },
+  "limits": [
+    "Single native TRS is not a general sheared affine or two-quaternion display transformation. The producer may not average axes or silently discard right rotation.",
+    "Existing texture frame schedules and original/intermediate PNG bytes are retained; per-actor delta_time clocks are not shared Java resource-clock equivalence.",
+    "COLOR_BASED data bindings, normal lighting, cutout/blend routing, culling and GPU behavior still require native client tests.",
+    "Exact carrier/effective item-definition/CMD float-zero-index selection does not install/register custom items, infer server named item_model definitions, or implement all Java item states."
+  ],
+  "pose_envelope": {
+    "position_pixels": 128.0,
+    "rotation_degrees": 32768.0,
+    "scale_factor": 16.0
+  },
+  "reference_sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b",
+  "release_gate": {
+    "blueprint_to_test5_rig_binding_inferred": false,
+    "full_conversion_complete": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_tested": false,
+    "java_source_modified": false,
+    "mcpack_created": false,
+    "modelengine_producer_complete": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "prior_item_candidates_unchanged": 938,
+    "prior_pending_regular_unchanged": 1270,
+    "prior_pending_special_unchanged": 23,
+    "registered_item_or_entity_instances": 0,
+    "remaining": [
+      "Supported actor producer/transport/bootstrap/spawn/despawn/viewer lifecycle; public item_display is unsupported by reviewed Geyser",
+      "Authoritative final per-bone transforms/tint/visibility and non-TRS/two-quaternion display adaptation without shear loss",
+      "Whole actor geometry holds; native material/cutout/blend/mip/tint/culling and performance acceptance",
+      "Java resource-global texture clocks versus current per-actor frame schedule clocks",
+      "All item GUI/equipment/special/state/font/audio/registration systems and full-pack/native validation"
+    ],
+    "server_modified": false
+  },
+  "result": "TEST5_ACTOR_RENDERER_AND_COMPILED_SELECTOR_DATA_NOT_PRODUCER_OR_FULL_PACK",
+  "schema": 1,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "summary": {
+    "compiled_selector_entries": 1135,
+    "complete_cmd_graph_entries": 1135,
+    "held_source_faces": 2752,
+    "jvm_boundary_vectors": 6823,
+    "native_actor_definitions": 1075,
+    "native_bound_faces": 14923,
+    "native_material_parts": 1185,
+    "source_degenerate_face_declarations_not_drawn_like_java": 902,
+    "source_faces": 17675,
+    "source_item_pieces": 1124,
+    "test5_animated_texture_schedules_preserved": 41,
+    "test5_authored_frame_slots_preserved": 558,
+    "test5_rgba_intermediate_frames_unchanged": 0,
+    "test5_texture_files_preserved": 359,
+    "transparent_original_part_draws_disabled": 3,
+    "whole_actor_holds": 49
+  }
+}

@@ -1,0 +1,1670 @@
+{
+  "operation": "repair_log_proven_cross_atlas_ownership",
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "source_archive_sha256_required": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744",
+  "before": {
+    "known_atlases": 15,
+    "global_sprite_ids": 5639,
+    "cross_atlas_colliding_sprite_ids": 204,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1168,
+    "block_model_roots": 2136,
+    "effective_item_definitions": 1505,
+    "regular_item_model_roots": 4014,
+    "special_base_roots": 64,
+    "unique_model_roots_examined": 5622,
+    "model_bodies_resolved": 5810,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 35,
+    "mixed_atlas_item_model_roots": 2,
+    "item_definitions_with_mixed_atlas_leaves": 2,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244,
+    "resolved_particle_icons_by_atlas": {
+      "blocks": 2314,
+      "items": 2064
+    }
+  },
+  "after": {
+    "known_atlases": 15,
+    "global_sprite_ids": 5639,
+    "cross_atlas_colliding_sprite_ids": 0,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1168,
+    "block_model_roots": 2136,
+    "effective_item_definitions": 1505,
+    "regular_item_model_roots": 4014,
+    "special_base_roots": 64,
+    "unique_model_roots_examined": 5622,
+    "model_bodies_resolved": 5810,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 0,
+    "mixed_atlas_item_model_roots": 0,
+    "item_definitions_with_mixed_atlas_leaves": 0,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244,
+    "resolved_particle_icons_by_atlas": {
+      "blocks": 2353,
+      "items": 2025
+    }
+  },
+  "atlas_sprite_counts_before": {
+    "armor_trims": 576,
+    "banner_patterns": 44,
+    "beds": 16,
+    "blocks": 1905,
+    "celestials": 10,
+    "chests": 22,
+    "decorated_pot": 25,
+    "gui": 485,
+    "items": 2332,
+    "map_decorations": 35,
+    "paintings": 52,
+    "particles": 254,
+    "shield_patterns": 45,
+    "shulker_boxes": 18,
+    "signs": 24
+  },
+  "atlas_sprite_counts_after": {
+    "armor_trims": 576,
+    "banner_patterns": 44,
+    "beds": 16,
+    "blocks": 1710,
+    "celestials": 10,
+    "chests": 22,
+    "decorated_pot": 25,
+    "gui": 485,
+    "items": 2323,
+    "map_decorations": 35,
+    "paintings": 52,
+    "particles": 254,
+    "shield_patterns": 45,
+    "shulker_boxes": 18,
+    "signs": 24
+  },
+  "removed_registration_count": 204,
+  "removed_registrations_by_atlas": {
+    "blocks": 195,
+    "items": 9
+  },
+  "removed_registrations": [
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/base",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/base.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/border",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/border.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/bricks",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/bricks.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/circle",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/circle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/creeper",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/creeper.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/cross",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/cross.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/curly_border",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/curly_border.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/diagonal_left",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/diagonal_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/diagonal_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/diagonal_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/diagonal_up_left",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/diagonal_up_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/diagonal_up_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/diagonal_up_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/flow",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/flow.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/flower",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/flower.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/globe",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/globe.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/gradient",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/gradient.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/gradient_up",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/gradient_up.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/guster",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/guster.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/half_horizontal",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/half_horizontal.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/half_horizontal_bottom",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/half_horizontal_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/half_vertical",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/half_vertical.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/half_vertical_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/half_vertical_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/mojang",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/mojang.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/piglin",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/piglin.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/rhombus",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/rhombus.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/skull",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/skull.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/small_stripes",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/small_stripes.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/square_bottom_left",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/square_bottom_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/square_bottom_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/square_bottom_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/square_top_left",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/square_top_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/square_top_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/square_top_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/straight_cross",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/straight_cross.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_bottom",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_center",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_center.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_downleft",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_downleft.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_downright",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_downright.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_left",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_middle",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_middle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_right",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/stripe_top",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/stripe_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/triangle_bottom",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/triangle_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/triangle_top",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/triangle_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/triangles_bottom",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/triangles_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner/triangles_top",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner/triangles_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/banner_base",
+      "canonical_atlas": "banner_patterns",
+      "physical_png": "assets/minecraft/textures/entity/banner_base.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/black",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/black.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/blue",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/blue.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/brown",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/brown.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/cyan",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/cyan.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/gray",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/gray.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/green",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/green.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/light_blue",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/light_blue.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/light_gray",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/light_gray.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/lime",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/lime.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/magenta",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/magenta.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/orange",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/orange.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/pink",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/pink.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/purple",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/purple.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/red",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/red.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/white",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/white.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/bed/yellow",
+      "canonical_atlas": "beds",
+      "physical_png": "assets/minecraft/textures/entity/bed/yellow.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/christmas",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/christmas.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/christmas_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/christmas_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/christmas_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/christmas_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_exposed",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_exposed.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_exposed_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_exposed_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_exposed_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_exposed_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_oxidized",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_oxidized.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_oxidized_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_oxidized_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_oxidized_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_oxidized_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_weathered",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_weathered.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_weathered_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_weathered_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/copper_weathered_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/copper_weathered_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/ender",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/ender.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/normal",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/normal.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/normal_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/normal_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/normal_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/normal_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/trapped",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/trapped.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/trapped_left",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/trapped_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/chest/trapped_right",
+      "canonical_atlas": "chests",
+      "physical_png": "assets/minecraft/textures/entity/chest/trapped_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/angler_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/angler_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/archer_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/archer_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/arms_up_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/arms_up_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/blade_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/blade_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/brewer_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/brewer_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/burn_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/burn_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/danger_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/danger_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/decorated_pot_base",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/decorated_pot_base.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/decorated_pot_side",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/decorated_pot_side.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/explorer_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/explorer_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/flow_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/flow_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/friend_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/friend_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/guster_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/guster_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/heart_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/heart_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/heartbreak_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/heartbreak_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/howl_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/howl_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/miner_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/miner_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/mourner_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/mourner_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/plenty_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/plenty_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/prize_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/prize_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/scrape_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/scrape_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/sheaf_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/sheaf_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/shelter_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/shelter_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/skull_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/skull_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/decorated_pot/snort_pottery_pattern",
+      "canonical_atlas": "decorated_pot",
+      "physical_png": "assets/minecraft/textures/entity/decorated_pot/snort_pottery_pattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/base",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/base.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/border",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/border.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/bricks",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/bricks.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/circle",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/circle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/creeper",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/creeper.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/cross",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/cross.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/curly_border",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/curly_border.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/diagonal_left",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/diagonal_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/diagonal_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/diagonal_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/diagonal_up_left",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/diagonal_up_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/diagonal_up_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/diagonal_up_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/flow",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/flow.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/flower",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/flower.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/globe",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/globe.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/gradient",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/gradient.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/gradient_up",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/gradient_up.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/guster",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/guster.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/half_horizontal",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/half_horizontal.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/half_horizontal_bottom",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/half_horizontal_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/half_vertical",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/half_vertical.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/half_vertical_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/half_vertical_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/mojang",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/mojang.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/piglin",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/piglin.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/rhombus",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/rhombus.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/skull",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/skull.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/small_stripes",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/small_stripes.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/square_bottom_left",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/square_bottom_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/square_bottom_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/square_bottom_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/square_top_left",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/square_top_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/square_top_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/square_top_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/straight_cross",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/straight_cross.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_bottom",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_center",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_center.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_downleft",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_downleft.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_downright",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_downright.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_left",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_left.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_middle",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_middle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_right",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_right.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/stripe_top",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/stripe_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/triangle_bottom",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/triangle_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/triangle_top",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/triangle_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/triangles_bottom",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/triangles_bottom.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield/triangles_top",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield/triangles_top.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield_base",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield_base.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shield_base_nopattern",
+      "canonical_atlas": "shield_patterns",
+      "physical_png": "assets/minecraft/textures/entity/shield_base_nopattern.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_black",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_black.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_blue",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_blue.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_brown",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_brown.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_cyan",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_cyan.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_gray",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_gray.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_green",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_green.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_light_blue",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_light_blue.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_light_gray",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_light_gray.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_lime",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_lime.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_magenta",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_magenta.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_orange",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_orange.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_pink",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_pink.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_purple",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_purple.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_red",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_red.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_white",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_white.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/shulker_yellow",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/shulker_yellow.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/shulker/spark",
+      "canonical_atlas": "shulker_boxes",
+      "physical_png": "assets/minecraft/textures/entity/shulker/spark.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/acacia",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/acacia.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/bamboo",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/bamboo.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/birch",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/birch.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/cherry",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/cherry.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/crimson",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/crimson.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/dark_oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/dark_oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/acacia",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/acacia.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/bamboo",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/bamboo.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/birch",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/birch.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/cherry",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/cherry.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/crimson",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/crimson.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/dark_oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/dark_oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/jungle",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/jungle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/mangrove",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/mangrove.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/pale_oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/pale_oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/spruce",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/spruce.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/hanging/warped",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/hanging/warped.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/jungle",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/jungle.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/mangrove",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/mangrove.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/pale_oak",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/pale_oak.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/spruce",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/spruce.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:entity/signs/warped",
+      "canonical_atlas": "signs",
+      "physical_png": "assets/minecraft/textures/entity/signs/warped.png"
+    },
+    {
+      "from_atlas": "blocks",
+      "sprite": "minecraft:item/empty",
+      "canonical_atlas": "items",
+      "physical_png": "assets/minecraft/textures/item/empty.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/brown_mushroom_block",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/brown_mushroom_block.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/chorus_plant",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/chorus_plant.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/dark_oak_planks",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/dark_oak_planks.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/mushroom_stem",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/mushroom_stem.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/note_block",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/note_block.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/red_mushroom_block",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/red_mushroom_block.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/sea_lantern",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/sea_lantern.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/soul_sand",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/soul_sand.png"
+    },
+    {
+      "from_atlas": "items",
+      "sprite": "minecraft:block/spawner",
+      "canonical_atlas": "blocks",
+      "physical_png": "assets/minecraft/textures/block/spawner.png"
+    }
+  ],
+  "global_sprite_ids_and_physical_dependencies_preserved": true,
+  "canonical_registrations_from_all_15_vanilla_atlas_rules_preserved": true,
+  "modified_entries": [
+    "assets/minecraft/atlases/blocks.json",
+    "assets/minecraft/atlases/items.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "unchanged_entry_payloads": 5658,
+  "unchanged_component_counts": {
+    "png_files": 2644,
+    "model_json_files": 2252,
+    "png_metadata_files": 183,
+    "animation_metadata_files": 182,
+    "ogg_files": 296,
+    "font_json_files": 3,
+    "item_definition_files": 30
+  },
+  "unchanged_payload_manifest_sha256": "8deaab29294c2c577723120bc35654ecd88a5f86550cb963576518202e9bb13f",
+  "all_models_pngs_animations_particles_fonts_sounds_shaders_and_item_graph_bytes_preserved": true,
+  "geometry_uv_resolution_frame_timing_and_cmd_ids_changed": false,
+  "pack_description_before": "ItemsAdder | ATLAS OPTIMIZED + WORLD FIX | Java 1.21.11\nOriginal textures, models and animations preserved; duplicate block-atlas registrations reduced.",
+  "pack_description_after": "ItemsAdder | OPTIMIZED v2 - ATLAS OWNERSHIP FIX | Java 1.21.11\nWorld fixes retained; original textures, models, animations and effects preserved.",
+  "world_state_check": {
+    "result": "STATIC_BLOCKSTATE_DEPENDENCIES_PASS",
+    "summary": {
+      "block_families": 6,
+      "state_count": 1918,
+      "unmapped_states": 0,
+      "ambiguous_states": 0,
+      "states_with_dependency_findings": 0,
+      "vanilla_model_bodies_read": 29
+    },
+    "scope": "Earlier exhaustive six-family state coverage plus the separate new ownership check of every effective blockstate"
+  },
+  "pack_only_atlas_area_metrics": {
+    "before": {
+      "blocks": {
+        "pack_backed_sprites": 179,
+        "pack_sprite_frame_pixels": 15689216,
+        "pack_frame_pixels_aligned_to_16": 15689216,
+        "largest_pack_frames": [
+          {
+            "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1_e",
+            "width": 2496,
+            "height": 2496,
+            "pixels": 6230016
+          },
+          {
+            "sprite": "modelengine:entity/pasted",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "modelengine:entity/gloves",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "modelengine:entity/gloves_e",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "modelengine:entity/diligence_wings_e",
+            "width": 1024,
+            "height": 768,
+            "pixels": 786432
+          },
+          {
+            "sprite": "modelengine:entity/arcane_magic_circle_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_compassion_blue_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_compassion_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_honor_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/ergeox_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          }
+        ],
+        "limitation": "Lower bound from pack PNGs only; not atlas packing, GPU allocation or driver-limit verification."
+      },
+      "items": {
+        "pack_backed_sprites": 1467,
+        "pack_sprite_frame_pixels": 85544158,
+        "pack_frame_pixels_aligned_to_16": 85557504,
+        "largest_pack_frames": [
+          {
+            "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1",
+            "width": 2496,
+            "height": 2496,
+            "pixels": 6230016
+          },
+          {
+            "sprite": "wrath:wrath_texture/redspike",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "wrath:wrath_texture/spike1",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "wrath:wrath_texture/stuff",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "gluttony_evo:gluttony_evo_texture/gagang_hd",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "gluttony_evo:gluttony_evo_texture/naga_yoku",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "wrath:wrath_texture/satanno12",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "compassion:compassion_texture/kaira_main",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "compassion:compassion_texture/kaira_wings",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "diligence:diligence_texture/electric_handle",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          }
+        ],
+        "limitation": "Lower bound from pack PNGs only; not atlas packing, GPU allocation or driver-limit verification."
+      }
+    },
+    "after": {
+      "blocks": {
+        "pack_backed_sprites": 178,
+        "pack_sprite_frame_pixels": 15688960,
+        "pack_frame_pixels_aligned_to_16": 15688960,
+        "largest_pack_frames": [
+          {
+            "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1_e",
+            "width": 2496,
+            "height": 2496,
+            "pixels": 6230016
+          },
+          {
+            "sprite": "modelengine:entity/pasted",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "modelengine:entity/gloves",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "modelengine:entity/gloves_e",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "modelengine:entity/diligence_wings_e",
+            "width": 1024,
+            "height": 768,
+            "pixels": 786432
+          },
+          {
+            "sprite": "modelengine:entity/arcane_magic_circle_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_compassion_blue_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_compassion_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/circle_of_honor_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          },
+          {
+            "sprite": "modelengine:entity/ergeox_e",
+            "width": 256,
+            "height": 256,
+            "pixels": 65536
+          }
+        ],
+        "limitation": "Lower bound from pack PNGs only; not atlas packing, GPU allocation or driver-limit verification."
+      },
+      "items": {
+        "pack_backed_sprites": 1467,
+        "pack_sprite_frame_pixels": 85544158,
+        "pack_frame_pixels_aligned_to_16": 85557504,
+        "largest_pack_frames": [
+          {
+            "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1",
+            "width": 2496,
+            "height": 2496,
+            "pixels": 6230016
+          },
+          {
+            "sprite": "wrath:wrath_texture/redspike",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "wrath:wrath_texture/spike1",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "wrath:wrath_texture/stuff",
+            "width": 2048,
+            "height": 2048,
+            "pixels": 4194304
+          },
+          {
+            "sprite": "gluttony_evo:gluttony_evo_texture/gagang_hd",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "gluttony_evo:gluttony_evo_texture/naga_yoku",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "wrath:wrath_texture/satanno12",
+            "width": 1280,
+            "height": 1280,
+            "pixels": 1638400
+          },
+          {
+            "sprite": "compassion:compassion_texture/kaira_main",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "compassion:compassion_texture/kaira_wings",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          },
+          {
+            "sprite": "diligence:diligence_texture/electric_handle",
+            "width": 1024,
+            "height": 1024,
+            "pixels": 1048576
+          }
+        ],
+        "limitation": "Lower bound from pack PNGs only; not atlas packing, GPU allocation or driver-limit verification."
+      }
+    }
+  },
+  "existing_particle_slot_warnings_preserved": true,
+  "minecraft_client_tested_after_fix": false,
+  "gpu_rendering_tested_after_fix": false,
+  "runtime_world_rendering_confirmed_fixed": false,
+  "runtime_performance_gain_measured": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "world_files_modified": false,
+  "limits": [
+    "The user's v1 runtime log proves the failure; v2 has source-driven static checks, not a new client run.",
+    "Historical v1 per-atlas checks missed item-first sprite selection; 360 passing tests did not certify rendering.",
+    "Existing missing particle slots, missing sound references and unrepaired inventory artwork remain explicit, not fixed by this atlas-only change.",
+    "Special renderer execution, shader compatibility, hosting, anticheat and network/skin authentication are separate and unchanged.",
+    "All prior optimization removals remain; atlas item memory is still large. No FPS, reload or stitched-size improvement is promised.",
+    "The standing server + client 26.3 migration is not completed by this 1.21.11 repair."
+  ],
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2644,
+    "png_metadata_files_checked": 182
+  },
+  "input": {
+    "path": "build/atlas-ownership-1.21.11/input/ItemsAdder-CLIENT-OPTIMIZED-1.21.11.zip",
+    "bytes": 20428650,
+    "sha1": "4b8ec692c3baa9423f04b0932f864ca0e3f93613",
+    "sha256": "f9f95aa3781f747352e5ce9dec478b53af4108e8d41497317ab64167a49c2744"
+  },
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe"
+  },
+  "input_bytes_unchanged": true,
+  "crc_and_all_member_payloads_verified": true
+}

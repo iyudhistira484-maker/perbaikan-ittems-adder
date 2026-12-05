@@ -1,0 +1,191 @@
+{
+  "artifacts": {
+    "binary_audit": {
+      "bytes": 111508,
+      "file": "reports/bedrock-modelengine.r406-binary-audit.json",
+      "sha256": "9c532da7d273b2273025bc312db42543eeb2822138e3ac8a6b3f820e29dd51c3"
+    },
+    "reference": {
+      "bytes": 109955,
+      "file": "profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json",
+      "sha256": "fc03402f7c2a98ecd06859d435ef21bbd6f2c71787936b173dd03a9d5f49912a"
+    },
+    "two_plugin_qualifier": {
+      "bytes": 22613,
+      "file": "reports/bedrock-modelengine-r406.runtime-qualification.json",
+      "sha256": "2d9e55f52ff3143a732e9b05997c0543787731ba66db6a4b45b7efd9be84b13b"
+    }
+  },
+  "cli_audits": {
+    "exact_exit_zero_means_only_single_file_inspection_complete": true,
+    "input_unchanged": true,
+    "native_client_tested": false,
+    "owner_jar_sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0",
+    "plugin_classes_loaded_or_jars_executed": false,
+    "qualifier_exit_two_means_modelengine_candidate_matched_but_no_geyser_file": true,
+    "runs": [
+      {
+        "bytes": 111508,
+        "exit_code": 0,
+        "output": "reports/bedrock-modelengine.r406-binary-audit.json",
+        "seconds": 0.164,
+        "sha256": "9c532da7d273b2273025bc312db42543eeb2822138e3ac8a6b3f820e29dd51c3",
+        "stdout_matches_report": true,
+        "tool": "tools/audit_modelengine_r406.py"
+      },
+      {
+        "bytes": 22613,
+        "exit_code": 2,
+        "output": "reports/bedrock-modelengine-r406.runtime-qualification.json",
+        "seconds": 0.215,
+        "sha256": "2d9e55f52ff3143a732e9b05997c0543787731ba66db6a4b45b7efd9be84b13b",
+        "stdout_matches_report": true,
+        "tool": "tools/qualify_bedrock_runtime.py"
+      }
+    ],
+    "schema": 1,
+    "server_modified": false
+  },
+  "evidence": {
+    "bytes": 21089,
+    "file": "reports/bedrock-modelengine-r406-evidence.json.gz",
+    "files": 9,
+    "sha256": "962a250146f51c72fdd50d1ceaf2b95588b3f6689aac2e00f7e97658173e2d60",
+    "uncompressed_bytes": 185406
+  },
+  "independent_audit": {
+    "actual_plugin_files_read_as_data": 1,
+    "automatic_installation_enabled": false,
+    "base_working_commit": "e8467044464ca14b02c76a30007d24c71a63f28d",
+    "class_entries": 1248,
+    "full_conversion_complete": false,
+    "generic_method_signatures_verified": 91,
+    "geyser_jar_inspected": false,
+    "intentional_old_non_markdown_updates": [],
+    "jar_members": 1476,
+    "native_client_tested": false,
+    "old_non_markdown_files_byte_identical": 4361,
+    "owner_main_input_commit": "3b49fff2d72b73db331b1fbe063f55a5c3b571f5",
+    "plugin_classes_loaded_or_jar_executed": false,
+    "premium_jar_copied_into_working_branch": false,
+    "public_method_declarations_verified": 361,
+    "qualifier_exit_two_only_means_two_plugin_gate_not_met": true,
+    "qualifier_modelengine_matches_legacy_candidate_not_modern": true,
+    "schema": 1,
+    "scope": "independent raw binary/classfile generic-signature parse and Git preservation; no project-tool imports or plugin execution",
+    "seconds": 0.737,
+    "selected_api_types_verified": 18,
+    "selected_tests_passed": 92,
+    "server_modified": false,
+    "source_git_blob_verified": "b186a8e77a99a02518195530032d0b844254e9bf",
+    "source_sha256_verified": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0",
+    "test_source_fingerprints_verified": 12,
+    "uncompressed_bytes_declared": 5025247
+  },
+  "input_requirement_satisfied": {
+    "blueprints": true,
+    "do_not_request_these_inputs_again": true,
+    "geyser_jar_in_this_upload": false,
+    "modelengine_jar": true,
+    "version_commands": true
+  },
+  "owner_input": {
+    "authority": "owner uploaded to main and explicitly requested offline inspection; not independently authenticated or verified installed",
+    "bytes": 2333728,
+    "git_blob": "b186a8e77a99a02518195530032d0b844254e9bf",
+    "path": "ModelEngine-4.0.6.jar",
+    "plugin_metadata": {
+      "main": "com.ticxo.modelengine.core.ModelEngine",
+      "name": "ModelEngine",
+      "version": "R4.0.6"
+    },
+    "repository": "iyudhistira484-maker/perbaikan-ittems-adder",
+    "sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0",
+    "source_branch": "main",
+    "source_commit": "3b49fff2d72b73db331b1fbe063f55a5c3b571f5",
+    "version": "R4.0.6"
+  },
+  "preserved_coverage": {
+    "actor_definitions": 1075,
+    "regular_contexts_pending": 1270,
+    "regular_item_candidates": 938,
+    "special_occurrences_pending": 23,
+    "whole_actor_holds": 49
+  },
+  "previous_published_working_commit": "e8467044464ca14b02c76a30007d24c71a63f28d",
+  "release_gate": {
+    "currently_installed_binary_proven": false,
+    "full_conversion_complete": false,
+    "full_repository_suite_rerun": false,
+    "geyser_binary_inspected": false,
+    "geyser_transport_complete": false,
+    "java_release_assets_modified": false,
+    "main_branch_modified": false,
+    "mcpack_created": false,
+    "modelengine_producer_complete": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "premium_jar_added_to_working_branch": false,
+    "registered_item_or_entity_instances": 0,
+    "selected_supplied_modelengine_file_api_surface_verified": true,
+    "server_modified": false,
+    "vendor_authenticity_verified": false
+  },
+  "result": "OWNER_MODELENGINE_R406_INPUT_AND_SELECTED_GENERIC_API_VERIFIED_NOT_PRODUCER_OR_FULL_PACK",
+  "schema": 1,
+  "separate_unaccepted_compile_experiment": {
+    "adapter_compilation_acceptance": false,
+    "compiler_exit_code_observed": 255,
+    "included_in_92_passing_tests": false,
+    "modelengine_api_stubs_compiled_to_hide_failure": false,
+    "outcome": "did not compile: provided plugin does not bundle required Bukkit ItemStack / ItemDisplayTransform compile dependencies",
+    "plugin_jar_executed": false,
+    "source_sha256": "e478f5cfc0b7eac61ecda9f161af2acc0e2ce273ae0a2fbb99bc861ddce38e50"
+  },
+  "tests": {
+    "actual_geyser_binary_tested": false,
+    "errors": 0,
+    "expected_failures": 0,
+    "failures": 0,
+    "log": {
+      "bytes": 17527,
+      "filename": "tests-v1.log",
+      "sha256": "6ea1d80298efea25b6cf86a16999403ba854063462fa61ab45e65fdaf35428a7"
+    },
+    "modules": {
+      "test_audit_bedrock_runtime_jars": 35,
+      "test_audit_modelengine_r406": 25,
+      "test_qualify_bedrock_runtime": 32
+    },
+    "native_client_tested": false,
+    "owner_binary_read_as_data": {
+      "bytes": 2333728,
+      "filename": "ModelEngine-4.0.6.jar",
+      "sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0"
+    },
+    "plugin_classes_loaded_or_jars_executed": false,
+    "schema": 1,
+    "scope": "exact supplied ModelEngine binary/generic-signature audit plus two existing probe regressions; not full repository suite or runtime execution",
+    "seconds": 5.59,
+    "server_modified": false,
+    "skipped": 0,
+    "source_sha256": {
+      "profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json": "fc03402f7c2a98ecd06859d435ef21bbd6f2c71787936b173dd03a9d5f49912a",
+      "profiles/bedrock-geyser-full/modelengine-runtime-target.json": "a1fd1092f57dd7621bfc2e8f6616fd6badd7f4193dab7b04aa874c55de088e0d",
+      "profiles/bedrock-geyser-full/modelengine4-api-contract.json": "51c7b4dd9fc8670ae3c11f262886dc5c80ce162400b0b403f6e4123581cb5f83",
+      "profiles/bedrock-geyser-full/runtime-compatibility-references.json": "3e3613dc74418e86173512edfc0f6e09ab6274b820bff49c7cf84828140f18cb",
+      "profiles/bedrock-geyser-full/runtime-observation.json": "923751ff46aa5b311a7d7ad83c6f4a0cef8c5b33536f95e8a0b1c2cb1cfcdc4d",
+      "profiles/bedrock-geyser-full/runtime-qualification-sources.json.gz": "6e626ab19c170bc0f580b41f17ff3db1025f1a5a31c3829f9e38c8d2be3bdf7d",
+      "tests/test_audit_bedrock_runtime_jars.py": "c3fe63eaa97c05b7d6b91d1c07682e77c361579a24ed09d7688a6d002e4dc748",
+      "tests/test_audit_modelengine_r406.py": "a6d03b254cf876869a1511e11eeb065910dcd4b7f9c55ff49ed2fceca164ec94",
+      "tests/test_qualify_bedrock_runtime.py": "afaa54058f7f6df589bd0f5a2cbba96dd0ae4a65a96ce9560e77cf15de54ce3b",
+      "tools/audit_bedrock_runtime_jars.py": "3159cae5138e492a267c3deee7da269e56978ec3be2805c9d4e9f0cf4eeef55d",
+      "tools/audit_modelengine_r406.py": "6c477f476177f45e639e355a30dd08ef25c1f4aff348b6d7fd52734fe1658ce0",
+      "tools/qualify_bedrock_runtime.py": "8d9f72f8dd70a2681bc3032952c895502d9ebb425adea723fa1d3b7c5843a23d"
+    },
+    "sources_and_actual_input_unchanged": true,
+    "successful": true,
+    "tests_run": 92,
+    "unexpected_successes": 0
+  }
+}

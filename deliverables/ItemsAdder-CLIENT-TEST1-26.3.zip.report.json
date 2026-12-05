@@ -1,0 +1,166 @@
+{
+  "operation": "standalone_client_port_from_working_v2",
+  "status": "LOCAL_TEST_CANDIDATE_NOT_RUNTIME_CERTIFIED",
+  "target_client": "26.3",
+  "resource_format": [
+    97,
+    1
+  ],
+  "source_archive_sha256_required": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+  "metadata_only_conversion": false,
+  "server_generated_zip_required_to_build": false,
+  "modified_entries": [
+    "assets/minecraft/atlases/blocks.json",
+    "assets/minecraft/items/player_head.json",
+    "assets/minecraft/items/shield.json",
+    "assets/minecraft/items/skeleton_skull.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [
+    "assets/minecraft/textures/entity/rabbit/black.png",
+    "assets/minecraft/textures/entity/rabbit/brown.png",
+    "assets/minecraft/textures/entity/rabbit/caerbannog.png",
+    "assets/minecraft/textures/entity/rabbit/gold.png",
+    "assets/minecraft/textures/entity/rabbit/salt.png",
+    "assets/minecraft/textures/entity/rabbit/toast.png",
+    "assets/minecraft/textures/entity/rabbit/white.png",
+    "assets/minecraft/textures/entity/rabbit/white_splotched.png"
+  ],
+  "removed_entries": [],
+  "unchanged_original_entry_payloads": 5656,
+  "unchanged_original_component_counts": {
+    "png_files": 2644,
+    "model_json_files": 2252,
+    "png_metadata_files": 183,
+    "animation_metadata_files": 182,
+    "ogg_files": 296,
+    "font_json_files": 3,
+    "blockstate_json_files": 6,
+    "legacy_shader_files": 6
+  },
+  "unchanged_original_payload_manifest_sha256": "175e0563050ac69332cd5208551474858eb3893a18978c5d9826b376b190483a",
+  "original_pngs_models_animation_metadata_fonts_sounds_and_shaders_byte_preserved": true,
+  "custom_mesh_geometry_uv_resolution_frames_or_timings_changed": false,
+  "original_cmd_ids_thresholds_and_graph_topology_preserved": true,
+  "vanilla_atlas_sprite_ids_removed_or_renamed": false,
+  "identical_vanilla_png_relocations": 72,
+  "unchanged_legacy_vanilla_pngs_added": 8,
+  "vanilla_special_renderer_transforms_added": {
+    "assets/minecraft/items/player_head.json": 16,
+    "assets/minecraft/items/shield.json": 5,
+    "assets/minecraft/items/skeleton_skull.json": 2
+  },
+  "custom_regular_item_nodes_transformed": false,
+  "atlas_transitions_manifest_sha256": "cb891550c5da01413a25aa409931580a2eb1da31281b585ac927460bee85cb7a",
+  "target_audit_summary": {
+    "known_atlases": 12,
+    "global_sprite_ids": 5326,
+    "cross_atlas_colliding_sprite_ids": 0,
+    "missing_atlas_sources": 0,
+    "effective_blockstate_definitions": 1288,
+    "block_model_roots": 2603,
+    "effective_item_definitions": 1658,
+    "regular_item_model_roots": 4199,
+    "special_base_roots": 48,
+    "unique_model_roots_examined": 6125,
+    "model_bodies_resolved": 6329,
+    "full_material_object_slots_parsed": 163,
+    "pack_item_definitions": 30,
+    "pack_cmd_ranges": 2316,
+    "rejected_block_model_roots": 0,
+    "mixed_atlas_item_model_roots": 0,
+    "roots_with_missing_quad_dependencies": 0,
+    "retained_particle_slot_or_sprite_warnings": 1244
+  },
+  "target_world_states": {
+    "target_summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+    "block_families": 6,
+    "state_count": 2118,
+    "failed_state_count": 0,
+    "blocks": [
+      {
+        "block": "brown_mushroom_block",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "chorus_plant",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "fire",
+        "state_count": 512,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "mushroom_stem",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "note_block",
+        "state_count": 1350,
+        "failed_state_count": 0,
+        "failure_examples": []
+      },
+      {
+        "block": "red_mushroom_block",
+        "state_count": 64,
+        "failed_state_count": 0,
+        "failure_examples": []
+      }
+    ]
+  },
+  "shaders": {
+    "retained_legacy_paths": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ],
+    "target_bound_pack_core_overrides": [],
+    "legacy_program_jsons_retained": 2,
+    "custom_armor_emote_shader_port_complete": false,
+    "shader_compilation_tested": false,
+    "notice": "All six source files are byte-preserved. They are not bound by the pinned vanilla 26.3 pipelines; custom legacy armor/emote shader effects are NOT certified or restored. No blind rename to core/entity, no new effect disabling, no GPU test."
+  },
+  "minecraft_client_tested": false,
+  "gpu_rendering_tested": false,
+  "full_component_runtime_acceptance": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "world_files_modified": false,
+  "panel_access_performed": false,
+  "limits": [
+    "Static file/graph checks against pinned extracted assets and third-party decompiled sources, not Mojang runtime execution.",
+    "Legacy armor/emote shader effects are unported/unbound on vanilla 26.3. Preserving files is not proof these effects work.",
+    "Missing particle slots, absent custom artwork/vanilla fallbacks and sound warnings from v2 are not claimed repaired.",
+    "Special renderer internals, actual animation playback, textures on GPU, skills and delivery need a client test.",
+    "The client keeps the v2 CMD scheme; it is not the matching generated pack for the separate named-item SERVER-FILES bundle."
+  ],
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2652,
+    "png_metadata_files_checked": 182
+  },
+  "input": {
+    "filename": "ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe"
+  },
+  "output": {
+    "filename": "ItemsAdder-CLIENT-TEST1-26.3.zip",
+    "bytes": 20433137,
+    "sha1": "bab2b95d9986128d00e9bb69029955063b9ab1a7",
+    "sha256": "4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70"
+  },
+  "input_bytes_unchanged": true,
+  "crc_and_all_member_payloads_verified": true
+}

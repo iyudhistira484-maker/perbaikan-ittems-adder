@@ -1,0 +1,136 @@
+{
+  "artifact_files": 8598,
+  "artifact_uncompressed_bytes": 40908527,
+  "geometry_index_sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c",
+  "internal_archive": {
+    "bytes": 20650400,
+    "file": "textures.texture-stage.tar.gz",
+    "kind": "internal_texture_frame_stage_not_a_resource_pack",
+    "reproducible_scratch_not_vendored": true,
+    "sha256": "c64f838c875865d48668a91d6e9c2890be95d89714adc744b060a178a65e1311"
+  },
+  "limits": [
+    "The generated render-controller JSON and texture/geometry aliases are real, but no attachable/entity invokes them yet and all material aliases are explicitly external requirements.",
+    "All source PNGs and metadata are retained; only the 1405 authored-geometry sprite bindings are covered. Copied fonts/armor/OptiFine/art outside that set are not counted as working systems.",
+    "Static 16-bit PNGs are copied byte-for-byte; their RGBA hashes describe an 8-bit diagnostic view only. No 16-bit source is reencoded. High-bit-depth animation derivation is refused; native HUD sampling remains untested.",
+    "Animation sequences preserve all authored slots and declared ticks. Java disables animation for zero/one schedule entries; those use the source origin.",
+    "Java 26.3 GPU interpolation mixes RGBA with a float32-quantized weight, including alpha. CPU mip-zero derivatives are not hardware or Java-mipmap equality proof.",
+    "Per-cycle delta_time clocks avoid unbounded accumulators and double advancement within a model, but are not Java's shared resource clock. Phase, pause, spawn and multi-instance behavior remain unverified.",
+    "Generated/special models, tints, all render contexts, Geyser item states, font/UI/audio/skills and native testing still block a full pack."
+  ],
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "complete_material_tint_or_attachable_binding": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "global_animation_phase_parity_verified": false,
+    "gpu_mip_sampling_and_rounding_parity_verified": false,
+    "mcpack_created": false,
+    "molang_vm_executed": false,
+    "remaining": [
+      "native materials, per-context tints, lighting/blending, mip and sampling parity",
+      "attachable/entity integration and resource-global animation phase/pause semantics",
+      "generated items, GUI, display/equipment and empty/special contexts",
+      "all Geyser CMD/state/fallback registrations",
+      "fonts/UI, sound and plugin skill integration",
+      "native Bedrock/Geyser import, content-log, visual and performance acceptance"
+    ],
+    "source_files_modified": false,
+    "source_images_resampled": false
+  },
+  "result": "NATIVE_TEXTURE_FRAME_BINDINGS_ONLY_FULL_PORT_BLOCKED",
+  "schema": 1,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "summary": {
+    "active_animation_ticks_checked": 3129,
+    "animation_metadata_sections": 182,
+    "authored_animation_frame_slots_preserved": 1375,
+    "authored_geometry_sprites_resolved": 1405,
+    "authored_models_with_controller_fragments": 2118,
+    "declared_animation_schedule_entries": 1370,
+    "declared_animation_ticks": 3141,
+    "disabled_single_or_empty_schedule_textures": 2,
+    "distinct_pngs_bound_to_geometry": 1405,
+    "effective_animated_textures": 180,
+    "external_material_aliases_not_yet_integrated": 2832,
+    "geometry_bound_animated_pngs": 125,
+    "geometry_bound_interpolated_pngs": 8,
+    "intermediate_rgba_frames_generated": 148,
+    "interpolate_true_metadata_sections": 12,
+    "interpolated_textures_with_duration_one_no_extra_blends": 4,
+    "native_render_controllers": 2832,
+    "original_16bit_pngs_preserved_without_reencoding": 21,
+    "original_fully_transparent_pngs_preserved": 17,
+    "original_png_bytes": 14871158,
+    "original_png_pixels": 209524744,
+    "original_pngs_copied_byte_identically": 2656,
+    "png_metadata_files_preserved": 183,
+    "source_payloads": 5678,
+    "source_resizing_or_repainting": 0,
+    "texture_aliases_checked": 7031,
+    "unbound_source_png_metadata_files": 1,
+    "unresolved_geometry_sprite_pngs": 0
+  },
+  "target_compatibility": {
+    "bedrock_version_explicitly_registered": "26.66",
+    "client_login_tested": false,
+    "codec_class": "Bedrock_v2225",
+    "full_conversion_complete": false,
+    "geometry_format": "1.21.0",
+    "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_identity_verified": false,
+    "limitations": [
+      "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+      "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+      "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+    ],
+    "owner_reported": {
+      "bedrock_client_version": "26.66",
+      "device_and_graphics_mode": null,
+      "geyser_build_number_or_commit": null,
+      "geyser_distribution": "Geyser-Spigot",
+      "geyser_version_label": "2.12.1-SNAPSHOT",
+      "installed_jar_sha256": null,
+      "usage": "geyser",
+      "version_command": "version geyser-spigot",
+      "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+    },
+    "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+    "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+    "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+    "sample_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "server_modified": false
+  },
+  "texture_index": {
+    "bytes": 881692,
+    "file": "textures.texture-stage.index.json.gz",
+    "sha256": "886f35897de715f0aa7326d66126aa94e64d14f5cbc7cf3e2842962301c08112"
+  },
+  "texture_reference_sha256": "812d71f738ccfa4e3f10bd6789313fbe839cc7b1061f8e774bb32f6b7f7ff480",
+  "unbound_source_metadata": [
+    {
+      "copy": "source_metadata/unbound_089b85e69661815e5b443f9d3f9d4c0b.png.mcmeta",
+      "metadata": {
+        "texture": {
+          "blur": false
+        }
+      },
+      "png_in_vanilla_reference_index": false,
+      "source_path": "assets/minecraft/textures/misc/enchanted_item_glint.png.mcmeta",
+      "source_sha256": "c1ce77c528cda05dc13d6335eafdd326b445763c9ce94525d69797a1433eea2c",
+      "status": "UNBOUND_SOURCE_METADATA_NO_PACK_PNG_OR_TARGET_ADAPTER"
+    }
+  ]
+}

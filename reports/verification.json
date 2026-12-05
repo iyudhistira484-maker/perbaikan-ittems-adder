@@ -1,0 +1,29 @@
+{
+  "target": "Paper 1.20.1 / ItemsAdder 3.5.1",
+  "input_archive": "archive-2026-12-03T153809Z.tar.gz",
+  "input_archive_sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
+  "input_archive_unchanged_from_git": true,
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "run": 41,
+    "failures": 0,
+    "errors": 0
+  },
+  "source_audit": {
+    "command": ".venv/bin/python tools/check_itemsadder.py source ItemsAdder --report reports/source-validation.json",
+    "errors": 0,
+    "warnings": 181,
+    "unique_items": 1055,
+    "json_files_checked": 1228,
+    "png_files_checked": 2102,
+    "detail": "source-validation.json"
+  },
+  "model_id_migrations": 44,
+  "existing_nonconflicting_explicit_ids_preserved": true,
+  "generated_zip_available_in_input": false,
+  "plugin_iazip_executed": false,
+  "dropbox_pack_download_verified": false,
+  "minecraft_client_tested": false,
+  "acceptance_criterion_complete": false,
+  "remaining_acceptance_test": "Run /iazip on the actual server, replace the hosted ZIP, compare downloaded bytes to that build, and confirm successful application in Minecraft Java 1.20.1. Missing original artwork and runtime warnings remain listed explicitly."
+}

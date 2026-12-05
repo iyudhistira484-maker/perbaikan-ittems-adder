@@ -1,0 +1,171 @@
+{
+  "callback_contract": {
+    "audience": "copy UUID tracking/cull, start and stop separately; no guess at native per-viewer timing",
+    "capture_calls_poll_or_clears_dirty": false,
+    "factory_only": true,
+    "java_parser_preserved": true,
+    "live_registry_rewritten": false,
+    "method": "DisplayRenderer.sendToClient(RenderParsers)",
+    "private_field_reflection": false,
+    "raw_target_not_client_time_sample": true,
+    "read_location": "intercept supplied parser lookup, capture immediately before original sendToClients callback",
+    "step_is_boolean_not_duration": true,
+    "tint_input": "Bukkit 1.20.1 legacy CMD integer and LeatherArmorMeta full RGB, default graph tint only when absent",
+    "viewer_lifetimes": "Bounded exact connection+world tokens and per-stream lease identities, revoked on stop/destroy/disconnect/reconnect/dimension; raw cull semantics retained, no packet emission",
+    "world_position_input": "copy pivot Vector3f at parser boundary; do not apply body rotation/eye height a second time"
+  },
+  "compile_joml_metadata": "artifactId=joml\ngroupId=org.joml\nversion=1.10.5\n",
+  "compile_only_sdks": [
+    {
+      "bytes": 6236377,
+      "commit": "d971d1e3eafae07a9e32c4ef43d1d05b1103f94c",
+      "git_blob": "28f9eea6fe130e0b078d8d2e4a56d576dde82fe0",
+      "local": "spigot-api-1.20.1-compile-only.jar",
+      "origin": "third-party GitHub mirror of a compile-only Spigot 1.20.1 API dependency, not owner-installed Paper or independently authenticated official download",
+      "path": "org/spigotmc/spigot-api/1.20.1-R0.1-SNAPSHOT/spigot-api-1.20.1-R0.1-SNAPSHOT-shaded.jar",
+      "repository": "FullIdle/maven-repository",
+      "sha256": "216ce9af7f70121b8ed4250882113156ddc341f77145760a60ee4e6e6411f91b"
+    },
+    {
+      "bytes": 1517819,
+      "commit": "5f9206c620e74ed92178ead5c14d91ff5b37a5d6",
+      "git_blob": "05124781dec76aef0409841d76ebf4f65f82bed3",
+      "local": "spigot-api-1.20.1-comparison.jar",
+      "origin": "third-party GitHub mirror of a compile-only Spigot 1.20.1 API dependency, not owner-installed Paper or independently authenticated official download",
+      "path": "repo/org/spigotmc/spigot-api/1.20.1-R0.1-SNAPSHOT/spigot-api-1.20.1-R0.1-SNAPSHOT.jar",
+      "repository": "LianJordaan/Compiler-Site",
+      "sha256": "2b4781d3e36d03376465d638e441583f5c6d7b6738985f0c49da5f5cad72f944"
+    }
+  ],
+  "geyser_compile_sdk_attempt": {
+    "artifact_bytes": 47901692,
+    "artifact_id": 15792863178,
+    "artifact_sha256": "c0c056230c285917ca56514d7e04a50af20a9f60d586c8f857a57be0e1901579",
+    "downloaded": false,
+    "failure": "GitHub artifact endpoint redirects to external blob storage unavailable in the sandbox; no Geyser SDK binary acquired or tested",
+    "head_sha": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "name": "Geyser-Spigot",
+    "repository": "GeyserMC/Geyser",
+    "run_id": 47246508974
+  },
+  "java_bytecode_release": 17,
+  "owner_jar": {
+    "bytes": 2333728,
+    "cache": "build/bedrock-conversion/owner-runtime/3b49fff2d72b73db331b1fbe063f55a5c3b571f5/ModelEngine-4.0.6.jar",
+    "commit": "3b49fff2d72b73db331b1fbe063f55a5c3b571f5",
+    "git_blob": "b186a8e77a99a02518195530032d0b844254e9bf",
+    "path": "ModelEngine-4.0.6.jar",
+    "sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0"
+  },
+  "policy": {
+    "full_conversion_complete": false,
+    "installed_runtime_identity_authenticated": false,
+    "native_acceptance": false,
+    "owner_jar_redistributed": false,
+    "sdk_redistributed": false,
+    "server_changes": false
+  },
+  "prior_inputs": {
+    "profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json": {
+      "bytes": 109955,
+      "sha256": "fc03402f7c2a98ecd06859d435ef21bbd6f2c71787936b173dd03a9d5f49912a"
+    },
+    "reports/bedrock-actor-index.json.gz": {
+      "bytes": 561033,
+      "sha256": "3b94f1adcc2e51f2def5f4fedce74baf9fe6dadef8f6a591f423bab10d93073b"
+    },
+    "reports/bedrock-display-index.json.gz": {
+      "bytes": 249032,
+      "sha256": "93c2544c9386d87f5c069c741978933acc81e0debfeac6a10e82160f87a6031d"
+    }
+  },
+  "schema": 1,
+  "scope": "Exact R4.0.6 public-factory target snapshot producer and dual-rotation selector; not global installation, time sampler, native carrier or full pack",
+  "sdk_public_surface_crosscheck": [
+    {
+      "class": "org/bukkit/inventory/ItemStack",
+      "comparison_class_sha256": "cb967a456e62d69070b6c0e786e11d052cd953e5966c9d5d29534c7c55ba3d68",
+      "primary_class_sha256": "cb967a456e62d69070b6c0e786e11d052cd953e5966c9d5d29534c7c55ba3d68",
+      "public_descriptor_set_sha256": "310a693a30145e8d6e8848b18d05feb19e9a33d238e4a71d5b76efabfbafe367",
+      "public_methods": 34
+    },
+    {
+      "class": "org/bukkit/entity/ItemDisplay",
+      "comparison_class_sha256": "da8b4a7bb14f8a35aab4ca0c73df60c869e4a9c2bba6186281543a6650f80d1e",
+      "primary_class_sha256": "da8b4a7bb14f8a35aab4ca0c73df60c869e4a9c2bba6186281543a6650f80d1e",
+      "public_descriptor_set_sha256": "f607d0653069becf4fb0788227b968f9df28e951f4a78f25c7daf64e612205ef",
+      "public_methods": 4
+    },
+    {
+      "class": "org/bukkit/entity/ItemDisplay$ItemDisplayTransform",
+      "comparison_class_sha256": "233b02cb4f3ea5469b70be7d242554f49086d1859d41ac67bf20ce08e55b3d29",
+      "primary_class_sha256": "233b02cb4f3ea5469b70be7d242554f49086d1859d41ac67bf20ce08e55b3d29",
+      "public_descriptor_set_sha256": "fabdfb1c67f6651177239c243230f65308f85dba22e22037d08da72a6506de0a",
+      "public_methods": 2
+    },
+    {
+      "class": "org/bukkit/inventory/meta/ItemMeta",
+      "comparison_class_sha256": "f2278bb15c13556974db22eacecd1e5c8ab7c971c853ae1f554940435ac2c394",
+      "primary_class_sha256": "f2278bb15c13556974db22eacecd1e5c8ab7c971c853ae1f554940435ac2c394",
+      "public_descriptor_set_sha256": "1f7f7a647c4f4c13ccf36ac1ff2ac2572ece77e28551f8123e1caae1fbd0b4eb",
+      "public_methods": 39
+    },
+    {
+      "class": "org/bukkit/inventory/meta/LeatherArmorMeta",
+      "comparison_class_sha256": "14d25fbf1faf592a0bea69d1e435cc794d5fd8884031ceb5cc7ec6207092c2e9",
+      "primary_class_sha256": "14d25fbf1faf592a0bea69d1e435cc794d5fd8884031ceb5cc7ec6207092c2e9",
+      "public_descriptor_set_sha256": "1c08de041c8facbc370cf79bbabca52e57ec01340eb2848abb3cd01c49da19a5",
+      "public_methods": 5
+    },
+    {
+      "class": "org/bukkit/Color",
+      "comparison_class_sha256": "e3430919612e39c90d41242aab46df612e34eeb8a5b7d278c2609e4889abaa94",
+      "primary_class_sha256": "e3430919612e39c90d41242aab46df612e34eeb8a5b7d278c2609e4889abaa94",
+      "public_descriptor_set_sha256": "076eb8e4209dd598f09f8fcf2e3e007adad5fa1f5efbc9a2d26f769d11c0bcd0",
+      "public_methods": 24
+    },
+    {
+      "class": "org/bukkit/Material",
+      "comparison_class_sha256": "c0fea923b5b0ede02639a9ac7fc255d4fc7d2145522fe3c6a8c4cfedaf64a979",
+      "primary_class_sha256": "c0fea923b5b0ede02639a9ac7fc255d4fc7d2145522fe3c6a8c4cfedaf64a979",
+      "public_descriptor_set_sha256": "f3f939c6eee667302b81d4b3ee8395662ecc7d0b94cecde3bf2a86094fe3eaec",
+      "public_methods": 40
+    },
+    {
+      "class": "org/bukkit/NamespacedKey",
+      "comparison_class_sha256": "001f5a64473fb332bbd51fd4dc38e908d2d0ad6b2461c879d810d11a02b89991",
+      "primary_class_sha256": "001f5a64473fb332bbd51fd4dc38e908d2d0ad6b2461c879d810d11a02b89991",
+      "public_descriptor_set_sha256": "ffc4146957cbc8c1e9aa31be8116dde04a7197adf76b84538b9e70ce015dc478",
+      "public_methods": 11
+    },
+    {
+      "class": "org/bukkit/entity/Player",
+      "comparison_class_sha256": "573523dd9b50747b8b2780b67fe5a22ef682c571a198afb7f661afc20742fc46",
+      "primary_class_sha256": "573523dd9b50747b8b2780b67fe5a22ef682c571a198afb7f661afc20742fc46",
+      "public_descriptor_set_sha256": "8c51e8a5a6d84c1e299eec45795a0b756aa321050e606dd3e5cd0b9d79d5b797",
+      "public_methods": 156
+    }
+  ],
+  "v1_20_R1_packet_target_facts": {
+    "backend_scope": "v1_20_R1 only, selected explicitly by targetV1_20_R1; last reported owner backend Paper 1.20.1, not authenticated current installation",
+    "class": "com/ticxo/modelengine/v1_20_R1/parser/model/DisplayParser.class",
+    "class_sha256": "5102674880c0f2c60ce3e4f3d0de6d463a156985b7a105869b98d6181733d0b5",
+    "inspection": "Local bounded inspection for interoperability; no bytecode/disassembly/implementation bodies redistributed",
+    "left_rotation": "Raw renderer left tracker is post-multiplied by Quaternionf.rotateY((float)Math.PI) before metadata left rotation; distinct from item-renderer Y-pi after right rotation",
+    "method_fingerprints": [
+      {
+        "code_bytes": 24,
+        "code_sha256": "69293f58dc7b72f958320d4fc90fec9f35fc0ea6283985abd3c8c0c66ae7dc47",
+        "descriptor": "(Lnet/minecraft/network/PacketDataSerializer;Lorg/joml/Quaternionf;)V",
+        "name": "lambda$displayData$16"
+      },
+      {
+        "code_bytes": 25,
+        "code_sha256": "cfd449fbe243a72ed91bb2db137fa6033421627184d378f715e006e9ec8af6de",
+        "descriptor": "(Lnet/minecraft/network/PacketDataSerializer;Ljava/lang/Boolean;)V",
+        "name": "lambda$displayData$10"
+      }
+    ],
+    "step": "Boolean true writes duration 0, false writes duration 1; this does not provide client receive/start timing or per-viewer force-update state"
+  }
+}

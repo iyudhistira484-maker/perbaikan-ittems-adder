@@ -1,0 +1,15 @@
+{
+  "file": "ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+  "target_client": "1.21.11",
+  "bytes": 20459823,
+  "sha256": "f02b09676569f6f2819e4da335ad6b07ac505d3ab230d8b2b261cb487faa9a1f",
+  "sha1": "a8a1a22898928b6d8d8af19e99b1b7a5b317adfd",
+  "immutable_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+  "git_blob": "20336274516d50f895374c9e2694c20e8f75d150",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/fb49c79f91d0add9c9bccdecb4810cc41201448e/deliverables/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+  "verification": "Authenticated gh api Git blob download is byte-for-byte equal to the verified build; CRC valid. Actual shader resources match successful compiler receipts. Anonymous download and Minecraft/server delivery not tested.",
+  "checkout_storage": "Full ZIP intentionally absent from latest checkout; immutable release, sidecars and offline builder retained to avoid duplicate 20 MB binaries.",
+  "offline_rebuild_command": ".venv/bin/python tools/repair_client_armor.py build --version 1.21.11 --output build/armor-rebuilt/ItemsAdder-CLIENT-ARMORFIX-1.21.11.zip",
+  "requires_network_or_server_for_offline_rebuild": false,
+  "runtime_status": "Four original static worn armor sets bridged via minecraft:leather and legacy dye keys. Eight available icons retained, eight Dracula/Starlight icon PNGs still absent and vanilla. No original image/geometry/CMD/animation edits. Post-fix visual test pending; emissive mod effects, emote shader and set-specific glowing cutouts not restored."
+}

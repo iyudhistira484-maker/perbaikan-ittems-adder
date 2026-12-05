@@ -1,0 +1,11 @@
+info:
+  namespace: principality
+items:
+  sacred_lance:
+    display_name: "principality"
+    permission: principality
+    resource:
+      material: STICK
+      model_id: 15555
+      generate: false
+      model_path: principality_model/principality

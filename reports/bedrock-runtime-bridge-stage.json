@@ -1,0 +1,110 @@
+{
+  "api_source_bundle": {
+    "bytes": 427524,
+    "file": "runtime-api-sources.json.gz",
+    "sha256": "e80faddde0654f0343c5918d67fb8a6c002dca4ac5af4f24881badba9ac92ff6"
+  },
+  "compilation": {
+    "annotation_processors_enabled": false,
+    "api_compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "api_reference_class_count": 399,
+    "compiler_version": "Eclipse Compiler for Java(TM) v20260624-0231, 3.46.100, Copyright IBM Corp 2000, 2020. All rights reserved.",
+    "generated_items_sha256": "491faba653dde5a0084e2b7be9cf6391c6c284e899edddb391616c09fdf05866",
+    "generated_registration_definitions": 15,
+    "java_bytecode_release": 21,
+    "java_version": "openjdk version \"21.0.8\" 2025-07-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode)",
+    "library_class_count": 11,
+    "library_compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_hashes": {
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseBridge.java": "6edbda75f374e2bfc784439905fd6799a4078ed635e54ad547c3a543b90848d1",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseFrame.java": "779211bf300fe35de2048c80824cfeba60cd1ca6cb9972f758171ccfd0cb2fc9",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseProperties.java": "479635fcb1f1c367b4af3f520be3cb6a43858127730453488b3150eeb7c4de7d",
+      "tests/java/org/itemsadder/port/runtime/PoseBridgeSelfTest.java": "8127918c9cdf6ed9eda3792030350dbc90dfbb80f504876feefc8ffbed14db88"
+    }
+  },
+  "library": {
+    "bytes": 20694,
+    "entries": {
+      "META-INF/MANIFEST.MF": {
+        "bytes": 129,
+        "sha256": "8b4b56b7a2969e3377ab0d16d2bec24b6320a7fac155f5a696970f1353574bec"
+      },
+      "NOT-INSTALLABLE.txt": {
+        "bytes": 331,
+        "sha256": "5c0b9f9f77179fb8e36cb18b1f6c51c4f9d6953a1186e29fe104659ada9987b7"
+      },
+      "compile-contract.json": {
+        "bytes": 908,
+        "sha256": "8e648704bef6bc85a9ff854622f43c7c708881d92832dbbf24ed8832c4dff143"
+      },
+      "org/itemsadder/port/GeneratedItems.class": {
+        "bytes": 5050,
+        "sha256": "463c25253115e82927e1fee3695220fa434e0ad3127e92b1197b50b4ef8fcc33"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$ActorType.class": {
+        "bytes": 2475,
+        "sha256": "a51179a08d1219016747611ec69336e75a6453e6e0a298f269f9b813a7e93c1a"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Key.class": {
+        "bytes": 1793,
+        "sha256": "4ba93db922817797d10f0558db2e7b8dc84327bafd46b2bf3a5b145a8adcd94d"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Phase.class": {
+        "bytes": 1280,
+        "sha256": "bf9fffbe462eadcaa84148ab327cb53407e53846b6d4fd809c39786e05d07f3b"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Registered.class": {
+        "bytes": 2096,
+        "sha256": "756b81c61069333588650edbbf2c957bcbde97615ab70913fef81db6cceaf261"
+      },
+      "org/itemsadder/port/runtime/PoseBridge$Route.class": {
+        "bytes": 4699,
+        "sha256": "ec85f4aeb155a38572a02a19841f6fa59d27ccf1d24693c9918c95da10e8dfe5"
+      },
+      "org/itemsadder/port/runtime/PoseBridge.class": {
+        "bytes": 10005,
+        "sha256": "b128e40588915d96487f65c7e62528e55184e02880cf13546481d0e954eeb366"
+      },
+      "org/itemsadder/port/runtime/PoseFrame$Vec3.class": {
+        "bytes": 1907,
+        "sha256": "23f495f350f31a50d674349cc02e1d900471c631d0e89b64acf2a7b8e340569b"
+      },
+      "org/itemsadder/port/runtime/PoseFrame.class": {
+        "bytes": 2657,
+        "sha256": "885eacf877c83bcfe8ae380f8a80c63021a73dadbe4f0ef108ee96d21c41cfd0"
+      },
+      "org/itemsadder/port/runtime/PoseProperties$Limits.class": {
+        "bytes": 2626,
+        "sha256": "07b6d11464c42c9ff4cde714033fee3ddacf1c7a8123294ca588cf29355fd27d"
+      },
+      "org/itemsadder/port/runtime/PoseProperties.class": {
+        "bytes": 7676,
+        "sha256": "32454a5b90ab8b0b591075f4c30b7f36fc1fee4db4db244376c488f7626ec4b1"
+      }
+    },
+    "file": "pose-support.runtime-library.jar",
+    "sha256": "0ba162116d6cd42784bed5b95b49935d4ac62ed5fa9b68dce152d46daa331fc8"
+  },
+  "references_sha256": "5bedda632e48aab96f705430de612ff0708fa4db8933efbc46b268b60613165f",
+  "release_gate": {
+    "complete_backend_modelengine_producer": false,
+    "full_conversion_complete": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_binary_tested": false,
+    "libraries_not_runtime_plugins": true,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "registered_item_or_entity_instances": 0,
+    "runtime_server_actions": false,
+    "scripts_or_server_automation": false,
+    "source_api_compilation_is_not_snapshot_binary_acceptance": true
+  },
+  "result": "COMPILED_PUBLIC_API_POSE_LIBRARY_NOT_MODELENGINE_PRODUCER_PLUGIN_OR_FULL_PORT",
+  "schema": 1,
+  "self_test": {
+    "cases": 19,
+    "checks": 8071,
+    "result": "PUBLIC_API_MOCK_POSE_TESTS_PASSED_NOT_NATIVE_OR_LIVE"
+  }
+}

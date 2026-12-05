@@ -1,0 +1,868 @@
+{
+  "target": "ItemsAdder",
+  "mode": "source",
+  "minecraft_target": "Java 26.3",
+  "static_checks_passed": true,
+  "minecraft_client_tested": false,
+  "notice": "Static checks only. A real client download and resource reload are still required.",
+  "stats": {
+    "unique_items": 1055,
+    "unique_named_item_models": 1055,
+    "native_equipment_sets": 4,
+    "armor_items": 16,
+    "materials": {
+      "BOW": 3,
+      "COAL": 153,
+      "DIAMOND_AXE": 3,
+      "DIAMOND_HOE": 5,
+      "DIAMOND_PICKAXE": 1,
+      "DIAMOND_SHOVEL": 1,
+      "DIAMOND_SWORD": 4,
+      "FEATHER": 6,
+      "FISHING_ROD": 1,
+      "IRON_AXE": 2,
+      "IRON_HOE": 2,
+      "IRON_PICKAXE": 2,
+      "IRON_SHOVEL": 2,
+      "IRON_SWORD": 15,
+      "LEATHER_BOOTS": 4,
+      "LEATHER_CHESTPLATE": 4,
+      "LEATHER_HELMET": 4,
+      "LEATHER_HORSE_ARMOR": 10,
+      "LEATHER_LEGGINGS": 4,
+      "NETHERITE_AXE": 1,
+      "PAPER": 760,
+      "POTION": 8,
+      "SEA_LANTERN": 2,
+      "SHIELD": 3,
+      "SKELETON_SKULL": 1,
+      "STICK": 17,
+      "STONE_SWORD": 34,
+      "WOODEN_SWORD": 3
+    },
+    "asset_paths_in_inventory": 4736,
+    "json_files_checked": 2319,
+    "png_files_checked": 2110,
+    "texture_frame_pixels_upper_bound": 87887966,
+    "modern_item_definitions_checked": 1065,
+    "equipment_definitions_checked": 4
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "runtime_not_tested",
+      "path": "ItemsAdder",
+      "message": "No ItemsAdder JAR or Minecraft client was run. Use an official build explicitly supporting 26.3, its own dependencies and newly generated config."
+    },
+    {
+      "code": "fresh_config_required",
+      "path": "ItemsAdder",
+      "message": "Intentional: v3 config is not shipped over v5 defaults. Configure hosting/merges in the fresh runtime config, then run /iazip and replace the hosted file."
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/draculaset/models/migrated26_3/draculaboots.json",
+      "message": "assets/draculaset/textures/armor/dracula_boots_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/draculaset/models/migrated26_3/draculachestplate.json",
+      "message": "assets/draculaset/textures/armor/dracula_chestplate_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/draculaset/models/migrated26_3/draculahelmet.json",
+      "message": "assets/draculaset/textures/armor/dracula_helmet_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/draculaset/models/migrated26_3/draculaleggings.json",
+      "message": "assets/draculaset/textures/armor/dracula_leggings_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_1.json",
+      "message": "assets/druid/textures/druid_texture/crack_1.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_2.json",
+      "message": "assets/druid/textures/druid_texture/crack_2.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_3.json",
+      "message": "assets/druid/textures/druid_texture/crack_3.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_4.json",
+      "message": "assets/druid/textures/druid_texture/crack_4.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_5.json",
+      "message": "assets/druid/textures/druid_texture/crack_5.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/crack_6.json",
+      "message": "assets/druid/textures/druid_texture/crack_6.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/druid_staff_shiny.json",
+      "message": "assets/druid/textures/druid_texture/druid_staff_shiny.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_1.json",
+      "message": "assets/druid/textures/druid_texture/scratch1.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_2.json",
+      "message": "assets/druid/textures/druid_texture/scratch2.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_3.json",
+      "message": "assets/druid/textures/druid_texture/scratch3.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_4.json",
+      "message": "assets/druid/textures/druid_texture/scratch4.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_5.json",
+      "message": "assets/druid/textures/druid_texture/scratch5.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_6.json",
+      "message": "assets/druid/textures/druid_texture/scratch6.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/druid/models/druid_model/scratch_7.json",
+      "message": "assets/druid/textures/druid_texture/scratch7.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_boots.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_boots.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_chestplate.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_chestplate.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_helmet.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_helmet.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/flamos/models/custom/armor/flamos_leggings.json",
+      "message": "assets/minecraft/textures/models/armor/flamos_leggings.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/magiccosmetics/models/item/back2.json",
+      "message": "assets/minecraft/models/sac_a_dos.json"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/starlight/models/migrated26_3/starlightboots.json",
+      "message": "assets/starlight/textures/armor/starlight_boots_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/starlight/models/migrated26_3/starlightchestplate.json",
+      "message": "assets/starlight/textures/armor/starlight_chestplate_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/starlight/models/migrated26_3/starlighthelmet.json",
+      "message": "assets/starlight/textures/armor/starlight_helmet_icon.png"
+    },
+    {
+      "code": "missing_model_dependency",
+      "path": "assets/starlight/models/migrated26_3/starlightleggings.json",
+      "message": "assets/starlight/textures/armor/starlight_leggings_icon.png"
+    },
+    {
+      "code": "atlas_memory",
+      "path": "assets",
+      "message": "Sum of texture frame pixels exceeds an 8192x8192 atlas. Not all textures necessarily enter the blocks atlas; check client StitcherException/GPU limits. ZIP compression does not reduce GPU memory."
+    },
+    {
+      "code": "shader_runtime_test",
+      "path": "assets",
+      "message": "2 custom core shader files found; compilation still needs the actual Minecraft client/GPU."
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archer/items/migrated26_3/icon_backstep.json",
+      "message": "assets/archer/models/archer_model/icon_backstep.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archer/items/migrated26_3/icon_deadly_javelin.json",
+      "message": "assets/archer/models/archer_model/icon_deadly_javelin.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archer/items/migrated26_3/icon_dragon_piercer.json",
+      "message": "assets/archer/models/archer_model/icon_dragon_piercer.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archer/items/migrated26_3/icon_hunters_focus.json",
+      "message": "assets/archer/models/archer_model/icon_hunters_focus.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_arcane_devastation.json",
+      "message": "assets/archmage/models/archmage_model/icon_arcane_devastation.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_arcane_shield.json",
+      "message": "assets/archmage/models/archmage_model/icon_arcane_shield.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_arcane_slash.json",
+      "message": "assets/archmage/models/archmage_model/icon_arcane_slash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_blizzard.json",
+      "message": "assets/archmage/models/archmage_model/icon_blizzard.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_chains_of_void.json",
+      "message": "assets/archmage/models/archmage_model/icon_chains_of_void.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_cloak_of_hastur.json",
+      "message": "assets/archmage/models/archmage_model/icon_cloak_of_hastur.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/archmage/items/migrated26_3/icon_meteor_storm.json",
+      "message": "assets/archmage/models/archmage_model/icon_meteor_storm.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_arctic_charge.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_arctic_charge.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_frost_strike.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_frost_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_frostbite.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_frostbite.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_frozen_shield.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_frozen_shield.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_glacial_impalement.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_glacial_impalement.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_glacier_smash.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_glacier_smash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/arctic_knight/items/migrated26_3/icon_permafrost_lance.json",
+      "message": "assets/arctic_knight/models/arctic_knight_model/icon_permafrost_lance.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/artificer_blaster_shiny.json",
+      "message": "assets/artificer/models/artificer_model/artificer_blaster_shiny.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_arcane_blast.json",
+      "message": "assets/artificer/models/artificer_model/icon_arcane_blast.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_arcane_mecha.json",
+      "message": "assets/artificer/models/artificer_model/icon_arcane_mecha.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_arcane_turret.json",
+      "message": "assets/artificer/models/artificer_model/icon_arcane_turret.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_chrono_cataclysm.json",
+      "message": "assets/artificer/models/artificer_model/icon_chrono_cataclysm.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_engine_glide.json",
+      "message": "assets/artificer/models/artificer_model/icon_engine_glide.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_flamethrower.json",
+      "message": "assets/artificer/models/artificer_model/icon_flamethrower.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/artificer/items/migrated26_3/icon_magical_tinkering.json",
+      "message": "assets/artificer/models/artificer_model/icon_magical_tinkering.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_assassins_blade.json",
+      "message": "assets/assassin/models/assassin_model/icon_assassins_blade.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_blade_dance.json",
+      "message": "assets/assassin/models/assassin_model/icon_blade_dance.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_blade_slash.json",
+      "message": "assets/assassin/models/assassin_model/icon_blade_slash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_dagger_throw.json",
+      "message": "assets/assassin/models/assassin_model/icon_dagger_throw.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_dash.json",
+      "message": "assets/assassin/models/assassin_model/icon_dash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/assassin/items/migrated26_3/icon_shadow_walk.json",
+      "message": "assets/assassin/models/assassin_model/icon_shadow_walk.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_bloodlust.json",
+      "message": "assets/barbarian/models/babarian_model/icon_bloodlust.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_double_edge.json",
+      "message": "assets/barbarian/models/babarian_model/icon_double_edge.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_eternal_fury.json",
+      "message": "assets/barbarian/models/babarian_model/icon_eternal_fury.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_primal_axe.json",
+      "message": "assets/barbarian/models/babarian_model/icon_primal_axe.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_rageblade.json",
+      "message": "assets/barbarian/models/babarian_model/icon_rageblade.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_relentless_leap.json",
+      "message": "assets/barbarian/models/babarian_model/icon_relentless_leap.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/barbarian/items/migrated26_3/icon_war_cry.json",
+      "message": "assets/barbarian/models/babarian_model/icon_war_cry.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_blessing_of_the_white_lantern.json",
+      "message": "assets/cleric/models/cleric_model/icon_blessing_of_the_white_lantern.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_dawnbringer_angel.json",
+      "message": "assets/cleric/models/cleric_model/icon_dawnbringer_angel.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_divine_cross.json",
+      "message": "assets/cleric/models/cleric_model/icon_divine_cross.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_divine_immolation.json",
+      "message": "assets/cleric/models/cleric_model/icon_divine_immolation.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_divine_punishment.json",
+      "message": "assets/cleric/models/cleric_model/icon_divine_punishment.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_luminous_wave.json",
+      "message": "assets/cleric/models/cleric_model/icon_luminous_wave.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/cleric/items/migrated26_3/icon_tears_of_god.json",
+      "message": "assets/cleric/models/cleric_model/icon_tears_of_god.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragon_breath.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_breath.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragon_dash.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_dash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragon_skin.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_skin.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragon_slash.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_slash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragon_zone.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragon_zone.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/dragon_warrior/items/migrated26_3/icon_dragonborn.json",
+      "message": "assets/dragon_warrior/models/dragon_warrior_model/icon_dragonborn.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_bear_form.json",
+      "message": "assets/druid/models/druid_model/icon_bear_form.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_hawk_form.json",
+      "message": "assets/druid/models/druid_model/icon_hawk_form.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_healing_wisp.json",
+      "message": "assets/druid/models/druid_model/icon_healing_wisp.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_poison_thorns.json",
+      "message": "assets/druid/models/druid_model/icon_poison_thorns.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_vine_wave.json",
+      "message": "assets/druid/models/druid_model/icon_vine_wave.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/druid/items/migrated26_3/icon_wolf_form.json",
+      "message": "assets/druid/models/druid_model/icon_wolf_form.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_cloudpiercer.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_cloudpiercer.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_dancing_blade.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_dancing_blade.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_gale_slash.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_gale_slash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_torrent.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_torrent.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_vault.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_vault.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_windbound_fury.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_windbound_fury.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/gale_glaive/items/migrated26_3/icon_windrune_blade.json",
+      "message": "assets/gale_glaive/models/gale_glaive_model/icon_windrune_blade.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_card_throw.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_card_throw.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_mirage_slot.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_mirage_slot.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_mirror_dimension.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_mirror_dimension.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_mirror_needles.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_mirror_needles.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_mirror_shuriken.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_mirror_shuriken.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_phantom_blink.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_phantom_blink.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/illusionist/items/migrated26_3/icon_queen_tarot.json",
+      "message": "assets/illusionist/models/illusionist_model/icon_queen_tarot.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_arcane_missile.json",
+      "message": "assets/mage/models/mage_model/icon_arcane_missile.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_blink.json",
+      "message": "assets/mage/models/mage_model/icon_blink.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_fireball.json",
+      "message": "assets/mage/models/mage_model/icon_fireball.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_frost_nova.json",
+      "message": "assets/mage/models/mage_model/icon_frost_nova.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_inferno_chains.json",
+      "message": "assets/mage/models/mage_model/icon_inferno_chains.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/mage/items/migrated26_3/icon_meteor.json",
+      "message": "assets/mage/models/mage_model/icon_meteor.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_agile_strike.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_agile_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_deadly_squash.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_deadly_squash.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_double_strike.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_double_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_evasion.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_evasion.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_multi_strike.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_multi_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/martial_artist/items/migrated26_3/icon_uppercut.json",
+      "message": "assets/martial_artist/models/martial_artist_model/icon_uppercut.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_blackhole_shot.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_gravitational_boost.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_pulse_mode.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_retreat.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_void_arrow.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/coal.json",
+      "message": "assets/minecraft/models/null_model/icon_void_rain.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/golden_apple.json",
+      "message": "assets/minecraft/models/miner_sandwitch.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/golden_apple.json",
+      "message": "assets/minecraft/models/weed_leaf.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/golden_apple.json",
+      "message": "assets/minecraft/models/grape.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/leather_boots.json",
+      "message": "assets/minecraft/models/custom/armor/null_boots.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/leather_chestplate.json",
+      "message": "assets/minecraft/models/custom/armor/null_chestplate.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/leather_helmet.json",
+      "message": "assets/minecraft/models/custom/armor/null_helmet.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/minecraft/items/leather_leggings.json",
+      "message": "assets/minecraft/models/custom/armor/null_leggings.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_beads_of_karma.json",
+      "message": "assets/monk/models/monk_model/icon_beads_of_karma.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_chi_blast.json",
+      "message": "assets/monk/models/monk_model/icon_chi_blast.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_counterstrike.json",
+      "message": "assets/monk/models/monk_model/icon_counterstrike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_dragon_fists.json",
+      "message": "assets/monk/models/monk_model/icon_dragon_fists.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_focus_chi.json",
+      "message": "assets/monk/models/monk_model/icon_focus_chi.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_swift_strikes.json",
+      "message": "assets/monk/models/monk_model/icon_swift_strikes.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/icon_zen_throw.json",
+      "message": "assets/monk/models/monk_model/icon_zen_throw.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/monk/items/migrated26_3/monk_gauntlet_shiny.json",
+      "message": "assets/monk/models/monk_model/monk_gauntlet_shiny.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_bound_seal.json",
+      "message": "assets/paladin/models/paladin_model/icon_bound_seal.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_hammer_of_justice.json",
+      "message": "assets/paladin/models/paladin_model/icon_hammer_of_justice.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_heavenly_shield.json",
+      "message": "assets/paladin/models/paladin_model/icon_heavenly_shield.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_holy_strike.json",
+      "message": "assets/paladin/models/paladin_model/icon_holy_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_last_stand.json",
+      "message": "assets/paladin/models/paladin_model/icon_last_stand.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_radiant_aura.json",
+      "message": "assets/paladin/models/paladin_model/icon_radiant_aura.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/paladin/items/migrated26_3/icon_unbreakable_will.json",
+      "message": "assets/paladin/models/paladin_model/icon_unbreakable_will.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/avarice_scythe_evo_2.json",
+      "message": "assets/reaper/models/reaper_model/avarice_scythe_evo_2.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_death_spin.json",
+      "message": "assets/reaper/models/reaper_model/icon_death_spin.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_god_of_death.json",
+      "message": "assets/reaper/models/reaper_model/icon_god_of_death.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_reaping_claw.json",
+      "message": "assets/reaper/models/reaper_model/icon_reaping_claw.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_soul_collector.json",
+      "message": "assets/reaper/models/reaper_model/icon_soul_collector.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_soul_scythe.json",
+      "message": "assets/reaper/models/reaper_model/icon_soul_scythe.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_soul_slice.json",
+      "message": "assets/reaper/models/reaper_model/icon_soul_slice.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/reaper/items/migrated26_3/icon_surge.json",
+      "message": "assets/reaper/models/reaper_model/icon_surge.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_guardians_defense.json",
+      "message": "assets/summoner/models/summoner_model/icon_guardians_defense.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_magical_blades.json",
+      "message": "assets/summoner/models/summoner_model/icon_magical_blades.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_soul_strike.json",
+      "message": "assets/summoner/models/summoner_model/icon_soul_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_spirit_guardian.json",
+      "message": "assets/summoner/models/summoner_model/icon_spirit_guardian.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_summon_horse.json",
+      "message": "assets/summoner/models/summoner_model/icon_summon_horse.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/summoner/items/migrated26_3/icon_summon_phoenix.json",
+      "message": "assets/summoner/models/summoner_model/icon_summon_phoenix.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_brutal_strike.json",
+      "message": "assets/warrior/models/warrior_model/icon_brutal_strike.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_chain_hook.json",
+      "message": "assets/warrior/models/warrior_model/icon_chain_hook.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_charge.json",
+      "message": "assets/warrior/models/warrior_model/icon_charge.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_judgement.json",
+      "message": "assets/warrior/models/warrior_model/icon_judgement.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_rampage.json",
+      "message": "assets/warrior/models/warrior_model/icon_rampage.json"
+    },
+    {
+      "code": "missing_modern_model",
+      "path": "assets/warrior/items/migrated26_3/icon_shield_barrier.json",
+      "message": "assets/warrior/models/warrior_model/icon_shield_barrier.json"
+    }
+  ]
+}

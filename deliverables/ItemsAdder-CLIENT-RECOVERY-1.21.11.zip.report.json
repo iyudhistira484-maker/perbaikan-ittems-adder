@@ -1,0 +1,360 @@
+{
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "model_path_repair": {
+    "from": "assets/modelengine/models/fx_compassion_circle_blue/.json",
+    "to": "assets/modelengine/models/fx_compassion_circle_blue/root.json",
+    "payload_sha256": "f65b67a5433cdc120c6ec54c000a1847c3f812a5b3b5d0ab9dfbf3cec92a5ac0",
+    "references_updated": [
+      "assets/minecraft/models/item/leather_horse_armor.json"
+    ]
+  },
+  "builtin_entity_bases_normalized": [
+    "assets/_iainternal/models/entity/player/pbody_2.json",
+    "assets/_iainternal/models/entity/player/pleg_left_1.json",
+    "assets/_iainternal/models/entity/player/phead_0.json",
+    "assets/_iainternal/models/entity/player/pleg_right_5.json",
+    "assets/_iainternal/models/entity/player/parm_left_3.json",
+    "assets/_iainternal/models/entity/player/parm_right_4.json",
+    "assets/_iainternal/models/entity/player/sus_6.json",
+    "assets/minecraft/models/item/shield.json",
+    "assets/minecraft/models/custom/entities/player/slim_left.json",
+    "assets/minecraft/models/custom/entities/player/right_arm.json",
+    "assets/minecraft/models/custom/entities/player/slim_right.json",
+    "assets/minecraft/models/custom/entities/player/left_leg.json",
+    "assets/minecraft/models/custom/entities/player/left_arm.json",
+    "assets/minecraft/models/custom/entities/player/head.json",
+    "assets/minecraft/models/custom/entities/player/torso.json",
+    "assets/minecraft/models/custom/entities/player/right_leg.json"
+  ],
+  "definitions": [
+    {
+      "material": "bow",
+      "path": "assets/minecraft/items/bow.json",
+      "legacy_rows": 16,
+      "cmd_ranges": 4
+    },
+    {
+      "material": "coal",
+      "path": "assets/minecraft/items/coal.json",
+      "legacy_rows": 161,
+      "cmd_ranges": 161
+    },
+    {
+      "material": "diamond_axe",
+      "path": "assets/minecraft/items/diamond_axe.json",
+      "legacy_rows": 4,
+      "cmd_ranges": 4
+    },
+    {
+      "material": "diamond_hoe",
+      "path": "assets/minecraft/items/diamond_hoe.json",
+      "legacy_rows": 6,
+      "cmd_ranges": 6
+    },
+    {
+      "material": "diamond_pickaxe",
+      "path": "assets/minecraft/items/diamond_pickaxe.json",
+      "legacy_rows": 2,
+      "cmd_ranges": 2
+    },
+    {
+      "material": "diamond_shovel",
+      "path": "assets/minecraft/items/diamond_shovel.json",
+      "legacy_rows": 2,
+      "cmd_ranges": 2
+    },
+    {
+      "material": "diamond_sword",
+      "path": "assets/minecraft/items/diamond_sword.json",
+      "legacy_rows": 5,
+      "cmd_ranges": 5
+    },
+    {
+      "material": "feather",
+      "path": "assets/minecraft/items/feather.json",
+      "legacy_rows": 7,
+      "cmd_ranges": 7
+    },
+    {
+      "material": "fishing_rod",
+      "path": "assets/minecraft/items/fishing_rod.json",
+      "legacy_rows": 4,
+      "cmd_ranges": 2
+    },
+    {
+      "material": "golden_apple",
+      "path": "assets/minecraft/items/golden_apple.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "iron_axe",
+      "path": "assets/minecraft/items/iron_axe.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "iron_hoe",
+      "path": "assets/minecraft/items/iron_hoe.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "iron_pickaxe",
+      "path": "assets/minecraft/items/iron_pickaxe.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "iron_shovel",
+      "path": "assets/minecraft/items/iron_shovel.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "iron_sword",
+      "path": "assets/minecraft/items/iron_sword.json",
+      "legacy_rows": 16,
+      "cmd_ranges": 16
+    },
+    {
+      "material": "leather_boots",
+      "path": "assets/minecraft/items/leather_boots.json",
+      "legacy_rows": 6,
+      "cmd_ranges": 5
+    },
+    {
+      "material": "leather_chestplate",
+      "path": "assets/minecraft/items/leather_chestplate.json",
+      "legacy_rows": 6,
+      "cmd_ranges": 5
+    },
+    {
+      "material": "leather_helmet",
+      "path": "assets/minecraft/items/leather_helmet.json",
+      "legacy_rows": 6,
+      "cmd_ranges": 5
+    },
+    {
+      "material": "leather_horse_armor",
+      "path": "assets/minecraft/items/leather_horse_armor.json",
+      "legacy_rows": 1135,
+      "cmd_ranges": 1135
+    },
+    {
+      "material": "leather_leggings",
+      "path": "assets/minecraft/items/leather_leggings.json",
+      "legacy_rows": 6,
+      "cmd_ranges": 5
+    },
+    {
+      "material": "netherite_axe",
+      "path": "assets/minecraft/items/netherite_axe.json",
+      "legacy_rows": 2,
+      "cmd_ranges": 2
+    },
+    {
+      "material": "paper",
+      "path": "assets/minecraft/items/paper.json",
+      "legacy_rows": 839,
+      "cmd_ranges": 839
+    },
+    {
+      "material": "player_head",
+      "path": "assets/minecraft/items/player_head.json",
+      "legacy_rows": 15,
+      "cmd_ranges": 15
+    },
+    {
+      "material": "potion",
+      "path": "assets/minecraft/items/potion.json",
+      "legacy_rows": 9,
+      "cmd_ranges": 9
+    },
+    {
+      "material": "sea_lantern",
+      "path": "assets/minecraft/items/sea_lantern.json",
+      "legacy_rows": 3,
+      "cmd_ranges": 3
+    },
+    {
+      "material": "shield",
+      "path": "assets/minecraft/items/shield.json",
+      "legacy_rows": 8,
+      "cmd_ranges": 4
+    },
+    {
+      "material": "skeleton_skull",
+      "path": "assets/minecraft/items/skeleton_skull.json",
+      "legacy_rows": 2,
+      "cmd_ranges": 2
+    },
+    {
+      "material": "stick",
+      "path": "assets/minecraft/items/stick.json",
+      "legacy_rows": 19,
+      "cmd_ranges": 19
+    },
+    {
+      "material": "stone_sword",
+      "path": "assets/minecraft/items/stone_sword.json",
+      "legacy_rows": 40,
+      "cmd_ranges": 40
+    },
+    {
+      "material": "wooden_sword",
+      "path": "assets/minecraft/items/wooden_sword.json",
+      "legacy_rows": 4,
+      "cmd_ranges": 4
+    }
+  ],
+  "inactive_legacy_override_tables": [
+    "assets/flamos/models/item/stone_sword.json"
+  ],
+  "float32_reset_boundary_repairs": [
+    {
+      "material": "netherite_axe",
+      "registered_max_cmd_unchanged": 20332323,
+      "original_reset_threshold": 20332324,
+      "new_reset_threshold": 20332326,
+      "reason": "The synthetic vanilla reset rounded onto the last real item in float32"
+    },
+    {
+      "material": "paper",
+      "registered_max_cmd_unchanged": 222957767,
+      "original_reset_threshold": 222957768,
+      "new_reset_threshold": 222957776,
+      "reason": "The synthetic vanilla reset rounded onto the last real item in float32"
+    }
+  ],
+  "existing_artwork_path_aliases": [
+    {
+      "from": "assets/flamos/models/armor/flamos_boots.png",
+      "to": "assets/minecraft/textures/models/armor/flamos_boots.png",
+      "sha256": "d2a79fa5c14f63caffa43c8803fc3ee23cf4f45ac78f493cf486cb5963be8208"
+    },
+    {
+      "from": "assets/flamos/models/armor/flamos_chestplate.png",
+      "to": "assets/minecraft/textures/models/armor/flamos_chestplate.png",
+      "sha256": "b646be5c3138450be6b0b2e3dffbb857c2098e5a920c782136ae47e022590aa7"
+    },
+    {
+      "from": "assets/flamos/models/armor/flamos_helmet.png",
+      "to": "assets/minecraft/textures/models/armor/flamos_helmet.png",
+      "sha256": "8af3191f1b2a72f31687ee73a271a0ebe31c446c8ba4acef9636d29c6f926eca"
+    },
+    {
+      "from": "assets/flamos/models/armor/flamos_leggings.png",
+      "to": "assets/minecraft/textures/models/armor/flamos_leggings.png",
+      "sha256": "5a9aef37127a31df38ca3945a59a93c499fe8ad3f5c1b31369ef98eb860b5a5f"
+    }
+  ],
+  "minecraft_client_tested": false,
+  "server_files_modified": false,
+  "missing_artwork_repaired": false,
+  "custom_armor_equipment_migrated": false,
+  "old_emote_shader_behavior_restored": false,
+  "item_atlas_sprites": 1493,
+  "limitations": [
+    "Requires the server protocol bridge to forward numeric CustomModelData as modern float index 0.",
+    "Texture/model dependencies missing in the original remain findings, not invented placeholder artwork.",
+    "Legacy colored worn armor needs compatible server equipment components; this client-only pack does not supply them.",
+    "Text/leash shader effects are disabled; old player/emote distortion and animated/emissive armor are not restored.",
+    "Atlas/GPU limits and actual client rendering still require a real 1.21.11 test.",
+    "This recovery is separate from the eventual server-and-client 26.3 migration."
+  ],
+  "input": {
+    "path": "build/client-recovery-1.21.11/original-generated.zip",
+    "sha1": "3709c0104241282fad5a2830ae60132e0283878c",
+    "sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6"
+  },
+  "removed_shader_overrides": [
+    "assets/minecraft/shaders/core/rendertype_leash.fsh",
+    "assets/minecraft/shaders/core/rendertype_leash.json",
+    "assets/minecraft/shaders/core/rendertype_leash.vsh",
+    "assets/minecraft/shaders/core/rendertype_text.fsh",
+    "assets/minecraft/shaders/core/rendertype_text.json",
+    "assets/minecraft/shaders/core/rendertype_text.vsh"
+  ],
+  "removed_entries": [
+    "assets/minecraft/shaders/core/rendertype_leash.fsh",
+    "assets/minecraft/shaders/core/rendertype_leash.json",
+    "assets/minecraft/shaders/core/rendertype_leash.vsh",
+    "assets/minecraft/shaders/core/rendertype_text.fsh",
+    "assets/minecraft/shaders/core/rendertype_text.json",
+    "assets/minecraft/shaders/core/rendertype_text.vsh",
+    "assets/modelengine/models/fx_compassion_circle_blue/.json"
+  ],
+  "added_entries": [
+    "assets/minecraft/atlases/items.json",
+    "assets/minecraft/items/bow.json",
+    "assets/minecraft/items/coal.json",
+    "assets/minecraft/items/diamond_axe.json",
+    "assets/minecraft/items/diamond_hoe.json",
+    "assets/minecraft/items/diamond_pickaxe.json",
+    "assets/minecraft/items/diamond_shovel.json",
+    "assets/minecraft/items/diamond_sword.json",
+    "assets/minecraft/items/feather.json",
+    "assets/minecraft/items/fishing_rod.json",
+    "assets/minecraft/items/golden_apple.json",
+    "assets/minecraft/items/iron_axe.json",
+    "assets/minecraft/items/iron_hoe.json",
+    "assets/minecraft/items/iron_pickaxe.json",
+    "assets/minecraft/items/iron_shovel.json",
+    "assets/minecraft/items/iron_sword.json",
+    "assets/minecraft/items/leather_boots.json",
+    "assets/minecraft/items/leather_chestplate.json",
+    "assets/minecraft/items/leather_helmet.json",
+    "assets/minecraft/items/leather_horse_armor.json",
+    "assets/minecraft/items/leather_leggings.json",
+    "assets/minecraft/items/netherite_axe.json",
+    "assets/minecraft/items/paper.json",
+    "assets/minecraft/items/player_head.json",
+    "assets/minecraft/items/potion.json",
+    "assets/minecraft/items/sea_lantern.json",
+    "assets/minecraft/items/shield.json",
+    "assets/minecraft/items/skeleton_skull.json",
+    "assets/minecraft/items/stick.json",
+    "assets/minecraft/items/stone_sword.json",
+    "assets/minecraft/items/wooden_sword.json",
+    "assets/minecraft/textures/models/armor/flamos_boots.png",
+    "assets/minecraft/textures/models/armor/flamos_chestplate.png",
+    "assets/minecraft/textures/models/armor/flamos_helmet.png",
+    "assets/minecraft/textures/models/armor/flamos_leggings.png",
+    "assets/modelengine/models/fx_compassion_circle_blue/root.json"
+  ],
+  "modified_entries": [
+    "assets/_iainternal/models/entity/player/parm_left_3.json",
+    "assets/_iainternal/models/entity/player/parm_right_4.json",
+    "assets/_iainternal/models/entity/player/pbody_2.json",
+    "assets/_iainternal/models/entity/player/phead_0.json",
+    "assets/_iainternal/models/entity/player/pleg_left_1.json",
+    "assets/_iainternal/models/entity/player/pleg_right_5.json",
+    "assets/_iainternal/models/entity/player/sus_6.json",
+    "assets/minecraft/models/custom/entities/player/head.json",
+    "assets/minecraft/models/custom/entities/player/left_arm.json",
+    "assets/minecraft/models/custom/entities/player/left_leg.json",
+    "assets/minecraft/models/custom/entities/player/right_arm.json",
+    "assets/minecraft/models/custom/entities/player/right_leg.json",
+    "assets/minecraft/models/custom/entities/player/slim_left.json",
+    "assets/minecraft/models/custom/entities/player/slim_right.json",
+    "assets/minecraft/models/custom/entities/player/torso.json",
+    "assets/minecraft/models/item/leather_horse_armor.json",
+    "assets/minecraft/models/item/shield.json",
+    "pack.mcmeta"
+  ],
+  "unchanged_entries": 5607,
+  "all_original_png_bytes_preserved": true,
+  "png_count": 2640,
+  "output": {
+    "path": "deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip",
+    "sha1": "dfc4f0d8fd2b96b66cc53e966bf4659dd3b71247",
+    "sha256": "ae84a8282fa656926fdc384f2de50f6250f20b4f8258af71ae5dafac64bcabdd"
+  },
+  "zip_crc_checked": true,
+  "preserved_member_bytes_verified": true
+}

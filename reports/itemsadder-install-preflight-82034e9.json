@@ -1,0 +1,100 @@
+{
+  "kind": "owner_latest_folder_install_preflight",
+  "source_main_commit": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+  "source_archive": {
+    "archive": "archive-2026-12-04T225644Z.tar.gz",
+    "bytes": 16574012,
+    "sha256": "a5bd38c4c046218dac0ca5e5f7521867ea43e841f242343c3f0af630af0173bc",
+    "sha1": "8a93b00597f3ce19726c1c670181def1b1df00b2",
+    "git_blob": "0bcb9cb54261d4546e425d6c7c5f14ae85b0417c",
+    "uncompressed_tar_bytes": 31951360
+  },
+  "baseline_archive": {
+    "archive": "archive-2026-12-03T153809Z.tar.gz",
+    "bytes": 16573420,
+    "sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
+    "sha1": "2d90964e1af8acea27a5ef7cafb30a18a32264f5",
+    "git_blob": "846475c6bff672d899c8f0f78e26effd513f9999",
+    "uncompressed_tar_bytes": 31951360
+  },
+  "archive_checks": {
+    "gzip_read_to_eof_and_crc_checked": true,
+    "regular_files": 4022,
+    "paths_and_member_types_checked": true,
+    "symlinks_or_special_members_used": false,
+    "archive_programs_executed": false
+  },
+  "comparison": {
+    "member_names_identical": true,
+    "unchanged_payloads": 4021,
+    "changed_paths": [
+      "ItemsAdder/config.yml"
+    ],
+    "only_semantic_config_change": "resource-pack.hosting.external-host.url",
+    "unchanged_non_config_payload_manifest_sha256": "c73c657979c90a970c705fd0ba1731ad987a60a9416d8fb7bdd8e959bc2c071c",
+    "contents_files_identical": 4007,
+    "storage_files_identical": 12,
+    "new_artwork_or_cache_changes": false
+  },
+  "latest_hosting": {
+    "provider_hostname": "download.mc-packs.net",
+    "https": true,
+    "external_host_enabled": true,
+    "apply_on_join": true,
+    "full_existing_url_deliberately_not_republished": true,
+    "existing_hosted_body_downloaded_or_verified": false,
+    "current_url_is_pinned_v2_github_url": false,
+    "only_url_changes_in_the_install_plan": true
+  },
+  "item_id_cache": {
+    "sha256": "08ee296b6020756f7a072716270b1ebc5701ccaec99447a0a1dd11147a60b3b0",
+    "materials": 29,
+    "entries": 1016,
+    "unchanged_from_original_archive": true,
+    "exact_float32_v2_cmd_boundaries_found": 1016,
+    "id_reassignment_needed_for_this_url_switch": false,
+    "limit": "Range-boundary presence is not a runtime guarantee for custom artwork, plugin registration or every skill state. Existing vanilla fallbacks remain."
+  },
+  "main_generated_zip": {
+    "path": "generated (1).zip",
+    "bytes": 20476488,
+    "sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6",
+    "sha1": "3709c0104241282fad5a2830ae60132e0283878c",
+    "git_blob": "e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679",
+    "unchanged_from_reviewed_client_recovery_input": true,
+    "generated_zip_present_inside_latest_folder_archive": false
+  },
+  "v2_pack": {
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "git_blob": "e8b277ee44ee72243da2ef1b9dafffbe226baa71",
+    "crc_pass": true,
+    "zip_not_rebuilt_or_modified": true,
+    "owner_reported_local_success": true,
+    "owner_statement": "oke work",
+    "new_v2_client_log_received": false,
+    "server_delivery_acceptance_done": false,
+    "all_skills_or_sound_particle_warnings_resolved": false
+  },
+  "install_plan": "profiles/client-1.21.11/deployment/install-plan-82034e9.json",
+  "private_prepared_config": {
+    "input_sha256": "b4e540051bf803e4b04936d2c52ebaa58cfe1fbad619cb8417a5e717fefccd24",
+    "output_sha256": "5dafbc8982fdfcbd58770b3ba393cffefe4ea29713cddaac4211fdb671fa7d38",
+    "only_url_scalar_span_changed": true,
+    "yaml_semantics_equal_except_url": true,
+    "written_only_to_excluded_build_directory": true,
+    "published_raw_config": false
+  },
+  "one_shot_check_script_sha256": "77bc102d954fdf92127aec922f0652a128d72de10b5b694b0f2ed4c9b871871c",
+  "verification_scope": "Fresh offline archive/byte/YAML/CMD-boundary assertions and ZIP CRC. Historical 419-test result is not claimed as a new run for this inspection.",
+  "panel_status": "Owner reports old panel down. No request was made to that panel.",
+  "panel_http_requests_made": 0,
+  "existing_recovery_request_still_disabled": true,
+  "live_api_write_executor_available_in_current_workflow": false,
+  "server_files_modified": false,
+  "server_console_commands_sent": false,
+  "hosted_pack_updated": false,
+  "standing_26_3_migration_completed": false
+}

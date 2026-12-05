@@ -1,0 +1,35 @@
+{
+  "version": "26.3",
+  "runtime_commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+  "source_url": "https://github.com/0khs/minecraft_source_26.3/tree/74720c2890f22942b72d7d84958eff1b3f72b95b",
+  "notice": "Supplemental third-party decompiled sources checked against pinned Git blobs; not execution of an authenticated Mojang client. Original 27-source reference bundle is unchanged. The owner log supplies independent observed failures.",
+  "bundle": {
+    "path": "bake-sources.json.gz",
+    "bytes": 16000,
+    "sha256": "8c98ac5027792341a25ac9ba06d602f6b1ff95cd654170fe0b30b16e83d202cb",
+    "uncompressed_bytes": 79326,
+    "uncompressed_sha256": "101c1cdc943a9b38fb1577af730bb6ca7ec44d0a3e36baa9f7fcb92394ad5a35"
+  },
+  "source_files": {
+    "com/mojang/blaze3d/platform/NativeImage.java": "bdaa2aa092f728f90c582967fe1773e608663152",
+    "com/mojang/blaze3d/platform/Transparency.java": "f3ddeb100008f0634493d01375dd2dadc9b3dcb1",
+    "net/minecraft/client/renderer/texture/SpriteContents.java": "2b2561e5463008f9dd7a7499fe8af8275e5abe14",
+    "net/minecraft/client/renderer/texture/atlas/SpriteResourceLoader.java": "0c04f687c39717fcd9c5ef2196af01039b35b910",
+    "net/minecraft/client/resources/metadata/animation/AnimationMetadataSection.java": "9a5110cd017f9269d5a8c310e6222652ff12a0c5",
+    "net/minecraft/client/resources/model/ModelBakery.java": "e118775f4f2bbf08ab9a4ddb51ca30c688bbd0dd",
+    "net/minecraft/client/resources/model/cuboid/CuboidFace.java": "f7b951e204b555307bea606fa5dfff2e2c8bff47",
+    "net/minecraft/client/resources/model/cuboid/FaceBakery.java": "49974e4441aa24e74bf04014b14872de87ffbbf3"
+  },
+  "reuse_runtime_bundle_sha256": "ef13f94453c040a9395e338e948b7d41e2d7148a3dbf8c555aeff35633690b06",
+  "log_fixture": "tests/fixtures/client-bake-runtime-26.3.json",
+  "log_fixture_sha256": "2516301119a3b2ef6f1208f92c8d715f9c95fa683da84e40313dce5681599584",
+  "rules": [
+    "FaceBakery uses explicit face UVs, otherwise defaultFaceUV; sort endpoints then divide by 16 using Java float32.",
+    "force_translucent=true returns TRANSLUCENT before SpriteContents.computeTransparency. This changes material classification, not UVs or pixels.",
+    "SpriteContents returns immediately for a globally opaque image or exactly full [0,0,1,1] UV bounds.",
+    "Otherwise compute floor(min*frameSize)/ceil(max*frameSize) with float32 multiplication; for animated sprites add each used frame offset in the original image.",
+    "NativeImage checks x0<0, y0<0, x1>imageWidth or y1>imageHeight and throws. Animation frame-local overshoot is not automatically an image bounds failure.",
+    "One throwing branch escapes RangeSelectItemModel and invalidates the entire ClientItem bake in ModelBakery; failures are not isolated to a single CMD.",
+    "A per-face material alias bypass is narrowly scoped to the reviewed failing faces; original out-of-range UV sampling remains a visual risk to test, not a claim of restored edge artwork."
+  ]
+}

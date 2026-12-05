@@ -1,0 +1,103 @@
+{
+  "all_supplied_files_are_candidates": false,
+  "both_files_are_candidates_for_further_review": false,
+  "both_plugin_files_supplied": false,
+  "documented_api_differences": [
+    "DisplayRenderer.Bone in R4.0.4 is not the R4.1.0 DisplayBone/BoneData type.",
+    "The old bone getModel() returns DataTracker<ItemStack>, not the modern Map<Integer,BoneData>.",
+    "R4.0.4 NMSHandler.getModelRendererParser is not R4.1.0 RenderParsers.registerModelParser.",
+    "R4.0.4 push/pollFullUpdate takes Player; R4.1.0 takes UUID. Neither polling nor mutation is invoked by this probe.",
+    "Current official main history reviewed here labels R4.0.4 then R4.1.0; no exact R4.0.6 snapshot was identified in that history. This is not a claim none exists elsewhere."
+  ],
+  "files": [],
+  "historical_target_preserved": "profiles/bedrock-geyser-full/target.json",
+  "limits": {
+    "api_match_does_not_authenticate_plugin": true,
+    "full_conversion_complete": false,
+    "native_client_tested": false,
+    "no_javadoc_bodies_vendored": true,
+    "no_plugin_classes_loaded_or_executed": true,
+    "no_premium_plugin_implementation_vendored": true,
+    "owner_commands_need_repeating": false,
+    "owner_reported_version_is_known": true,
+    "server_modified": false,
+    "shape_match_does_not_prove_semantics": true
+  },
+  "owner": {
+    "constraints": {
+      "binary_authenticity_or_runtime_compatibility_proven": false,
+      "do_not_request_blueprints_again": true,
+      "do_not_request_these_version_commands_again": true,
+      "full_conversion_complete": false,
+      "live_installation_authorized": false,
+      "server_modified": false
+    },
+    "evidence_kind": "normalized_owner_supplied_console_fields_not_direct_server_or_binary_inspection",
+    "geyser": {
+      "build_number": 1318,
+      "command": "geyser version",
+      "distribution_previously_reported": "Geyser-Spigot",
+      "git_branch": "master",
+      "git_commit_abbreviation": "dad26db",
+      "installed_jar_sha256": null,
+      "reference_commit_matching_abbreviation": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "reported_supported_bedrock_range": [
+        "26.40",
+        "26.66"
+      ],
+      "reported_supported_java_protocol": "26.3",
+      "requested_bedrock_client": "26.66",
+      "update_line": "No updates available.",
+      "version": "2.12.1-b1318",
+      "version_line": "This server is running Geyser version 2.12.1-b1318 (git-master-dad26db) (Java: 26.3, Bedrock: 26.40 - 26.66)"
+    },
+    "interpretation": {
+      "full_commit_is_resolved_from_reference_not_printed_in_owner_log": true,
+      "java_protocol_label_is_not_the_paper_server_version_or_jvm_version": true,
+      "legacy_target_json_preserved_for_deterministic_stage_reconstruction": true,
+      "no_updates_available_is_not_a_pack_or_plugin_integration_test": true,
+      "r4_1_0_javadocs_are_not_the_installed_modelengine_api_contract": true,
+      "reported_geyser_commit_prefix_matches_existing_source_pin": true,
+      "this_file_supersedes_unknown_build_fields_for_current_runtime_intake": true
+    },
+    "modelengine": {
+      "author_line": "Author: Ticxo",
+      "command": "version modelengine",
+      "installed_jar_sha256": null,
+      "major": 4,
+      "version": "R4.0.6",
+      "version_line": "ModelEngine version R4.0.6"
+    },
+    "schema": 1
+  },
+  "reference_sha256": "3e3613dc74418e86173512edfc0f6e09ab6274b820bff49c7cf84828140f18cb",
+  "release_gate": {
+    "bridge_bootstrap_or_transport_activated": false,
+    "full_conversion_complete": false,
+    "installed_binaries_authenticated": false,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "plugin_classes_loaded_or_jars_executed": false,
+    "registered_item_or_entity_instances": 0,
+    "server_modified": false
+  },
+  "result": "OWNER_RUNTIME_VERSION_AND_READ_ONLY_BINARY_QUALIFICATION_NOT_FULL_PORT",
+  "schema": 1,
+  "source_alignment": {
+    "bedrock_client_explicitly_registered": "26.66",
+    "bedrock_codec": "Bedrock_v2225",
+    "full_commit_was_printed_in_owner_console": false,
+    "geyser_build_number_reported": 1318,
+    "geyser_commit_abbreviation_reported": "dad26db",
+    "geyser_exact_version_reported": "2.12.1-b1318",
+    "geyser_java_label_is_supported_protocol_not_paper_or_jvm_version": true,
+    "installed_binary_hash_or_authenticity_verified": false,
+    "modelengine_exact_version_reported": "R4.0.6",
+    "owner_version_commands_need_repeating": false,
+    "paper_server_or_jvm_upgrade_inferred": false,
+    "reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "reported_commit_prefix_matches_reference": true,
+    "runtime_or_native_acceptance_proven": false
+  }
+}

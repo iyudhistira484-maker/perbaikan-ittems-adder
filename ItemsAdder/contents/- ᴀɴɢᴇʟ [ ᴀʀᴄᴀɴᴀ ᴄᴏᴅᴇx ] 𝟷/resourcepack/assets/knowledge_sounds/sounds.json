@@ -1,0 +1,14 @@
+{
+  "samus.mana_sphere": {
+    "category": "master",
+    "sounds": [
+      "knowledge/samus/mana_sphere"
+    ]
+  },
+  "samus.mana_stride": {
+    "category": "master",
+    "sounds": [
+      "knowledge/samus/mana_stride"
+    ]
+  }
+}

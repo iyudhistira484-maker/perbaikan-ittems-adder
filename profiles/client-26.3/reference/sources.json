@@ -1,0 +1,53 @@
+{
+  "version": "26.3",
+  "resource_format": [
+    97,
+    1
+  ],
+  "asset_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+  "asset_source": "https://github.com/misode/mcmeta/tree/79962f2b091fb6213b425b277a8725d737f3def8",
+  "upstream_tree_truncated": false,
+  "asset_file_index": "../../java-26.3/reference/vanilla-file-index.json",
+  "asset_file_index_sha256": "d674e9bb6f6850d09521ed294c10a86868f7c0c19f1e72eac1530fb844bdee4b",
+  "folders": {
+    "atlases": 12,
+    "blockstates": 1288,
+    "equipment": 45,
+    "font": 8,
+    "items": 1658,
+    "models": 4192,
+    "particles": 115
+  },
+  "bundle": {
+    "path": "vanilla-consumers.json.gz",
+    "bytes": 168742,
+    "sha256": "f201544c021551fdf3c13af3505aa22e9a10b4adcf6be4c0d3574f0dba060453",
+    "uncompressed_bytes": 1496911,
+    "uncompressed_sha256": "9bb244caaf2babb05d1d0b5c00ee03b6e4b23eb588d579533eb578762ef3df17"
+  },
+  "runtime_bundle": {
+    "path": "runtime-sources.json.gz",
+    "bytes": 34005,
+    "sha256": "ef13f94453c040a9395e338e948b7d41e2d7148a3dbf8c555aeff35633690b06",
+    "uncompressed_bytes": 219705,
+    "uncompressed_sha256": "ada6576b017694a8e7f196feb9d86721ea46f5d4f464cb6f119b3df6c03ab7ae"
+  },
+  "runtime_commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+  "runtime_source": "https://github.com/0khs/minecraft_source_26.3/tree/74720c2890f22942b72d7d84958eff1b3f72b95b",
+  "runtime_notice": "Third-party decompilation, not an authenticated Mojang client JAR or actual runtime execution. Atlas/material semantics are checked against these pinned sources, not assumed unchanged from 1.21.11.",
+  "old_asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "atlas_transitions_sha256": "cb891550c5da01413a25aa409931580a2eb1da31281b585ac927460bee85cb7a",
+  "block_properties_sha256": "ea5f33e096e21cd810333e75112f45ff56b4c71971f93eb72d9ce3e306f32529",
+  "summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+  "summary_blocks_git_blob": "39eb413d4d50758eaff1a494fae8e0300ae3a1dd",
+  "version_git_blob": "22fccb8578f198c173946d6c80d40e376b93d1a5",
+  "notice": "Small extracted JSON references and eight unchanged legacy vanilla rabbit images only. The full vanilla game/assets are not included in the client ZIP.",
+  "reuse_from_client_1_21_11": {
+    "asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+    "bundle_sha256": "d8e81b14282d8e1f6743f1db61ec9865c9494eff0d23271404d562c1f50b6c6f",
+    "paths": 6083,
+    "new_or_changed_bodies": 1235,
+    "target_git_blob_map_sha256": "db08c461577fd6e8b996554c1ea5c38635fb968b0b31d0bcab9837262862c0b5",
+    "notice": "These bodies were compared against the complete target Git tree and are byte-identical. Use the pinned old bundle for storage only; target coverage/atlas/material semantics remain 26.3-specific."
+  }
+}

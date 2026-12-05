@@ -1,0 +1,42 @@
+{
+  "operation": "pterodactyl_readonly_pack_recovery",
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "local_verification": {
+    "unittest_total": 178,
+    "automation_tests": 36,
+    "all_tests_passed": true,
+    "compileall_passed": true,
+    "workflow_yaml_parsed": true,
+    "workflow_branch_path_permission_guards_checked": true,
+    "actionlint_executed": false,
+    "actionlint_notice": "Optional binary download was blocked at the GitHub release asset host. YAML parsing and regression tests are not a substitute for a real Actions run.",
+    "panel_test_transport": "synthetic mocked responses only"
+  },
+  "initial_request_enabled": false,
+  "github_actions_bootstrap": {
+    "tested": true,
+    "run_id": 47166361464,
+    "url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464",
+    "head_sha": "5a7f5f0e827e223264ef8f49b2882bd3cadfe2c4",
+    "conclusion": "success",
+    "validate_job": "success",
+    "recover_job": "skipped",
+    "annotations": 0,
+    "runtime": "Node 24 pinned checkout/upload actions",
+    "notice": "Observed push-triggered validation on the session branch. The request remained disabled, so no environment Secrets, panel connection, artifact upload or server operation was exercised. Later private-key directory changes were rechecked in the full local 178-test suite."
+  },
+  "github_actions_settings_access": "HTTP 403 Resource not accessible by integration; owner must configure the environment and Secrets in GitHub UI",
+  "panel_credentials_configured_by_agent": false,
+  "live_panel_access_tested": false,
+  "actual_user_pack_downloaded": false,
+  "actual_user_pack_patched": false,
+  "actions_artifact_download_to_arena_tested": false,
+  "minecraft_client_tested": false,
+  "server_files_modified": false,
+  "external_host_updated": false,
+  "artifact_privacy": "Only RSA-OAEP/AES-256-GCM ciphertext is uploaded; per-request private keys stay outside Git. Plaintext packs are not published to this public repository.",
+  "legacy_delivery_sha256": "32a8692b53c2d8e2e8e00b59710701afeee4f6d1ef04626e7515c58157d89ffa",
+  "modern_delivery_sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+  "server_deliverables_unchanged": true,
+  "modern_texture_audit_still_failed": true
+}

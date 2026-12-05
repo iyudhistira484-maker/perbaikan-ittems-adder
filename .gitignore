@@ -1,0 +1,10 @@
+.venv/
+.cache/
+.local/
+.private-pack-keys/
+__pycache__/
+*.pyc
+build/
+ItemsAdder/storage/
+ItemsAdder/output/
+ItemsAdder/resource_pack/

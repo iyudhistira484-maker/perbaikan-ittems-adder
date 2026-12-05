@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "evidence_kind": "normalized_owner_supplied_console_fields_not_direct_server_or_binary_inspection",
+  "modelengine": {
+    "command": "version modelengine",
+    "version_line": "ModelEngine version R4.0.6",
+    "author_line": "Author: Ticxo",
+    "version": "R4.0.6",
+    "major": 4,
+    "installed_jar_sha256": null
+  },
+  "geyser": {
+    "command": "geyser version",
+    "version_line": "This server is running Geyser version 2.12.1-b1318 (git-master-dad26db) (Java: 26.3, Bedrock: 26.40 - 26.66)",
+    "update_line": "No updates available.",
+    "distribution_previously_reported": "Geyser-Spigot",
+    "version": "2.12.1-b1318",
+    "build_number": 1318,
+    "git_branch": "master",
+    "git_commit_abbreviation": "dad26db",
+    "reported_supported_java_protocol": "26.3",
+    "reported_supported_bedrock_range": [
+      "26.40",
+      "26.66"
+    ],
+    "requested_bedrock_client": "26.66",
+    "reference_commit_matching_abbreviation": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_sha256": null
+  },
+  "interpretation": {
+    "reported_geyser_commit_prefix_matches_existing_source_pin": true,
+    "full_commit_is_resolved_from_reference_not_printed_in_owner_log": true,
+    "java_protocol_label_is_not_the_paper_server_version_or_jvm_version": true,
+    "no_updates_available_is_not_a_pack_or_plugin_integration_test": true,
+    "r4_1_0_javadocs_are_not_the_installed_modelengine_api_contract": true,
+    "legacy_target_json_preserved_for_deterministic_stage_reconstruction": true,
+    "this_file_supersedes_unknown_build_fields_for_current_runtime_intake": true
+  },
+  "constraints": {
+    "do_not_request_these_version_commands_again": true,
+    "do_not_request_blueprints_again": true,
+    "live_installation_authorized": false,
+    "server_modified": false,
+    "full_conversion_complete": false,
+    "binary_authenticity_or_runtime_compatibility_proven": false
+  }
+}

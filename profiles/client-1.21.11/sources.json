@@ -1,0 +1,476 @@
+{
+  "target_client": "1.21.11",
+  "resource_format": [
+    75,
+    0
+  ],
+  "vanilla_asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "vanilla_summary_commit": "c976eb3b2cfcb9f205171527dec46b266afa3ac9",
+  "input_main_commit": "b45b22f842af273a1cfc1f1c075b1c988f3aa573",
+  "input_git_blob": "e0f46c3f3ed9d63862f5dfb79edf78e55e1b2679",
+  "input_sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6",
+  "files": {
+    "assets/minecraft/atlases/blocks.json": {
+      "sha256": "7c93dfd14ef15f0cd63460e8b3d47c222ff46b63f1920afc01c3acf8d3a3c8b2",
+      "github_blob": "541ce56ad0b09f258963dd2bf3e3cb6e786d2d79",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/atlases/blocks.json"
+    },
+    "assets/minecraft/atlases/items.json": {
+      "sha256": "f32b62a4e3d2ff1d816cfb17a01453656e6b3493888587098b120da70ded2665",
+      "github_blob": "811935d8d6ac2ae1030c221ee74153dc52eec5bd",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/atlases/items.json"
+    },
+    "assets/minecraft/items/bow.json": {
+      "sha256": "65ccad786a7bc1cb9b781b2cc134663903e8c266b37d8e4d75fba020ef47ac37",
+      "github_blob": "fa7071ce572eca23c94bf47013b428af4bed5ea9",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/bow.json"
+    },
+    "assets/minecraft/items/coal.json": {
+      "sha256": "fe851bc3686f9b328a878ae24a956a5d4115b9479aa8cfec7d3a6d2d67fcd82f",
+      "github_blob": "0566981fcc176ff900fb949480cf40589bf47f4a",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/coal.json"
+    },
+    "assets/minecraft/items/diamond_axe.json": {
+      "sha256": "0e9e8940306c98e73b08d53de152a73aacf8de4b87f92513e0b95f43645fbfe8",
+      "github_blob": "9778518101929e1e305c42aee7f2263e275ecc05",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/diamond_axe.json"
+    },
+    "assets/minecraft/items/diamond_hoe.json": {
+      "sha256": "b723e9dfd393c3b512496db88c397c5f203d6eef76bf641c1ba4054c6e47e16d",
+      "github_blob": "e870e0233c3e1785c20965a704efb248d3ad81ac",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/diamond_hoe.json"
+    },
+    "assets/minecraft/items/diamond_pickaxe.json": {
+      "sha256": "c5c40f096ba6753772f62e397038dcd3f00b6fbbb006955cce858d627b360f7d",
+      "github_blob": "bb25d0e692c3f36d5854020643a8ab23715b8525",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/diamond_pickaxe.json"
+    },
+    "assets/minecraft/items/diamond_shovel.json": {
+      "sha256": "d70695ee9e4f21f3d8a4e57265b765baf397f8bd48227be606338381ae5e5ed8",
+      "github_blob": "8a66cef5ee9317fbff719f2f14d3e99c980ce0c1",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/diamond_shovel.json"
+    },
+    "assets/minecraft/items/diamond_sword.json": {
+      "sha256": "0e5650c133d002c7d13d576d218e92993a88c9c0eeaebe98f2b1c3bc7a0ad33a",
+      "github_blob": "feaff1754287afabfb1ca969a6d443365b826295",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/diamond_sword.json"
+    },
+    "assets/minecraft/items/feather.json": {
+      "sha256": "e4ec68e3f080161441881128d486d4403feb3c9a16787d86ac96bae4f05696e1",
+      "github_blob": "809e75b90ce1c85cb839c5bd1965e93cf3af6498",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/feather.json"
+    },
+    "assets/minecraft/items/fishing_rod.json": {
+      "sha256": "3cc22d0623167e01bc89625b365e9614d3d17192250ad881e94e01f79c8318e7",
+      "github_blob": "e22968886149e927213936b1e004b57dbb66fe9d",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/fishing_rod.json"
+    },
+    "assets/minecraft/items/golden_apple.json": {
+      "sha256": "3203b5e2a606cc0eb5be256b0b845656517ee813bd019f1d12ca79a2e733c1b5",
+      "github_blob": "1cab81edb0cbaf2c4a0c0d2a52cfba95eeef9d73",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/golden_apple.json"
+    },
+    "assets/minecraft/items/iron_axe.json": {
+      "sha256": "cc2800afa8ed988b1a8d91bd6896ea299d80136de4ff23f10395878bc479b308",
+      "github_blob": "3cd80d73362b890e30c5996a3a1093dd73c16f40",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/iron_axe.json"
+    },
+    "assets/minecraft/items/iron_hoe.json": {
+      "sha256": "89f511ac28863984c606e38f8d096a1eb8461764ca77228af770331009f482eb",
+      "github_blob": "fdc1b4606e9b2390e5de96ea366b61be7e703d98",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/iron_hoe.json"
+    },
+    "assets/minecraft/items/iron_pickaxe.json": {
+      "sha256": "e621d430896bbe1e393939bb0c7ea8aa7c435e8a3e0433ef5043ab5d7d61ac77",
+      "github_blob": "5a3f0d1b2b22f674e5c34c15b018c4483d473564",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/iron_pickaxe.json"
+    },
+    "assets/minecraft/items/iron_shovel.json": {
+      "sha256": "6ffda6231cbaf0e3f293c64a07a74955a0d8fedf460814ad51f7085c20388c5c",
+      "github_blob": "3ff9689a9d130d7b716878b91f00fdff0641745d",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/iron_shovel.json"
+    },
+    "assets/minecraft/items/iron_sword.json": {
+      "sha256": "085a0ac3c58302e05d966a2c9775e5bce759440d557493962a422741b5252d4a",
+      "github_blob": "1bf4bb7dfcb0d5d178b75102b8ba4e700e66dafd",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/iron_sword.json"
+    },
+    "assets/minecraft/items/leather_boots.json": {
+      "sha256": "e964a4e28601af4ec937590c651fc7a17f4ea7383efec06eb8699873a9e3733e",
+      "github_blob": "856efcaf673be080e14b3af0c591511a14674193",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/leather_boots.json"
+    },
+    "assets/minecraft/items/leather_chestplate.json": {
+      "sha256": "504bb56ade4c69b31c543b085be8793f3d5a732fc913f4d1f38abeab6c974662",
+      "github_blob": "178794777894da49b7ac2bad9d901d4138bc1000",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/leather_chestplate.json"
+    },
+    "assets/minecraft/items/leather_helmet.json": {
+      "sha256": "c730a2271b4ddd5511beba69fb8a307c26753618c2e65e6236761d7b0f73958b",
+      "github_blob": "feecbc7ed344d06165e8ded35c29f289c743e225",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/leather_helmet.json"
+    },
+    "assets/minecraft/items/leather_horse_armor.json": {
+      "sha256": "516df7d949c1a5aac61a6294154e5a618928aa04c2bfc1c59dfaa6f66608ce40",
+      "github_blob": "fff10050b272b7dd198bff0b94f78b65a5e61f89",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/leather_horse_armor.json"
+    },
+    "assets/minecraft/items/leather_leggings.json": {
+      "sha256": "af6589a10d7f8d0b92dfb051712b04afdf2b0254beb76d42b3605ff3e1c4d974",
+      "github_blob": "aea8bce84a2c5b1adde05fb0d917b4b42f9bf4b5",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/leather_leggings.json"
+    },
+    "assets/minecraft/items/netherite_axe.json": {
+      "sha256": "aeaaef47a063cb60b1339a1a1afcb7a550d575cddaf57968b871566f61fea839",
+      "github_blob": "02f455656687c133931cf4f9b9a93562e86e0dda",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/netherite_axe.json"
+    },
+    "assets/minecraft/items/paper.json": {
+      "sha256": "1b6a203d867910a9f6e46c88d0e2a4881f1de447333c3d8820983e09b2ba19dd",
+      "github_blob": "981714c02d767ff8329041b363b40eeb63fd7d0f",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/paper.json"
+    },
+    "assets/minecraft/items/player_head.json": {
+      "sha256": "502246ebe563353d043252c0921cacffaec5e02171f2e67cac3059ddacd0db4b",
+      "github_blob": "51896d5c2fdda0b2475f2bbb55f07bd2211d0231",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/player_head.json"
+    },
+    "assets/minecraft/items/potion.json": {
+      "sha256": "c7ea676844284e8de584d0a3231d72df530fca4dd44404f55be32984be2377b0",
+      "github_blob": "3f0b2e3419fa9f253ded4c2a320c1686468301c1",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/potion.json"
+    },
+    "assets/minecraft/items/sea_lantern.json": {
+      "sha256": "c40ce4def0bf25f8f5aae5c9be869d950693375ccd08e850fdace21b97dd360d",
+      "github_blob": "33663f597e2fe432a4b4d0fd0cbf6320ddc6bc83",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/sea_lantern.json"
+    },
+    "assets/minecraft/items/shield.json": {
+      "sha256": "adb95037386ce098f028690a5705aa26ccf1f753f1078c30f03a5774bd3902b6",
+      "github_blob": "f6bc4b3e075159826fdb252802059fa865d6052f",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/shield.json"
+    },
+    "assets/minecraft/items/skeleton_skull.json": {
+      "sha256": "0e60b0d4f9f3baa3e4dbe44bd6c2cc9afbf8e36723e36ae9aa54d8fdef85b712",
+      "github_blob": "68cf144eed98ffef1d5d69aebe90f2979a3e978b",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/skeleton_skull.json"
+    },
+    "assets/minecraft/items/stick.json": {
+      "sha256": "d60093f91e4ed794ea33bae91b1f946844d5a4e257cd4e33b6970e4d02ec3ddd",
+      "github_blob": "d2e5fd07e822c138b3ef549e4fec3b6f8dec034f",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/stick.json"
+    },
+    "assets/minecraft/items/stone_sword.json": {
+      "sha256": "d9c41687f519a15f67d208135095f388ce5828d23b7555d8417442d25c95b2af",
+      "github_blob": "7213642efb16dee50140486dc4a1db1268135311",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/stone_sword.json"
+    },
+    "assets/minecraft/items/wooden_sword.json": {
+      "sha256": "c2d56d041569cc88580a4b10420c878f7f6195a8e2d83ef5c833474cb34282eb",
+      "github_blob": "aacc2b94315fa0639175369e206c1300f3501628",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/items/wooden_sword.json"
+    },
+    "assets/minecraft/models/block/block.json": {
+      "sha256": "212df16c5aa3e6aef3f4d3e080532d28a86cf9b2071618e4ca587ee9ef3c6d09",
+      "github_blob": "f9c72559950abcb186b8e3959e135c0f2d542bdf",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/block.json"
+    },
+    "assets/minecraft/models/block/cube.json": {
+      "sha256": "3e4aacd02e816aeba38f83076596e18ded4cf49c01e17c62d1fce79850ffb84e",
+      "github_blob": "1b9780b479aee527f79bde950656b82f1524128b",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/cube.json"
+    },
+    "assets/minecraft/models/block/cube_all.json": {
+      "sha256": "be3205d629ffb9e03834c3d1d083f8a2c62e9f9ae80820755129408634e9144a",
+      "github_blob": "fa2f9e776173224b2b523b8b537c695b921267f6",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/cube_all.json"
+    },
+    "assets/minecraft/models/block/sea_lantern.json": {
+      "sha256": "147925c1ef7c7fea3bc88806068e53395f742f519cdb9680f4eefe2eee98252f",
+      "github_blob": "f7602b29dd068d3fecd45d347d2ba06fc943a674",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/block/sea_lantern.json"
+    },
+    "assets/minecraft/models/item/bow_pulling_0.json": {
+      "sha256": "c94039aaa064f46877137f0e615c5d776a295745f89701c4eee28b743eef1161",
+      "github_blob": "06526481136c2e82bc8a8cada9649b9c785cefaf",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/bow_pulling_0.json"
+    },
+    "assets/minecraft/models/item/bow_pulling_1.json": {
+      "sha256": "4498fcdd9e522d18f1fa808f80d7c7f0743d0b1ade02333901620cc35f0cfcb8",
+      "github_blob": "bc1f9778fc8f102f319659df3b58930c39ef6a66",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/bow_pulling_1.json"
+    },
+    "assets/minecraft/models/item/bow_pulling_2.json": {
+      "sha256": "298f179aa724b5b7e171b2385688873770e6cfad812dbab1acb718f1ab33a652",
+      "github_blob": "cec87c74ecd23adcf279b8875d55efb990cde1c0",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/bow_pulling_2.json"
+    },
+    "assets/minecraft/models/item/fishing_rod_cast.json": {
+      "sha256": "0c1f80a2200c05785662e6b431d77d0f411626fb639eb15cdfea0f08f2f989a0",
+      "github_blob": "63190afc7a77e3bd89620c836f72566fbf1dfb02",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/fishing_rod_cast.json"
+    },
+    "assets/minecraft/models/item/generated.json": {
+      "sha256": "63190611202e75ad7b812bc9a4b31bd53f3e186895d7b53e5e280b0d1e30a67a",
+      "github_blob": "89aa79e9508eb32395eb85dce141b1b149d685b5",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/generated.json"
+    },
+    "assets/minecraft/models/item/handheld.json": {
+      "sha256": "8fe990d1c011429e27df2d49d35cf8571946370eac8d0fb7497aacede4ff20f5",
+      "github_blob": "51ea90fc54f2cb3169c0eae496e7548432640b95",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/handheld.json"
+    },
+    "assets/minecraft/models/item/handheld_rod.json": {
+      "sha256": "4f44d555f79f56fd394666e02aab9007cc9517f07d44322300c1b76a9e5013c4",
+      "github_blob": "de794a4ad67fa22d3fb5c80684774b23c073bf4d",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/handheld_rod.json"
+    },
+    "assets/minecraft/models/item/leather_boots_amethyst_trim.json": {
+      "sha256": "77410f1233ddb8d5e136d2b215f252ab8fd4cadcbbad9d6c479ffc12e2bae914",
+      "github_blob": "2b6f4a7e5b12bc5f8e261640bb3fed0b69e870b1",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_amethyst_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_copper_trim.json": {
+      "sha256": "1aa6284d3f8a9448f473319c51b47049f65b0c99f5d905a44925b64d973afaf2",
+      "github_blob": "e6a7f7c87d4b962c8fc77037ce4cb43955c46f54",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_copper_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_diamond_trim.json": {
+      "sha256": "f2c47895398df1f15bd914f8b2b16b4ca874a001fa79781aa9f27ded4810d557",
+      "github_blob": "07dc69b0f8236ef2258c1bea69ac4bed52f52903",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_diamond_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_emerald_trim.json": {
+      "sha256": "6e42b918b3be2f3280bff60d69d87460da1be043dd6639da8bac4a6829ce8fac",
+      "github_blob": "9ebfe59ed2447464240aa2a152a08726971a194d",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_emerald_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_gold_trim.json": {
+      "sha256": "9a71109a713450499646f5ca7aba0f9e57baf661648ddd53e2de1f0177cdbb67",
+      "github_blob": "e17c9a74b491593478288a85b6bf02f250f243b2",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_gold_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_iron_trim.json": {
+      "sha256": "7d991c15bf05d04c87b5ffdd1c87f6b5dc0aa41fb1eb52db1e1356ebb8def5d7",
+      "github_blob": "196913b606d28ca4f0d7203a90dcdd1b8245561d",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_iron_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_lapis_trim.json": {
+      "sha256": "1eb2031e7463a9d80fede2d1b109082d4f90969a1e794acce6e91b50135e8066",
+      "github_blob": "8c5b3bdd5fbee01b085ed6d1cc06987784c08361",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_lapis_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_netherite_trim.json": {
+      "sha256": "085e7cccde4120abc8d43dc63f9411125fba073d24644246be86e391db1a79b5",
+      "github_blob": "254a56366297c4c1ea1c5461cb649c1d7a71f312",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_netherite_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_quartz_trim.json": {
+      "sha256": "dd2c099e4722c34db0a6b956485fd5194b4fdc090e86aef0aa5bb690cf85bfdd",
+      "github_blob": "5d056ad764877b9a012c1e1e8a08b54c4c2d7f31",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_quartz_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_redstone_trim.json": {
+      "sha256": "5d26f798123c0230084768d39911a5e9a258a725d2f93f39da7d85486224d80b",
+      "github_blob": "c85de7a418af9271b6ce9ba2cbcbe8b70814a4e5",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_redstone_trim.json"
+    },
+    "assets/minecraft/models/item/leather_boots_resin_trim.json": {
+      "sha256": "add678fecec4a639e2596a1b3519caa9961d1336ccdf4d667fc7efe335a73873",
+      "github_blob": "43fcb574c91e301c3bc34e638ab5ffba9ffeb639",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_boots_resin_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_amethyst_trim.json": {
+      "sha256": "fcce61d01340fabfd00fab2c1471b01b58bca12fe7c86cfe3e88687862641ae3",
+      "github_blob": "b615e9476c5c3f26555416b3387e96c839cc9a71",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_amethyst_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_copper_trim.json": {
+      "sha256": "9ced547a0a9916203dc301e7c0270c4648cca096a636298178e7851dcb481aa5",
+      "github_blob": "cccfd3c0a0f92fdca9821027a34d66888a21af25",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_copper_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_diamond_trim.json": {
+      "sha256": "af8d48b49a9226d5b7018204b80d874b02822cb4cdaa3dc4a60acf07c320bd74",
+      "github_blob": "660d6665a304af138f375aaf018c655af7f489e0",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_diamond_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_emerald_trim.json": {
+      "sha256": "c65264817045a4349db4d4facfdce4f09cbd4d6fe9a5545a66b38d62ef880514",
+      "github_blob": "38ab18ae74c45423dd9a25f2fc98e4298f4a4160",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_emerald_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_gold_trim.json": {
+      "sha256": "87ffc928b6fd7e0a7f37eb43c6fc688b8723c9d4d90092a6cfee39b3f167528e",
+      "github_blob": "7dd884934e86c3b188bf6825d3c43b9cd9673ed8",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_gold_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_iron_trim.json": {
+      "sha256": "37b4d9203a6cbd9e40aee80e4fc0b50657337dc1d5f66c2d07d694fabf90093e",
+      "github_blob": "9b6fcf497d63ecadc90d12512ea3f7083b93c2ca",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_iron_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_lapis_trim.json": {
+      "sha256": "28a515245f91863c3f82c6d5ba3706f660afe50da156db204df5eb5d3d5470ab",
+      "github_blob": "343d68283be6f9b484bab5dc36210ae0883bb1f6",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_lapis_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_netherite_trim.json": {
+      "sha256": "4cd27552d8f670a1da6498c515cefa6f7dcbbec044a8c24a274eb69d940808a7",
+      "github_blob": "a95532ca91bb14341d12f58ce5d2b5094ce84521",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_netherite_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_quartz_trim.json": {
+      "sha256": "6cd5cb55364ad52d86efc24e9fc6567ae7f7f44aa5560987d8f227b8d0f80d61",
+      "github_blob": "319aa447395a95ac3f4609ce6005e41fa396ad42",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_quartz_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_redstone_trim.json": {
+      "sha256": "4ed3228e15ffe03cde7fc4cd41712265757ec14426ba7515a0ecf7ec7500ab36",
+      "github_blob": "cb2008c1a5c00008113dba884b1f97e858cc6fb2",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_redstone_trim.json"
+    },
+    "assets/minecraft/models/item/leather_chestplate_resin_trim.json": {
+      "sha256": "2df23952af870ead60ae99aada2f657903fe8b2196327b51cec9b3045c3e4b9b",
+      "github_blob": "41205308d4e285f57cdde703a6f28488e79b496b",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_chestplate_resin_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_amethyst_trim.json": {
+      "sha256": "8b4ac3225cd2d09a0f5f4e03a90261859964467944f5e5f90b464ab12230ca4c",
+      "github_blob": "6f4df1bbe748adf42b0e3ae379638165381fc380",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_amethyst_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_copper_trim.json": {
+      "sha256": "274db03d14f7f20e4f18c945b7c21c370dc12e765de68560b3a9f53f31391a08",
+      "github_blob": "2c1275a89f6bf2bf8baaf2ba6f9fdf74e34daa9e",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_copper_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_diamond_trim.json": {
+      "sha256": "f2f8ead24da75c74daf4c5e75f3a68badd631a01a832bde49dde57d3500089dc",
+      "github_blob": "315eb0deca10115ec2b9545b3ae5432e1f8a378c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_diamond_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_emerald_trim.json": {
+      "sha256": "e25d21391e6853b35e724daff5392312635ee9870c80a1f9180c9b1ea76d54cc",
+      "github_blob": "0167efb8619ed7f6523e3ef9df12c50fb9cd5731",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_emerald_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_gold_trim.json": {
+      "sha256": "a0f45ac2cefed0a2af5554ff4c0b7783e4ac9027ba57ec8cd5bbabdc0a65fea4",
+      "github_blob": "0e8c4560c7eae4e0bf57d3658001f0574fdc4715",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_gold_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_iron_trim.json": {
+      "sha256": "e250c5aad6d51eef0f31e0e738a2e122e189297372ec81b35d5bf121a5b0a2fa",
+      "github_blob": "7b1b8b853cd06efc5657fb9fc2df46eb4f7f65dc",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_iron_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_lapis_trim.json": {
+      "sha256": "11e03abda6c7a2ec2339a6901d1a904ece684666aca8b561a0884ffc2ee64668",
+      "github_blob": "555c282864101fa77f1991a60c3bfe08b975b0f7",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_lapis_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_netherite_trim.json": {
+      "sha256": "7200e832bcd8816ff6c3372a708f02719273d3af494f312891bc8fef37ea5a67",
+      "github_blob": "9e3ddb7db86ee4550b3df357f50bda51e1c54394",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_netherite_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_quartz_trim.json": {
+      "sha256": "37af11febcd86b33afb18f6e27d2949017c5799688e091cb14b7346a949a74aa",
+      "github_blob": "63fe5bc15370f55d31aa5f7c6bb55cd2568b09eb",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_quartz_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_redstone_trim.json": {
+      "sha256": "65423d5560abdd207f4ea83fd04aff164902a7e529c499cb80dd3a769fba4a37",
+      "github_blob": "df044830753a048dc4244b007fde4d576e990ee1",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_redstone_trim.json"
+    },
+    "assets/minecraft/models/item/leather_helmet_resin_trim.json": {
+      "sha256": "9402840d69e625e826202e080ea5037b714a1ae9d02f49ad4ebde5853f5e20ee",
+      "github_blob": "1812bdd3a93e8f8f8feacea7ff109ede5805b5f3",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_helmet_resin_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_amethyst_trim.json": {
+      "sha256": "dbf06dc0fb9fb61a1ed8a5e61274356867a267f8d55d57ecbf5a12571da1af45",
+      "github_blob": "331e2096c2241c1e2c6f72a993d08ff010728eac",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_amethyst_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_copper_trim.json": {
+      "sha256": "869163706ef1c5f5085f40a9682cc69abb2d5a7d77eb7faed87c8c81a84eb071",
+      "github_blob": "cc6a39454a9dce89b67781914efffb1418be633c",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_copper_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_diamond_trim.json": {
+      "sha256": "f85161c8440fd05f09e696687ba58c92b82d7993df323beca6fb25404f6e2865",
+      "github_blob": "9a5313eae768b4ce1cdcfefc6591d5cd1bf3a8a9",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_diamond_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_emerald_trim.json": {
+      "sha256": "ed0ce2042316d5b5815fe15bd95962535cb5099f89bbb017d89277485912dbae",
+      "github_blob": "71156943abc1d339d2f00192a1cd184c81c89a31",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_emerald_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_gold_trim.json": {
+      "sha256": "a993a5c62c8d4c3139f8662ac7855f438b495b84059af407623f8df47ab0e2de",
+      "github_blob": "528c94e7ad4c0f5313fad7a9fc1a28127ef504bd",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_gold_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_iron_trim.json": {
+      "sha256": "0240f8a47a1452b115876a3deebf961e22ac7069b01d26b2180b28fec5436c3c",
+      "github_blob": "3e9d66348c38f3eafd774d5c3361d5e92f2d56e7",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_iron_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_lapis_trim.json": {
+      "sha256": "8a33054000307c695d0cbc72d65f099fc9f03dfd39d75f6c4fedc82c1ec09aa9",
+      "github_blob": "6858077cd77e333a7e8cd84bacdbc56d60ce4142",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_lapis_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_netherite_trim.json": {
+      "sha256": "b995f0462768a1c43fa58d9827864b78ce978e2da9095162ff198f3129bd2425",
+      "github_blob": "abf3b6157ec041fd6606ecf5da59e87b0929e652",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_netherite_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_quartz_trim.json": {
+      "sha256": "83796a58df6bcb5d402afe51e2ea3624d35976f019e6147f1789a2aa121919d3",
+      "github_blob": "29b21d50cb01f1656cb30fd5f0153a7ecc7c7534",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_quartz_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_redstone_trim.json": {
+      "sha256": "005f84c9d38ec6ddbe3242c0171eccf2d339b5b9ee3e9a8d5cab4de3135a198c",
+      "github_blob": "9b35d59f162ebe6c1868c22640a2cc25aa867f13",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_redstone_trim.json"
+    },
+    "assets/minecraft/models/item/leather_leggings_resin_trim.json": {
+      "sha256": "a6483af1d244ac437dd88d8b6680780dbe87ed51341649298629d58d34956c1f",
+      "github_blob": "73cde2c439212d27df5e368b5e231c2c096c07db",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/leather_leggings_resin_trim.json"
+    },
+    "assets/minecraft/models/item/shield.json": {
+      "sha256": "caea85f4f1a5eb0e53517ea26e80e79232323c168c302d0bc7a902fc18927f58",
+      "github_blob": "b9f7510355ae6e87e4f79c051fa68a66c0ed0e90",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/shield.json"
+    },
+    "assets/minecraft/models/item/shield_blocking.json": {
+      "sha256": "b00651b7f88a606db7017283de7b4fee76331a7c7a070f2f2428888d434fbc5b",
+      "github_blob": "c688ef03e3cba747d9669dce35f89a8dcd851e09",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/shield_blocking.json"
+    },
+    "assets/minecraft/models/item/template_skull.json": {
+      "sha256": "cd9a42a9a400876f1ca55e3caef2b20aea01710d761941c0eb7a2e64475ea224",
+      "github_blob": "51c71244c2daa228c419a5f35aba762a3470bbec",
+      "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/models/item/template_skull.json"
+    },
+    "legacy-override-fixture.json": {
+      "sha256": "ea7484349606120e6a616663b5ca1faa7c582c4e81e2b40a84bb576af1f28d58",
+      "source": "Exact JSON override tables and builtin/entity paths extracted from the owner-supplied generated ZIP; no artwork."
+    },
+    "vanilla-file-index.json": {
+      "sha256": "9feafd1d86644e7edaa3d469b835937a10e0db5c762e539c50124678ab85ea4e",
+      "source": "Derived assets-only file index of the complete c5b876288e0df01b5cd5798434b066ab97eff88c Git tree; truncated=false."
+    },
+    "version.json": {
+      "sha256": "be02c05f3cce0e39a4ae855c01b3dda2f572078d575f4b6b2fd824cc8a137d62",
+      "url": "https://github.com/misode/mcmeta/blob/c976eb3b2cfcb9f205171527dec46b266afa3ac9/version.json"
+    }
+  }
+}

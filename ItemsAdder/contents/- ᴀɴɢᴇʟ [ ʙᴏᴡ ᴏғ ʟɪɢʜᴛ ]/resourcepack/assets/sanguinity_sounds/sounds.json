@@ -1,0 +1,26 @@
+{
+  "brutal.light_shot": {
+    "category": "master",
+    "sounds": [
+      "sanguinity:brutal/sanguinity/sanguinity_light_shot"
+    ]
+  },
+  "brutal.back_dash": {
+    "category": "master",
+    "sounds": [
+      "sanguinity:brutal/sanguinity/sanguinity_back_dash"
+    ]
+  },
+  "brutal.charge_explode": {
+    "category": "master",
+    "sounds": [
+      "sanguinity:brutal/sanguinity/sanguinity_charge_of_light_explode"
+    ]
+  },
+  "brutal.light_hole": {
+    "category": "master",
+    "sounds": [
+      "sanguinity:brutal/sanguinity/sanguinity_light_hole"
+    ]
+  }
+}

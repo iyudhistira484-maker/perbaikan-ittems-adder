@@ -1,0 +1,144 @@
+{
+  "math_source_bundle": {
+    "bytes": 661438,
+    "commit": "c3dd86042d17773622c940f9175a4ccdc6093e35",
+    "file": "display-math-sources.json.gz",
+    "files": 90,
+    "license": "MIT",
+    "purpose": "Compile original reference arithmetic for numerical tests; not an assertion about installed JOML. No library dependency is packaged.",
+    "repository": "JOML-CI/JOML",
+    "sha256": "4029f4e5dbc631a44dc8355992f8b24fb83a0cccc2dca72f23ce37f684d8137c",
+    "version": "1.10.8"
+  },
+  "modelengine4_api_contract_sha256": "51c7b4dd9fc8670ae3c11f262886dc5c80ce162400b0b403f6e4123581cb5f83",
+  "native_contract": {
+    "accepted_item_display_contexts": [
+      "NONE",
+      "FIXED"
+    ],
+    "actor_identifier_prefix": "ia_port:me4_",
+    "coordinate_policy": "Native centered mesh=(8-x,y-8,z-8). Display-local translation maps to (-16*x,16*y,16*z); each Java XYZ factor maps to native declared single-axis (-x,-y,+z).",
+    "effective_scale_limit": 16.0,
+    "euler_degrees_limit": 180.0,
+    "float_properties": [
+      "dp_px",
+      "dp_py",
+      "dp_pz",
+      "dp_lx",
+      "dp_ly",
+      "dp_lz",
+      "dp_sx",
+      "dp_sy",
+      "dp_sz",
+      "dp_rx",
+      "dp_ry",
+      "dp_rz"
+    ],
+    "hierarchy": [
+      "ia_dp_position",
+      "ia_dp_lx",
+      "ia_dp_ly",
+      "ia_dp_lz",
+      "ia_dp_scale",
+      "ia_dp_rx",
+      "ia_dp_ry",
+      "ia_dp_rz",
+      "ia_dp_item"
+    ],
+    "initial_visibility": false,
+    "integer_rgb_properties": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "java_item_display_child_y_degrees": 180,
+    "namespace": "ia_port",
+    "native_item_display_child_rotation": [
+      0,
+      -180,
+      0
+    ],
+    "norm_policy": "Quadratic rotate-quaternion norm factors are carried into signed scale; not silently normalized away. Nonfinite/underflow/out-of-envelope samples are rejected.",
+    "position_pixels_limit": 128.0,
+    "property_count": 16,
+    "visibility_property": "visible",
+    "world_billboard_or_interpolation_inferred": false
+  },
+  "policy": {
+    "all_source_mesh_cubes_uv_and_materials_retained": true,
+    "full_conversion_complete": false,
+    "installed_plugin_jars_tested": false,
+    "limits": [
+      "This adapts individual evaluated samples, not Java quaternion slerp timing or ModelEngine renderer callbacks. Never interpolate output Euler channels as a substitute.",
+      "Outer entity/pivot world position and billboard/camera orientation, actual viewer/multi-display lifecycle and transport remain unbound.",
+      "Only identity item transforms for NONE/FIXED are asserted against TEST5. GUI, other display contexts, brightness/glow/glint/hurt overlays are not silently ignored by a producer.",
+      "Floating-point error is measured against a pinned JOML CPU reference; no bitwise GPU or native parity claim.",
+      "49 whole geometry holds, resource-global texture phase, material/lighting/alpha/OIT and client performance remain open."
+    ],
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "separate_from_13_property_abi": true
+  },
+  "previous_actor_stage": {
+    "bytes": 7431545,
+    "file": "test5-native-actors.actor-stage.tar.gz",
+    "index": "reports/bedrock-actor-index.json.gz",
+    "index_sha256": "3b94f1adcc2e51f2def5f4fedce74baf9fe6dadef8f6a591f423bab10d93073b",
+    "reference_sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b",
+    "sha256": "ce6ec070ee397e180bdb9d852a60b121947cd004dfc719ac0b3c0f829fec4817"
+  },
+  "schema": 1,
+  "scope": "Sample-local dual-quaternion matrix adapter and native hierarchy data, not an installed ModelEngine producer, transport, timing adapter or full pack.",
+  "sources": [
+    {
+      "body_bundled": false,
+      "bytes": 6632,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "b4354ce2fe3c6ca66ba252a9ff2effb4406b472f",
+      "path": "com/mojang/math/Transformation.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "8099c22275d4e36f730a7af6560e74d5d099bf3d50791877e4cbd11b9b500d2e",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/com/mojang/math/Transformation.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 14951,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "47acdc3576819ca9f3f509baf380ce624aca453c",
+      "path": "net/minecraft/client/renderer/entity/DisplayRenderer.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "fa052280b8c759105133cd0a8c6f15635585175bacd9c17f8bb06d6761604b01",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/entity/DisplayRenderer.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 39539,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "2cadb7497aa85c7f031f7194618fee18c39262ba",
+      "path": "net/minecraft/world/entity/Display.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "b03e61b88a7634e92ac8633e9d78af7f552aba5f1c90f67ff3d085faa9e4c1d9",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/world/entity/Display.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 714093,
+      "commit": "c3dd86042d17773622c940f9175a4ccdc6093e35",
+      "git_blob": "3920a4c18bea39f18d70796c70c0a61077135fb9",
+      "path": "src/main/java/org/joml/Matrix4f.java",
+      "repository": "JOML-CI/JOML",
+      "sha256": "6af1b602615f4056f313e3870a42f0c6f02e700f1305363127b2c6896a7ca35e",
+      "url": "https://github.com/JOML-CI/JOML/blob/c3dd86042d17773622c940f9175a4ccdc6093e35/src/main/java/org/joml/Matrix4f.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 124144,
+      "commit": "c3dd86042d17773622c940f9175a4ccdc6093e35",
+      "git_blob": "f0ed1ba5e700b439f1ce1db9db5209f775fdf13f",
+      "path": "src/main/java/org/joml/Quaternionf.java",
+      "repository": "JOML-CI/JOML",
+      "sha256": "8ab26b39b692fc80e1517005365599fd107fa9439f79317d2118cb1056a6ba0d",
+      "url": "https://github.com/JOML-CI/JOML/blob/c3dd86042d17773622c940f9175a4ccdc6093e35/src/main/java/org/joml/Quaternionf.java"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+  "target_client": "1.21.11",
+  "bytes": 20430119,
+  "sha256": "697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03",
+  "sha1": "8e9e7137f6f363e1fffb76f37d3556f1a6c0fe96",
+  "immutable_commit": "346e13444b5d22eee6cd51208f931be50f8ccd3f",
+  "git_blob": "f713af8b0bc75ff406261a67379630bf7506f004",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/346e13444b5d22eee6cd51208f931be50f8ccd3f/deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+  "verification": "Authenticated gh api Git blob download is byte-for-byte equal to the verified build; CRC valid. Anonymous download and Minecraft/server delivery not tested.",
+  "checkout_storage": "Full ZIP intentionally absent from latest checkout; immutable release, sidecars and offline builder retained to avoid duplicate 20 MB binaries.",
+  "offline_rebuild_command": ".venv/bin/python tools/restore_axe_hoe_models.py build --version 1.21.11 --output build/weapon-rebuilt/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+  "requires_network_or_server_for_offline_rebuild": false,
+  "runtime_status": "Doombringer Ultimate and Avarice Evolution repaired; post-fix visual/skill test pending. Avarice Evolution 2 intentionally remains vanilla hoe per owner choice because the original model is absent. Geometry/PNG/animation bytes unchanged; two scythe cap UVs reconstructed. Legacy shader port unresolved."
+}

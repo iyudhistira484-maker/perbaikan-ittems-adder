@@ -1,0 +1,410 @@
+{
+  "result": "BOTH_CLIENT_PORTAL_MAPPINGS_RESTORED_STATIC_VALIDATION_PASS_VISUAL_TEST_PENDING",
+  "repo_main_checked": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+  "working_branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "previous_head": "5984aa4fecb9d8db12594087a63d37cedc7c8e8b",
+  "archives": {
+    "1.21.11": {
+      "filename": "ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+      "bytes": 20426810,
+      "sha1": "a97b40b801d17689f69eec556ca24b029c0fd621",
+      "sha256": "be54ae2a4ae6d18c338b4465e31e08d40e295d961143dd2f7fa5422f9ae1cd56"
+    },
+    "26.3": {
+      "filename": "ItemsAdder-CLIENT-TEST3-26.3.zip",
+      "bytes": 20433836,
+      "sha1": "66a882953e83a8aff5b489472598586462a4497a",
+      "sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2"
+    }
+  },
+  "diagnosis": {
+    "both_baselines_selected_vanilla_paper_for_seven_portal_stages": true,
+    "original_model_and_png_files_missing": false,
+    "root_cause": "Historical fallback treated #missing on zero-area side faces as a rendered dependency. Both source renderers skip these sides before texture lookup.",
+    "review_manifest": "profiles/client-skill-repairs/envy-evolution.json",
+    "review_sha256": "28a6c434a85372146b701005480bdaea8b73e2f0ee539ff07d71a8b254f25087",
+    "source_models_and_pngs_match_repository": true,
+    "total_visible_faces": 42,
+    "skipped_zero_area_missing_slot_faces_retained": 84,
+    "crossbow_and_61_modelengine_envy_part_graphs_unchanged": true,
+    "other_historical_fallback_ranges_not_restored": 154,
+    "owner_live_skill_item_cmd_established": false
+  },
+  "latest_owner_observations": {
+    "provenance": "Technical observations manually extracted from the owner-provided TEST2 log and report in this conversation; no username, UUID, server address, chat or unrelated authentication URLs retained.",
+    "owner_report": "Envious Whisper evolution-stage skill effects still look like paper; check both 1.21.11 and 26.3.",
+    "client_version_in_supplied_log": "26.3",
+    "reload_time": "08:52:32",
+    "resource_pack_filename_in_reload": "file/ItemsAdder-CLIENT-TEST2-26.3.zip",
+    "test2_model_bake_bounds_exceptions_in_supplied_log": false,
+    "atlas_creation_reached": true,
+    "selected_retained_warning": {
+      "model": "minecraft:envy_evo_model/crossbow_of_envious_evo",
+      "missing_slot": "particle",
+      "warning_is_not_proof_of_vanilla_paper_dispatch": true
+    },
+    "skill_item_material_and_cmd_observed_in_log": false,
+    "client_archive_checksum_authenticated": false,
+    "new_1_21_11_client_log_supplied": false,
+    "post_portal_restore_game_test_available": false,
+    "full_component_runtime_acceptance": false
+  },
+  "tests": {
+    "full_suite": {
+      "command": ".venv/bin/python -m unittest discover -s tests",
+      "tests": 550,
+      "seconds": 349.046,
+      "result": "OK",
+      "log_sha256": "3aaa84d862ef7d0bd21512862ab2c42c561e8930b4c02f96419a05816a3dc025"
+    },
+    "targeted": {
+      "command": ".venv/bin/python -m unittest discover -s tests -p 'test_restore_envy_portals.py' -v",
+      "tests": 35,
+      "seconds": 62.766,
+      "result": "OK",
+      "log_sha256": "93ec42d147674dd9f2570ef5a0c6c9f1d484f142526cab92014cf8a5456773d2"
+    },
+    "compileall": "PASS",
+    "git_diff_check": "PASS",
+    "offline_reconstruction": "Both actual-pack tests build from retained v2 while socket.socket is forbidden. 26.3 reconstructs exact TEST2 first. Exact output bytes, SHA1 and SHA256 match the delivered builds.",
+    "local_documentation_links_before_release": {
+      "checked": 97,
+      "result": "PASS"
+    }
+  },
+  "independent_verification": {
+    "method": "Independent zipfile/json/hashlib/Pillow comparison; imports no repair or auditor implementation.",
+    "python": "3.11.2",
+    "pillow": "13.0.0",
+    "zlib": "1.2.13",
+    "results": {
+      "1.21.11": {
+        "output": "ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+        "bytes": 20426810,
+        "sha256": "be54ae2a4ae6d18c338b4465e31e08d40e295d961143dd2f7fa5422f9ae1cd56",
+        "sha1": "a97b40b801d17689f69eec556ca24b029c0fd621",
+        "input_sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+        "members": 5661,
+        "changed_entries": [
+          "assets/minecraft/items/paper.json",
+          "pack.mcmeta"
+        ],
+        "byte_identical_entries": 5659,
+        "restored_cmds": [
+          61011,
+          61021,
+          61031,
+          61041,
+          61051,
+          61061,
+          61071
+        ],
+        "all_other_paper_graph_semantics_identical": true,
+        "pngs_decoded_and_byte_identical": 2644,
+        "unchanged_model_json_files": 2252,
+        "unchanged_animation_metadata": 182,
+        "original_source_portal_models_and_pngs_identical": 14,
+        "visible_portal_faces": 42,
+        "zero_area_missing_faces_retained": 84,
+        "all_json_valid": true,
+        "crc_pass": true,
+        "minecraft_gpu_executed": false
+      },
+      "26.3": {
+        "output": "ItemsAdder-CLIENT-TEST3-26.3.zip",
+        "bytes": 20433836,
+        "sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2",
+        "sha1": "66a882953e83a8aff5b489472598586462a4497a",
+        "input_sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779",
+        "members": 5669,
+        "changed_entries": [
+          "assets/minecraft/items/paper.json",
+          "pack.mcmeta"
+        ],
+        "byte_identical_entries": 5667,
+        "restored_cmds": [
+          61011,
+          61021,
+          61031,
+          61041,
+          61051,
+          61061,
+          61071
+        ],
+        "all_other_paper_graph_semantics_identical": true,
+        "pngs_decoded_and_byte_identical": 2652,
+        "unchanged_model_json_files": 2252,
+        "unchanged_animation_metadata": 182,
+        "original_source_portal_models_and_pngs_identical": 14,
+        "visible_portal_faces": 42,
+        "zero_area_missing_faces_retained": 84,
+        "all_json_valid": true,
+        "crc_pass": true,
+        "minecraft_gpu_executed": false
+      }
+    }
+  },
+  "results": {
+    "1.21.11": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+        "bytes": 20426800,
+        "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+        "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe"
+      },
+      "before": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 0,
+        "vanilla_paper_portal_ranges": 7,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "after": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "new_mapping_audit_result": "STATIC_ENVY_PORTAL_RESTORE_PASS_RUNTIME_PENDING",
+      "render_validation_result": "STATIC_ATLAS_AND_WORLD_PASS",
+      "atlas_summary": {
+        "known_atlases": 15,
+        "global_sprite_ids": 5639,
+        "cross_atlas_colliding_sprite_ids": 0,
+        "missing_atlas_sources": 0,
+        "effective_blockstate_definitions": 1168,
+        "block_model_roots": 2136,
+        "effective_item_definitions": 1505,
+        "regular_item_model_roots": 4021,
+        "special_base_roots": 64,
+        "unique_model_roots_examined": 5629,
+        "model_bodies_resolved": 5817,
+        "pack_item_definitions": 30,
+        "pack_cmd_ranges": 2316,
+        "rejected_block_model_roots": 0,
+        "mixed_atlas_item_model_roots": 0,
+        "item_definitions_with_mixed_atlas_leaves": 0,
+        "roots_with_missing_quad_dependencies": 0,
+        "retained_particle_slot_or_sprite_warnings": 1244,
+        "resolved_particle_icons_by_atlas": {
+          "blocks": 2353,
+          "items": 2032
+        }
+      },
+      "world_states": {
+        "block_families": 6,
+        "state_count": 1918,
+        "unmapped_states": 0,
+        "ambiguous_states": 0,
+        "states_with_dependency_findings": 0,
+        "vanilla_model_bodies_read": 29
+      },
+      "model_bake": {
+        "applicable_to_26_3_only": true
+      },
+      "preservation": {
+        "modified_entries": [
+          "assets/minecraft/items/paper.json",
+          "pack.mcmeta"
+        ],
+        "added_entries": [],
+        "removed_entries": [],
+        "unchanged_entry_payloads": 5659,
+        "unchanged_component_counts": {
+          "png_files": 2644,
+          "model_json_files": 2252,
+          "png_metadata_files": 183,
+          "animation_metadata_files": 182,
+          "ogg_files": 296,
+          "shader_files": 6,
+          "untouched_item_definition_files": 29
+        },
+        "unchanged_payload_manifest_sha256": "03ec365dd163db864ff781d89d4fb47211bc528c881dc494cdb30c2b01410361",
+        "all_cmd_thresholds_control_flow_and_unrelated_leaves_preserved": true,
+        "all_original_models_png_uvs_animation_particle_sound_shader_bytes_preserved": true,
+        "world_atlas_fixes_and_26_3_test2_bake_workaround_preserved": true
+      }
+    },
+    "26.3": {
+      "input": {
+        "filename": "ItemsAdder-CLIENT-TEST2-26.3.zip",
+        "bytes": 20433791,
+        "sha1": "88b9cffcef96e1a652f8081381bcb20e803bf747",
+        "sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779"
+      },
+      "before": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 0,
+        "vanilla_paper_portal_ranges": 7,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "after": {
+        "reviewed_portal_ranges": 7,
+        "restored_portal_ranges": 7,
+        "vanilla_paper_portal_ranges": 0,
+        "original_models_and_pngs_verified": 14,
+        "rendered_portal_faces": 42,
+        "skipped_zero_area_missing_slot_faces_preserved": 84
+      },
+      "new_mapping_audit_result": "STATIC_ENVY_PORTAL_RESTORE_PASS_RUNTIME_PENDING",
+      "render_validation_result": "STATIC_MODEL_BAKE_FIX_CANDIDATE_WITH_LIMITATIONS",
+      "atlas_summary": {
+        "known_atlases": 12,
+        "global_sprite_ids": 5326,
+        "cross_atlas_colliding_sprite_ids": 0,
+        "missing_atlas_sources": 0,
+        "effective_blockstate_definitions": 1288,
+        "block_model_roots": 2603,
+        "effective_item_definitions": 1658,
+        "regular_item_model_roots": 4206,
+        "special_base_roots": 48,
+        "unique_model_roots_examined": 6132,
+        "model_bodies_resolved": 6336,
+        "full_material_object_slots_parsed": 166,
+        "pack_item_definitions": 30,
+        "pack_cmd_ranges": 2316,
+        "rejected_block_model_roots": 0,
+        "mixed_atlas_item_model_roots": 0,
+        "roots_with_missing_quad_dependencies": 0,
+        "retained_particle_slot_or_sprite_warnings": 1244
+      },
+      "world_states": {
+        "target_summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+        "block_families": 6,
+        "state_count": 2118,
+        "failed_state_count": 0,
+        "blocks": [
+          {
+            "block": "brown_mushroom_block",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "chorus_plant",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "fire",
+            "state_count": 512,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "mushroom_stem",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "note_block",
+            "state_count": 1350,
+            "failed_state_count": 0,
+            "failure_examples": []
+          },
+          {
+            "block": "red_mushroom_block",
+            "state_count": 64,
+            "failed_state_count": 0,
+            "failure_examples": []
+          }
+        ]
+      },
+      "model_bake": {
+        "geometry_roots_examined": 6084,
+        "authored_rendered_faces_examined": 91087,
+        "generated_roots_without_authored_cuboid_uvs": 1275,
+        "special_display_bases_not_geometry_baked": 48,
+        "outside_uv_faces_retained": 30,
+        "bake_failing_faces": 0,
+        "bake_failing_models": 0,
+        "item_definitions_invalidated": 0,
+        "forced_translucent_outside_uv_faces": 10,
+        "opaque_image_short_circuits": 20
+      },
+      "preservation": {
+        "modified_entries": [
+          "assets/minecraft/items/paper.json",
+          "pack.mcmeta"
+        ],
+        "added_entries": [],
+        "removed_entries": [],
+        "unchanged_entry_payloads": 5667,
+        "unchanged_component_counts": {
+          "png_files": 2652,
+          "model_json_files": 2252,
+          "png_metadata_files": 183,
+          "animation_metadata_files": 182,
+          "ogg_files": 296,
+          "shader_files": 6,
+          "untouched_item_definition_files": 29
+        },
+        "unchanged_payload_manifest_sha256": "42447a0e0e9e3b8dd698b72c91d86073a6a0314f2581c6f60c4dee1829270df2",
+        "all_cmd_thresholds_control_flow_and_unrelated_leaves_preserved": true,
+        "all_original_models_png_uvs_animation_particle_sound_shader_bytes_preserved": true,
+        "world_atlas_fixes_and_26_3_test2_bake_workaround_preserved": true
+      }
+    }
+  },
+  "publication": {
+    "verified": true,
+    "immutable_release_commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+    "archives": {
+      "1.21.11": {
+        "commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+        "git_blob": "ab7a96100ee26608471d5d4cca8cdd1f5f77f71e",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip.download.json"
+      },
+      "26.3": {
+        "commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+        "git_blob": "ad79041ba058134744f196b15490980039764561",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip.download.json"
+      }
+    }
+  },
+  "acceptance": {
+    "minecraft_client_or_gpu_executed_by_agent": false,
+    "post_restore_owner_visual_test": false,
+    "full_component_runtime_acceptance": false,
+    "test2_log_has_no_previous_bounds_exceptions": true,
+    "new_1_21_11_owner_log_received": false,
+    "shader_armor_emote_port_complete": false
+  },
+  "operations": {
+    "panel_access": false,
+    "server_modified": false,
+    "hosting_updated": false,
+    "world_or_inventory_modified": false,
+    "automation_enabled": false,
+    "protected_original_sources_builders_runtime_references_unchanged": true
+  },
+  "limits": [
+    "Seven known PAPER CMD ranges only: 61011, 61021, 61031, 61041, 61051, 61061, 61071. Other historical vanilla fallbacks are not rolled back.",
+    "The owner reported paper skill visuals in both versions; supplied TEST2 log has no earlier bake-bounds exceptions, but does not expose the live skill item material/CMD or authenticate ZIP bytes.",
+    "Static original-mapping restoration and source-driven validation, not a Minecraft/GPU or live skill cast test. No full-component runtime acceptance.",
+    "All original PNGs, models including skipped #missing side faces, particle assets, animations, UVs, sounds and shaders remain byte-identical. No arbitrary replacement artwork or face deletion.",
+    "26.3 TEST2 material workaround and its outside-sprite UV/sorting risk remain. Legacy armor/emote shader port and particle/sound warnings remain unresolved.",
+    "Server protocol must supply numeric CustomModelData at float index 0. This patch does not update skills, plugins, live server, hosting, panel, inventories or worlds."
+  ]
+}

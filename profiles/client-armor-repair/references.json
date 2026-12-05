@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "notice": "Pinned extracted asset repository and third-party source mirrors; not execution of the Mojang client. No network is needed to rebuild.",
+  "versions": {
+    "1.21.11": {
+      "assets": {
+        "repository": "misode/mcmeta",
+        "commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+        "files": {
+          "assets/minecraft/equipment/leather.json": {
+            "bytes": 679,
+            "git_blob": "00c447c1a7d21c6e524777b508f8efa4e63954e4",
+            "sha256": "ffb4fba2edb16c9428d7900137eacb804c6fdae9e29390a372b5813c8026790e",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/equipment/leather.json"
+          },
+          "assets/minecraft/shaders/core/entity.fsh": {
+            "bytes": 1061,
+            "git_blob": "c267e18e0657e750cf523017f27c578ed8fe75ec",
+            "sha256": "e33837797ec50a7d1b601b62bcb01838918eb70f01035a300c3185d7ce71e9cc",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/core/entity.fsh"
+          },
+          "assets/minecraft/shaders/core/entity.vsh": {
+            "bytes": 1462,
+            "git_blob": "56997e6a2ac369e69d05993b070a000a2e556dd0",
+            "sha256": "233f2d1ad630e7ed9296e66032c10f87e49add2d861567a3f1d3a3fb01c92cc9",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/core/entity.vsh"
+          },
+          "assets/minecraft/shaders/core/rendertype_outline.fsh": {
+            "bytes": 343,
+            "git_blob": "fb511d7e63b415c5f1ca524eac022a523a32a919",
+            "sha256": "779cc16b0f9dca8e6c4d6db28c3250ba94ec45b083359c4e1b3e22cc5f2fe70d",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/core/rendertype_outline.fsh"
+          },
+          "assets/minecraft/shaders/core/rendertype_outline.vsh": {
+            "bytes": 319,
+            "git_blob": "c38076552d63bdb9657c9555639178c80368fe4f",
+            "sha256": "41ef5ea780b8136b6f4c8ed457235557a4b312f215bb67dadce746873181c55b",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/core/rendertype_outline.vsh"
+          },
+          "assets/minecraft/shaders/include/animation_sprite.glsl": {
+            "bytes": 173,
+            "git_blob": "c4b0d04c0eed171ebd43cd77137d61674ee868c2",
+            "sha256": "9b2685a4e8498d68a5cb88dbd02f629259eea68237db680a46c6ba446219e3e0",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/animation_sprite.glsl"
+          },
+          "assets/minecraft/shaders/include/chunksection.glsl": {
+            "bytes": 153,
+            "git_blob": "a8db49f002a90180016e2f06ab6a4015618fb98d",
+            "sha256": "4e006937b3edeee69f66126c777f8e35cc03ee116a410f0fc7fec0ff33e3dbd7",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/chunksection.glsl"
+          },
+          "assets/minecraft/shaders/include/dynamictransforms.glsl": {
+            "bytes": 151,
+            "git_blob": "51f1a315db4fde0ef8f8943191ef70f259e51e8c",
+            "sha256": "bb48ff3521e88334a0ff7c27fc9fc33c200cb45bcc4955790f7a1a8ea9a9ed8d",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/dynamictransforms.glsl"
+          },
+          "assets/minecraft/shaders/include/fog.glsl": {
+            "bytes": 1561,
+            "git_blob": "cbdcb2d138d2c24f178465b2ed79be3fb16f290b",
+            "sha256": "c1b47816bc9a3689ea815226c8ff2ba1b143ea40f094eb61cfede85c604ac8e6",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/fog.glsl"
+          },
+          "assets/minecraft/shaders/include/globals.glsl": {
+            "bytes": 203,
+            "git_blob": "bd5515ec85151c3820f5e4ef728835f797bfa981",
+            "sha256": "52d4de27129b96b6ef4924c53123140630b1d26228360b15ed0f1b5cba08c328",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/globals.glsl"
+          },
+          "assets/minecraft/shaders/include/light.glsl": {
+            "bytes": 813,
+            "git_blob": "80a0f7ea621084a50bf41674af50a46254b04178",
+            "sha256": "54190d6e376de13163c96d74e0cebb52ea2cbefdc8999b655253b1dad57cd52c",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/light.glsl"
+          },
+          "assets/minecraft/shaders/include/matrix.glsl": {
+            "bytes": 148,
+            "git_blob": "7c5c0d7f387f116e0f2cc9fc6a4e1b03f2c1ac18",
+            "sha256": "683fe49c3c87f2fcce0f1125649d60a58ac5ae8a4e1392eca956c2a89cf570b1",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/matrix.glsl"
+          },
+          "assets/minecraft/shaders/include/projection.glsl": {
+            "bytes": 299,
+            "git_blob": "c405b8f8b58e52dcf18749041befb9b3f4ebfd8a",
+            "sha256": "1a192328e4d691f127667f6e363b5c37b774605fa146e5808d2710d3f2950c85",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/shaders/include/projection.glsl"
+          },
+          "assets/minecraft/textures/entity/equipment/horse_body/leather.png": {
+            "bytes": 384,
+            "git_blob": "303dfa8ef8485328e3df36e52d06fbd1afe59d85",
+            "sha256": "77bd043e9c70ca30b410da4beaa2d243c20faebf116ca6362dec8579adc79596",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/horse_body/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png": {
+            "bytes": 608,
+            "git_blob": "d1f493eab2d214796c10c2bf0fe0f9375e9bf856",
+            "sha256": "2f45caec60e59a04b85662a17486980efece9bb9290ddac16f6b1d05f2b4f81d",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid/leather.png": {
+            "bytes": 413,
+            "git_blob": "2ebea471bbc2b49e81f5f8a1b1bdf5e325b46e00",
+            "sha256": "6c96099472fc44dc11b5823a81c57ec7c207203050cd088a15d2358b3df6b5e7",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/humanoid/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png": {
+            "bytes": 170,
+            "git_blob": "8b9e75df6c5064d3d30525c21c3673a9613f2c13",
+            "sha256": "32004944be2ba0203c9bf67cffc65ff3afa08ac5a22fe1bc797d1a950905b258",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png": {
+            "bytes": 254,
+            "git_blob": "527b5269f84c24dc99756fd3c960cbc3317dc951",
+            "sha256": "72e7df28fae9ee52cff987967f4a61996827271045d99bed3dd364a9ba41f839",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png": {
+            "bytes": 180,
+            "git_blob": "a6339f8cc60ef92bf515c3b790424b6332e251d1",
+            "sha256": "965703d1efd6fa8245ae0d288383d41194813db8259b3a4c01ad215b9e44385a",
+            "url": "https://github.com/misode/mcmeta/blob/c5b876288e0df01b5cd5798434b066ab97eff88c/assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png"
+          }
+        }
+      },
+      "runtime": {
+        "repository": "rrrRex1024/minecraft-1-21-11-source",
+        "commit": "fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18",
+        "files": {
+          "net/minecraft/client/renderer/OutlineBufferSource.java": {
+            "bytes": 2343,
+            "git_blob": "64f6cad6981931a85d6263731283c18015f57834",
+            "sha256": "b3a2207b30cdc076f5e6ded459553da09cb0597f0afa4f8b17917af43ec97238",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/OutlineBufferSource.java"
+          },
+          "net/minecraft/client/renderer/RenderPipelines.java": {
+            "bytes": 35604,
+            "git_blob": "991b81b84385ed0b8d9f5770f15da1eabf0d1634",
+            "sha256": "a52427ba028a1d84222e58221eb4ace5e9f7a0ec81e13e706d623648f1539550",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/RenderPipelines.java"
+          },
+          "net/minecraft/client/renderer/ShaderManager.java": {
+            "bytes": 12311,
+            "git_blob": "9d76430acfd0984db543dd829c3bfe8d1bb4c13e",
+            "sha256": "889695210c2382b395847f609ffe6b087c1da2aa16c4a96e13bebc185946e9ff",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/ShaderManager.java"
+          },
+          "net/minecraft/client/renderer/entity/layers/EquipmentLayerRenderer.java": {
+            "bytes": 5527,
+            "git_blob": "7da89036dae6b42baefce971f8ecabdf648aa6a9",
+            "sha256": "d335ef1df1490f5bfaeaa6ac8fcb7b6f065e417b593a064e31b680c1bf1e5ddd",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/entity/layers/EquipmentLayerRenderer.java"
+          },
+          "net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer.java": {
+            "bytes": 3666,
+            "git_blob": "3940a0ec2e46ba04c8f23b860f5958643582d37c",
+            "sha256": "423f95e4579f6d596708808d10b634d4e684d31519e3df1b41effc910a2b7e04",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer.java"
+          },
+          "net/minecraft/client/renderer/feature/ModelFeatureRenderer.java": {
+            "bytes": 6198,
+            "git_blob": "1b087b908ede0e98d72f2b67841602f77dc69530",
+            "sha256": "aaf11269a70a87ca32f5d8146a23b3edb80ff12be7c9e865fe670c18480afcf3",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/feature/ModelFeatureRenderer.java"
+          },
+          "net/minecraft/client/renderer/rendertype/RenderTypes.java": {
+            "bytes": 26843,
+            "git_blob": "563952ac0a7649518a16b95da76a419cb3e04440",
+            "sha256": "91f9a9c3eb5238d4bf7dfc3c801b70d798ebe052fdd728a71ea958d00bb90417",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/renderer/rendertype/RenderTypes.java"
+          },
+          "net/minecraft/client/resources/model/EquipmentClientInfo.java": {
+            "bytes": 5608,
+            "git_blob": "2c1070caa437ac3b044712b46f13e1351edd6051",
+            "sha256": "fc96711ada4ff1757b9fa280f593e9c2151ce31509b3f3c54c6e65694401b883",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/client/resources/model/EquipmentClientInfo.java"
+          },
+          "net/minecraft/world/item/component/DyedItemColor.java": {
+            "bytes": 3818,
+            "git_blob": "e5401af0245ab43b8d59e5ca96884716b77a67f3",
+            "sha256": "c25f5805b7288f826f6e0c95940e9390c5c04c93f016f3193ec8d520011efbb5",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/world/item/component/DyedItemColor.java"
+          },
+          "net/minecraft/world/item/equipment/EquipmentAsset.java": {
+            "bytes": 77,
+            "git_blob": "c524423f27d074d31d6fd5a5c2617e9581a75c90",
+            "sha256": "79858f984c932b069a15233022cda0b3700a7266401700b459ab939b9476751d",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/world/item/equipment/EquipmentAsset.java"
+          },
+          "net/minecraft/world/item/equipment/Equippable.java": {
+            "bytes": 10329,
+            "git_blob": "97d824d6939bb450005640342356c266117b2f5b",
+            "sha256": "f346bb25fcf7d2f7a8d957d21887a2d9cac5c2c1058a219902dcce62104fbcc6",
+            "url": "https://github.com/rrrRex1024/minecraft-1-21-11-source/blob/fb136698ca0ae1f6e6e5a1b0c964740fb2f6dd18/net/minecraft/world/item/equipment/Equippable.java"
+          }
+        }
+      }
+    },
+    "26.3": {
+      "assets": {
+        "repository": "misode/mcmeta",
+        "commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+        "files": {
+          "assets/minecraft/equipment/leather.json": {
+            "bytes": 900,
+            "git_blob": "33a0918e210d95396e80a00de24be3e741740f34",
+            "sha256": "c55ffe81a2f8861783307a28c40561cf0ecff486310d0a6929cc45f1a8c95b66",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/equipment/leather.json"
+          },
+          "assets/minecraft/shaders/core/entity.fsh": {
+            "bytes": 2631,
+            "git_blob": "96837892b54a19481a56681d10410406f30c16e0",
+            "sha256": "b349430785b693e8635765b7804034e28c3e6ec0e91f21fb9c224b4e226a90fa",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/entity.fsh"
+          },
+          "assets/minecraft/shaders/core/entity.vsh": {
+            "bytes": 2322,
+            "git_blob": "4604f2bca17fbd5aaafc56bb63f652615fde5a59",
+            "sha256": "17d9e367130a9e7350487fb476e2ccf90e0e43dda46361cb29d445c5e8aa2f93",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/entity.vsh"
+          },
+          "assets/minecraft/shaders/core/rendertype_outline.fsh": {
+            "bytes": 455,
+            "git_blob": "06a0e37032d9d9b3468634f973eba5a700a87c48",
+            "sha256": "42663931d5de9becf2d4f5fce53b9890959c05fef70fb27c59fb2a7f318e61f3",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/rendertype_outline.fsh"
+          },
+          "assets/minecraft/shaders/core/rendertype_outline.vsh": {
+            "bytes": 470,
+            "git_blob": "2d789fdc0d42661d4a725bca0db1958fa222b6e8",
+            "sha256": "3d97af0e3c4c0844b11363f578558758281e208daca44d7171dbbbba7da11de8",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/rendertype_outline.vsh"
+          },
+          "assets/minecraft/shaders/include/animation_sprite.glsl": {
+            "bytes": 248,
+            "git_blob": "3a7be0622133ec18cce219c848f1629ac0c738a0",
+            "sha256": "2b3d3099ed31c627c0c04ab2c8b741298c99e35afca0f7a69104add6d9e9af2b",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/animation_sprite.glsl"
+          },
+          "assets/minecraft/shaders/include/chunksection.glsl": {
+            "bytes": 174,
+            "git_blob": "0afd1f1a99460bbcbc8700889a578aa3ef37fa50",
+            "sha256": "8bcd0bc9365f6d5cf44254a27247737ed88637b9a917ebf9a574ab8fdd9af4ae",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/chunksection.glsl"
+          },
+          "assets/minecraft/shaders/include/dynamictransforms.glsl": {
+            "bytes": 230,
+            "git_blob": "dd94951b02bbf8fd5fb919fd6f31cc12b6a9454e",
+            "sha256": "13db01aebd7ceeabf7769b1d60d0d5691f88072f302350ca2499f5d962237c7a",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/dynamictransforms.glsl"
+          },
+          "assets/minecraft/shaders/include/fog.glsl": {
+            "bytes": 1610,
+            "git_blob": "2c064d23910629c3e6db061b7f838bb9f536ff29",
+            "sha256": "c96edf62b3dca66b2dc314516b0cd74f2e12fbe7514342e28a5440ad8dfc49be",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/fog.glsl"
+          },
+          "assets/minecraft/shaders/include/globals.glsl": {
+            "bytes": 260,
+            "git_blob": "308451765ede0e6fcbc9685984c3dd121b7e0b6b",
+            "sha256": "85784f154ace14501ff33310a69b48e6d01f3af30b52444ce6192b9049be1060",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/globals.glsl"
+          },
+          "assets/minecraft/shaders/include/light.glsl": {
+            "bytes": 866,
+            "git_blob": "ff5c6b74d5dba5abc269c7329ef18df4b5dcaec0",
+            "sha256": "57364b31f9a361aba051e38a9a36e87890ab39798d88aadad0620d6768bc0401",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/light.glsl"
+          },
+          "assets/minecraft/shaders/include/matrix.glsl": {
+            "bytes": 203,
+            "git_blob": "43beeda103771d31158b49eca12a51d35d0ce18f",
+            "sha256": "63d7aa5d4f5ca34d10550d597b3534b6e5719ac0da6acf6c6a93b2ee3b8f2d08",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/matrix.glsl"
+          },
+          "assets/minecraft/shaders/include/oit.glsl": {
+            "bytes": 947,
+            "git_blob": "274c16df4d909b8a904644cf954bac328f1fad67",
+            "sha256": "d90c5f454fffff35e81673b9806531d468d9597557a2bf7d9e37ed5cd7c18989",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit.glsl"
+          },
+          "assets/minecraft/shaders/include/oit_add_transmittance.glsl": {
+            "bytes": 1997,
+            "git_blob": "b3d7fa0b917707426e164acee7429d1fb5af5dd6",
+            "sha256": "79f5b662a4550428757bac08b9e725dae775d9efc73416b96940009c8ae2a8f4",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit_add_transmittance.glsl"
+          },
+          "assets/minecraft/shaders/include/oit_common.glsl": {
+            "bytes": 1261,
+            "git_blob": "9383f599c3ca59f35925f5bb31639b96472a8388",
+            "sha256": "bd5f404aea0c8b75f32471e763332fdfa81a30106dfd1318a3fec0a82e1c7720",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit_common.glsl"
+          },
+          "assets/minecraft/shaders/include/oit_depth_bounds.glsl": {
+            "bytes": 486,
+            "git_blob": "6971b6bc8b557411366f3c97ad7f5e39bab7b50f",
+            "sha256": "892f076e405e784f44da5f1a59c4aedeffe45b6a1b56ef733ff515c3218c4a04",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit_depth_bounds.glsl"
+          },
+          "assets/minecraft/shaders/include/oit_depth_sample.glsl": {
+            "bytes": 1546,
+            "git_blob": "fc5c698bebc8fd2fd412ef375d12257c24281740",
+            "sha256": "fcf65ad828e0a079652096ceea20da9367ef38c53d77e88da74a7f00718e8b90",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit_depth_sample.glsl"
+          },
+          "assets/minecraft/shaders/include/oit_sample.glsl": {
+            "bytes": 4094,
+            "git_blob": "7b55c0c8bcaba826ec56985a25cbb39b076c60eb",
+            "sha256": "92c2735235ac4c7122230baeac027b24784d0d2d4cc0b3740c2ca97855832b90",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/oit_sample.glsl"
+          },
+          "assets/minecraft/shaders/include/projection.glsl": {
+            "bytes": 362,
+            "git_blob": "8a1ba7b58a1e1c06930a5cc05499ed4a0fb42241",
+            "sha256": "54ad58fcd6b3811992a9432628dba49900b2d9d33e075424224b0e7f0603818e",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/projection.glsl"
+          },
+          "assets/minecraft/shaders/include/sample_lightmap.glsl": {
+            "bytes": 243,
+            "git_blob": "c1c4c42f938551e0908e97e5e5984dfa15cc213f",
+            "sha256": "a9304edbf7f4cae659177dc47b813a5b8a715c9cb3e4a16214273a871eb508e9",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/sample_lightmap.glsl"
+          },
+          "assets/minecraft/shaders/include/terrainglobals.glsl": {
+            "bytes": 174,
+            "git_blob": "edc69d99e8ff8247fa8a2b911ff62cffb01d87cf",
+            "sha256": "92fce71e096e2bab975c192b0b52c433a1fe2694c13259e2d4654bde3814aac9",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/terrainglobals.glsl"
+          },
+          "assets/minecraft/shaders/include/texture_sampling.glsl": {
+            "bytes": 2654,
+            "git_blob": "58c61010acdfe55925b05d9fca76333809da032c",
+            "sha256": "ffd52a2ed71dc43f83295c71ba7648e20b5b81d3ae43b8d64b027b1881c55c7b",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/include/texture_sampling.glsl"
+          },
+          "assets/minecraft/textures/entity/equipment/horse_body/leather.png": {
+            "bytes": 384,
+            "git_blob": "303dfa8ef8485328e3df36e52d06fbd1afe59d85",
+            "sha256": "77bd043e9c70ca30b410da4beaa2d243c20faebf116ca6362dec8579adc79596",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/horse_body/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png": {
+            "bytes": 608,
+            "git_blob": "d1f493eab2d214796c10c2bf0fe0f9375e9bf856",
+            "sha256": "2f45caec60e59a04b85662a17486980efece9bb9290ddac16f6b1d05f2b4f81d",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid/leather.png": {
+            "bytes": 413,
+            "git_blob": "2ebea471bbc2b49e81f5f8a1b1bdf5e325b46e00",
+            "sha256": "6c96099472fc44dc11b5823a81c57ec7c207203050cd088a15d2358b3df6b5e7",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png": {
+            "bytes": 170,
+            "git_blob": "8b9e75df6c5064d3d30525c21c3673a9613f2c13",
+            "sha256": "32004944be2ba0203c9bf67cffc65ff3afa08ac5a22fe1bc797d1a950905b258",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_baby/leather.png": {
+            "bytes": 386,
+            "git_blob": "e8ab2b650531084cf700904d6719338de1a6875b",
+            "sha256": "a0cb57461ce29efed6f9bfcf1994b1f8089da512cf013d09015f004848eb15a8",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid_baby/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_baby/leather_overlay.png": {
+            "bytes": 177,
+            "git_blob": "d64cf38703a901c2d99a776fb38856bdc038cba5",
+            "sha256": "1926a15b82ef88485c765891ae5318fc4dedc83db9e4135f447c468938a4e3f4",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid_baby/leather_overlay.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png": {
+            "bytes": 254,
+            "git_blob": "527b5269f84c24dc99756fd3c960cbc3317dc951",
+            "sha256": "72e7df28fae9ee52cff987967f4a61996827271045d99bed3dd364a9ba41f839",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png"
+          },
+          "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png": {
+            "bytes": 180,
+            "git_blob": "a6339f8cc60ef92bf515c3b790424b6332e251d1",
+            "sha256": "965703d1efd6fa8245ae0d288383d41194813db8259b3a4c01ad215b9e44385a",
+            "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png"
+          }
+        }
+      },
+      "runtime": {
+        "repository": "0khs/minecraft_source_26.3",
+        "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+        "files": {
+          "net/minecraft/client/renderer/BindGroupLayouts.java": {
+            "bytes": 6668,
+            "git_blob": "eedf0e7fac3dde52cc028833362365dab44d9205",
+            "sha256": "f0e8cdc7a942ee38b9da70d4251741c0f73aa67175462bdaf8fc7a17aa774d35",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/BindGroupLayouts.java"
+          },
+          "net/minecraft/client/renderer/LevelRenderer.java": {
+            "bytes": 66661,
+            "git_blob": "e654086960e16f438ba8ee174d64d2249e3844f8",
+            "sha256": "1523f03127779f9edbf2c8e1b349c7dc03f03209c88e48a706fa0bd92df6897c",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/LevelRenderer.java"
+          },
+          "net/minecraft/client/renderer/RenderPipelines.java": {
+            "bytes": 62634,
+            "git_blob": "0f20b2b22b5a40fb2399c26cb68c7d43b6359ecd",
+            "sha256": "4470d532ffdcd83fdf506140e970306740b644caa28a949d76c9f5a070f0d282",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/RenderPipelines.java"
+          },
+          "net/minecraft/client/renderer/ShaderManager.java": {
+            "bytes": 17375,
+            "git_blob": "8c87136d70387aeab60e630c0a7aff64eae6682f",
+            "sha256": "4756b64f5b470ceba0db4fd6ee035eda80be39f09d5c31232de3914ac9ee78f7",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/ShaderManager.java"
+          },
+          "net/minecraft/client/renderer/entity/layers/EquipmentLayerRenderer.java": {
+            "bytes": 6980,
+            "git_blob": "4d17d40ac3ca68a7b95748e1f79d17d51aa5bbf1",
+            "sha256": "e11dec8cd9d447751bec2f2e2945f3110c1e0fe20e3b539032f5d22c63998c0d",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/entity/layers/EquipmentLayerRenderer.java"
+          },
+          "net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer.java": {
+            "bytes": 4126,
+            "git_blob": "de19cf9b32ad386abf2ce49cc062f235c74836cf",
+            "sha256": "1eeac2f65a71ed0bfa83f9d68a1c45b801aa04277b11bef5f4f4dd1c12c18852",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer.java"
+          },
+          "net/minecraft/client/renderer/feature/ModelFeatureRenderer.java": {
+            "bytes": 2779,
+            "git_blob": "37cbb65d5d31478ea3d68598cfb6b40000f30af0",
+            "sha256": "0d30b231980bbe9dc661778fe52202c25b098b5b3d847b6dfdd9bdc947437a23",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/feature/ModelFeatureRenderer.java"
+          },
+          "net/minecraft/client/renderer/feature/RenderTypeFeatureRenderer.java": {
+            "bytes": 4942,
+            "git_blob": "2b929465679894abbed36d7763d93bcee7adf2cf",
+            "sha256": "f1ed6faf010138ccf7eaf6f448f09eb2cb8a304d0f62f9101e9df81781352a09",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/feature/RenderTypeFeatureRenderer.java"
+          },
+          "net/minecraft/client/renderer/oit/OitPipelineSet.java": {
+            "bytes": 4291,
+            "git_blob": "afaf5d22e37c2553c4ae338bb8d1750290010770",
+            "sha256": "e7130b46b4c11aa8b0ac180507e2321aeb8da38a694e76bfa68bb8e91d3406d8",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/oit/OitPipelineSet.java"
+          },
+          "net/minecraft/client/renderer/rendertype/RenderTypes.java": {
+            "bytes": 30968,
+            "git_blob": "f86c1ed53d8e37bc49b0ddb7a292c34c3db5458b",
+            "sha256": "a391481e68875f04d8893db7548ec37d84036d85a20049cdb17d480b4488eaf3",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/rendertype/RenderTypes.java"
+          },
+          "net/minecraft/client/resources/model/EquipmentClientInfo.java": {
+            "bytes": 8901,
+            "git_blob": "5e11ddd86c5e66a799b9a8e8002fe488b6652908",
+            "sha256": "69560f218b1add78082e428fd209130cf56d8fe7db8475b852d4ab507f64f926",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/model/EquipmentClientInfo.java"
+          },
+          "net/minecraft/world/item/component/DyedItemColor.java": {
+            "bytes": 4172,
+            "git_blob": "cecd5a83e33c621119d1c4b479de27464283bd34",
+            "sha256": "3bcf0c2e53a801af93ad8c9dd3edb82c529724dab6241c3cb79c07ab99d8f4a7",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/world/item/component/DyedItemColor.java"
+          },
+          "net/minecraft/world/item/equipment/EquipmentAsset.java": {
+            "bytes": 115,
+            "git_blob": "a39edea384b6ff38c0beb2dff28a1903eb6e7ba1",
+            "sha256": "d7e85a1331f2ca18ff5cf30d1ec87cb3f4beefd31fa27ee71ba3f97bfd967c51",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/world/item/equipment/EquipmentAsset.java"
+          },
+          "net/minecraft/world/item/equipment/Equippable.java": {
+            "bytes": 10950,
+            "git_blob": "5acf1572a07145ee2fc9466eb74f095395a05255",
+            "sha256": "3b3dd58257a3697305b7ce9da5bd5a7352d9031146487c26ae413e19505231b5",
+            "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/world/item/equipment/Equippable.java"
+          }
+        }
+      }
+    }
+  },
+  "bundle": {
+    "path": "references.json.gz",
+    "bytes": 64309,
+    "sha256": "8e0b335e7c6b3870f97ad81fe0290d94e3b19bd135ac90c4a73761ff181c743c"
+  }
+}

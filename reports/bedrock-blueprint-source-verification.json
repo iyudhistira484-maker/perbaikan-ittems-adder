@@ -1,0 +1,204 @@
+{
+  "automation_enabled": false,
+  "diagnostic_counts": {
+    "duplicate_channel_time_not_deduplicated": 49,
+    "orphan_bone_animator_uuid": 59,
+    "runtime_effect_marker_not_executed": 4
+  },
+  "evidence_files": {
+    "archive-2026-12-05T101828Z.tar.gz": {
+      "bytes": 15548358,
+      "sha256": "6c65049b8ba2ee46c233d4668dfed4a3aa7848fb605f3cd548219405bc87f640"
+    },
+    "profiles/bedrock-geyser-full/blueprint-source.json": {
+      "bytes": 974,
+      "sha256": "c84889b9cc347a719f8d7910fc24d3361d4379cdac66f6e1ae478ecb488be686"
+    },
+    "reports/bedrock-attachable-index.json.gz": {
+      "bytes": 754116,
+      "sha256": "ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2"
+    },
+    "reports/bedrock-equipment-verification.json": {
+      "bytes": 23651,
+      "sha256": "217561ee8a8877088225c1a30974935f42c3086686945203dc79ebbf3e45eac8"
+    },
+    "reports/bedrock-geometry-model-index.json.gz": {
+      "bytes": 287474,
+      "sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c"
+    },
+    "reports/bedrock-modelengine.blueprint-audit.json.gz": {
+      "bytes": 499400,
+      "sha256": "2e0cd6cffb19f85483fda0bfb2d64762ff5378cd28458e123f8ffc285b566974"
+    },
+    "reports/bedrock-runtime-source-audit.json": {
+      "bytes": 22493,
+      "sha256": "0b8031c41465c9038263501ec079a017da59a3e2bde885aee1f6aca976984a2f"
+    },
+    "reports/bedrock-texture-index.json.gz": {
+      "bytes": 881692,
+      "sha256": "886f35897de715f0aa7326d66126aa94e64d14f5cbc7cf3e2842962301c08112"
+    },
+    "tests/test_bedrock_blueprints.py": {
+      "bytes": 22130,
+      "sha256": "16db449641c53e28016d9551bf62db3e169cecaa07598e5c804761fe5c0e3921"
+    },
+    "tools/audit_bedrock_blueprints.py": {
+      "bytes": 29431,
+      "sha256": "fea53b9b4a9826dfab15b6de7cd5ef240d876f2fa444267011e73f83c27bdeef"
+    }
+  },
+  "independent_audit": {
+    "archive_sha256": "6c65049b8ba2ee46c233d4668dfed4a3aa7848fb605f3cd548219405bc87f640",
+    "audited_index_sha256": "2e0cd6cffb19f85483fda0bfb2d64762ff5378cd28458e123f8ffc285b566974",
+    "diagnostics": {
+      "duplicate_channel_time_not_deduplicated": 49,
+      "orphan_bone_animator_uuid": 59,
+      "runtime_effect_marker_not_executed": 4
+    },
+    "native_client_executed": false,
+    "new_intake_tool_imported": false,
+    "raw_blueprint_and_texture_and_animation_hashes_checked": {
+      "animations": 818,
+      "bones": 1737,
+      "elements": 4379,
+      "embedded_texture_entries": 632,
+      "embedded_texture_file_identical": 7,
+      "embedded_texture_no_full_image_match": 23,
+      "embedded_texture_rgba8_equal_only": 602,
+      "face_referenced_textures_without_same_group_match": 22,
+      "keyframes": 29650,
+      "no_same_group_texture_match": 69,
+      "projects": 312,
+      "same_group_texture_matches": 563
+    },
+    "raw_context_graph_leaves_checked": 1124,
+    "raw_java_piece_models_checked": 1124,
+    "result": "INDEPENDENT_RAW_SOURCE_INVENTORY_MATCHED_NOT_NATIVE_CONVERSION",
+    "schema": 1,
+    "script_sha256": "73bb40e48233c64c99a9f3c82964dd84a49a1043b8db38e08353bde2ae281f18",
+    "seconds": 36.945
+  },
+  "independent_audit_log_fingerprint": {
+    "bytes": 1186,
+    "sha256": "28d15606eb378efe722174ceb91ad9aa327017ee6eb1e9042e68ec37ea22468b"
+  },
+  "independent_audit_script_scratch_only": "build/bedrock-conversion/research/runtime-input-check/main-ed882010/audit-independent.py",
+  "limitations": [
+    "This follow-up resolves availability of original ModelEngine projects, not runtime tint or native rendering.",
+    "No new geometry, entity/controller, Geyser registration, compiled extension or full .mcpack was generated.",
+    "All 312 group names match, but source-to-TEST5 geometry/UV/texture/animation behavior still needs conversion and integration.",
+    "59 orphan animator UUIDs, 49 duplicate channel/time pairs and four timeline markers were recorded, not silently altered or executed.",
+    "File identity, decoded RGBA8 comparisons and same-group matches are distinct; no new original artwork was substituted for TEST5.",
+    "The historical equipment 828-test run is not a claim that the now-expanded full repository suite was executed."
+  ],
+  "protected_paths_checked": [
+    "ItemsAdder",
+    "deliverables",
+    ".github",
+    "tools/client_pack_26_3.py",
+    "tools/client_bake_fix_26_3.py",
+    "tools/repair_client_armor.py",
+    "tools/restore_axe_hoe_models.py",
+    "tools/restore_envy_portals.py",
+    "tools/verify_armor_shaders.py",
+    "tools/bedrock_target.py",
+    "tools/bedrock_geometry.py",
+    "tools/bedrock_textures.py",
+    "tools/bedrock_attachables.py",
+    "tests/test_bedrock_geometry.py",
+    "tests/test_bedrock_textures.py",
+    "tests/test_bedrock_attachables.py",
+    "profiles/client-armor-repair",
+    "profiles/client-26.3",
+    "profiles/java-26.3",
+    "reports/bedrock-geometry-stage.json",
+    "reports/bedrock-geometry-verification.json",
+    "reports/bedrock-geometry-model-index.json.gz",
+    "reports/bedrock-texture-stage.json",
+    "reports/bedrock-texture-verification.json",
+    "reports/bedrock-texture-index.json.gz",
+    "reports/bedrock-attachable-stage.json",
+    "reports/bedrock-attachable-verification.json",
+    "reports/bedrock-attachable-index.json.gz",
+    "profiles/bedrock-geyser-full/target.json",
+    "profiles/bedrock-geyser-full/references.json",
+    "profiles/bedrock-geyser-full/texture-references.json",
+    "profiles/bedrock-geyser-full/binding-references.json",
+    "tools/bedrock_generated.py",
+    "tools/bedrock_equipment.py",
+    "tests/test_bedrock_equipment.py",
+    "profiles/bedrock-geyser-full/equipment-references.json",
+    "reports/bedrock-equipment-stage.json",
+    "reports/bedrock-equipment-index.json.gz",
+    "reports/bedrock-equipment-verification.json"
+  ],
+  "protected_paths_unchanged_against": "975124922f3ea8142194f5bed033f7c75d3d939a",
+  "release_gate": {
+    "all_group_names_present": true,
+    "automatic_texture_replacement": false,
+    "blueprint_archive_available": true,
+    "full_conversion_complete": false,
+    "mcpack_created": false,
+    "missing_original_modelengine_blueprint_request_resolved": true,
+    "name_coverage_proves_geometry_or_runtime_equivalence": false,
+    "native_client_tested": false,
+    "new_registered_items_or_entities": 0,
+    "remaining": [
+      "UUID/duplicate-time semantics and original-to-TEST5 geometry/UV correspondence",
+      "Native entity rigs, material/texture/state bindings and per-bone runtime color/transform bridge",
+      "Authored GUI and remaining item/equipment/special/state/font/audio adapters",
+      "Compiled Geyser registration and native client/runtime/visual validation"
+    ],
+    "scripts_or_expressions_executed": false,
+    "server_modified": false,
+    "source_files_modified": false
+  },
+  "result": "SOURCE_INTAKE_VERIFIED_ORIGINALS_AVAILABLE_FULL_PORT_STILL_INCOMPLETE",
+  "schema": 1,
+  "source_archive_git_blob_matches_main": "21008216234db142559e0c763bf216e8ea71d3e2",
+  "source_archive_is_owner_input_not_generated_pack": true,
+  "source_archive_preserved_byte_identically": true,
+  "source_main_commit": "ed882010d282cd22a3f3dd505cc82b151c2c5f6a",
+  "source_missing_blueprint_request_resolved": true,
+  "summary": {
+    "animations": 818,
+    "bones": 1737,
+    "elements": 4379,
+    "embedded_texture_entries": 632,
+    "embedded_texture_file_identical": 7,
+    "embedded_texture_no_full_image_match": 23,
+    "embedded_texture_rgba8_equal_only": 602,
+    "face_referenced_textures_without_same_group_match": 22,
+    "keyframes": 29650,
+    "matched_group_names": 312,
+    "native_artifacts_generated": 0,
+    "no_same_group_texture_match": 69,
+    "projects": 312,
+    "same_group_texture_matches": 563,
+    "test5_modelengine_groups": 312,
+    "test5_modelengine_item_contexts": 1124
+  },
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -p 'test_bedrock_blueprints.py' -v",
+    "explicit_and_offline_audit_bytes_identical": true,
+    "full_repository_suite_rerun": false,
+    "log": "build/bedrock-conversion/research/runtime-input-check/main-ed882010/tests-v1.log",
+    "log_fingerprint": {
+      "bytes": 6883,
+      "sha256": "4fe071d233dea33faeae1d62f5fca3e7624665a8372e5bd0e4208b7eb169c442"
+    },
+    "passed": 38,
+    "prior_full_suite_is_historical": {
+      "baseline_commit": "975124922f3ea8142194f5bed033f7c75d3d939a",
+      "passed": 828,
+      "receipt": "reports/bedrock-equipment-verification.json"
+    },
+    "seconds": 161.056,
+    "socket_forbidden_for_explicit_and_reconstructed_source_audits": true,
+    "test_class_counts": {
+      "actual_source_and_offline": 10,
+      "archive_safety": 8,
+      "project_texture_animation_audit": 20
+    }
+  }
+}

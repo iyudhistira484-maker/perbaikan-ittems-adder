@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "reviewed_url_only_install_plan_not_an_executor",
+  "status": "BLOCKED_OLD_PANEL_DOWN_AND_NO_VERIFIED_WRITE_PATH",
+  "approval": "Owner authorized automatic v2 installation after the latest ItemsAdder folder is reviewed. Owner then reported the old Pterodactyl panel down; do not contact it.",
+  "target_config_path": "/plugins/ItemsAdder/config.yml",
+  "expected_current_config_sha256": "b4e540051bf803e4b04936d2c52ebaa58cfe1fbad619cb8417a5e717fefccd24",
+  "planned_config_sha256": "5dafbc8982fdfcbd58770b3ba393cffefe4ea29713cddaac4211fdb671fa7d38",
+  "patches": [
+    {
+      "path": [
+        "resource-pack",
+        "hosting",
+        "external-host",
+        "url"
+      ],
+      "old_value_sha256": "bdab114d198824cdabbdd687ba6ede7b9e873d9b84db1333623eadebf072b996",
+      "new_value": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/50855af91681a0fc473be97d7c0b28c303817615/deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip"
+    }
+  ],
+  "resource_pack": {
+    "client": "Java 1.21.11",
+    "resource_format": [
+      75,
+      0
+    ],
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "sha1": "2392388018eaf10f5b011989e28acac0bcaa8243",
+    "git_blob": "e8b277ee44ee72243da2ef1b9dafffbe226baa71",
+    "url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/50855af91681a0fc473be97d7c0b28c303817615/deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip"
+  },
+  "mode": "Existing external-host and apply-on-join settings retained; only the URL changes.",
+  "live_requirements": [
+    "A working replacement/recovered panel and owner-confirmed target server, using secrets updated for that panel, not an assumed reuse of the old credentials.",
+    "A separate reviewed write-capable path; the current automation is deliberately read-only and remains disabled.",
+    "Read live config, verify expected hash, create a backup, apply only the reviewed URL change, and verify readback. Stop on any live/archive drift.",
+    "Verify the public pack URL with an unauthenticated normal GET, including redirects, length, ZIP body and exact SHA-256/SHA-1; API blob verification alone is insufficient.",
+    "Reload ItemsAdder configuration only, then test server delivery with the local pack off and Server Resource Packs enabled. Do not force a reload on all players."
+  ],
+  "planned_console_command_after_successful_config_readback": "iareload",
+  "forbidden_operations": [
+    "iazip",
+    "restart",
+    "world/storage writes",
+    "wholesale source-folder replacement",
+    "anticheat/security changes",
+    "credential disclosure"
+  ],
+  "automatic_live_execution_enabled": false,
+  "server_files_written": false,
+  "console_commands_sent": false
+}

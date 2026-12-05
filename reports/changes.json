@@ -1,0 +1,82 @@
+[
+  {
+    "path": "contents/surthar/configs/surthar/surthar.yml",
+    "reason": "Correct resource key for hellrider_slash_5; restores PAPER material."
+  },
+  {
+    "path": "contents/paladin/configs/paladin/paladin.yml",
+    "reason": "Remove invalid suffix from model_path (not from a filename)."
+  },
+  {
+    "path": "contents/_iainternal/resourcepack/pack.mcmeta",
+    "reason": "Minecraft Java 1.20 / 1.20.1 resource-pack metadata."
+  },
+  {
+    "path": "config.yml",
+    "reason": "Generate a standard, inspectable ZIP without protection 1."
+  },
+  {
+    "path": "config.yml",
+    "reason": "Generate a standard, inspectable ZIP without protection 2."
+  },
+  {
+    "path": "config.yml",
+    "reason": "Do not hide item/asset warnings while verifying the repair."
+  },
+  {
+    "path": "contents/illusionist/configs/illusionist/illusionist.yml",
+    "reason": "Remapped 7 PAPER IDs to an unused range; cache owners unchanged."
+  },
+  {
+    "path": "contents/flamos/configs/flamos/flamos.yml",
+    "reason": "Remapped 32 PAPER IDs to an unused range; cache owners unchanged."
+  },
+  {
+    "path": "contents/sɪɴs ᴏғ ᴇɴᴠʏ/configs/archer/archer.yml",
+    "reason": "Remapped 5 PAPER IDs to an unused range; cache owners unchanged."
+  },
+  {
+    "path": "contents/surthar/resourcepack/assets/surthar/models/surthar_model/hellrider_dash_1.json",
+    "reason": "Point to existing hellrider_dash_1.png texture."
+  },
+  {
+    "path": "contents/martial_artist/resourcepack/assets/martial_artist/textures/martial_artist_texture",
+    "reason": "Rename impact_5 _e.png to impact_5_e.png; Minecraft resource paths cannot contain spaces."
+  },
+  {
+    "path": "contents/dragon_warrior/resourcepack/assets/dragon_warrior/models",
+    "reason": "Rename unused Sacred Slice directory to legal lowercase sacred_slice."
+  },
+  {
+    "path": "contents/dragon_warrior/resourcepack/assets/dragon_warrior/textures/dragon_warrior_texture",
+    "reason": "Flatten accidentally nested texture directory: 34 existing files restored to model references."
+  },
+  {
+    "path": "contents/mage/config",
+    "reason": "Remove legacy duplicate; keep configs/ and resourcepack/. Original retained in the input archive."
+  },
+  {
+    "path": "contents/mage/resourcepacks",
+    "reason": "Remove legacy duplicate; keep configs/ and resourcepack/. Original retained in the input archive."
+  },
+  {
+    "path": "contents/null/configs/armor/null.yml",
+    "reason": "Normalize null_head material to Bukkit PAPER; do not change the four armor IDs (different materials). "
+  },
+  {
+    "path": "contents/avarice/resourcepack/assets/reaper/textures/reaper_texture/green_flame.png.mcmeta",
+    "reason": "Animation frametime must be whole ticks; normalize 1.8 to 2."
+  },
+  {
+    "path": "contents/avarice/resourcepack/assets/reaper/textures/reaper_texture/green_flame_2.png.mcmeta",
+    "reason": "Animation frametime must be whole ticks; normalize 1.8 to 2."
+  },
+  {
+    "path": "contents/druid/resourcepack/assets/druid/textures/druid_texture/blood_4.png.mcmeta",
+    "reason": "Animation frametime must be whole ticks; normalize 1.5 to 2."
+  },
+  {
+    "path": "contents/druid/resourcepack/assets/druid/textures/druid_texture/blood_5.png.mcmeta",
+    "reason": "Animation frametime must be whole ticks; normalize 1.5 to 2."
+  }
+]

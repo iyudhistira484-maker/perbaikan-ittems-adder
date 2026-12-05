@@ -1,0 +1,93 @@
+{
+  "operation": "restore_seven_original_envy_evolution_portal_cmd_leaves",
+  "target_client": "26.3",
+  "resource_format": [
+    97,
+    1
+  ],
+  "status": "LOCAL_PORTAL_RESTORE_CANDIDATE_RUNTIME_PENDING",
+  "review_sha256": "28a6c434a85372146b701005480bdaea8b73e2f0ee539ff07d71a8b254f25087",
+  "modified_entries": [
+    "assets/minecraft/items/paper.json",
+    "pack.mcmeta"
+  ],
+  "added_entries": [],
+  "removed_entries": [],
+  "unchanged_entry_payloads": 5667,
+  "unchanged_component_counts": {
+    "png_files": 2652,
+    "model_json_files": 2252,
+    "png_metadata_files": 183,
+    "animation_metadata_files": 182,
+    "ogg_files": 296,
+    "shader_files": 6,
+    "untouched_item_definition_files": 29
+  },
+  "unchanged_payload_manifest_sha256": "42447a0e0e9e3b8dd698b72c91d86073a6a0314f2581c6f60c4dee1829270df2",
+  "restored_cmds": [
+    61011.0,
+    61021.0,
+    61031.0,
+    61041.0,
+    61051.0,
+    61061.0,
+    61071.0
+  ],
+  "paper_cmd_ranges": 839,
+  "all_cmd_thresholds_control_flow_and_unrelated_leaves_preserved": true,
+  "all_original_models_png_uvs_animation_particle_sound_shader_bytes_preserved": true,
+  "world_atlas_fixes_and_26_3_test2_bake_workaround_preserved": true,
+  "historical_fallback_ranges_not_restored": 154,
+  "new_vanilla_fallbacks": false,
+  "before": {
+    "reviewed_portal_ranges": 7,
+    "restored_portal_ranges": 0,
+    "vanilla_paper_portal_ranges": 7,
+    "original_models_and_pngs_verified": 14,
+    "rendered_portal_faces": 42,
+    "skipped_zero_area_missing_slot_faces_preserved": 84
+  },
+  "after": {
+    "reviewed_portal_ranges": 7,
+    "restored_portal_ranges": 7,
+    "vanilla_paper_portal_ranges": 0,
+    "original_models_and_pngs_verified": 14,
+    "rendered_portal_faces": 42,
+    "skipped_zero_area_missing_slot_faces_preserved": 84
+  },
+  "layered_audit_result": "STATIC_ENVY_PORTAL_RESTORE_PASS_RUNTIME_PENDING",
+  "minecraft_client_tested_after_restore": false,
+  "full_component_runtime_acceptance": false,
+  "custom_armor_emote_shader_port_complete": false,
+  "server_modified": false,
+  "hosting_updated": false,
+  "panel_access_performed": false,
+  "world_files_modified": false,
+  "limits": [
+    "Seven known PAPER CMD ranges only: 61011, 61021, 61031, 61041, 61051, 61061, 61071. Other historical vanilla fallbacks are not rolled back.",
+    "The owner reported paper skill visuals in both versions; supplied TEST2 log has no earlier bake-bounds exceptions, but does not expose the live skill item material/CMD or authenticate ZIP bytes.",
+    "Static original-mapping restoration and source-driven validation, not a Minecraft/GPU or live skill cast test. No full-component runtime acceptance.",
+    "All original PNGs, models including skipped #missing side faces, particle assets, animations, UVs, sounds and shaders remain byte-identical. No arbitrary replacement artwork or face deletion.",
+    "26.3 TEST2 material workaround and its outside-sprite UV/sorting risk remain. Legacy armor/emote shader port and particle/sound warnings remain unresolved.",
+    "Server protocol must supply numeric CustomModelData at float index 0. This patch does not update skills, plugins, live server, hosting, panel, inventories or worlds."
+  ],
+  "image_integrity": {
+    "fully_decoded_pngs_including_pack_icon": 2652,
+    "png_metadata_files_checked": 182
+  },
+  "input": {
+    "filename": "ItemsAdder-CLIENT-TEST2-26.3.zip",
+    "bytes": 20433791,
+    "sha1": "88b9cffcef96e1a652f8081381bcb20e803bf747",
+    "sha256": "03ddda7f5bad975a9baa2e726f9146018d4125a6c2698eaffa7e92bb33fe2779"
+  },
+  "offline_test2_reconstruction_used": false,
+  "output": {
+    "filename": "ItemsAdder-CLIENT-TEST3-26.3.zip",
+    "bytes": 20433836,
+    "sha1": "66a882953e83a8aff5b489472598586462a4497a",
+    "sha256": "5a8e1a16946174e42c60b11d0a23ccff7df150f151f6b282d3addcf9e3760ee2"
+  },
+  "input_bytes_unchanged": true,
+  "crc_and_all_member_payloads_verified": true
+}

@@ -1,0 +1,88 @@
+name: Pterodactyl read-only pack recovery
+run-name: Read-only ItemsAdder pack recovery
+
+# A new workflow on a non-default branch cannot rely on workflow_dispatch.
+# A deliberate request-file commit to THIS branch is the supported bootstrap.
+on:
+  push:
+    branches:
+      - arena/e44025bc-perbaikan-ittems-adder
+    paths:
+      - .github/requests/pterodactyl-pack.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pterodactyl-readonly-pack
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.repository == 'iyudhistira484-maker/perbaikan-ittems-adder' && github.ref == 'refs/heads/arena/e44025bc-perbaikan-ittems-adder'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      enabled: ${{ steps.request.outputs.enabled }}
+    steps:
+      - name: Check out the exact request commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, Node 24
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Install hash-pinned encryption dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes -r requirements-automation.txt
+          echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
+      - name: Test automation without any panel secrets
+        run: |
+          python3 -m unittest discover -s tests -p 'test_pterodactyl_*.py' -v
+          python3 -m unittest discover -s tests -p 'test_shader_hotfix.py' -v
+      - name: Validate the explicit request
+        id: request
+        run: python3 tools/pterodactyl_pack.py check-request --github-output "$GITHUB_OUTPUT"
+
+  recover:
+    needs: validate
+    if: needs.validate.outputs.enabled == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: pterodactyl-readonly
+    steps:
+      - name: Check out the exact validated commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, Node 24
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Install hash-pinned encryption dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes -r requirements-automation.txt
+          echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
+      - name: Download and hotfix without server writes
+        env:
+          PTERODACTYL_PANEL_URL: ${{ secrets.PTERODACTYL_PANEL_URL }}
+          PTERODACTYL_CLIENT_API_KEY: ${{ secrets.PTERODACTYL_CLIENT_API_KEY }}
+          PTERODACTYL_SERVER_ID: ${{ secrets.PTERODACTYL_SERVER_ID }}
+          PTERODACTYL_NODE_ORIGINS: ${{ secrets.PTERODACTYL_NODE_ORIGINS }}
+          PTERODACTYL_PACK_PATH: ${{ secrets.PTERODACTYL_PACK_PATH }}
+        run: >-
+          python3 tools/pterodactyl_pack.py run
+          --work build/pterodactyl-private
+          --envelope build/pterodactyl-result.enc
+      - name: Upload ONLY the encrypted result (also on a rejected hotfix)
+        if: ${{ always() && hashFiles('build/pterodactyl-result.enc') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2, Node 24
+        with:
+          name: pterodactyl-private-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/pterodactyl-result.enc
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+      - name: State the verification boundary
+        if: always()
+        run: |
+          printf '%s\n' 'Read-only operation. No /iazip, console commands, server restart, live deployment or hosting update was performed.' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' 'Only an encrypted artifact may be published. A successful hotfix is not a Minecraft client/texture acceptance test.' >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,802 @@
+{
+  "schema": 1,
+  "scope": "Repair only two available weapon models and restore their CMD 2 leaves. Owner explicitly keeps missing Avarice Evolution 2 as vanilla hoe.",
+  "owner_decision": {
+    "question_id": "missing_avarice_evo2",
+    "selected_option_id": "repair_available_only",
+    "request": "Fix remaining axe and hoe appearances.",
+    "decision": "Repair Doombringer Ultimate and Avarice Evolution in both client versions; leave Evolution 2 as vanilla hoe until its original model is supplied."
+  },
+  "models": [
+    {
+      "material": "minecraft:diamond_axe",
+      "cmd": 2,
+      "next_threshold_exclusive": 3,
+      "entry_index": 1,
+      "item_definition": "assets/minecraft/items/diamond_axe.json",
+      "item_before_sha256": "03ea607eb75a1af0caeb12299a4a8e57ba0e5d5d22403c467ceb25483571f077",
+      "legacy_model": "assets/minecraft/models/item/diamond_axe.json",
+      "legacy_sha256": "f9907b7b2927376306966b8e9970e240965625869cfd168c311cf5891e747d78",
+      "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_ultimate",
+      "path": "assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+      "before_sha256": "1aa31cf68ca90b612a323dc610ff27c272c2de6ac8f0472520caa07ef3971c9b",
+      "after_sha256": "5f1c9f4395ec643e9a658f9f7f66b982af72b756217698ca7df732ec196c7afa",
+      "elements": 97,
+      "authored_faces": 582,
+      "face_repairs": [
+        {
+          "element": 58,
+          "face": "north",
+          "before": {
+            "uv": [
+              12.1875,
+              4.625,
+              12,
+              4.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.1875,
+              4.625,
+              12,
+              4.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 58,
+          "face": "east",
+          "before": {
+            "uv": [
+              3.75,
+              12.125,
+              3.5,
+              11.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.75,
+              12.125,
+              3.5,
+              11.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 58,
+          "face": "south",
+          "before": {
+            "uv": [
+              12.1875,
+              4.125,
+              12,
+              3.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.1875,
+              4.125,
+              12,
+              3.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 58,
+          "face": "west",
+          "before": {
+            "uv": [
+              3.75,
+              12.125,
+              3.5,
+              11.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.75,
+              12.125,
+              3.5,
+              11.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 58,
+          "face": "up",
+          "before": {
+            "uv": [
+              6.6875,
+              9.5,
+              6.5,
+              9.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              6.6875,
+              9.5,
+              6.5,
+              9.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 58,
+          "face": "down",
+          "before": {
+            "uv": [
+              9.6875,
+              5.5,
+              9.5,
+              5.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              9.6875,
+              5.5,
+              9.5,
+              5.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "north",
+          "before": {
+            "uv": [
+              12.25,
+              6.25,
+              12.40625,
+              6
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.25,
+              6.25,
+              12.40625,
+              6
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "east",
+          "before": {
+            "uv": [
+              12.25,
+              9.5,
+              12.375,
+              9.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.25,
+              9.5,
+              12.375,
+              9.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "south",
+          "before": {
+            "uv": [
+              6.25,
+              12.5,
+              6.40625,
+              12.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              6.25,
+              12.5,
+              6.40625,
+              12.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "west",
+          "before": {
+            "uv": [
+              12.25,
+              9.75,
+              12.375,
+              9.5
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.25,
+              9.75,
+              12.375,
+              9.5
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "up",
+          "before": {
+            "uv": [
+              12.65625,
+              3.375,
+              12.5,
+              3.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.65625,
+              3.375,
+              12.5,
+              3.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 59,
+          "face": "down",
+          "before": {
+            "uv": [
+              3.40625,
+              12.5,
+              3.25,
+              12.625
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.40625,
+              12.5,
+              3.25,
+              12.625
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "north",
+          "before": {
+            "uv": [
+              6.40625,
+              12.5,
+              6.25,
+              12.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              6.40625,
+              12.5,
+              6.25,
+              12.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "east",
+          "before": {
+            "uv": [
+              12.375,
+              9.5,
+              12.25,
+              9.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.375,
+              9.5,
+              12.25,
+              9.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "south",
+          "before": {
+            "uv": [
+              12.40625,
+              6.25,
+              12.25,
+              6
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.40625,
+              6.25,
+              12.25,
+              6
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "west",
+          "before": {
+            "uv": [
+              12.375,
+              9.75,
+              12.25,
+              9.5
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.375,
+              9.75,
+              12.25,
+              9.5
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "up",
+          "before": {
+            "uv": [
+              12.65625,
+              3.25,
+              12.5,
+              3.375
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12.65625,
+              3.25,
+              12.5,
+              3.375
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 60,
+          "face": "down",
+          "before": {
+            "uv": [
+              3.40625,
+              12.625,
+              3.25,
+              12.5
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.40625,
+              12.625,
+              3.25,
+              12.5
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "north",
+          "before": {
+            "uv": [
+              12,
+              4.125,
+              12.1875,
+              3.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12,
+              4.125,
+              12.1875,
+              3.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "east",
+          "before": {
+            "uv": [
+              3.5,
+              12.125,
+              3.75,
+              11.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.5,
+              12.125,
+              3.75,
+              11.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "south",
+          "before": {
+            "uv": [
+              12,
+              4.625,
+              12.1875,
+              4.25
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              12,
+              4.625,
+              12.1875,
+              4.25
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "west",
+          "before": {
+            "uv": [
+              3.5,
+              12.125,
+              3.75,
+              11.75
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              3.5,
+              12.125,
+              3.75,
+              11.75
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "up",
+          "before": {
+            "uv": [
+              6.6875,
+              9.75,
+              6.5,
+              9.5
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              6.6875,
+              9.75,
+              6.5,
+              9.5
+            ],
+            "texture": "#5"
+          }
+        },
+        {
+          "element": 61,
+          "face": "down",
+          "before": {
+            "uv": [
+              9.6875,
+              5.25,
+              9.5,
+              5.5
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              9.6875,
+              5.25,
+              9.5,
+              5.5
+            ],
+            "texture": "#5"
+          }
+        }
+      ],
+      "physical_textures": {
+        "assets/doombringer_axe/textures/doombringer_axe_texture/main1.png": {
+          "sha256": "0f1836f077fd13910d18cd213e25d6798977af2e5c17423e666190057e9a4ce8",
+          "metadata_sha256": null
+        },
+        "assets/doombringer_axe/textures/doombringer_axe_texture/main2.png": {
+          "sha256": "e4e645e38f9f78ef7cfc514c1e3cbc951e9562440c4f683d77ca37791adf35ea",
+          "metadata_sha256": null
+        },
+        "assets/doombringer_axe/textures/doombringer_axe_texture/wings1.png": {
+          "sha256": "d6fa49d0e37532f0b41ed04d612a776d04e206a7dc9a6ff5e8985fd886ad7c3f",
+          "metadata_sha256": null
+        },
+        "assets/doombringer_axe/textures/doombringer_axe_texture/darkflame_animation_01texture.png": {
+          "sha256": "f2f0cda309faa9ec003bf8adaf6245682d3e098bb5f1086b1bf954b1d14bb798",
+          "metadata_sha256": "c025d7fb863259de285d2863d79efbe061c519c0cc9414d54ade06c8bd93ff55"
+        },
+        "assets/doombringer_axe/textures/doombringer_axe_texture/darkflame_animation_02texture.png": {
+          "sha256": "d80dfc9bedde83c3fc1c330e45eaf0ee511deee1d78e3756dc86b9c80c1a2577",
+          "metadata_sha256": "6d56ac31642bfbba8c598b307092669ccffc5491068c6507326db83c3cb8a66f"
+        }
+      }
+    },
+    {
+      "material": "minecraft:diamond_hoe",
+      "cmd": 2,
+      "next_threshold_exclusive": 3,
+      "entry_index": 1,
+      "item_definition": "assets/minecraft/items/diamond_hoe.json",
+      "item_before_sha256": "0366f64853b377b431e7de509f63e930e326792b39a127184a3aa84cd2c17a0f",
+      "legacy_model": "assets/minecraft/models/item/diamond_hoe.json",
+      "legacy_sha256": "c3e926ad77f9bdeb2df7f3c12417529e0724741187ef513e21010320ffd5e427",
+      "model": "reaper:reaper_model/avarice_scythe_evo",
+      "path": "assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+      "before_sha256": "453216d80ca0150405837d0ad3f4fdc090bb22b0a5283f2144f169c11f39b2b1",
+      "after_sha256": "70aba8c1a085d0b9c034ffbe75e13a29a50daf6e5baed9b0aa13397f32ee563e",
+      "elements": 238,
+      "authored_faces": 1428,
+      "face_repairs": [
+        {
+          "element": 24,
+          "face": "up",
+          "before": {
+            "uv": [
+              10,
+              0,
+              8,
+              2
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              8.09375,
+              3.46875,
+              7.90625,
+              3.28125
+            ],
+            "texture": "#3"
+          }
+        },
+        {
+          "element": 24,
+          "face": "down",
+          "before": {
+            "uv": [
+              10,
+              4,
+              8,
+              2
+            ],
+            "texture": "#missing"
+          },
+          "after": {
+            "uv": [
+              8.09375,
+              3.46875,
+              7.90625,
+              3.28125
+            ],
+            "texture": "#3"
+          }
+        }
+      ],
+      "physical_textures": {
+        "assets/reaper/textures/reaper_texture/green_flame.png": {
+          "sha256": "df13681565640268ec32037fbf4ed0ef05ba8ebd67fa8f229594a4774b8a6a1c",
+          "metadata_sha256": "37ca1f757a42143edbc722b8933dc7ccb1b797ee3eaa4278783583d79858937d"
+        },
+        "assets/reaper/textures/reaper_texture/green_flame_2.png": {
+          "sha256": "6acc1ba6b3ddf00e6536092a936300c42460f32f5483bf0d4caf5a37b8a05c12",
+          "metadata_sha256": "37ca1f757a42143edbc722b8933dc7ccb1b797ee3eaa4278783583d79858937d"
+        },
+        "assets/reaper/textures/reaper_texture/main.png": {
+          "sha256": "1e97cd78a9a2c70f5357cc39152d442b157c368706f286ba835b14347ed813b7",
+          "metadata_sha256": null
+        },
+        "assets/reaper/textures/reaper_texture/gag.png": {
+          "sha256": "8c3ba1dfd6af9a4c41dcb6cc127f836a630d0b2361e8c3edf78dfe6ab552f2e8",
+          "metadata_sha256": null
+        },
+        "assets/reaper/textures/reaper_texture/animasi3.png": {
+          "sha256": "6dca126664ad7519ca7b124540412690d59fbe1a2a85d75eb0aa7523e890bb0e",
+          "metadata_sha256": "c20a5a514f6a7c840b4c0503381b44261d6017cae210ab7fe4e77a4ded5af00d"
+        },
+        "assets/reaper/textures/reaper_texture/siento.png": {
+          "sha256": "e3108868cb75fc98291f371ae7b727830d37c515ac7306bff8641f0a33741612",
+          "metadata_sha256": null
+        },
+        "assets/reaper/textures/reaper_texture/los.png": {
+          "sha256": "cd5df9908adc337e6e42eff65543e088cde8ee17e2799b8fa89f7dbede00d016",
+          "metadata_sha256": null
+        },
+        "assets/reaper/textures/reaper_texture/wilson.png": {
+          "sha256": "0298e82e71a438ba97c7568681c50782cddc82ca946329139eee3c4825aa7836",
+          "metadata_sha256": null
+        },
+        "assets/reaper/textures/reaper_texture/wlee.png": {
+          "sha256": "6456c0f48b167e3d83d12e5defc8803dbe7f8aea7dd909512ccb3f595c6829a9",
+          "metadata_sha256": null
+        }
+      }
+    }
+  ],
+  "axe_evidence": {
+    "healthy_model": "assets/wrath/models/wrath_model/doombringer_axe_awakened.json",
+    "healthy_model_sha256": "e5c622d98310fd9a6974a72dea816ad3e6150a9a03f63fd76e0c77f37f9ee2bf",
+    "matching_element_pairs": [
+      [
+        58,
+        94
+      ],
+      [
+        59,
+        95
+      ],
+      [
+        60,
+        97
+      ],
+      [
+        61,
+        98
+      ]
+    ],
+    "healthy_texture_slot": "#3",
+    "repaired_texture_slot": "#5",
+    "proof": "Corresponding cuboids have identical edge lengths, rotation axis/angle, and all six UV/face attributes except broken texture binding. Their main1 PNG byte encodings differ, but decoded RGBA pixels are identical.",
+    "textures": [
+      {
+        "path": "assets/doombringer_axe/textures/doombringer_axe_texture/main1.png",
+        "png_sha256": "0f1836f077fd13910d18cd213e25d6798977af2e5c17423e666190057e9a4ce8",
+        "size": [
+          512,
+          512
+        ],
+        "rgba_sha256": "1bc7038c6602a320ec2fbfd7e141a58841e105e403d0b03d57ab165c78f22f4e"
+      },
+      {
+        "path": "assets/wrath/textures/wrath_texture/main1.png",
+        "png_sha256": "cab9855cce412797b118c6fba7272b1e187a920b280be9bd1ce01cd8904a84b5",
+        "size": [
+          512,
+          512
+        ],
+        "rgba_sha256": "1bc7038c6602a320ec2fbfd7e141a58841e105e403d0b03d57ab165c78f22f4e"
+      }
+    ],
+    "collapsed_element_0_with_six_missing_faces_left_unchanged": true
+  },
+  "scythe_evidence": {
+    "healthy_element": 23,
+    "damaged_element": 24,
+    "unchanged_side_faces": [
+      "north",
+      "east",
+      "south",
+      "west"
+    ],
+    "reconstructed_cap_faces": [
+      "up",
+      "down"
+    ],
+    "proof": "Congruent shaft segments in the SAME original model; same dimensions, rotation axis/angle and identical four side face bindings/UVs. Copy only two healthy cap texture bindings and UV rectangles to the damaged segment.",
+    "is_inferred_consistent_repair_not_recovered_missing_original_author_binding": true,
+    "numeric_uv_rectangles_intentionally_changed": 2,
+    "original_model_geometry_and_display_unchanged": true
+  },
+  "blocked": {
+    "material": "minecraft:diamond_hoe",
+    "cmd": 3,
+    "next_threshold_exclusive": 4,
+    "item_definition": "assets/minecraft/items/diamond_hoe.json",
+    "entry_index": 2,
+    "missing_model": "reaper:reaper_model/avarice_scythe_evo_2",
+    "missing_path": "assets/reaper/models/reaper_model/avarice_scythe_evo_2.json",
+    "retained_node": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_hoe"
+    },
+    "copy_of_evolution_1_not_authorized": true
+  },
+  "archive_search": {
+    "latest_main_commit": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+    "latest_archive_blob": "0bcb9cb54261d4546e425d6c7c5f14ae85b0417c",
+    "latest_archive_name": "archive-2026-12-04T225644Z.tar.gz",
+    "original": {
+      "archive": "archive-2026-12-03T153809Z.tar.gz",
+      "sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
+      "files": 4022,
+      "matched_members": [
+        {
+          "path": "ItemsAdder/contents/avarice/resourcepack/assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "bytes": 142798,
+          "sha256": "97e7d52b113b6375bc7681de0886fad5a4a99be111be6e6ce04115ada3a2c4a4"
+        },
+        {
+          "path": "ItemsAdder/contents/doombringer_axe/resourcepack/assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "bytes": 58234,
+          "sha256": "dea37d9a07a29ef9db07879bda2d297fbf07483708a2edb451230c36e368805a"
+        }
+      ]
+    },
+    "latest": {
+      "archive": "latest-main-source.tar.gz",
+      "sha256": "a5bd38c4c046218dac0ca5e5f7521867ea43e841f242343c3f0af630af0173bc",
+      "files": 4022,
+      "matched_members": [
+        {
+          "path": "ItemsAdder/contents/avarice/resourcepack/assets/reaper/models/reaper_model/avarice_scythe_evo.json",
+          "bytes": 142798,
+          "sha256": "97e7d52b113b6375bc7681de0886fad5a4a99be111be6e6ce04115ada3a2c4a4"
+        },
+        {
+          "path": "ItemsAdder/contents/doombringer_axe/resourcepack/assets/doombringer_axe/models/doombringer_axe_model/doombringer_axe_ultimate.json",
+          "bytes": 58234,
+          "sha256": "dea37d9a07a29ef9db07879bda2d297fbf07483708a2edb451230c36e368805a"
+        }
+      ]
+    },
+    "evolution_2_model_or_bbmodel_found": false
+  },
+  "limits": [
+    "No original artwork invented, copied from unrelated assets or downloaded. Axe uses an existing pixel-identical material witness. Two scythe caps are a constrained same-model reconstruction, not a claim of recovering lost author intent.",
+    "Owner live item CMDs and post-fix Minecraft/GPU rendering are not established by this file-level investigation. Missing Evolution 2 deliberately remains unresolved."
+  ]
+}

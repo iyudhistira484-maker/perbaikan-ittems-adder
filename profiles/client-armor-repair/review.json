@@ -1,0 +1,1918 @@
+{
+  "schema": 1,
+  "scope": "Both worn armor and inventory; only original available artwork. Client-only dye compatibility, no server deployment or item data edits.",
+  "owner_decision": {
+    "question_id": "armor_problem_location",
+    "selected_option_id": "both",
+    "option": "Keduanya",
+    "description": "Periksa dan perbaiki tampilan di badan serta ikon yang aset aslinya tersedia."
+  },
+  "inputs": {
+    "1.21.11": {
+      "filename": "ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip",
+      "bytes": 20430119,
+      "sha256": "697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03",
+      "files": 5661,
+      "original_payloads_except_pack_label_sha256": "904888d1a6c3c97efaf48f56b4a7bbb3a8c42a5f03cbe034083c9c89711146ca"
+    },
+    "26.3": {
+      "filename": "ItemsAdder-CLIENT-TEST4-26.3.zip",
+      "bytes": 20437148,
+      "sha256": "57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736",
+      "files": 5669,
+      "original_payloads_except_pack_label_sha256": "3f380466a43e0767656491cabe8cb8cac2e75c05daa8cccabfb0e1af329e1692"
+    }
+  },
+  "sets": [
+    {
+      "name": "Null",
+      "namespace": "null_armor",
+      "equipment_id": "null_armor:null_set_armor",
+      "tile": 5,
+      "color_hex": "94007b",
+      "dyed_color": 9699451,
+      "rgb": [
+        148,
+        0,
+        123
+      ],
+      "use_color": false,
+      "frame_count": 1,
+      "legacy_animation_control_rgba": [
+        1,
+        24,
+        0,
+        255
+      ],
+      "legacy_property_control_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "source_config": "ItemsAdder/contents/null/configs/armor/null.yml",
+      "source_config_sha256": "2ff960b85df326f3fbadbb692b5ca8c74edb7722e5fa9aad1f663c5a988d4924",
+      "layers": [
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/94007b_1.png",
+          "source_sha256": "cbc318b67cf246273d531be49d6ea57d0489d1570d9e26644f2b86df5e05cde1"
+        },
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/94007b_2.png",
+          "source_sha256": "e7435b76568bfdeb37ce182a47ebd6ca429f9551fbab691a64b6d6bb0730cc2e"
+        }
+      ]
+    },
+    {
+      "name": "Darkness",
+      "namespace": "darkness_armor",
+      "equipment_id": "darkness_armor:darkness_set_armor",
+      "tile": 2,
+      "color_hex": "08080c",
+      "dyed_color": 526348,
+      "rgb": [
+        8,
+        8,
+        12
+      ],
+      "use_color": false,
+      "frame_count": 1,
+      "legacy_animation_control_rgba": [
+        1,
+        24,
+        0,
+        255
+      ],
+      "legacy_property_control_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "source_config": "ItemsAdder/contents/darkness_armor/configs/armor/darkness.yml",
+      "source_config_sha256": "0f1601dbe6fd02829bca41a4c712659cc062449ad86168344937c937e59e2f03",
+      "layers": [
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/08080c_1.png",
+          "source_sha256": "b149f901ce7a7f972327e0f5265eb64c7f33c390f8156c0c424bb78c11363dd1"
+        },
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/08080c_2.png",
+          "source_sha256": "e2b5037f4c0e0ab2ffdb0aee84df4eb78f7809a2f02d6fa73d013bea2e519e76"
+        }
+      ]
+    },
+    {
+      "name": "Dracula",
+      "namespace": "draculaset",
+      "equipment_id": "draculaset:draculaarmor",
+      "tile": 4,
+      "color_hex": "4e1946",
+      "dyed_color": 5118278,
+      "rgb": [
+        78,
+        25,
+        70
+      ],
+      "use_color": false,
+      "frame_count": 1,
+      "legacy_animation_control_rgba": [
+        1,
+        24,
+        0,
+        255
+      ],
+      "legacy_property_control_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "source_config": "ItemsAdder/contents/draculaset/configs/draculaset_armor.yml",
+      "source_config_sha256": "ac0e06af95bbf8e42e9534f6a068b220583a1da302766723074a19d88d3ce1c3",
+      "layers": [
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/4e1946_1.png",
+          "source_sha256": "6d190b23087c71cf4e3aa4c97d84aa2209da4ce272a3e05207084182efa51262"
+        },
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/4e1946_2.png",
+          "source_sha256": "d033aa0b08630f16a537a963da00510ea587ce6b0148f430397ebf359ead40a6"
+        }
+      ]
+    },
+    {
+      "name": "Starlight",
+      "namespace": "starlight",
+      "equipment_id": "starlight:starlightarmor",
+      "tile": 3,
+      "color_hex": "532424",
+      "dyed_color": 5448740,
+      "rgb": [
+        83,
+        36,
+        36
+      ],
+      "use_color": false,
+      "frame_count": 1,
+      "legacy_animation_control_rgba": [
+        1,
+        24,
+        0,
+        255
+      ],
+      "legacy_property_control_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "source_config": "ItemsAdder/contents/starlight/configs/starlight_armor.yml",
+      "source_config_sha256": "795454093460e77d2f3d109600c6923232c9588e37dc57028992edd2ff90cb7e",
+      "layers": [
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/532424_1.png",
+          "source_sha256": "6297c5ed37b9a484d2cde2d36e72b8388ed28829f87fcfd877b926b11b11567e"
+        },
+        {
+          "source_path": "assets/minecraft/optifine/cit/ia_generated_armors/532424_2.png",
+          "source_sha256": "8ef675b5305c46271a0bfcb744c37cb4d6fe998e65ff77b0a97a0a4003f218f9"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "material": "leather_helmet",
+      "cmd": 2007.0,
+      "next_threshold_exclusive": 2008.0,
+      "item_definition": "assets/minecraft/items/leather_helmet.json",
+      "item_definition_sha256": "205a8c3a1ff19257be7eac2f545df442f0a6ada78ceacbb91f41e8f61d4eb049",
+      "entry_index": 0,
+      "model": "null_armor:ia_auto_gen/null_helmet",
+      "model_path": "assets/null_armor/models/ia_auto_gen/null_helmet.json",
+      "model_sha256": "65454ac2984fb684c6af058e7570e2de1644f38f58f0859aa62b77a66838bb9a",
+      "texture_path": "assets/null_armor/textures/null_helmet.png",
+      "available": true,
+      "texture_sha256": "782b60f133cc7e95e853f26ab0df45e2e86fb7d3633d2c13e7ddcd549cec277d",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "null_armor:ia_auto_gen/null_helmet",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_helmet",
+      "cmd": 2008.0,
+      "next_threshold_exclusive": 8000.0,
+      "item_definition": "assets/minecraft/items/leather_helmet.json",
+      "item_definition_sha256": "205a8c3a1ff19257be7eac2f545df442f0a6ada78ceacbb91f41e8f61d4eb049",
+      "entry_index": 1,
+      "model": "draculaset:ia_auto_gen/draculahelmet",
+      "model_path": "assets/draculaset/models/ia_auto_gen/draculahelmet.json",
+      "model_sha256": "0e4d90c3ee29f75cc0bb0f7576e61f127125fe0f4775bcc6da6cf7e4d3d7c543",
+      "texture_path": "assets/draculaset/textures/armor/dracula_helmet_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_helmet",
+      "cmd": 8000.0,
+      "next_threshold_exclusive": 10000.0,
+      "item_definition": "assets/minecraft/items/leather_helmet.json",
+      "item_definition_sha256": "205a8c3a1ff19257be7eac2f545df442f0a6ada78ceacbb91f41e8f61d4eb049",
+      "entry_index": 2,
+      "model": "darkness_armor:ia_auto_gen/darkness_helmet",
+      "model_path": "assets/darkness_armor/models/ia_auto_gen/darkness_helmet.json",
+      "model_sha256": "61622deb65305359b76160234b9eee62205f955173dac7a07e53d7e44ad2ad86",
+      "texture_path": "assets/darkness_armor/textures/darkness_helmet.png",
+      "available": true,
+      "texture_sha256": "7941527ff0ddb48762072e3b0322fd508d822604b86af9c617ed0db830450b7e",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "darkness_armor:ia_auto_gen/darkness_helmet",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_helmet",
+      "cmd": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "item_definition": "assets/minecraft/items/leather_helmet.json",
+      "item_definition_sha256": "205a8c3a1ff19257be7eac2f545df442f0a6ada78ceacbb91f41e8f61d4eb049",
+      "entry_index": 3,
+      "model": "starlight:ia_auto_gen/starlighthelmet",
+      "model_path": "assets/starlight/models/ia_auto_gen/starlighthelmet.json",
+      "model_sha256": "efe279a428b12060908df6265b9445a463a6a4e71bc8697fe2b8ef3ef1c6fb7c",
+      "texture_path": "assets/starlight/textures/armor/starlight_helmet_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_helmet_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_chestplate",
+      "cmd": 2007.0,
+      "next_threshold_exclusive": 2008.0,
+      "item_definition": "assets/minecraft/items/leather_chestplate.json",
+      "item_definition_sha256": "e4245e70c079033cf3ce877b23034c5628457a46f6dfb46f0622f98cd91f3b6a",
+      "entry_index": 0,
+      "model": "null_armor:ia_auto_gen/null_chestplate",
+      "model_path": "assets/null_armor/models/ia_auto_gen/null_chestplate.json",
+      "model_sha256": "deede8a6851ccf5346719bda57a139ed68da7c1c63923b111d91347a6c9c6067",
+      "texture_path": "assets/null_armor/textures/null_chestplate.png",
+      "available": true,
+      "texture_sha256": "2c7b0be35a456e3054d959e4a3a7d16391b765f3ebdd5a4e0e8d455fe751dc0b",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "null_armor:ia_auto_gen/null_chestplate",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_chestplate",
+      "cmd": 2008.0,
+      "next_threshold_exclusive": 8001.0,
+      "item_definition": "assets/minecraft/items/leather_chestplate.json",
+      "item_definition_sha256": "e4245e70c079033cf3ce877b23034c5628457a46f6dfb46f0622f98cd91f3b6a",
+      "entry_index": 1,
+      "model": "draculaset:ia_auto_gen/draculachestplate",
+      "model_path": "assets/draculaset/models/ia_auto_gen/draculachestplate.json",
+      "model_sha256": "5b29ebcbfb005ecb977cabab30a9a477ab08efbc357e4df2e4d52ec690d700b1",
+      "texture_path": "assets/draculaset/textures/armor/dracula_chestplate_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_chestplate",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_chestplate",
+      "cmd": 8001.0,
+      "next_threshold_exclusive": 10000.0,
+      "item_definition": "assets/minecraft/items/leather_chestplate.json",
+      "item_definition_sha256": "e4245e70c079033cf3ce877b23034c5628457a46f6dfb46f0622f98cd91f3b6a",
+      "entry_index": 2,
+      "model": "darkness_armor:ia_auto_gen/darkness_chestplate",
+      "model_path": "assets/darkness_armor/models/ia_auto_gen/darkness_chestplate.json",
+      "model_sha256": "e724850d858528280477fc4a5b7b5d3ac63f2319cfd475734201367f78a3ba09",
+      "texture_path": "assets/darkness_armor/textures/darkness_chestplate.png",
+      "available": true,
+      "texture_sha256": "5a6dcccdc85bedba4881150f01de2f5ec1935675af08c51b98fe965e75a107b6",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "darkness_armor:ia_auto_gen/darkness_chestplate",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_chestplate",
+      "cmd": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "item_definition": "assets/minecraft/items/leather_chestplate.json",
+      "item_definition_sha256": "e4245e70c079033cf3ce877b23034c5628457a46f6dfb46f0622f98cd91f3b6a",
+      "entry_index": 3,
+      "model": "starlight:ia_auto_gen/starlightchestplate",
+      "model_path": "assets/starlight/models/ia_auto_gen/starlightchestplate.json",
+      "model_sha256": "125faebe6da9f978ec952599e4263c62967dfe0bffddf1e0f344394ff02039fc",
+      "texture_path": "assets/starlight/textures/armor/starlight_chestplate_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_chestplate_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_chestplate",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_leggings",
+      "cmd": 2007.0,
+      "next_threshold_exclusive": 2008.0,
+      "item_definition": "assets/minecraft/items/leather_leggings.json",
+      "item_definition_sha256": "7e6b05fccb5cb4bed25b7a644b1cbe45740b6c8f16cdeb557c3884ced5416b14",
+      "entry_index": 0,
+      "model": "null_armor:ia_auto_gen/null_leggings",
+      "model_path": "assets/null_armor/models/ia_auto_gen/null_leggings.json",
+      "model_sha256": "4f584d855717febe052de002a698abbfcd569e41e28106419242c6db7c102af3",
+      "texture_path": "assets/null_armor/textures/null_leggings.png",
+      "available": true,
+      "texture_sha256": "8ad12d20b4d422765f4583442b837e09534b24b21fbf08e93e5016a9b918c077",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "null_armor:ia_auto_gen/null_leggings",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_leggings",
+      "cmd": 2008.0,
+      "next_threshold_exclusive": 8002.0,
+      "item_definition": "assets/minecraft/items/leather_leggings.json",
+      "item_definition_sha256": "7e6b05fccb5cb4bed25b7a644b1cbe45740b6c8f16cdeb557c3884ced5416b14",
+      "entry_index": 1,
+      "model": "draculaset:ia_auto_gen/draculaleggings",
+      "model_path": "assets/draculaset/models/ia_auto_gen/draculaleggings.json",
+      "model_sha256": "584f51f04d8b43f07b51019b96289456a2c8a25c0136f25c627db87b461aba37",
+      "texture_path": "assets/draculaset/textures/armor/dracula_leggings_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_leggings",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_leggings",
+      "cmd": 8002.0,
+      "next_threshold_exclusive": 10000.0,
+      "item_definition": "assets/minecraft/items/leather_leggings.json",
+      "item_definition_sha256": "7e6b05fccb5cb4bed25b7a644b1cbe45740b6c8f16cdeb557c3884ced5416b14",
+      "entry_index": 2,
+      "model": "darkness_armor:ia_auto_gen/darkness_leggings",
+      "model_path": "assets/darkness_armor/models/ia_auto_gen/darkness_leggings.json",
+      "model_sha256": "dae462ef73587be849a7fbbf7b9ac20d4736d083a56824818d7b42c0bbbd8e0e",
+      "texture_path": "assets/darkness_armor/textures/darkness_leggings.png",
+      "available": true,
+      "texture_sha256": "c5204cf7dc182f500224be32a3859c62a75bfc7cf4f813b0754c9d810cef0fb2",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "darkness_armor:ia_auto_gen/darkness_leggings",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_leggings",
+      "cmd": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "item_definition": "assets/minecraft/items/leather_leggings.json",
+      "item_definition_sha256": "7e6b05fccb5cb4bed25b7a644b1cbe45740b6c8f16cdeb557c3884ced5416b14",
+      "entry_index": 3,
+      "model": "starlight:ia_auto_gen/starlightleggings",
+      "model_path": "assets/starlight/models/ia_auto_gen/starlightleggings.json",
+      "model_sha256": "25090d1b1162c1491db44ca0dd5892e0a66cf63e7990c612fb7b17afa7270aed",
+      "texture_path": "assets/starlight/textures/armor/starlight_leggings_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_leggings_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_leggings",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_boots",
+      "cmd": 2007.0,
+      "next_threshold_exclusive": 2008.0,
+      "item_definition": "assets/minecraft/items/leather_boots.json",
+      "item_definition_sha256": "7e8c1b06c4a7a21b287d4fd2bb51f3f89bf3ba6031ccc5d2fc1672fda904727d",
+      "entry_index": 0,
+      "model": "null_armor:ia_auto_gen/null_boots",
+      "model_path": "assets/null_armor/models/ia_auto_gen/null_boots.json",
+      "model_sha256": "796179791315fab2b78122c2afc575be9b10c680c5ef6ad7c42b47146b19cf2c",
+      "texture_path": "assets/null_armor/textures/null_boots.png",
+      "available": true,
+      "texture_sha256": "777a874188cb7ddfa84c4758357814df94ccc49e879200d6c26b6e0966b7d25d",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "null_armor:ia_auto_gen/null_boots",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_boots",
+      "cmd": 2008.0,
+      "next_threshold_exclusive": 8003.0,
+      "item_definition": "assets/minecraft/items/leather_boots.json",
+      "item_definition_sha256": "7e8c1b06c4a7a21b287d4fd2bb51f3f89bf3ba6031ccc5d2fc1672fda904727d",
+      "entry_index": 1,
+      "model": "draculaset:ia_auto_gen/draculaboots",
+      "model_path": "assets/draculaset/models/ia_auto_gen/draculaboots.json",
+      "model_sha256": "776e90b5d466fd2a10aa81cb6ac00e08819e0d612d5b970340127ed9c827daae",
+      "texture_path": "assets/draculaset/textures/armor/dracula_boots_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_boots",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    },
+    {
+      "material": "leather_boots",
+      "cmd": 8003.0,
+      "next_threshold_exclusive": 10000.0,
+      "item_definition": "assets/minecraft/items/leather_boots.json",
+      "item_definition_sha256": "7e8c1b06c4a7a21b287d4fd2bb51f3f89bf3ba6031ccc5d2fc1672fda904727d",
+      "entry_index": 2,
+      "model": "darkness_armor:ia_auto_gen/darkness_boots",
+      "model_path": "assets/darkness_armor/models/ia_auto_gen/darkness_boots.json",
+      "model_sha256": "b9271eb20986a6b2b54be4df0041cc833e40df495db509cab9a0f43c03da5c0d",
+      "texture_path": "assets/darkness_armor/textures/darkness_boots.png",
+      "available": true,
+      "texture_sha256": "03576f4681fc8014fa093a406244ede7b0f8756d8293dd875db6248871afec4b",
+      "actual_leaf": {
+        "type": "minecraft:model",
+        "model": "darkness_armor:ia_auto_gen/darkness_boots",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+      },
+      "icon_restore_permitted": true
+    },
+    {
+      "material": "leather_boots",
+      "cmd": 10000.0,
+      "next_threshold_exclusive": 10001.0,
+      "item_definition": "assets/minecraft/items/leather_boots.json",
+      "item_definition_sha256": "7e8c1b06c4a7a21b287d4fd2bb51f3f89bf3ba6031ccc5d2fc1672fda904727d",
+      "entry_index": 3,
+      "model": "starlight:ia_auto_gen/starlightboots",
+      "model_path": "assets/starlight/models/ia_auto_gen/starlightboots.json",
+      "model_sha256": "480165bae280ac232838af96394ccd7b303863660f0db1533f6c30f4ab56dfe6",
+      "texture_path": "assets/starlight/textures/armor/starlight_boots_icon.png",
+      "available": false,
+      "texture_sha256": null,
+      "actual_leaf": {
+        "type": "minecraft:select",
+        "cases": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_quartz_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:quartz"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_iron_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:iron"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_netherite_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:netherite"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_redstone_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:redstone"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_copper_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:copper"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_gold_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:gold"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_emerald_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:emerald"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_diamond_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:diamond"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_lapis_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:lapis"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_amethyst_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:amethyst"
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/leather_boots_resin_trim",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                }
+              ]
+            },
+            "when": "minecraft:resin"
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_boots",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "property": "minecraft:trim_material"
+      },
+      "icon_restore_permitted": false
+    }
+  ],
+  "original_atlases": [
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "sha256": "c90506e5c52ea9f25d1d280d4d910630c779df4d6eeb5e6d666758857251194b",
+      "size": [
+        768,
+        64
+      ]
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "sha256": "a0f706600045a00679ef10f3abae3fce146b9dc674ec89083b465fd811b36055",
+      "size": [
+        768,
+        64
+      ]
+    }
+  ],
+  "reference_manifest_sha256": "b345a70adff74184b49fa306c903a391def5f86194fb9eb69d36d96031b7a9c9",
+  "reference_bundle_sha256": "8e0b335e7c6b3870f97ad81fe0290d94e3b19bd135ac90c4a73761ff181c743c",
+  "helper_shader_sha256": "97ac846e8e30cee3a82bdba1ceb82653bda32873c7342cab85b6ee37e01109b2",
+  "source_search": {
+    "build/armor-repair/main-generated-1.zip": {
+      "bytes": 20476488,
+      "sha256": "7b1b6749ce0d457b61a1888a2912a2a26ebf148fc7c249fee32384ef8a6b18e6",
+      "entries": 5632,
+      "icon_name_matches": [],
+      "armor_texture_paths": []
+    },
+    "archive-2026-12-03T153809Z.tar.gz": {
+      "bytes": 16573420,
+      "sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
+      "entries": 4022,
+      "icon_name_matches": [],
+      "armor_texture_paths": [
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_2.png",
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_1.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_2.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_1.png"
+      ]
+    },
+    "build/weapon-restore/latest-main-source.tar.gz": {
+      "bytes": 16574012,
+      "sha256": "a5bd38c4c046218dac0ca5e5f7521867ea43e841f242343c3f0af630af0173bc",
+      "entries": 4022,
+      "icon_name_matches": [],
+      "armor_texture_paths": [
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_2.png",
+        "ItemsAdder/contents/draculaset/resourcepack/assets/draculaset/textures/armor/dracula_armor_layer_1.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_2.png",
+        "ItemsAdder/contents/starlight/resourcepack/assets/starlight/textures/armor/starlight_armor_layer_1.png"
+      ]
+    }
+  },
+  "latest_main_checked": "82034e9781889e7fa9c1e5578e27278ceb6ecd2d",
+  "routing": {
+    "target_equipment": "minecraft:leather",
+    "affected_layers": [
+      "humanoid",
+      "humanoid_leggings"
+    ],
+    "unmodified_layers": [
+      "horse_body",
+      "humanoid_baby (26.3 only)"
+    ],
+    "primary_carrier_size": [
+      832,
+      64
+    ],
+    "primary_original_atlas_rectangle": [
+      0,
+      0,
+      768,
+      64
+    ],
+    "primary_vanilla_base_rectangle": [
+      768,
+      0,
+      832,
+      32
+    ],
+    "primary_markers": [
+      [
+        768,
+        32,
+        73,
+        65,
+        67,
+        255
+      ],
+      [
+        769,
+        32,
+        1,
+        1,
+        0,
+        255
+      ]
+    ],
+    "overlay_carrier_size": [
+      65,
+      32
+    ],
+    "overlay_original_rectangle": [
+      0,
+      0,
+      64,
+      32
+    ],
+    "overlay_markers": [
+      [
+        64,
+        0,
+        73,
+        65,
+        67,
+        255
+      ],
+      [
+        64,
+        1,
+        1,
+        2,
+        0,
+        255
+      ]
+    ],
+    "all_pixel_copies_without_resampling": true,
+    "original_png_bytes_preserved": true,
+    "selector": "exact RGB dyed_color, not worn-item CMD (unavailable in this shader)",
+    "normal_leather": "Use exact target vanilla base and undyed overlay in separate passes, except four reserved legacy dye keys.",
+    "outline": "Retain target vanilla leather alpha mask for tagged carriers. Original item dye is unavailable/replaced in the outline pass; custom set-specific glowing cutouts are not restored.",
+    "native_equippable_custom_asset_ids_supported": false,
+    "emissive_sidecar_effects_ported": false,
+    "animated_multi_frame_armor_supported": false,
+    "all_reviewed_armor_frame_counts_are_one": true
+  },
+  "no_runtime_acceptance": true,
+  "minecraft_gpu_execution": false,
+  "server_modified": false
+}
