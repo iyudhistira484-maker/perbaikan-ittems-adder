@@ -1,0 +1,135 @@
+{
+  "files": [
+    {
+      "body_reused_from": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "bytes": 17902,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "2b2561e5463008f9dd7a7499fe8af8275e5abe14",
+      "path": "net/minecraft/client/renderer/texture/SpriteContents.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "a2ef8926581b0d826ec890b3757e0f9bba2edf4b2854c78f8f68c4a78f7cddcc",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/texture/SpriteContents.java"
+    },
+    {
+      "body_reused_from": "profiles/client-26.3/reference/bake-sources.json.gz",
+      "bytes": 2455,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "9a5110cd017f9269d5a8c310e6222652ff12a0c5",
+      "path": "net/minecraft/client/resources/metadata/animation/AnimationMetadataSection.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "58ac388a2cdf510e901acd2fd4a0407989b33909a96883e05a836450674cf70e",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/resources/metadata/animation/AnimationMetadataSection.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 725,
+      "commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+      "git_blob": "2210a7b97846d39febe42524474e962d2ac330f9",
+      "path": "assets/minecraft/shaders/core/animate_sprite.vsh",
+      "repository": "misode/mcmeta",
+      "sha256": "0475cc3b1906af35371bbbf6f4f808eda8f8eacc0df6c56d24f3354eed6fdb3b",
+      "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/animate_sprite.vsh"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 320,
+      "commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+      "git_blob": "e2fafef3aeacd0a7bb1617cd018062bb10bb67ca",
+      "path": "assets/minecraft/shaders/core/animate_sprite_blit.fsh",
+      "repository": "misode/mcmeta",
+      "sha256": "55d0d883bd6506054e0a037902ded6df7139382d4bfe69b7911772b5700b7ae3",
+      "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/animate_sprite_blit.fsh"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 533,
+      "commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+      "git_blob": "c6b92d9dbf21d1d1e4dfa0d6739816c75c866d5b",
+      "path": "assets/minecraft/shaders/core/animate_sprite_interpolate.fsh",
+      "repository": "misode/mcmeta",
+      "sha256": "307561a222112dfb7046cb4f8191dc812f3982b6a5e61676dbb9032e2e2d0af8",
+      "url": "https://github.com/misode/mcmeta/blob/79962f2b091fb6213b425b277a8725d737f3def8/assets/minecraft/shaders/core/animate_sprite_interpolate.fsh"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 180661,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "07f2e392f1baf34afa9e495cc3cad2fd4cf400d1",
+      "path": "metadata/doc_modules/molang.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "0d443bc0c26dbd5d9363b34360fe77f266da3c519c66a5ca40a46e8eaebc166b",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/metadata/doc_modules/molang.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 842,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "208b0b1bac0350d1d59cc4a69b690bc5bf6002af",
+      "path": "resource_pack/render_controllers/bow.render_controllers.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "b9dc5d9715f0d001d5337610cbd7b318aabfa4ec701ad698f0e2953189a98c62",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/render_controllers/bow.render_controllers.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 629,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "336fc4a8c122b2d7bb1fe49a85f8934fb3331b6a",
+      "path": "resource_pack/render_controllers/experience_orb.render_controllers.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "181d4450fa6c95d7dffb42661e6e60aed32841890d98e703e65b186f425d3990",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/render_controllers/experience_orb.render_controllers.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 998,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "8b8413668638e2dfbf4154ac9ae194466b5ffb16",
+      "path": "resource_pack/entity/cod.entity.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "d1f4c7499e26cf732def348f3a12f65f96552a2d19f9c6e7cccfa70e2339682a",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/entity/cod.entity.json"
+    }
+  ],
+  "java26_3_animation_facts": {
+    "animation_disabled_when_schedule_entries_lte": 1,
+    "default_schedule": "all grid slots only if frames is absent; an explicitly empty list is not the same as an absent Optional",
+    "disabled_animation_samples_image_origin": true,
+    "frame_layout": "row-major grid of the declared frame width/height",
+    "mip_levels_blended_separately_by_java": true,
+    "old_rgb_only_current_alpha_interpolation_is_wrong_for_this_target": true,
+    "per_frame_gpu_texture_format": "RGBA8_UNORM",
+    "progress_denominator": 1000,
+    "progress_math": "int(float32(float32(float32(subFrame) / float32(duration)) * float32(1000)))",
+    "shader_mix_channels": [
+      "r",
+      "g",
+      "b",
+      "a"
+    ],
+    "tick_rate_for_nominal_timing": 20
+  },
+  "native_controller_facts": {
+    "geometry_and_material_aliases_resolved_in_entity_or_attachable_description": true,
+    "pre_animation_scripts_supported": true,
+    "query.delta_time_units": "seconds since previous frame",
+    "query.life_time_used_as_clock": false,
+    "query.time_stamp_units_assumed": false,
+    "texture_arrays_and_molang_indexing": true
+  },
+  "port_policy": {
+    "authored_frames": "row-major lossless RGBA crops, including unscheduled slots",
+    "global_java_resource_clock_phase_or_pause_parity_tested": false,
+    "gpu_rounding_and_mipmap_parity_tested": false,
+    "high_bit_depth_animation": "fail closed pending a lossless frame adapter; never derive 8-bit frames from a 16-bit source",
+    "intermediate_frames": "CPU emulation of quantized Java float32 RGBA mix, nearest-even RGBA8 quantization; no alpha freeze",
+    "materials_and_tints": "explicit unresolved integration requirements; never silently force opaque, fullbright or white",
+    "native_clock": "per-source per-cycle phase accumulator updated by query.delta_time * 20, initialized in description fragment",
+    "original_pngs": "byte-identical copies; no resize/downsample/repaint",
+    "release_full_pack": false,
+    "static_16bit_truecolor_pngs": "original bit depth and every source byte preserved; the 8-bit decoded RGBA view is diagnostic only, not a replacement PNG",
+    "unbound_metadata": "preserve and disclose sampler metadata without a source PNG; never attach it to a guessed similarly named texture"
+  },
+  "schema": 1,
+  "scope": "Source-level texture/frame/controller conversion reference facts, NOT GPU or client acceptance. Upstream Mojang bodies are not newly vendored."
+}

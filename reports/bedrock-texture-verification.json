@@ -1,0 +1,240 @@
+{
+  "all_21_static_16bit_pngs_not_reencoded": true,
+  "all_2656_original_png_files_copied_byte_identically": true,
+  "all_source_payload_hashes_unchanged": true,
+  "artifact_publication_rollback_and_concurrent_owner_file_protection_tested": true,
+  "automation_enabled": false,
+  "durable_texture_index_copy": {
+    "built_filename": "textures.texture-stage.index.json.gz",
+    "identical_to_build_output": true,
+    "path": "reports/bedrock-texture-index.json.gz"
+  },
+  "evidence_files": {
+    "profiles/bedrock-geyser-full/references.json": {
+      "bytes": 8483,
+      "sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba"
+    },
+    "profiles/bedrock-geyser-full/target.json": {
+      "bytes": 1892,
+      "sha256": "f3443f4cf1c2607f563573dfe510a928eea4f73867460445e4f2d32640a83afe"
+    },
+    "profiles/bedrock-geyser-full/texture-references.json": {
+      "bytes": 7483,
+      "sha256": "812d71f738ccfa4e3f10bd6789313fbe839cc7b1061f8e774bb32f6b7f7ff480"
+    },
+    "reports/bedrock-geometry-model-index.json.gz": {
+      "bytes": 287474,
+      "sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c"
+    },
+    "reports/bedrock-texture-index.json.gz": {
+      "bytes": 881692,
+      "sha256": "886f35897de715f0aa7326d66126aa94e64d14f5cbc7cf3e2842962301c08112"
+    },
+    "reports/bedrock-texture-stage.json": {
+      "bytes": 6737,
+      "sha256": "258dfd4078f866e0db3242242eb3729b88ab1a5d6fa19f39688190edd8d12841"
+    },
+    "tests/test_bedrock_textures.py": {
+      "bytes": 41467,
+      "sha256": "0b7f66f09cc05a42b1511c1666508cb0a526766c1087b74935a501968e6b9c3f"
+    },
+    "tools/bedrock_textures.py": {
+      "bytes": 36983,
+      "sha256": "5e466db050bb383acefff74ebef4c7a19307fcb7655124144e2a30f73888823f"
+    }
+  },
+  "final_internal_archive_audit": {
+    "artifact_files_hash_checked": 8598,
+    "authored_animation_crops_rgba_compared": 1375,
+    "bytes": 20650400,
+    "native_controller_and_fragment_models_checked": 2118,
+    "no_native_pack_manifest_or_attachables": true,
+    "path": "build/bedrock-conversion/final/textures.texture-stage.tar.gz",
+    "sha256": "c64f838c875865d48668a91d6e9c2890be95d89714adc744b060a178a65e1311",
+    "source_png_copies_byte_identical": 2656
+  },
+  "frame_schedule_oracle": "Independent CPU Java-style state machine checked through two cycles for every animation; no native VM.",
+  "installed_geyser_jar_identity_verified": false,
+  "interpolation_scope": "CPU float32 RGBA8_UNORM mip-zero derivatives with quantized progress. Not GPU/mip/material parity.",
+  "java_and_existing_geometry_files_unchanged_against_baseline": "d06040edfe29691df6301506cbe9b32d016b1dae",
+  "limitations": [
+    "This receipt is static/source/CPU verification, not import, GPU rendering, visual quality, login or performance acceptance.",
+    "The 2832 JSON render controllers have texture/geometry aliases, but all material aliases remain external requirements and no attachable/entity invokes them yet.",
+    "Per-source cycle clocks are not yet the Java resource-global clock; spawn/pause/reload/multiple-instance phase parity remains unverified.",
+    "16-bit source bytes are preserved. RGBA-view hashes of those files are 8-bit diagnostics, not native high-bit-depth sampling proof.",
+    "The 56 pending generated/special geometry entries, display/GUI/armor, all Geyser registration states, fonts/UI/sound/skills and client tests still block full release.",
+    "One stale source glint metadata file without a matching pack/vanilla PNG is copied and explicitly unbound, not redirected to guessed art."
+  ],
+  "native_bedrock_or_molang_vm_executed": false,
+  "offline_reconstruction_and_explicit_input_archive_report_index_identical": true,
+  "original_17_fully_transparent_images_not_repainted": true,
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "complete_material_tint_or_attachable_binding": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "global_animation_phase_parity_verified": false,
+    "gpu_mip_sampling_and_rounding_parity_verified": false,
+    "mcpack_created": false,
+    "molang_vm_executed": false,
+    "remaining": [
+      "native materials, per-context tints, lighting/blending, mip and sampling parity",
+      "attachable/entity integration and resource-global animation phase/pause semantics",
+      "generated items, GUI, display/equipment and empty/special contexts",
+      "all Geyser CMD/state/fallback registrations",
+      "fonts/UI, sound and plugin skill integration",
+      "native Bedrock/Geyser import, content-log, visual and performance acceptance"
+    ],
+    "source_files_modified": false,
+    "source_images_resampled": false
+  },
+  "result": "TEXTURE_FRAME_BINDING_STAGE_TESTS_PASSED_FULL_BEDROCK_PORT_PENDING",
+  "schema": 1,
+  "server_modified": false,
+  "socket_forbidden_in_both_input_build_tests": true,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "source_mutation_during_build_detected_in_test": true,
+  "summary": {
+    "active_animation_ticks_checked": 3129,
+    "animation_metadata_sections": 182,
+    "authored_animation_frame_slots_preserved": 1375,
+    "authored_geometry_sprites_resolved": 1405,
+    "authored_models_with_controller_fragments": 2118,
+    "declared_animation_schedule_entries": 1370,
+    "declared_animation_ticks": 3141,
+    "disabled_single_or_empty_schedule_textures": 2,
+    "distinct_pngs_bound_to_geometry": 1405,
+    "effective_animated_textures": 180,
+    "external_material_aliases_not_yet_integrated": 2832,
+    "geometry_bound_animated_pngs": 125,
+    "geometry_bound_interpolated_pngs": 8,
+    "intermediate_rgba_frames_generated": 148,
+    "interpolate_true_metadata_sections": 12,
+    "interpolated_textures_with_duration_one_no_extra_blends": 4,
+    "native_render_controllers": 2832,
+    "original_16bit_pngs_preserved_without_reencoding": 21,
+    "original_fully_transparent_pngs_preserved": 17,
+    "original_png_bytes": 14871158,
+    "original_png_pixels": 209524744,
+    "original_pngs_copied_byte_identically": 2656,
+    "png_metadata_files_preserved": 183,
+    "source_payloads": 5678,
+    "source_resizing_or_repainting": 0,
+    "texture_aliases_checked": 7031,
+    "unbound_source_png_metadata_files": 1,
+    "unresolved_geometry_sprite_pngs": 0
+  },
+  "target": {
+    "bedrock_version_explicitly_registered": "26.66",
+    "client_login_tested": false,
+    "codec_class": "Bedrock_v2225",
+    "full_conversion_complete": false,
+    "geometry_format": "1.21.0",
+    "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_identity_verified": false,
+    "limitations": [
+      "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+      "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+      "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+    ],
+    "owner_reported": {
+      "bedrock_client_version": "26.66",
+      "device_and_graphics_mode": null,
+      "geyser_build_number_or_commit": null,
+      "geyser_distribution": "Geyser-Spigot",
+      "geyser_version_label": "2.12.1-SNAPSHOT",
+      "installed_jar_sha256": null,
+      "usage": "geyser",
+      "version_command": "version geyser-spigot",
+      "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+    },
+    "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+    "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+    "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+    "sample_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "server_modified": false
+  },
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "existing_java_and_other_regressions": 639,
+    "log_is_reproducible_scratch": true,
+    "log_location": "build/bedrock-conversion/tests/full-suite-textures.log",
+    "log_sha256": "045f913b93095877b863c0211b921141e53f88fada721b0d500a990ea339cd0c",
+    "new_test_names": [
+      "test_2832_native_controllers_have_exact_7031_texture_alias_targets_and_material_intent (test_bedrock_textures.ActualTextureStageTests.test_2832_native_controllers_have_exact_7031_texture_alias_targets_and_material_intent)",
+      "test_all_148_rgba_intermediates_are_written_at_original_resolution (test_bedrock_textures.ActualTextureStageTests.test_all_148_rgba_intermediates_are_written_at_original_resolution)",
+      "test_all_2656_original_pngs_and_183_metadata_files_preserved_byte_for_byte (test_bedrock_textures.ActualTextureStageTests.test_all_2656_original_pngs_and_183_metadata_files_preserved_byte_for_byte)",
+      "test_all_declared_ticks_and_cycle_wraps_match_independent_java_state_machine (test_bedrock_textures.ActualTextureStageTests.test_all_declared_ticks_and_cycle_wraps_match_independent_java_state_machine)",
+      "test_changed_source_during_stage_is_detected_before_any_publication (test_bedrock_textures.ActualTextureStageTests.test_changed_source_during_stage_is_detected_before_any_publication)",
+      "test_every_authored_animation_frame_exactly_matches_original_crop_rgba (test_bedrock_textures.ActualTextureStageTests.test_every_authored_animation_frame_exactly_matches_original_crop_rgba)",
+      "test_existing_weapon_portal_graphs_and_original_java_payloads_untouched (test_bedrock_textures.ActualTextureStageTests.test_existing_weapon_portal_graphs_and_original_java_payloads_untouched)",
+      "test_explicit_source_and_offline_reconstruction_byte_identical (test_bedrock_textures.ActualTextureStageTests.test_explicit_source_and_offline_reconstruction_byte_identical)",
+      "test_failed_publication_rolls_back_new_outputs_preserves_competing_owner_file (test_bedrock_textures.ActualTextureStageTests.test_failed_publication_rolls_back_new_outputs_preserves_competing_owner_file)",
+      "test_index_artifact_hashes_pending_models_and_no_false_full_pack_claim (test_bedrock_textures.ActualTextureStageTests.test_index_artifact_hashes_pending_models_and_no_false_full_pack_claim)",
+      "test_no_frame_resizes_or_painted_pixels_in_seventeen_transparent_originals (test_bedrock_textures.ActualTextureStageTests.test_no_frame_resizes_or_painted_pixels_in_seventeen_transparent_originals)",
+      "test_source_sprite_bindings_all_resolve_without_vanilla_or_missingno_substitution (test_bedrock_textures.ActualTextureStageTests.test_source_sprite_bindings_all_resolve_without_vanilla_or_missingno_substitution)",
+      "test_source_stale_glint_sampler_metadata_is_disclosed_not_guessed_texture (test_bedrock_textures.ActualTextureStageTests.test_source_stale_glint_sampler_metadata_is_disclosed_not_guessed_texture)",
+      "test_twenty_one_16bit_hud_images_retain_every_original_byte_and_bit_depth (test_bedrock_textures.ActualTextureStageTests.test_twenty_one_16bit_hud_images_retain_every_original_byte_and_bit_depth)",
+      "test_default_vertical_and_horizontal_square_frame_grid (test_bedrock_textures.AnimationPlanTests.test_default_vertical_and_horizontal_square_frame_grid)",
+      "test_explicit_empty_and_single_schedules_disable_animation_at_origin (test_bedrock_textures.AnimationPlanTests.test_explicit_empty_and_single_schedules_disable_animation_at_origin)",
+      "test_limits_refuse_expansion_never_truncate_animation_or_resize (test_bedrock_textures.AnimationPlanTests.test_limits_refuse_expansion_never_truncate_animation_or_resize)",
+      "test_no_metadata_uses_whole_rectangular_image_not_square_first_frame (test_bedrock_textures.AnimationPlanTests.test_no_metadata_uses_whole_rectangular_image_not_square_first_frame)",
+      "test_one_explicit_dimension_uses_full_other_dimension (test_bedrock_textures.AnimationPlanTests.test_one_explicit_dimension_uses_full_other_dimension)",
+      "test_sampler_flags_preserved_as_intent_not_claimed_native_material (test_bedrock_textures.AnimationPlanTests.test_sampler_flags_preserved_as_intent_not_claimed_native_material)",
+      "test_schedule_order_repeats_and_per_entry_duration_retained (test_bedrock_textures.AnimationPlanTests.test_schedule_order_repeats_and_per_entry_duration_retained)",
+      "test_unknown_fields_null_wrong_types_and_partial_frames_fail_closed (test_bedrock_textures.AnimationPlanTests.test_unknown_fields_null_wrong_types_and_partial_frames_fail_closed)",
+      "test_zero_negative_float_boolean_or_oversize_numbers_refused (test_bedrock_textures.AnimationPlanTests.test_zero_negative_float_boolean_or_oversize_numbers_refused)",
+      "test_alias_schedule_geometry_and_intent_tampering_fails_audit (test_bedrock_textures.BindingTests.test_alias_schedule_geometry_and_intent_tampering_fails_audit)",
+      "test_clock_initialized_and_advanced_once_per_shared_png_not_per_part (test_bedrock_textures.BindingTests.test_clock_initialized_and_advanced_once_per_shared_png_not_per_part)",
+      "test_java26_atlas_resolution_uses_registered_alias_and_item_first (test_bedrock_textures.BindingTests.test_java26_atlas_resolution_uses_registered_alias_and_item_first)",
+      "test_missing_synthesized_vanilla_dependency_and_changed_model_refused (test_bedrock_textures.BindingTests.test_missing_synthesized_vanilla_dependency_and_changed_model_refused)",
+      "test_missing_target_image_or_changed_frame_dimensions_fails_audit (test_bedrock_textures.BindingTests.test_missing_target_image_or_changed_frame_dimensions_fails_audit)",
+      "test_multisprite_models_retain_distinct_paths_and_animation_clocks (test_bedrock_textures.BindingTests.test_multisprite_models_retain_distinct_paths_and_animation_clocks)",
+      "test_native_controllers_bind_each_geometry_not_first_texture_only (test_bedrock_textures.BindingTests.test_native_controllers_bind_each_geometry_not_first_texture_only)",
+      "test_tint_translucency_shade_and_uv_risks_remain_explicit_not_guessed_material (test_bedrock_textures.BindingTests.test_tint_translucency_shade_and_uv_risks_remain_explicit_not_guessed_material)",
+      "test_alpha_zero_does_not_erase_hidden_original_rgb (test_bedrock_textures.InterpolationTests.test_alpha_zero_does_not_erase_hidden_original_rgb)",
+      "test_float32_progress_is_quantized_before_shader_not_continuous (test_bedrock_textures.InterpolationTests.test_float32_progress_is_quantized_before_shader_not_continuous)",
+      "test_lut_identical_colors_and_endpoint_zero_preserve_all_channel_values (test_bedrock_textures.InterpolationTests.test_lut_identical_colors_and_endpoint_zero_preserve_all_channel_values)",
+      "test_malformed_frame_and_progress_inputs_are_not_blended (test_bedrock_textures.InterpolationTests.test_malformed_frame_and_progress_inputs_are_not_blended)",
+      "test_rgba_including_alpha_mixed_and_not_gamma_corrected (test_bedrock_textures.InterpolationTests.test_rgba_including_alpha_mixed_and_not_gamma_corrected)",
+      "test_16bit_animation_refused_instead_of_lossy_frame_derivation (test_bedrock_textures.TextureArtifactTests.test_16bit_animation_refused_instead_of_lossy_frame_derivation)",
+      "test_16bit_truecolor_is_copied_exactly_never_reencoded_from_diagnostic_view (test_bedrock_textures.TextureArtifactTests.test_16bit_truecolor_is_copied_exactly_never_reencoded_from_diagnostic_view)",
+      "test_artifacts_refuse_traversal_duplicate_names_and_hash_tampering (test_bedrock_textures.TextureArtifactTests.test_artifacts_refuse_traversal_duplicate_names_and_hash_tampering)",
+      "test_disabled_one_entry_uses_origin_even_if_frame_two_is_named (test_bedrock_textures.TextureArtifactTests.test_disabled_one_entry_uses_origin_even_if_frame_two_is_named)",
+      "test_fractional_alpha_and_fully_transparent_art_not_repaired_to_opaque (test_bedrock_textures.TextureArtifactTests.test_fractional_alpha_and_fully_transparent_art_not_repaired_to_opaque)",
+      "test_identical_adjacent_frame_index_does_not_create_spurious_transition (test_bedrock_textures.TextureArtifactTests.test_identical_adjacent_frame_index_does_not_create_spurious_transition)",
+      "test_intermediate_pixel_budget_refuses_instead_of_skipping_frames (test_bedrock_textures.TextureArtifactTests.test_intermediate_pixel_budget_refuses_instead_of_skipping_frames)",
+      "test_interpolation_wraparound_tick_frames_and_durations_follow_java_state (test_bedrock_textures.TextureArtifactTests.test_interpolation_wraparound_tick_frames_and_durations_follow_java_state)",
+      "test_invalid_codec_truncated_high_bit_depth_and_apng_are_rejected (test_bedrock_textures.TextureArtifactTests.test_invalid_codec_truncated_high_bit_depth_and_apng_are_rejected)",
+      "test_one_tick_interpolation_creates_no_invented_in_between_frame (test_bedrock_textures.TextureArtifactTests.test_one_tick_interpolation_creates_no_invented_in_between_frame)",
+      "test_reordered_schedule_and_unscheduled_art_are_preserved (test_bedrock_textures.TextureArtifactTests.test_reordered_schedule_and_unscheduled_art_are_preserved)",
+      "test_static_png_is_byte_identical_even_palette_and_transparency (test_bedrock_textures.TextureArtifactTests.test_static_png_is_byte_identical_even_palette_and_transparency)",
+      "test_tar_is_deterministic_sorted_bounded_regular_files_and_zero_mtime (test_bedrock_textures.TextureArtifactTests.test_tar_is_deterministic_sorted_bounded_regular_files_and_zero_mtime)",
+      "test_two_dimensional_row_major_crops_have_exact_pixels_no_flip_or_resize (test_bedrock_textures.TextureArtifactTests.test_two_dimensional_row_major_crops_have_exact_pixels_no_flip_or_resize)",
+      "test_geometry_index_is_exact_source_not_item_registration (test_bedrock_textures.TextureReferenceTests.test_geometry_index_is_exact_source_not_item_registration)",
+      "test_pinned_java26_rgba_not_legacy_rgb_only_interpolation (test_bedrock_textures.TextureReferenceTests.test_pinned_java26_rgba_not_legacy_rgb_only_interpolation)",
+      "test_reference_or_geometry_index_tampering_is_rejected (test_bedrock_textures.TextureReferenceTests.test_reference_or_geometry_index_tampering_is_rejected)",
+      "test_existing_output_any_sidecar_and_broken_symlink_refused (test_bedrock_textures.TextureSafetyTests.test_existing_output_any_sidecar_and_broken_symlink_refused)",
+      "test_exit_two_is_stage_only_and_errors_do_not_claim_pack_success (test_bedrock_textures.TextureSafetyTests.test_exit_two_is_stage_only_and_errors_do_not_claim_pack_success)",
+      "test_mcpack_zip_and_wrong_suffix_outputs_refused (test_bedrock_textures.TextureSafetyTests.test_mcpack_zip_and_wrong_suffix_outputs_refused)",
+      "test_wrong_or_symlink_source_refused_without_publishing (test_bedrock_textures.TextureSafetyTests.test_wrong_or_symlink_source_refused_without_publishing)"
+    ],
+    "new_texture_frame_binding_tests": 57,
+    "result": "OK",
+    "seconds": 851.239,
+    "target_geometry_tests": 37,
+    "total": 733
+  }
+}

@@ -2,9 +2,13 @@
 
 ## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
 
-**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build tahap geometri offline](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json).
+**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline geometri + texture](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame/controller](reports/bedrock-texture-stage.json) · [Receipt tes terbaru](reports/bedrock-texture-verification.json).
 
-Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Converter tahap geometri menghasilkan **2.118 definisi authored / 2.832 part**, dengan **66.682 face** diperiksa numeric round-trip. Model multi-texture/tint/rotasi UV tidak diratakan. **Belum ada `.mcpack`, mapping Geyser, texture/controller binding, GUI/armor/UI integration atau uji client yang selesai.** Bundle internal bukan pack penuh dan tidak dipasang/diserahkan sebagai hasil siap pakai. **676 regresi lulus, termasuk 37 tes target/geometri baru**—bukan uji visual Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
+
+Tahap baru menghasilkan **2.832 JSON render-controller dan fragmen binding**: seluruh **1.405 sprite geometri** memiliki PNG sumber yang terdaftar. **2.656 PNG asli disalin byte-identik**, termasuk 21 HUD 16-bit; **1.375 slot frame animasi** dipertahankan, dengan **148 frame interpolasi RGBA turunan** menurut model mip-0 CPU Java 26.3. Urutan/durasi diuji, tetapi material/tint, clock global/mipmap dan pemakaian controller oleh attachable belum tuntas.
+
+**Belum ada `.mcpack`, mapping Geyser, GUI/armor/UI integration atau uji client yang selesai.** Arsip internal bukan full pack dan tidak dipasang/diserahkan sebagai hasil siap pakai. **733 tes repository lulus**, termasuk **37 target/geometri + 57 texture/frame/binding**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
 ## Rilis Java terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 
@@ -137,7 +141,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam total 639 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam 639 regresi tahap Java (tetap termasuk dalam 733 tes repository terbaru), bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 
