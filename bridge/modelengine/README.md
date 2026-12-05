@@ -8,6 +8,10 @@
 - [Format provenance](../../profiles/bedrock-geyser-full/modelengine-references.json) · [Public API/toolchain provenance](../../profiles/bedrock-geyser-full/runtime-bridge-references.json) · [Compile-only source bundle](../../profiles/bedrock-geyser-full/runtime-api-sources.json.gz)
 - [Third-party sources/licenses](THIRD-PARTY.md)
 
+## Newer TEST5 actor-data stage
+
+The [new actor builder/catalog](../actors/README.md) now binds **1,075 TEST5 pieces** directly to native entity/geometry/material/property data and compiles an exact whole-CMD-graph selector. **49 whole actors remain held**, and the original blueprint rigs are still not inferred to be runtime-equivalent. The new module reuses this 13-property ABI without changing these three Java classes. It is also **not** an installable ModelEngine producer/plugin or a full pack. In particular, the reviewed Geyser source does **not** expose a working public spawn route for unsupported Java `item_display`; a supported carrier/translator and actual plugin lifecycle remain necessary. See the newer stage's separate 48-test receipt; the 927-test receipt below remains historical and unchanged.
+
 ## Actual native data conversion
 
 [`tools/bedrock_modelengine.py`](../../tools/bedrock_modelengine.py) reads the retained owner archive and exact Java TEST5. It now produces real native skeletal geometry and eligible animation JSON, not just an inventory:
@@ -60,7 +64,7 @@ The producer must supply final **native actor-local** values: position in geomet
 ### Explicitly missing integration
 
 - Actual installed ModelEngine version/build and a compatible authoritative producer of final per-bone transforms, color, visibility, animation blend/phase/head state and utility-bone behavior.
-- Verified TEST5 actor catalog, source-piece/rig/UV/material mapping and native client entities/controllers. The 312 rigs are not silently routed into this 13-property independent-actor layout.
+- Verified live TEST5 actor catalog, source-piece/rig/UV/material mapping and client acceptance. The newer actor builder supplies TEST5 renderer/catalog **data**, not a working backend. The 312 blueprint rigs are not silently routed into this 13-property independent-actor layout.
 - Lifecycle/spawn/disconnect/despawn wiring; a producer must announce routes **before** spawn and close them when tracking ends. Closing a route stops updates; it does not despawn a Java entity or retroactively change a spawned definition.
 - Registration bootstrap, remaining custom items/states and full resource pack.
 - Testing against the owner's installed Geyser snapshot and Bedrock client/device. Public source compilation is not installed-binary compatibility.

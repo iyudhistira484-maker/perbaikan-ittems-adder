@@ -8,7 +8,33 @@
 
 [Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
-## Terbaru: konversi native rig/clip dan kompilasi public-API pose library
+## Terbaru: native actor dari repaired TEST5 + selector graph terkompilasi
+
+[Implementasi/reproduksi](../bridge/actors/README.md) · [Laporan](bedrock-actor-stage.json) · [Indeks](bedrock-actor-index.json.gz) · [Receipt terbaru](bedrock-actor-verification.json) · [Evidence durable](bedrock-actor-evidence.json.gz).
+
+| Cakupan baru, bukan registrasi live | Hasil |
+|---|---:|
+| Item-piece TEST5 diproses langsung | **1.124** |
+| Native client entity definitions / material parts | **1.075 / 1.185** |
+| Face sumber terikat / face pada actor ditahan seluruhnya | **14.923 / 2.752** |
+| Whole actor holds: signed-size / overscan-UV | **47 / 2** |
+| Original PNG / metadata dipertahankan byte-identik | **359 / 42** |
+| Jadwal texture aktif / slot frame lossless | **41 / 558** |
+| Seluruh graph CMD dalam katalog / boundary vectors di JVM | **1.135 / 6.823** |
+| Skenario JVM katalog-pose / pemeriksaan | **13 / 228.477** |
+| Tes Python baru, termasuk compiler dan full-source reconstruction | **48 lulus, 0 skip/error/failure; 179,126 detik** |
+
+Blueprint tidak dipakai untuk mengganti geometry/UV/PNG TEST5: renderer actor baru memakai source item-piece yang telah diperbaiki secara langsung. Rig/782 deklarasi klip pada tahap sebelumnya masih terpisah dan belum diklaim aktif. Katalog memakai carrier/effective item-definition/CMD float32 index 0; threshold vanilla dan MagicCosmetics tetap ada. Dye datang dari komponen aktual, atau default graph `0xA06540` bila absent—bukan warna putih substitusi.
+
+Native data memakai pose lokal tiga sumbu terpisah + RGB penuh + visibility, normal lighting/material intent dan pembagian per-face alpha. **Single TRS belum mengadaptasi shear/right quaternion**; global clock texture, alpha/mip/OIT/tint/lighting/culling/GPU/performance juga belum diterima di client. Envelope posisi ±128 pixel/skala ±16 adalah kontrak build internal yang ditolak bila dilewati, bukan maksimum ModelEngine live yang diketahui.
+
+**Kendala konkret integrasi:** pada source Geyser acuan, Java `item_display`, `block_display`, `marker` belum punya translator; tipe tanpa definition keluar dari translator sebelum `ServerSpawnEntityEvent`. Menambah custom Bedrock definition saja tidak mengatasi ini. Katalog menolak carrier tanpa registered default definition, tetapi **producer, kompatibilitas build ModelEngine/Geyser terpasang dan lifecycle/bootstrap tetap belum tersedia**. Pin sumber/fakta ada di [actor-references.json](../profiles/bedrock-geyser-full/actor-references.json).
+
+Audit raw-source independen **3,025 detik**, tanpa mengimpor converter/builder, mencocokkan **4.997 hash artifact**, seluruh 1.124 source model, 359 PNG, 558 frame, 14.923 face/UV/material dan 15 class Java-21. Error numeric terhadap TEST5 float32 **0.0**, bukan error renderer. Build final identik dengan build pemeriksaan sebelumnya; explicit-input/offline archive/index/report juga identik.
+
+**Tidak ada `.mcpack`, plugin installable atau instalasi server.** **938 kandidat item / 1.270 regular pending / 23 special / 0 registrasi aktif tetap tidak berubah.** Suite penuh 927 sebelumnya tetap receipt terpisah; tidak diklaim sebagai satu suite 975 yang dijalankan ulang pada langkah actor ini.
+
+## Milestone sebelumnya: konversi native rig/clip dan kompilasi public-API pose library
 
 [Implementasi/reproduksi](../bridge/modelengine/README.md) · [Laporan native](bedrock-modelengine-stage.json) · [Indeks](bedrock-modelengine-index.json.gz) · [Laporan library](bedrock-runtime-bridge-stage.json) · [Receipt 927 tes](bedrock-modelengine-verification.json).
 
@@ -30,7 +56,7 @@ Sumber entity memakai hierarchy UUID/pivot, logical UV per texture, signed exten
 
 Klip yang belum aman ditahan **seluruhnya**, bukan menghapus orphan bone atau timestamp duplikat supaya file terlihat lolos. Alasan pertama per klip: **23 orphan UUID, 5 melampaui panjang deklarasi, 4 effect animator, 2 global/quaternion, 1 Bezier, 1 step→Catmull**. Hitungan alasan pertama tidak menggantikan seluruh diagnostic ledger sumber, termasuk 49 waktu-channel duplikat. Semua original dan marker timeline tetap disimpan tanpa eksekusi.
 
-Library baru mempertahankan 9 float transform dan 3 kanal RGB 0–255 plus visibility per actor independen; tidak memakai average scale, warna dominan atau quantization hundredths/6-bit. Definisi dipilih hanya untuk route viewer/Java-ID/UUID/tipe yang diumumkan secara eksplisit, initial state memakai `preSpawnConsumer`, dan update tertunda memeriksa revision/lifetime. **Belum ada producer ModelEngine, actor catalog/split dan native entity/controller/material binding yang menghubungkannya ke rig/TEST5.** Tidak ada bootstrap atau pemasangan server.
+Library baru mempertahankan 9 float transform dan 3 kanal RGB 0–255 plus visibility per actor independen; tidak memakai average scale, warna dominan atau quantization hundredths/6-bit. Definisi dipilih hanya untuk route viewer/Java-ID/UUID/tipe yang diumumkan secara eksplisit, initial state memakai `preSpawnConsumer`, dan update tertunda memeriksa revision/lifetime. **Pada milestone ini baru ada sink, belum producer ModelEngine atau renderer actor TEST5.** Renderer/katalog data sekarang tersedia pada tindak lanjut di atas, tetapi belum ada producer yang menghubungkannya ke runtime, bootstrap atau pemasangan server.
 
 Compiler/reference siap direproduksi: [pins](../profiles/bedrock-geyser-full/runtime-bridge-references.json), [802 file source asli + license](../profiles/bedrock-geyser-full/runtime-api-sources.json.gz). API compile-only dibangun menjadi 399 class di scratch; tidak di-shade ke library. Kompilasi source API acuan **bukan verifikasi binary SNAPSHOT terpasang**.
 
@@ -201,7 +227,7 @@ Ada gate khusus warna ikon: delapan definisi leather membutuhkan dyeable untuk a
 1. **Generated items dan GUI:** 26 vanilla generated tersisa, authored GUI dan special-renderer contexts. 15 custom generated tidak berarti semua GUI sudah ditangani.
 2. **Texture/animasi:** frame/jadwal/controller kini terhubung pada subset kandidat; pemakaian native, clock global/phase, mip/filtering/material dan kesamaan interpolasi GPU belum selesai.
 3. **Display dan armor:** kalibrasi slot/hand/camera, GUI/ground/fixed, penerimaan worn rig pemain, warna ikon dyeable, wearer lain, runtime tint/shade dan material-equivalent. Menyalin GLSL/OptiFine bukan port renderer. 938 kandidat bukan full coverage.
-4. **Geyser mapping dan runtime:** seluruh ID, batas rentang/fallback dan state harus sesuai. Subset 15 definisi kini dikompilasi, dan sink pose public API tersedia, tetapi producer ModelEngine, verified actor catalog/controller, mapping lengkap, bootstrap extension dan uji pemuatan belum selesai. Reader JSON yang ditinjau tidak dengan sendirinya menerapkan seluruh state machine visual Java.
+4. **Geyser mapping dan runtime:** seluruh ID, batas rentang/fallback dan state harus sesuai. Subset 15 definisi item dikompilasi; sink pose, 1.075 actor renderer-data dan selector 1.135 entri graph kini tersedia. Producer/carrier-translation ModelEngine yang kompatibel, whole actor holds, mapping item lengkap, bootstrap extension dan uji pemuatan belum selesai. Reader JSON yang ditinjau tidak dengan sendirinya menerapkan seluruh state machine visual Java.
 5. **Font/UI, sound dan skill:** named-font/spacing/overlay dan trigger/plugin/entity-carrier integration belum diimplementasikan. Pack source tidak mengungkap seluruh perilaku plugin live.
 6. **Uji client:** import/content log, registration log, inventory, held/worn/dropped/entity, skill/animasi, UI, audio dan world. Belum ada pack penuh untuk menjalankan tes tersebut sekarang.
 
@@ -209,7 +235,7 @@ Delapan ikon Dracula/Starlight yang source-nya memang hilang dan Evo2 adalah bat
 
 ## Reproduksi dan bukti milestone equipment — historis
 
-Bukti terkini **927 tes** dan kedua tool baru ada pada [receipt native/runtime](bedrock-modelengine-verification.json), [panduan](../bridge/modelengine/README.md), [tes exporter](../tests/test_bedrock_modelengine.py) dan [tes runtime builder](../tests/test_bedrock_runtime_bridge.py). Angka-angka berikut tetap catatan milestone equipment sebelum tindak lanjut tersebut.
+Bukti full-suite **927 tes** ada pada [receipt native/runtime](bedrock-modelengine-verification.json), [panduan](../bridge/modelengine/README.md), [tes exporter](../tests/test_bedrock_modelengine.py) dan [tes runtime builder](../tests/test_bedrock_runtime_bridge.py). Tindak lanjut actor terbaru memiliki [receipt 48 tes tersendiri](bedrock-actor-verification.json). Angka-angka berikut tetap catatan milestone equipment sebelum kedua tindak lanjut tersebut.
 
 **828 tes repository lulus (1.237,245 detik)**: 639 regresi sebelumnya + **37 target/geometri + 57 texture/frame/binding + 44 linker + 51 equipment**. Fokus equipment: **51 tes / 190,521 detik**. Ini memeriksa converter/source dan regresi Java lama, bukan uji visual/Molang/GPU Bedrock atau compiler Java/Geyser. Input eksplisit dan rekonstruksi offline menghasilkan bundle/arsip/report/index identik.
 

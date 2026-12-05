@@ -1,0 +1,182 @@
+{
+  "explicit_build_pose_envelope": {
+    "not_inferred_live_modelengine_limits": true,
+    "position_pixels": 128.0,
+    "purpose": "Finite offline build/test envelope only; catalog rejects poses outside this envelope rather than clamp. Renderer bounds enclose every permitted pose, but client culling/performance remains untested. A live producer must validate its range or rebuild with reviewed bounds.",
+    "rotation_degrees": 32768.0,
+    "scale_factor": 16.0
+  },
+  "files": [
+    {
+      "body_bundled": false,
+      "bytes": 83717,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "14baa2219c10e93fa023e1316d7d0ab86ffeb555",
+      "path": "core/src/main/java/org/geysermc/geyser/entity/VanillaEntities.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "8bf3bff0de78f6ef7e68ffb9dd96f2f4272594a30ee4f9bbebee5b51aa361479",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/entity/VanillaEntities.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 7186,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "8166848e21891dd618b8d98421666300779ae7a5",
+      "path": "core/src/main/java/org/geysermc/geyser/translator/protocol/java/entity/JavaAddEntityTranslator.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "2a2ead6a0fa2ac4ab8f054f7806398b224ca942e3402cd01809724ebd9f2927c",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/translator/protocol/java/entity/JavaAddEntityTranslator.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10319,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "e04c6a3369547a81323d612cee2c4f2173e557c3",
+      "path": "core/src/main/java/org/geysermc/geyser/entity/spawn/EntitySpawnContext.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "02a5e0b253f2e033ec3666cdfde1488631cda93cc75eb9e58e90d26d25f976a3",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/core/src/main/java/org/geysermc/geyser/entity/spawn/EntitySpawnContext.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10945,
+      "commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "git_blob": "1e81920246d1224436307fd8fc9eb1a882815466",
+      "path": "bootstrap/mod/gametest/src/main/java/org/geysermc/geyser/gametest/GeyserGameTests.java",
+      "repository": "GeyserMC/Geyser",
+      "sha256": "52943ccf63e5be13f83738fbdef0c3826c1b686eff30759d1a54b203ae29f263",
+      "url": "https://github.com/GeyserMC/Geyser/blob/dad26db885a0a5ef53f244a4e1b635b5f275d7a2/bootstrap/mod/gametest/src/main/java/org/geysermc/geyser/gametest/GeyserGameTests.java"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 826,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "d48fdfc1b9ca80b4351b6434964437197a9d254b",
+      "path": "resource_pack/entity/experience_orb.entity.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "2b502882ba9f8b7813ed64abdbf63abc25285cca28144d1fe9fca9b5b5e3e52a",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/entity/experience_orb.entity.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 180661,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "07f2e392f1baf34afa9e495cc3cad2fd4cf400d1",
+      "path": "metadata/doc_modules/molang.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "0d443bc0c26dbd5d9363b34360fe77f266da3c519c66a5ca40a46e8eaebc166b",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/metadata/doc_modules/molang.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 16934,
+      "commit": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+      "git_blob": "132a5080b7d3ddb56e8656e756f1a4182300879d",
+      "path": "creator/Documents/material-files.md",
+      "repository": "MicrosoftDocs/minecraft-creator",
+      "sha256": "ae5acfd68500e555f89a248c7feaaadc22cb1d572fdb1cda50d9f09f1a7b2115",
+      "url": "https://github.com/MicrosoftDocs/minecraft-creator/blob/b067ea50b9d480f28d621f3c6945f93c2eec9e75/creator/Documents/material-files.md"
+    },
+    {
+      "body_bundled": false,
+      "body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "bytes": 5929,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "847c736cfd755a42946e6c47116447c51e1c9e17",
+      "path": "net/minecraft/client/renderer/item/RangeSelectItemModel.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "fda7ecbc928073d6aad8e3cb65c0b3d838805ddbe37cc293c527c1c93d4fadee",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/item/RangeSelectItemModel.java"
+    },
+    {
+      "body_bundled": false,
+      "body_reused": "profiles/client-26.3/reference/runtime-sources.json.gz",
+      "bytes": 1840,
+      "commit": "74720c2890f22942b72d7d84958eff1b3f72b95b",
+      "git_blob": "6887dee8a3489ced5b2ca47b32fe044c238602d5",
+      "path": "net/minecraft/client/renderer/item/properties/numeric/CustomModelDataProperty.java",
+      "repository": "0khs/minecraft_source_26.3",
+      "sha256": "be566f331da13ffa07530316ddddcfee67585c131736d560e1d6e9c511f88165",
+      "url": "https://github.com/0khs/minecraft_source_26.3/blob/74720c2890f22942b72d7d84958eff1b3f72b95b/net/minecraft/client/renderer/item/properties/numeric/CustomModelDataProperty.java"
+    }
+  ],
+  "input_graph": {
+    "all_entries": 1135,
+    "carrier": "minecraft:leather_horse_armor",
+    "index": 0,
+    "item_definition": "minecraft:leather_horse_armor",
+    "modelengine_pieces": 1124,
+    "path": "assets/minecraft/items/leather_horse_armor.json",
+    "property": "minecraft:custom_model_data",
+    "scale": 1,
+    "sha256": "bf657d7a2bdceb4b0d18189807b0d3b3c611049469df81051ae45a6387c40971"
+  },
+  "native_contract": {
+    "animation_format": "1.8.0",
+    "boolean_visibility_property": "visible",
+    "client_entity_format": "1.10.0",
+    "float_properties": [
+      "px",
+      "py",
+      "pz",
+      "rx",
+      "ry",
+      "rz",
+      "sx",
+      "sy",
+      "sz"
+    ],
+    "geometry_format": "1.21.0",
+    "initial_visibility": false,
+    "integer_rgb_properties": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "material_is_not_alpha_mask_or_emissive": true,
+    "multiply_define": "COLOR_BASED",
+    "multiply_rgb_materials": {
+      "cutout": "ia_actor_cutout:entity_alphatest",
+      "translucent": "ia_actor_translucent:entity_alphablend"
+    },
+    "per_actor_color_not_majority_or_shared_model_tint": true,
+    "property_count": 13,
+    "property_namespace": "ia_port",
+    "render_controller_format": "1.10.0",
+    "source_to_actor_local": "Java (x,y,z) becomes (8-x,y-8,z-8); source element pivots and native X/Y rotation signs follow the already-verified geometry stage. Parent ia_pose receives final native actor-local TRS, not source blueprint coordinates."
+  },
+  "policy": {
+    "blueprint_texture_substitutions": false,
+    "bone_name_guesses": false,
+    "full_conversion_complete": false,
+    "item_coverage_not_entity_data_count": true,
+    "limits": [
+      "Single native TRS is not a general sheared affine or two-quaternion display transformation. The producer may not average axes or silently discard right rotation.",
+      "Existing texture frame schedules and original/intermediate PNG bytes are retained; per-actor delta_time clocks are not shared Java resource-clock equivalence.",
+      "COLOR_BASED data bindings, normal lighting, cutout/blend routing, culling and GPU behavior still require native client tests.",
+      "Exact carrier/effective item-definition/CMD float-zero-index selection does not install/register custom items, infer server named item_model definitions, or implement all Java item states."
+    ],
+    "native_client_tested": false,
+    "no_network_or_live_server_actions": true,
+    "producer_complete": false,
+    "test5_png_and_model_bytes_unchanged": true,
+    "whole_actor_hold_reasons": [
+      "source signed cuboid size without native acceptance",
+      "source UV beyond sprite without verified sampling",
+      "shade=false without native lighting adapter",
+      "non-dye or multiple unresolved tint providers"
+    ]
+  },
+  "pose_library_abi_source_sha256": {
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseBridge.java": "6edbda75f374e2bfc784439905fd6799a4078ed635e54ad547c3a543b90848d1",
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseFrame.java": "779211bf300fe35de2048c80824cfeba60cd1ca6cb9972f758171ccfd0cb2fc9",
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseProperties.java": "479635fcb1f1c367b4af3f520be3cb6a43858127730453488b3150eeb7c4de7d"
+  },
+  "public_api_limit": {
+    "consequence": "Require a producer with a supported Java actor and verified transforms/lifecycle; do not announce routes for unsupported item_display and claim the event can bind them.",
+    "item_display_and_block_display_and_marker_supported_in_reviewed_geyser": false,
+    "reason": "The pinned JavaAddEntityTranslator returns before ServerSpawnEntityEvent if the Java type has no registered definition. The Geyser gametest source explicitly lists item_display/block_display/marker unsupported. Registering a custom Bedrock entity does not install a missing Java translator."
+  },
+  "schema": 1,
+  "scope": "TEST5 item-piece native actor renderer and exact CMD graph selection; not blueprint-name retargeting, a ModelEngine backend or installable pack."
+}

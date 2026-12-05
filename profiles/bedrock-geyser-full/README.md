@@ -12,15 +12,36 @@
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
-## Terbaru: native rig/clip dan public-API pose library
+## Terbaru: renderer actor TEST5 dan selector CMD
 
-[Dokumentasi implementasi/reproduksi lengkap](../../bridge/modelengine/README.md) · [Laporan rig/clip](../../reports/bedrock-modelengine-stage.json) · [Indeks model](../../reports/bedrock-modelengine-index.json.gz) · [Laporan library](../../reports/bedrock-runtime-bridge-stage.json) · [Receipt terbaru](../../reports/bedrock-modelengine-verification.json).
+[Implementasi/reproduksi](../../bridge/actors/README.md) · [Laporan](../../reports/bedrock-actor-stage.json) · [Indeks](../../reports/bedrock-actor-index.json.gz) · [Receipt](../../reports/bedrock-actor-verification.json) · [Pin kontrak](actor-references.json).
+
+**1.124 item-piece ModelEngine** kini diproses langsung dari TEST5: **1.075 native client entity definitions / 1.185 material parts / 14.923 face** terikat ke texture dan properti pose/dye; **49 actor / 2.752 face** ditahan seluruhnya (47 signed-size, 2 overscan-UV). Tidak ada penggantian artwork dari blueprint, white fallback, scale averaging atau clamp UV. **359 PNG byte-identik / 42 metadata / 558 slot frame / 41 jadwal animasi texture aktif** tetap terjaga, termasuk UV repair scythe TEST5.
+
+Katalog yang dikompilasi mempertahankan **semua 1.135 threshold graph carrier**, bukan hanya leaf ModelEngine; vanilla/plugin lain tidak tertimpa pada batas/celah CMD. **13 skenario JVM / 228.477 checks**, termasuk **6.823 boundary/range vectors**, lulus. Library berisi 15 class milik proyek, bukan dependencies/bootstrap/plugin siap pasang.
+
+**48 tes baru lulus, 0 skip/error/failure / 179,126 detik**; build eksplisit dan rekonstruksi offline identik. Audit raw-source terpisah **3,025 detik** memeriksa 4.997 hash artifact serta source model/PNG/frame/geometry/UV/material/class. Suite penuh 927 pada milestone sebelumnya tetap bukti terpisah, bukan klaim suite tunggal 975 dijalankan ulang.
+
+**Batas runtime penting:** pinned Geyser tidak menyediakan translator Java `item_display`, `block_display`, `marker`; spawn event tidak otomatis tersedia untuk tipe tersebut. Producer dengan carrier/translator yang tepat, lifecycle, transform non-TRS/right-quaternion, global clock texture serta native GPU/client acceptance belum selesai. Envelope pose build terbatas dan eksplisit—bukan batas ModelEngine live yang ditebak. Detail ada pada panduan di atas. **Coverage item tetap 938 / 1.270 pending / 23 special; 0 registrasi aktif.**
+
+```sh
+.venv/bin/python tools/bedrock_runtime_bridge.py prepare
+.venv/bin/python tools/bedrock_actor_bindings.py \
+  --input build/bedrock-conversion/source/ItemsAdder-CLIENT-TEST5-26.3.zip \
+  --output build/bedrock-work/test5-native.actor-stage.tar.gz
+```
+
+Exit **2** berarti data tahap berhasil dibangun, **bukan** full-pack PASS. Tidak ada manifest, bootstrap, pemasangan atau `.mcpack` pada hasil ini.
+
+## Milestone sebelumnya: native rig/clip dan public-API pose library
+
+[Dokumentasi implementasi/reproduksi lengkap](../../bridge/modelengine/README.md) · [Laporan rig/clip](../../reports/bedrock-modelengine-stage.json) · [Indeks model](../../reports/bedrock-modelengine-index.json.gz) · [Laporan library](../../reports/bedrock-runtime-bridge-stage.json) · [Receipt milestone 927 tes](../../reports/bedrock-modelengine-verification.json).
 
 - **312 proyek / 1.737 bone UUID → 430 native geometry parts**, 4.306 part cuboid dan 24.231 deklarasi face yang diperiksa. Source pivots/hierarchy, signed sizes/UV, rotasi dan logical UV texture dipertahankan. Ini data sumber, bukan 312 actor live atau bukti helper/hitbox harus dirender.
 - **782 klip lengkap / 7.350 track / 27.764 keyframe** memiliki deklarasi native. **36 klip / 1.886 keyframe** ditahan seluruhnya; tidak mengekspor animasi setengah, menebak retarget, deduplikasi, mengurangi frame atau menjalankan marker script. Semua 818 klip asli tetap tersimpan.
 - **632 entri PNG / 397 body PNG unik** dan 312 proyek disalin byte-identik. **563 kandidat texture TEST5** tetap kandidat: tidak mengganti artwork/UV repair TEST5 dengan blueprint yang berbeda.
 - Library pose memakai **API publik Geyser**: 9 float transform, 3 int RGB 0–255 dan visibility per actor independen; budget 32 properti diperiksa. Tidak merata-ratakan skala atau mengurangi RGB menjadi 6 bit. Initial properties diberikan lewat `preSpawnConsumer`; callback memeriksa revision/lifetime dan viewer/UUID.
-- **Compiler sudah berjalan**: 399 class API/reference dari source asli yang dipin, 11 class library Java-21, 15 definisi item lama ikut dikompilasi. Dependensi/API test doubles tidak masuk library. **19 skenario JVM lulus**, tetapi producer ModelEngine, actor catalog/controller/texture binding, lifecycle bootstrap dan installed-snapshot/native acceptance belum ada.
+- **Compiler sudah berjalan**: 399 class API/reference dari source asli yang dipin, 11 class library Java-21, 15 definisi item lama ikut dikompilasi. Dependensi/API test doubles tidak masuk library. **19 skenario JVM lulus** pada milestone ini. Actor catalog/controller/texture data merupakan tindak lanjut terpisah di atas; producer ModelEngine, lifecycle bootstrap dan installed-snapshot/native acceptance belum ada.
 
 ```sh
 # Output internal native, expected exit 2. Omit --input for exact offline TEST5 reconstruction.

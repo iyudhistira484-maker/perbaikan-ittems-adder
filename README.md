@@ -16,15 +16,25 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Pada milestone equipment, 828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
-### Tindak lanjut terbaru: exporter rig/animasi dan library pose terkompilasi
+### Terbaru: renderer actor langsung dari TEST5 dan selector CMD terkompilasi
+
+Sekarang **1.075 native actor definitions / 1.185 material parts / 14.923 face** terikat langsung ke model dan texture **TEST5**, termasuk UV scythe yang sudah diperbaiki. **359 PNG asli dan 558 slot frame dari 41 animasi texture** dipertahankan; tidak mengganti artwork dengan texture blueprint yang berbeda. **49 actor / 2.752 face** masih ditahan seluruhnya karena 47 signed-size dan 2 overscan-UV, bukan dihilangkan atau di-clamp.
+
+Katalog Java mempertahankan **seluruh 1.135 entri graph carrier**, termasuk fallback dan leaf plugin lain. **6.823 boundary/range vectors dan 13 skenario JVM / 228.477 pemeriksaan** lulus; dye memakai RGB penuh dan default graph asli, bukan warna putih paksa. **48 tes baru lulus / 179,126 detik, tanpa skip/error/failure**; suite penuh 927 sebelumnya tetap receipt terpisah. Audit raw-source independen mencocokkan 4.997 hash artifact, geometry/UV/material dan 15 class Java-21.
+
+**Belum `.mcpack` atau plugin siap pasang.** Source Geyser acuan belum mempunyai translator Java `item_display`; mendaftarkan custom Bedrock entity saja tidak membuatnya bekerja. Producer/transport/lifecycle yang sesuai build ModelEngine/Geyser, adapter lain dan native acceptance masih diperlukan. **938 kandidat item / 1.270 regular pending / 23 special / 0 registrasi aktif tetap tidak berubah.**
+
+[Detail renderer, kontrak dan reproduksi](bridge/actors/README.md) · [Laporan](reports/bedrock-actor-stage.json) · [Indeks actor/graph](reports/bedrock-actor-index.json.gz) · [Receipt terbaru](reports/bedrock-actor-verification.json).
+
+### Milestone sebelumnya: exporter rig/animasi dan library pose terkompilasi
 
 Kini ada **converter native**, bukan hanya audit input: **312 rig / 1.737 bone UUID**, **430 geometry parts / 24.231 deklarasi face**, serta **782 klip lengkap / 27.764 keyframe**. **36 klip / 1.886 keyframe** ditahan seluruhnya jika semantics belum terpetakan; semua blueprint dan **632 entri PNG asli** tetap byte-identik. Tidak ada retarget berdasarkan nama, penghapusan waktu duplikat, baking Bezier atau penggantian texture TEST5.
 
-**Library pose Java juga sudah dikompilasi** terhadap source API Geyser yang dipin: 13 properti per actor independen, tiga skala terpisah, RGB penuh 0–255, initial pre-spawn state, revision guard dan pemisahan viewer/UUID. **19 skenario JVM dengan API test doubles lulus.** Ini sink data, **belum producer ModelEngine, catalog actor/native controller, atau plugin siap pasang**; 15 definisi item lama ikut dikompilasi, bukan diregistrasi. Tidak ada `plugin.yml`/`extension.yml` atau `.mcpack` palsu.
+**Library pose Java juga sudah dikompilasi** terhadap source API Geyser yang dipin: 13 properti per actor independen, tiga skala terpisah, RGB penuh 0–255, initial pre-spawn state, revision guard dan pemisahan viewer/UUID. **19 skenario JVM dengan API test doubles lulus.** Pada milestone ini baru ada sink data, **belum producer ModelEngine atau plugin siap pasang**; catalog/renderer actor merupakan tindak lanjut terpisah di atas. 15 definisi item lama ikut dikompilasi, bukan diregistrasi. Tidak ada `plugin.yml`/`extension.yml` atau `.mcpack` palsu.
 
 **Seluruh 927 tes repository dijalankan dan lulus, 0 skip/error/failure, 1.602,497 detik.** Audit raw-source/archive/JAR terpisah memeriksa 1.309 hash artifact, hierarchy/UV/keyframe serta 11 class Java-21. Ini bukti file/CPU/kompilasi, **bukan penerimaan renderer Bedrock atau JAR Geyser terpasang**. **938 kandidat / 1.270 regular pending / 23 special tetap tidak berubah.**
 
-[Detail dan reproduksi](bridge/modelengine/README.md) · [Laporan native](reports/bedrock-modelengine-stage.json) · [Indeks](reports/bedrock-modelengine-index.json.gz) · [Laporan library](reports/bedrock-runtime-bridge-stage.json) · [Receipt verifikasi terbaru](reports/bedrock-modelengine-verification.json).
+[Detail dan reproduksi](bridge/modelengine/README.md) · [Laporan native](reports/bedrock-modelengine-stage.json) · [Indeks](reports/bedrock-modelengine-index.json.gz) · [Laporan library](reports/bedrock-runtime-bridge-stage.json) · [Receipt milestone 927 tes](reports/bedrock-modelengine-verification.json).
 
 ### Sumber ModelEngine baru sudah ditemukan dan diperiksa — riwayat intake
 

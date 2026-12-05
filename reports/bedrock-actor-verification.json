@@ -1,0 +1,334 @@
+{
+  "all_preexisting_tracked_files_except_documentation_unchanged": true,
+  "automation_enabled": false,
+  "baseline_commit": "421e1be139e7e4a3e11f3d7221e32540de9b7234",
+  "branch": "arena/e44025bc-perbaikan-ittems-adder",
+  "build": {
+    "archive_bytes": 7431545,
+    "archive_sha256": "ce6ec070ee397e180bdb9d852a60b121947cd004dfc719ac0b3c0f829fec4817",
+    "byte_identical_to_checked_v2_build": true,
+    "command": [
+      ".venv/bin/python",
+      "tools/bedrock_actor_bindings.py",
+      "--input",
+      "build/bedrock-conversion/source/ItemsAdder-CLIENT-TEST5-26.3.zip",
+      "--output",
+      "build/bedrock-conversion/final/test5-native-actors.actor-stage.tar.gz"
+    ],
+    "exit": 2,
+    "log_sha256": "5b36b219ac99a8b1144c400b8f530a42611a9fb66342b3c069be97d319e505a3",
+    "seconds": 22.325
+  },
+  "byte_identical_final_and_v2_archive": true,
+  "compilation": {
+    "actor_reference_sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b",
+    "api_reference_classes": 399,
+    "boundary_vectors_sha256": "2010c25e267a33c0cd7abcf326a7ab1ca786ee8dc2f92efa54a28129f9f7025a",
+    "dependencies_packaged": false,
+    "generated_catalog_sha256": "51cbb8e6fcb40528ff5ede3af169af876ec038fca52c12ac742ed7015488f185",
+    "installable_plugin_or_extension": false,
+    "jar_bytes": 142904,
+    "jar_sha256": "fb100809d5ded6fcebd1d9e24a3fa928361bdb9efd78f433c22544883f517e77",
+    "java_bytecode_release": 21,
+    "library_classes": 15,
+    "live_runtime_tested": false,
+    "public_api_reference_sha256": "5bedda632e48aab96f705430de612ff0708fa4db8933efbc46b268b60613165f",
+    "self_test": {
+      "boundary_vectors": 6823,
+      "cases": 13,
+      "checks": 228477,
+      "result": "ACTOR_CATALOG_AND_POSE_DATA_TESTS_PASSED_NOT_NATIVE_OR_LIVE"
+    },
+    "source_hashes": {
+      "bridge/actors/src/main/java/org/itemsadder/port/actors/ActorCatalog.java": "6f9ea11fb9d8142021a35405961918a078b756aa25767fb15f4fb3c2b3cd5007",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseBridge.java": "6edbda75f374e2bfc784439905fd6799a4078ed635e54ad547c3a543b90848d1",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseFrame.java": "779211bf300fe35de2048c80824cfeba60cd1ca6cb9972f758171ccfd0cb2fc9",
+      "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseProperties.java": "479635fcb1f1c367b4af3f520be3cb6a43858127730453488b3150eeb7c4de7d",
+      "tests/java/org/itemsadder/port/actors/ActorCatalogSelfTest.java": "dfcb3e5f4c3a372accc87407a8bddbe4634507e98e8d5e63579048a51c4c4ef6"
+    }
+  },
+  "documentation_files_checked": [
+    "README.md",
+    "profiles/bedrock-geyser-full/README.md",
+    "reports/BEDROCK-FULL-PREFLIGHT.md",
+    "bridge/modelengine/README.md",
+    "bridge/modelengine/THIRD-PARTY.md",
+    "bridge/actors/README.md"
+  ],
+  "documentation_local_links_checked": 191,
+  "durable_evidence": {
+    "bytes": 11836,
+    "file": "reports/bedrock-actor-evidence.json.gz",
+    "files": {
+      "audit-independent.py": {
+        "bytes": 13823,
+        "sha256": "7d1af4ab8cf05d832ec6d99b083a9c6bec66fdfbfa2520574d55b99216d1b14f"
+      },
+      "build-final-receipt.json": {
+        "bytes": 545,
+        "sha256": "4cd9fb4d70104a007d79a176610a7c126c48fce4f51ae3781ed71e5ffbfe9153"
+      },
+      "build-final.log": {
+        "bytes": 2084,
+        "sha256": "5b36b219ac99a8b1144c400b8f530a42611a9fb66342b3c069be97d319e505a3"
+      },
+      "independent-audit.json": {
+        "bytes": 1476,
+        "sha256": "4f0268777ffe39ad914d6333a84318e2fe10bd0f3480f0a94fd23979e4a6af92"
+      },
+      "publish-verification.py": {
+        "bytes": 9430,
+        "sha256": "ce51970228090b682f7585cf76af0ac37327eeda371bda9674122f7c96dae90e"
+      },
+      "tests-v2-result.json": {
+        "bytes": 226,
+        "sha256": "8310cb96d92dbb4f2d19774bc5d554853a1f3c1a82cbb7596970cadd5c6692ca"
+      },
+      "tests-v2.log": {
+        "bytes": 8419,
+        "sha256": "242e552f25982949f3d7c528a975f4888e39142477f9de092283fe6fe6530abf"
+      }
+    },
+    "sha256": "2e72561b2950a53b1982a033bf0b90e82d3cee4844a8b4abf25ac4261842673b"
+  },
+  "evidence_file_fingerprints": {
+    "bridge/actors/src/main/java/org/itemsadder/port/actors/ActorCatalog.java": {
+      "bytes": 9115,
+      "sha256": "6f9ea11fb9d8142021a35405961918a078b756aa25767fb15f4fb3c2b3cd5007"
+    },
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseBridge.java": {
+      "bytes": 10809,
+      "sha256": "6edbda75f374e2bfc784439905fd6799a4078ed635e54ad547c3a543b90848d1"
+    },
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseFrame.java": {
+      "bytes": 1590,
+      "sha256": "779211bf300fe35de2048c80824cfeba60cd1ca6cb9972f758171ccfd0cb2fc9"
+    },
+    "bridge/modelengine/src/main/java/org/itemsadder/port/runtime/PoseProperties.java": {
+      "bytes": 5589,
+      "sha256": "479635fcb1f1c367b4af3f520be3cb6a43858127730453488b3150eeb7c4de7d"
+    },
+    "profiles/bedrock-geyser-full/actor-references.json": {
+      "bytes": 9824,
+      "sha256": "750e483fc25cba8737e834597551ae84ff29b0260bc458782d2048297e9f513b"
+    },
+    "reports/bedrock-actor-evidence.json.gz": {
+      "bytes": 11836,
+      "sha256": "2e72561b2950a53b1982a033bf0b90e82d3cee4844a8b4abf25ac4261842673b"
+    },
+    "reports/bedrock-actor-index.json.gz": {
+      "bytes": 561033,
+      "sha256": "3b94f1adcc2e51f2def5f4fedce74baf9fe6dadef8f6a591f423bab10d93073b"
+    },
+    "reports/bedrock-actor-stage.json": {
+      "bytes": 8710,
+      "sha256": "9912814b376f4167a1c5eb673d4f7d34244f77addbd819325b35b678f05cc2ba"
+    },
+    "tests/java/org/itemsadder/port/actors/ActorCatalogSelfTest.java": {
+      "bytes": 13135,
+      "sha256": "dfcb3e5f4c3a372accc87407a8bddbe4634507e98e8d5e63579048a51c4c4ef6"
+    },
+    "tests/test_bedrock_actor_bindings.py": {
+      "bytes": 31080,
+      "sha256": "ee55c712dd17063f330a6c864247b8446a3b394231bfa0ccc748a2a05771b788"
+    },
+    "tools/bedrock_actor_bindings.py": {
+      "bytes": 35490,
+      "sha256": "cecd9163a785805e9dc990dbf7c5c8f58c625c13aef24ca7a4046a66c33a0819"
+    }
+  },
+  "full_source_explicit_and_offline_archive_index_report_identical": true,
+  "historical_full_suite": {
+    "all_tested_preexisting_code_unchanged": true,
+    "receipt": "reports/bedrock-modelengine-verification.json",
+    "reexecuted_this_actor_step": false,
+    "tests": 927
+  },
+  "independent_raw_audit": {
+    "archive_sha256": "ce6ec070ee397e180bdb9d852a60b121947cd004dfc719ac0b3c0f829fec4817",
+    "audit_script_sha256": "7d1af4ab8cf05d832ec6d99b083a9c6bec66fdfbfa2520574d55b99216d1b14f",
+    "converter_or_builder_imported": false,
+    "counts": {
+      "all_cmd_entries_including_other_plugins_checked": 1135,
+      "all_test5_source_faces": 17675,
+      "artifact_hashes_checked": 4997,
+      "complete_prior_animation_schedules_preserved": 41,
+      "exact_cmd_piece_routes": 1124,
+      "finite_pose_envelope_boxes_checked": 1185,
+      "lossless_original_frame_slots_checked": 558,
+      "native_actor_definitions_checked": 1075,
+      "native_material_parts_checked": 1185,
+      "original_png_metadata_checked": 42,
+      "original_test5_piece_models_byte_identical": 1124,
+      "original_test5_pngs_byte_identical": 359,
+      "own_java21_classes_checked": 15,
+      "per_part_rgb_bindings_checked": 1185,
+      "raw_geometry_uv_material_faces_checked": 14923,
+      "transparent_original_draws_disabled": 3,
+      "whole_actors_held": 49,
+      "whole_held_source_faces_preserved": 2752,
+      "zero_area_source_face_declarations_not_drawn": 902
+    },
+    "jar_sha256": "fb100809d5ded6fcebd1d9e24a3fa928361bdb9efd78f433c22544883f517e77",
+    "jvm_reexecuted_by_this_audit": false,
+    "maximum_numeric_error": 0.0,
+    "native_client_or_live_geyser_executed": false,
+    "result": "RAW_TEST5_ACTOR_SOURCE_GEOMETRY_UV_TEXTURE_MATERIAL_AND_LIBRARY_WITNESSES_MATCHED_NOT_NATIVE_ACCEPTANCE",
+    "schema": 1,
+    "seconds": 3.025
+  },
+  "java_releases_modified": false,
+  "jvm_self_test": {
+    "boundary_vectors": 6823,
+    "cases": 13,
+    "checks": 228477,
+    "result": "ACTOR_CATALOG_AND_POSE_DATA_TESTS_PASSED_NOT_NATIVE_OR_LIVE"
+  },
+  "limits": [
+    "These are 1075 native renderer declarations and a compiled catalog, not live actors or an increase in item registration coverage.",
+    "The Geyser source inspected does not translate Java item_display/block_display/marker into a public spawn event. A supported carrier/translator and a version-compatible authoritative producer are still necessary.",
+    "Installed ModelEngine build/API and Geyser binary identity remain unknown. Source blueprints and TEST5 are already retained; no asset reupload is needed.",
+    "One TRS is not a general sheared/two-quaternion display affine. Finite pose envelope is an internal build contract, not inferred live ModelEngine limits.",
+    "Source/CPU/JVM/API doubles do not establish Bedrock rendering/material/culling/texture clock/native API integration or performance acceptance."
+  ],
+  "main_modified": false,
+  "new_test_run": {
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "242e552f25982949f3d7c528a975f4888e39142477f9de092283fe6fe6530abf",
+    "native_client_executed": false,
+    "seconds": 179.126,
+    "skipped": 0,
+    "success": true,
+    "tests": 48
+  },
+  "no_blueprint_png_model_or_name_substitution": true,
+  "protected_baseline": "421e1be139e7e4a3e11f3d7221e32540de9b7234",
+  "protected_paths_checked": [
+    "ItemsAdder",
+    "deliverables",
+    ".github",
+    "tools/client_pack_26_3.py",
+    "tools/client_bake_fix_26_3.py",
+    "tools/repair_client_armor.py",
+    "tools/restore_axe_hoe_models.py",
+    "tools/restore_envy_portals.py",
+    "tools/verify_armor_shaders.py",
+    "tools/bedrock_target.py",
+    "tools/bedrock_geometry.py",
+    "tools/bedrock_textures.py",
+    "tools/bedrock_attachables.py",
+    "tests/test_bedrock_geometry.py",
+    "tests/test_bedrock_textures.py",
+    "tests/test_bedrock_attachables.py",
+    "profiles/client-armor-repair",
+    "profiles/client-26.3",
+    "profiles/java-26.3",
+    "reports/bedrock-geometry-stage.json",
+    "reports/bedrock-geometry-verification.json",
+    "reports/bedrock-geometry-model-index.json.gz",
+    "reports/bedrock-texture-stage.json",
+    "reports/bedrock-texture-verification.json",
+    "reports/bedrock-texture-index.json.gz",
+    "reports/bedrock-attachable-stage.json",
+    "reports/bedrock-attachable-verification.json",
+    "reports/bedrock-attachable-index.json.gz",
+    "profiles/bedrock-geyser-full/target.json",
+    "profiles/bedrock-geyser-full/references.json",
+    "profiles/bedrock-geyser-full/texture-references.json",
+    "profiles/bedrock-geyser-full/binding-references.json",
+    "tools/bedrock_generated.py",
+    "tools/bedrock_equipment.py",
+    "tests/test_bedrock_equipment.py",
+    "profiles/bedrock-geyser-full/equipment-references.json",
+    "reports/bedrock-equipment-stage.json",
+    "reports/bedrock-equipment-index.json.gz",
+    "reports/bedrock-equipment-verification.json",
+    "archive-2026-12-05T101828Z.tar.gz",
+    "profiles/bedrock-geyser-full/blueprint-source.json",
+    "tools/audit_bedrock_blueprints.py",
+    "tests/test_bedrock_blueprints.py",
+    "reports/bedrock-modelengine.blueprint-audit.json.gz",
+    "reports/bedrock-blueprint-source-verification.json",
+    "reports/bedrock-runtime-source-audit.json",
+    "tools/bedrock_modelengine.py",
+    "tools/bedrock_runtime_bridge.py",
+    "tests/test_bedrock_modelengine.py",
+    "tests/test_bedrock_runtime_bridge.py",
+    "bridge/modelengine/src",
+    "tests/java/org/itemsadder/port/runtime",
+    "profiles/bedrock-geyser-full/modelengine-references.json",
+    "profiles/bedrock-geyser-full/runtime-bridge-references.json",
+    "profiles/bedrock-geyser-full/runtime-api-sources.json.gz",
+    "reports/bedrock-modelengine-stage.json",
+    "reports/bedrock-modelengine-index.json.gz",
+    "reports/bedrock-modelengine-verification.json",
+    "reports/bedrock-modelengine-evidence.json.gz",
+    "reports/bedrock-runtime-bridge-stage.json"
+  ],
+  "release_gate": {
+    "blueprint_to_test5_rig_binding_inferred": false,
+    "full_conversion_complete": false,
+    "installable_plugin_or_extension": false,
+    "installed_geyser_tested": false,
+    "java_source_modified": false,
+    "mcpack_created": false,
+    "modelengine_producer_complete": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "prior_item_candidates_unchanged": 938,
+    "prior_pending_regular_unchanged": 1270,
+    "prior_pending_special_unchanged": 23,
+    "registered_item_or_entity_instances": 0,
+    "remaining": [
+      "Supported actor producer/transport/bootstrap/spawn/despawn/viewer lifecycle; public item_display is unsupported by reviewed Geyser",
+      "Authoritative final per-bone transforms/tint/visibility and non-TRS/two-quaternion display adaptation without shear loss",
+      "Whole actor geometry holds; native material/cutout/blend/mip/tint/culling and performance acceptance",
+      "Java resource-global texture clocks versus current per-actor frame schedule clocks",
+      "All item GUI/equipment/special/state/font/audio/registration systems and full-pack/native validation"
+    ],
+    "server_modified": false
+  },
+  "result": "TEST5_ACTOR_DATA_AND_COMPILED_CATALOG_VERIFIED_FULL_PORT_AND_MODELENGINE_PRODUCER_INCOMPLETE",
+  "schema": 1,
+  "source_and_native_counts": {
+    "compiled_selector_entries": 1135,
+    "complete_cmd_graph_entries": 1135,
+    "held_source_faces": 2752,
+    "jvm_boundary_vectors": 6823,
+    "native_actor_definitions": 1075,
+    "native_bound_faces": 14923,
+    "native_material_parts": 1185,
+    "source_degenerate_face_declarations_not_drawn_like_java": 902,
+    "source_faces": 17675,
+    "source_item_pieces": 1124,
+    "test5_animated_texture_schedules_preserved": 41,
+    "test5_authored_frame_slots_preserved": 558,
+    "test5_rgba_intermediate_frames_unchanged": 0,
+    "test5_texture_files_preserved": 359,
+    "transparent_original_part_draws_disabled": 3,
+    "whole_actor_holds": 49
+  },
+  "target": {
+    "bedrock": "26.66",
+    "geyser_label": "Geyser-Spigot 2.12.1-SNAPSHOT",
+    "installed_jar_identity_verified": false,
+    "reviewed_source_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2"
+  },
+  "test_discovery": {
+    "baseline_ids_match_previous_927_log": true,
+    "current": 975,
+    "new_48_ids_match_current_log": true,
+    "not_a_single_executed_975_test_suite": true
+  },
+  "updated_preexisting_docs": [
+    "README.md",
+    "bridge/modelengine/README.md",
+    "profiles/bedrock-geyser-full/README.md",
+    "reports/BEDROCK-FULL-PREFLIGHT.md"
+  ],
+  "whole_actor_hold_reasons": {
+    "PENDING_OUTSIDE_SPRITE_SAMPLING": 2,
+    "PENDING_SIGNED_CUBE_NATIVE_VALIDATION": 47
+  }
+}
