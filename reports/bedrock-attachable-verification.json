@@ -1,0 +1,294 @@
+{
+  "automation_enabled": false,
+  "display_left_fallback_resolved_per_ancestor_before_parent_lookup": true,
+  "durable_binding_index_copy": {
+    "built_filename": "bindings.attachable-stage.index.json.gz",
+    "identical_to_build_output": true,
+    "path": "reports/bedrock-attachable-index.json.gz"
+  },
+  "evidence_files": {
+    "profiles/bedrock-geyser-full/binding-references.json": {
+      "bytes": 13785,
+      "sha256": "dc976af351c18d580db3575564b9c7ccf140b57e598d9d8d34d35e9593885286"
+    },
+    "profiles/bedrock-geyser-full/references.json": {
+      "bytes": 8483,
+      "sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba"
+    },
+    "profiles/bedrock-geyser-full/target.json": {
+      "bytes": 1892,
+      "sha256": "f3443f4cf1c2607f563573dfe510a928eea4f73867460445e4f2d32640a83afe"
+    },
+    "profiles/bedrock-geyser-full/texture-references.json": {
+      "bytes": 7483,
+      "sha256": "812d71f738ccfa4e3f10bd6789313fbe839cc7b1061f8e774bb32f6b7f7ff480"
+    },
+    "reports/bedrock-attachable-index.json.gz": {
+      "bytes": 754116,
+      "sha256": "ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2"
+    },
+    "reports/bedrock-attachable-stage.json": {
+      "bytes": 4568,
+      "sha256": "943f4a3bd6c8253865905ae4d0a1fe94aac43d05e07e6a09ed110f7eac61b5f8"
+    },
+    "reports/bedrock-geometry-model-index.json.gz": {
+      "bytes": 287474,
+      "sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c"
+    },
+    "reports/bedrock-texture-index.json.gz": {
+      "bytes": 881692,
+      "sha256": "886f35897de715f0aa7326d66126aa94e64d14f5cbc7cf3e2842962301c08112"
+    },
+    "tests/test_bedrock_attachables.py": {
+      "bytes": 35012,
+      "sha256": "21df97183a28c4f66bd58863f8979eff7a7389d6f476db510ac29bc5c513abb2"
+    },
+    "tools/bedrock_attachables.py": {
+      "bytes": 36402,
+      "sha256": "a34b065e675fa3b4841188416bdb51faa0145e98e5fe2d0429a7a8cac257314f"
+    }
+  },
+  "final_internal_archive_audit": {
+    "all_material_face_alpha_witnesses_recomputed_without_linker_helpers": 66682,
+    "artifact_files_hash_checked": 8055,
+    "audit_script_is_scratch_not_vendored": true,
+    "audit_script_sha256": "2ef391a954e289ba9f7967e4d4feb9c3e7b0e58ac0359f009be0766fe6e1ae56",
+    "authored_animation_crops_rgba_compared": 1375,
+    "bytes": 21719196,
+    "candidate_pose_animations_linked": 4615,
+    "candidate_render_controllers_linked": 1514,
+    "emitted_candidate_faces_matched_to_prior_geometry": 46255,
+    "graph_leaf_occurrences_hash_checked": 2550,
+    "native_candidates_checked_without_regeneration": 923,
+    "no_native_pack_manifest_or_geyser_mappings": true,
+    "path": "build/bedrock-conversion/final/bindings.attachable-stage.tar.gz",
+    "rgba_intermediate_hashes_unchanged": 148,
+    "sha256": "22343c12ccfc27f9e50d0d6e00c2855a5dda38d73e22312a769add4052ed5d4a",
+    "source_payload_hashes_checked": 5678,
+    "source_png_copies_byte_identical": 2656,
+    "static_16bit_originals_preserved": 21
+  },
+  "installed_geyser_jar_identity_verified": false,
+  "java_previous_geometry_texture_and_automation_files_unchanged_against_baseline": "7188643fe58d53fb3c9547ca51536fed9d0fe0bd",
+  "limitations": [
+    "Candidates contain actual native attachable/geometry/animation/controller/material links, not a full pack or item registration.",
+    "Dynamic dye/potion, shade=false, signed-size and outside-UV risks block whole affected contexts, rather than emitting a partial mesh or default-white/fullbright replacement.",
+    "Local pose checks assume the earlier geometry coordinate convention; native owner bone/camera offsets and main/off-hand versus physical handedness are not verified.",
+    "Source alpha is classified per face before native material selection; native alpha cutoff, OIT, lighting, mip, glint and custom material support still need testing.",
+    "GUI/ground/fixed transforms are preserved in the ledger but not treated as attachable slots. Worn armor is not a rigid head/hand attachment and remains a separate adapter.",
+    "Source alpha classification determines source item cutout/translucent routing, not target alpha cutoff/OIT/mip/glint parity.",
+    "All 923 candidates are unregistered and experimental. No runtime import, visibility, slot/camera or performance acceptance is inferred from 777 tests.",
+    "1285 regular contexts and 23 special occurrences remain pending; raw candidate counts are not registered-item counts or a full-port percentage.",
+    "GUI/ground/fixed/on_shelf display settings remain in the ledger; worn armor, generated items, fonts/UI, sound and plugin carriers still need separate native integration.",
+    "Per-instance animation phase is not proven resource-global; default engine glint is a pinned native dependency, not a replacement for the unbound Java metadata."
+  ],
+  "native_bedrock_or_molang_vm_executed": false,
+  "offline_reconstruction_and_explicit_input_archive_report_index_identical": true,
+  "opaque_and_cutout_source_faces_use_cutout_item_pipeline": true,
+  "protected_paths_checked": [
+    "ItemsAdder",
+    "deliverables",
+    ".github",
+    "tools/client_pack_26_3.py",
+    "tools/client_bake_fix_26_3.py",
+    "tools/repair_client_armor.py",
+    "tools/restore_axe_hoe_models.py",
+    "tools/restore_envy_portals.py",
+    "tools/verify_armor_shaders.py",
+    "tools/bedrock_geometry.py",
+    "tools/bedrock_textures.py",
+    "tools/bedrock_target.py",
+    "tests/test_bedrock_geometry.py",
+    "tests/test_bedrock_textures.py",
+    "profiles/client-armor-repair",
+    "profiles/client-26.3",
+    "profiles/java-26.3",
+    "reports/bedrock-geometry-stage.json",
+    "reports/bedrock-geometry-verification.json",
+    "reports/bedrock-texture-stage.json",
+    "reports/bedrock-texture-verification.json",
+    "reports/bedrock-texture-index.json.gz",
+    "profiles/bedrock-geyser-full/texture-references.json",
+    "profiles/bedrock-geyser-full/target.json",
+    "profiles/bedrock-geyser-full/references.json"
+  ],
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "material_gpu_parity_verified": false,
+    "mcpack_created": false,
+    "native_slot_pose_parity_verified": false,
+    "remaining": [
+      "pending dynamic tints/shade/geometry contexts",
+      "native material/lighting/culling/alpha cutoff/OIT/glint/mip parity",
+      "native actor slot/camera/handedness calibration; GUI/ground/fixed contexts",
+      "generated/special models and worn armor rigs",
+      "all Geyser registrations, CMD/state/fallbacks and runtime item color routing",
+      "resource-global animation phase and pause/reload semantics",
+      "font/UI, audio and plugin effects",
+      "native client import/content-log, visual and performance acceptance"
+    ],
+    "runtime_dye_potion_bridge_implemented": false,
+    "server_modified": false,
+    "source_modified": false,
+    "worn_armor_rig_adapter_implemented": false
+  },
+  "result": "MATERIAL_DISPLAY_ATTACHABLE_STAGE_TESTS_PASSED_FULL_BEDROCK_PORT_PENDING",
+  "runtime_dye_potion_defaults_not_substituted_for_live_colors": true,
+  "schema": 1,
+  "server_modified": false,
+  "socket_forbidden_in_both_input_build_tests": true,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "source_mutation_atomic_rollback_and_competing_owner_file_protection_tested": true,
+  "summary": {
+    "alpha_scan_routes": {
+      "force_translucent_short_circuit": 10,
+      "full_sprite_short_circuit": 2494,
+      "native_image_region_scan": 62708,
+      "opaque_image_short_circuit": 1470
+    },
+    "authored_models_material_classified": 2118,
+    "experimental_attachable_candidates": 923,
+    "face_alpha_classes": {
+      "cutout": 19460,
+      "opaque": 36678,
+      "translucent": 10544
+    },
+    "graph_model_occurrences": 2527,
+    "graph_regular_model_contexts": 2208,
+    "intermediate_rgba_frames_unchanged_from_texture_stage": 148,
+    "max_cpu_local_display_convention_error": 0,
+    "native_linked_part_controllers": 1514,
+    "native_pose_animations": 4615,
+    "original_animation_frame_slots_preserved": 1375,
+    "original_pngs_preserved_byte_identically": 2656,
+    "pending_reason_counts_overlapping": {
+      "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER": 41,
+      "PENDING_OUTSIDE_SPRITE_SAMPLING": 4,
+      "PENDING_RUNTIME_DYE": 1131,
+      "PENDING_RUNTIME_POTION": 8,
+      "PENDING_SHADE_FALSE_LIGHTING": 50,
+      "PENDING_SIGNED_CUBE_NATIVE_VALIDATION": 51,
+      "PENDING_VANILLA_REFERENCE_MODEL": 49
+    },
+    "pending_regular_contexts": 1285,
+    "refined_material_parts": 2946,
+    "source_display_scales_clamped_like_java": 0,
+    "source_display_translations_clamped_like_java": 0,
+    "source_faces_retained_after_material_split": 66682,
+    "source_geometry_parts": 2832,
+    "source_payloads": 5678,
+    "special_occurrences_explicitly_pending": 23
+  },
+  "target": {
+    "bedrock_version_explicitly_registered": "26.66",
+    "client_login_tested": false,
+    "codec_class": "Bedrock_v2225",
+    "full_conversion_complete": false,
+    "geometry_format": "1.21.0",
+    "geyser_reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "installed_jar_identity_verified": false,
+    "limitations": [
+      "The installed SNAPSHOT commit/build number and JAR hash are still unknown; this is source compatibility, not binary verification.",
+      "A supported network protocol is not a working resource-pack conversion or visual acceptance.",
+      "Device/graphics details were not provided; they are not needed to continue this offline geometry stage, but remain part of later client acceptance."
+    ],
+    "owner_reported": {
+      "bedrock_client_version": "26.66",
+      "device_and_graphics_mode": null,
+      "geyser_build_number_or_commit": null,
+      "geyser_distribution": "Geyser-Spigot",
+      "geyser_version_label": "2.12.1-SNAPSHOT",
+      "installed_jar_sha256": null,
+      "usage": "geyser",
+      "version_command": "version geyser-spigot",
+      "version_line": "Geyser-Spigot version 2.12.1-SNAPSHOT"
+    },
+    "reference_manifest_sha256": "264cb374a6e57fdb9de7572f6e26e9a5e4619f5fadb9b98e27b35d21ecfca8ba",
+    "result": "REFERENCE_SOURCE_MATCHES_OWNER_VERSION_LABEL_CLIENT_SUPPORTED",
+    "reviewed_source_version_label": "2.12.1-SNAPSHOT",
+    "sample_min_engine_version": [
+      1,
+      26,
+      60
+    ],
+    "server_modified": false
+  },
+  "tests": {
+    "attachable_tests": 44,
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "focused": {
+      "command": ".venv/bin/python -m unittest discover -s tests -p 'test_bedrock_attachables.py' -v",
+      "log_location": "build/bedrock-conversion/attachables/attachable-tests.log",
+      "log_sha256": "114277aca7962c9b8525c8ea13df16fd5cec084958227727168b31d6bf64a78f",
+      "passed": true,
+      "seconds": 185.902,
+      "total": 44
+    },
+    "historical_java_and_other_regressions": 639,
+    "log_is_reproducible_scratch": true,
+    "log_location": "build/bedrock-conversion/attachables/full-suite.log",
+    "log_sha256": "e4f6a9ff5f514379b48f8062be77336556ba260fd12eeafcd7aae80a3ae5dc33",
+    "new_test_names": [
+      "test_923_real_native_candidates_link_every_geometry_texture_material_and_animation (test_bedrock_attachables.ActualAttachableStageTests.test_923_real_native_candidates_link_every_geometry_texture_material_and_animation)",
+      "test_all_faces_partitioned_once_and_test2_forced_routes_retained (test_bedrock_attachables.ActualAttachableStageTests.test_all_faces_partitioned_once_and_test2_forced_routes_retained)",
+      "test_all_original_pngs_metadata_and_intermediate_frames_unchanged (test_bedrock_attachables.ActualAttachableStageTests.test_all_original_pngs_metadata_and_intermediate_frames_unchanged)",
+      "test_artifact_index_hashes_no_manifest_mapping_or_runtime_success_claim (test_bedrock_attachables.ActualAttachableStageTests.test_artifact_index_hashes_no_manifest_mapping_or_runtime_success_claim)",
+      "test_concurrent_source_change_refused_before_any_output (test_bedrock_attachables.ActualAttachableStageTests.test_concurrent_source_change_refused_before_any_output)",
+      "test_every_2527_graph_model_occurrence_and_23_specials_are_accounted_for (test_bedrock_attachables.ActualAttachableStageTests.test_every_2527_graph_model_occurrence_and_23_specials_are_accounted_for)",
+      "test_explicit_and_offline_source_builds_are_identical (test_bedrock_attachables.ActualAttachableStageTests.test_explicit_and_offline_source_builds_are_identical)",
+      "test_failed_publication_rolls_back_only_new_files (test_bedrock_attachables.ActualAttachableStageTests.test_failed_publication_rolls_back_only_new_files)",
+      "test_pending_dynamic_tints_and_risks_do_not_emit_partial_or_white_replacements (test_bedrock_attachables.ActualAttachableStageTests.test_pending_dynamic_tints_and_risks_do_not_emit_partial_or_white_replacements)",
+      "test_portal_faces_and_repaired_weapons_retained_and_evo2_not_aliased (test_bedrock_attachables.ActualAttachableStageTests.test_portal_faces_and_repaired_weapons_retained_and_evo2_not_aliased)",
+      "test_shared_animation_png_clock_not_advanced_once_per_refined_material (test_bedrock_attachables.ActualAttachableStageTests.test_shared_animation_png_clock_not_advanced_once_per_refined_material)",
+      "test_source_local_display_applies_all_five_slots_and_retains_non_attachable_contexts (test_bedrock_attachables.ActualAttachableStageTests.test_source_local_display_applies_all_five_slots_and_retains_non_attachable_contexts)",
+      "test_reference_or_prior_texture_index_tampering_refused (test_bedrock_attachables.BindingReferenceTests.test_reference_or_prior_texture_index_tampering_refused)",
+      "test_source_pins_include_item_cutout_and_local_fallback_facts (test_bedrock_attachables.BindingReferenceTests.test_source_pins_include_item_cutout_and_local_fallback_facts)",
+      "test_absent_transform_centers_model_without_invented_hand_offsets (test_bedrock_attachables.DisplayTransformTests.test_absent_transform_centers_model_without_invented_hand_offsets)",
+      "test_all_axes_nonuniform_scale_left_and_zero_scale_round_trip_locally (test_bedrock_attachables.DisplayTransformTests.test_all_axes_nonuniform_scale_left_and_zero_scale_round_trip_locally)",
+      "test_cyclic_invalid_or_nonfinite_display_does_not_emit_guessed_transform (test_bedrock_attachables.DisplayTransformTests.test_cyclic_invalid_or_nonfinite_display_does_not_emit_guessed_transform)",
+      "test_explicit_empty_left_transform_stops_inheritance_and_fallback (test_bedrock_attachables.DisplayTransformTests.test_explicit_empty_left_transform_stops_inheritance_and_fallback)",
+      "test_left_fallback_is_local_before_parent_left_transform (test_bedrock_attachables.DisplayTransformTests.test_left_fallback_is_local_before_parent_left_transform)",
+      "test_manual_rotation_order_golden_point_and_mirrored_left_hand (test_bedrock_attachables.DisplayTransformTests.test_manual_rotation_order_golden_point_and_mirrored_left_hand)",
+      "test_pose_hierarchy_prevents_unknown_multi_axis_euler_order (test_bedrock_attachables.DisplayTransformTests.test_pose_hierarchy_prevents_unknown_multi_axis_euler_order)",
+      "test_tampered_translation_rotation_scale_or_center_rejected (test_bedrock_attachables.DisplayTransformTests.test_tampered_translation_rotation_scale_or_center_rejected)",
+      "test_translation_and_scale_clamps_match_java_and_do_not_mutate_source (test_bedrock_attachables.DisplayTransformTests.test_translation_and_scale_clamps_match_java_and_do_not_mutate_source)",
+      "test_cli_exit_two_is_experimental_stage_not_full_pack_success (test_bedrock_attachables.LinkerSafetyTests.test_cli_exit_two_is_experimental_stage_not_full_pack_success)",
+      "test_existing_output_sidecar_and_symlink_never_overwritten (test_bedrock_attachables.LinkerSafetyTests.test_existing_output_sidecar_and_symlink_never_overwritten)",
+      "test_mcpack_zip_or_generic_tar_refused (test_bedrock_attachables.LinkerSafetyTests.test_mcpack_zip_or_generic_tar_refused)",
+      "test_wrong_source_and_symlink_source_refused_before_any_output (test_bedrock_attachables.LinkerSafetyTests.test_wrong_source_and_symlink_source_refused_before_any_output)",
+      "test_animation_region_scan_uses_scheduled_frames_but_full_sprite_uses_sheet_alpha (test_bedrock_attachables.MaterialAndCandidateTests.test_animation_region_scan_uses_scheduled_frames_but_full_sprite_uses_sheet_alpha)",
+      "test_candidate_audit_rejects_bad_resource_pose_material_or_slot_condition (test_bedrock_attachables.MaterialAndCandidateTests.test_candidate_audit_rejects_bad_resource_pose_material_or_slot_condition)",
+      "test_dynamic_tint_and_shade_false_refuse_whole_candidate_not_one_missing_part (test_bedrock_attachables.MaterialAndCandidateTests.test_dynamic_tint_and_shade_false_refuse_whole_candidate_not_one_missing_part)",
+      "test_forced_translucent_short_circuits_outside_sprite_without_clamping (test_bedrock_attachables.MaterialAndCandidateTests.test_forced_translucent_short_circuits_outside_sprite_without_clamping)",
+      "test_material_split_audit_rejects_missing_duplicate_or_modified_faces (test_bedrock_attachables.MaterialAndCandidateTests.test_material_split_audit_rejects_missing_duplicate_or_modified_faces)",
+      "test_native_documents_link_materials_geometry_textures_animations_and_glint (test_bedrock_attachables.MaterialAndCandidateTests.test_native_documents_link_materials_geometry_textures_animations_and_glint)",
+      "test_opaque_and_binary_faces_share_cutout_pipeline_without_duplicate_draw (test_bedrock_attachables.MaterialAndCandidateTests.test_opaque_and_binary_faces_share_cutout_pipeline_without_duplicate_draw)",
+      "test_original_cube_and_uv_rotation_not_changed_by_material_refinement (test_bedrock_attachables.MaterialAndCandidateTests.test_original_cube_and_uv_rotation_not_changed_by_material_refinement)",
+      "test_per_face_alpha_scan_not_whole_sheet_material_guess (test_bedrock_attachables.MaterialAndCandidateTests.test_per_face_alpha_scan_not_whole_sheet_material_guess)",
+      "test_pose_bounds_enclose_transformed_corners_in_every_candidate_slot (test_bedrock_attachables.MaterialAndCandidateTests.test_pose_bounds_enclose_transformed_corners_in_every_candidate_slot)",
+      "test_signed_size_outside_uv_negative_scale_remain_pending_without_repair (test_bedrock_attachables.MaterialAndCandidateTests.test_signed_size_outside_uv_negative_scale_remain_pending_without_repair)",
+      "test_dynamic_dye_and_potion_defaults_remain_requirements_not_painted_colors (test_bedrock_attachables.SourceContextTests.test_dynamic_dye_and_potion_defaults_remain_requirements_not_painted_colors)",
+      "test_graph_paths_cover_every_range_condition_select_and_special_leaf (test_bedrock_attachables.SourceContextTests.test_graph_paths_cover_every_range_condition_select_and_special_leaf)",
+      "test_same_model_different_tint_contract_gets_distinct_identity (test_bedrock_attachables.SourceContextTests.test_same_model_different_tint_contract_gets_distinct_identity)",
+      "test_unknown_graph_or_leaf_transform_is_not_silently_dropped (test_bedrock_attachables.SourceContextTests.test_unknown_graph_or_leaf_transform_is_not_silently_dropped)",
+      "test_unknown_tints_boolean_indices_and_invalid_defaults_refused (test_bedrock_attachables.SourceContextTests.test_unknown_tints_boolean_indices_and_invalid_defaults_refused)",
+      "test_unprovided_layer_is_white_not_implicitly_dye_colored (test_bedrock_attachables.SourceContextTests.test_unprovided_layer_is_white_not_implicitly_dye_colored)"
+    ],
+    "passed": true,
+    "seconds": 1055.684,
+    "target_geometry_tests": 37,
+    "texture_tests": 57,
+    "total": 777
+  },
+  "whole_pending_contexts_preserved_in_coverage_without_partial_replacements": true
+}

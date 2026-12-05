@@ -1,0 +1,98 @@
+{
+  "artifact_files": 8055,
+  "artifact_uncompressed_bytes": 93660602,
+  "binding_index": {
+    "bytes": 754116,
+    "file": "bindings.attachable-stage.index.json.gz",
+    "sha256": "ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2"
+  },
+  "binding_reference_sha256": "dc976af351c18d580db3575564b9c7ccf140b57e598d9d8d34d35e9593885286",
+  "geometry_index_sha256": "7c1e8ccbc89e723f4d11a563eb265fb05ffea9ba24cd9dfd17af26286237221c",
+  "internal_archive": {
+    "bytes": 21719196,
+    "file": "bindings.attachable-stage.tar.gz",
+    "kind": "internal_attachable_stage_not_installable",
+    "sha256": "22343c12ccfc27f9e50d0d6e00c2855a5dda38d73e22312a769add4052ed5d4a"
+  },
+  "limits": [
+    "Candidates contain actual native attachable/geometry/animation/controller/material links, not a full pack or item registration.",
+    "Dynamic dye/potion, shade=false, signed-size and outside-UV risks block whole affected contexts, rather than emitting a partial mesh or default-white/fullbright replacement.",
+    "Local pose checks assume the earlier geometry coordinate convention; native owner bone/camera offsets and main/off-hand versus physical handedness are not verified.",
+    "Source alpha is classified per face before native material selection; native alpha cutoff, OIT, lighting, mip, glint and custom material support still need testing.",
+    "GUI/ground/fixed transforms are preserved in the ledger but not treated as attachable slots. Worn armor is not a rigid head/hand attachment and remains a separate adapter."
+  ],
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "full_conversion_complete": false,
+    "geyser_mapping_created": false,
+    "material_gpu_parity_verified": false,
+    "mcpack_created": false,
+    "native_slot_pose_parity_verified": false,
+    "remaining": [
+      "pending dynamic tints/shade/geometry contexts",
+      "native material/lighting/culling/alpha cutoff/OIT/glint/mip parity",
+      "native actor slot/camera/handedness calibration; GUI/ground/fixed contexts",
+      "generated/special models and worn armor rigs",
+      "all Geyser registrations, CMD/state/fallbacks and runtime item color routing",
+      "resource-global animation phase and pause/reload semantics",
+      "font/UI, audio and plugin effects",
+      "native client import/content-log, visual and performance acceptance"
+    ],
+    "runtime_dye_potion_bridge_implemented": false,
+    "server_modified": false,
+    "source_modified": false,
+    "worn_armor_rig_adapter_implemented": false
+  },
+  "result": "EXPERIMENTAL_ATTACHABLE_LINK_STAGE_FULL_PORT_BLOCKED",
+  "schema": 1,
+  "source": {
+    "bytes": 20467595,
+    "edition": "Java",
+    "filename": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "offline_builder": "tools/repair_client_armor.py",
+    "release_commit": "fb49c79f91d0add9c9bccdecb4810cc41201448e",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81",
+    "version": "26.3"
+  },
+  "summary": {
+    "alpha_scan_routes": {
+      "force_translucent_short_circuit": 10,
+      "full_sprite_short_circuit": 2494,
+      "native_image_region_scan": 62708,
+      "opaque_image_short_circuit": 1470
+    },
+    "authored_models_material_classified": 2118,
+    "experimental_attachable_candidates": 923,
+    "face_alpha_classes": {
+      "cutout": 19460,
+      "opaque": 36678,
+      "translucent": 10544
+    },
+    "graph_model_occurrences": 2527,
+    "graph_regular_model_contexts": 2208,
+    "intermediate_rgba_frames_unchanged_from_texture_stage": 148,
+    "max_cpu_local_display_convention_error": 0,
+    "native_linked_part_controllers": 1514,
+    "native_pose_animations": 4615,
+    "original_animation_frame_slots_preserved": 1375,
+    "original_pngs_preserved_byte_identically": 2656,
+    "pending_reason_counts_overlapping": {
+      "PENDING_GENERATED_LAYER_EXTRUSION_AND_GUI_ADAPTER": 41,
+      "PENDING_OUTSIDE_SPRITE_SAMPLING": 4,
+      "PENDING_RUNTIME_DYE": 1131,
+      "PENDING_RUNTIME_POTION": 8,
+      "PENDING_SHADE_FALSE_LIGHTING": 50,
+      "PENDING_SIGNED_CUBE_NATIVE_VALIDATION": 51,
+      "PENDING_VANILLA_REFERENCE_MODEL": 49
+    },
+    "pending_regular_contexts": 1285,
+    "refined_material_parts": 2946,
+    "source_display_scales_clamped_like_java": 0,
+    "source_display_translations_clamped_like_java": 0,
+    "source_faces_retained_after_material_split": 66682,
+    "source_geometry_parts": 2832,
+    "source_payloads": 5678,
+    "special_occurrences_explicitly_pending": 23
+  },
+  "texture_index_sha256": "886f35897de715f0aa7326d66126aa94e64d14f5cbc7cf3e2842962301c08112"
+}

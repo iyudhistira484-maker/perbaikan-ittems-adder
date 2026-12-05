@@ -2,13 +2,17 @@
 
 ## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
 
-**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline geometri + texture](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame/controller](reports/bedrock-texture-stage.json) · [Receipt tes terbaru](reports/bedrock-texture-verification.json).
+**[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline tiga tahap](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Receipt tes terbaru](reports/bedrock-attachable-verification.json).
 
 Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
 
-Tahap baru menghasilkan **2.832 JSON render-controller dan fragmen binding**: seluruh **1.405 sprite geometri** memiliki PNG sumber yang terdaftar. **2.656 PNG asli disalin byte-identik**, termasuk 21 HUD 16-bit; **1.375 slot frame animasi** dipertahankan, dengan **148 frame interpolasi RGBA turunan** menurut model mip-0 CPU Java 26.3. Urutan/durasi diuji, tetapi material/tint, clock global/mipmap dan pemakaian controller oleh attachable belum tuntas.
+Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang terdaftar. **2.656 PNG asli disalin byte-identik**, termasuk 21 HUD 16-bit; **1.375 slot frame animasi** dipertahankan, dengan **148 frame interpolasi RGBA turunan** menurut model mip-0 CPU Java 26.3, tanpa resize/repaint.
 
-**Belum ada `.mcpack`, mapping Geyser, GUI/armor/UI integration atau uji client yang selesai.** Arsip internal bukan full pack dan tidak dipasang/diserahkan sebagai hasil siap pakai. **733 tes repository lulus**, termasuk **37 target/geometri + 57 texture/frame/binding**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
+**Linker material/display/attachable kini tersedia:** semua **66.682 face** dipartisi lossless menjadi **2.946 material parts**, mengikuti alpha region dan pipeline item Java. **923 kandidat attachable** memiliki geometri/texture/material, **1.514 part controller** dan **4.615 animasi pose lokal** yang saling terhubung. Tujuh portal, Doombringer Ultimate dan Avarice Evolution termasuk kandidat; belum diuji tampilannya di Bedrock.
+
+**Belum ada `.mcpack` atau mapping Geyser siap pakai.** **1.285 konteks regular + 23 occurrence special** masih pending. Dye/potion runtime, shade=false dan signed/overscan geometry tidak diganti putih/fullbright atau dipotong sebagian. Posisi slot/camera, GUI/worn armor, state/fallback Geyser, font/UI/efek, clock global serta material/alpha cutoff/glint/mip/GPU parity tetap perlu integrasi dan uji native. Arsip internal bukan full pack dan tidak diserahkan sebagai hasil siap pakai.
+
+**777 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + **44 linker**. Audit arsip terpisah memeriksa 8.055 file, seluruh face/material dan link kandidat—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
 ## Rilis Java terbaru: armor di badan dan pemeriksaan ikon — kedua versi
 

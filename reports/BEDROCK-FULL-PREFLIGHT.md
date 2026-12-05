@@ -4,9 +4,9 @@
 
 **Nomor versi sudah diterima.** Pemilik melaporkan output `version geyser-spigot`: **Geyser-Spigot 2.12.1-SNAPSHOT**, serta client **Bedrock 26.66**. Target bukan lagi sekadar “26.x belum diketahui”. Tidak ada permintaan akses panel, token, install atau upgrade server.
 
-**Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Converter geometri sudah dilanjutkan dengan generator PNG/frame animasi, JSON render-controller dan fragmen binding untuk part authored. Semua output ini masih bahan integrasi internal: belum ada native material/tint, attachable/registration dan sistem lain yang lengkap sehingga belum bisa dipasang sebagai full pack.
+**Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Setelah geometri dan texture/frame, linker sekarang menghasilkan **923 kandidat attachable** dengan material/controller/pose dan dependensi yang terhubung. Ada **1.285 konteks regular + 23 occurrence special** yang masih pending, bukan diganti putih/fullbright/vanilla atau dipotong sebagian. Semua output masih bahan integrasi internal, bukan full pack siap pasang.
 
-[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Receipt tes terbaru](bedrock-texture-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
+[Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker attachable](bedrock-attachable-stage.json) · [Indeks konteks/link/pending](bedrock-attachable-index.json.gz) · [Receipt tes terbaru](bedrock-attachable-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
 ## Verifikasi versi, tanpa mengklaim telah memeriksa JAR live
 
@@ -52,7 +52,7 @@ Semua **5.678 payload sumber tetap byte-identik**. Tahap baru juga menyalin **2.
 
 - Native geometry JSON `format_version: 1.21.0`, dengan koordinat/pivot/rotasi dan per-face UV rotation yang eksplisit.
 - Source logical UV tetap berbasis 0–16; tidak ada resize atau texture atlas downscaling.
-- Sprite/material/tint/shade dipisahkan menjadi part. **Tahap texture sekarang menyediakan JSON controller dan alias texture/geometri**, tetapi material/tint, attachable dan render-context binding belum lengkap. Tidak diklaim semua material sudah diterapkan di Bedrock.
+- Sprite/material/tint/shade dipisahkan menjadi part. **Tahap texture menyediakan frame/alias; linker baru menyediakan material/controller/attachable bagi 923 konteks kandidat**. Konteks lainnya masih pending; tidak diklaim semua material sudah diterapkan atau teruji di Bedrock.
 - Ukuran bertanda pada **51 model** tetap ada; perlu uji native, bukan diubah menjadi absolut untuk menyembunyikan perubahan bentuk.
 - UV luar sprite pada **4 model** tetap ditandai:
   - `druid:druid_model/druid_staff`
@@ -65,7 +65,7 @@ Semua **5.678 payload sumber tetap byte-identik**. Tahap baru juga menyalin **2.
 
 Tes inverse convention hanya membandingkan angka geometri/UV/binding intent. Ia tidak membuktikan culling, lighting, framebuffer, alpha sampling, perspektif tangan, animasi atau performa Bedrock. Source yang memiliki UV overscan tidak dijamin aman hanya karena pemeriksaan numeriknya lolos.
 
-## Hasil tahap texture/frame/controller terbaru
+## Hasil tahap texture/frame/controller
 
 | Pemeriksaan | Hasil aktual |
 |---|---:|
@@ -83,21 +83,48 @@ Tes inverse convention hanya membandingkan angka geometri/UV/binding intent. Ia 
 | PNG animasi yang dipakai geometri / berinterpolasi | **125 / 8**; bukan seluruh angka pack-wide di atas |
 | Model dengan fragmen binding / JSON render-controller | **2.118 / 2.832** |
 | Alias texture yang diperiksa | **7.031** pada seluruh fragmen model |
-| Material eksternal yang masih harus diintegrasikan | **2.832**; tidak diganti diam-diam menjadi opaque/putih/fullbright |
+| Material eksternal pada output tahap texture saja | **2.832**; tahap linker di bawah baru mengikat subset konteks secara eksplisit |
 
 Kode: [`bedrock_textures.py`](../tools/bedrock_textures.py). [Referensi/policy](../profiles/bedrock-geyser-full/texture-references.json) dipin; tes memakai aturan **12 atlas Java 26.3** untuk sprite ownership, bukan 15 atlas versi Java lama. Crop row-major mempertahankan semua slot, termasuk yang tidak dijadwalkan; frame tidak dibalik/di-resize. Jadwal, durasi per entri, indeks berulang dan wraparound dibandingkan dengan state-machine CPU terpisah.
 
 Ada perbedaan penting pada **Java 26.3**: shader interpolasi mencampur **RGBA**, termasuk transparansi, memakai bobot float32 yang dikuantisasi ke 1/1000. Converter membuat intermediate mip-0 berdasarkan aturan itu; bukan algoritma RGB-only versi lama. **Rounding GPU, mipmap Java per level, filtering, blend/sorting, alpha cutoff dan kesamaan visual native belum teruji.** View RGBA 8-bit untuk PNG sumber 16-bit hanya diagnostik; file asli dan semua bit-nya tetap dipertahankan.
 
-JSON controller mengikat alias geometry dan array texture yang benar. Fragmen description menyediakan clock per source/cycle dengan `query.delta_time * 20`, sekali per PNG dalam satu model. **Clock itu belum clock resource global Java**: fase antar-instance/spawn/pause/reload dan Molang native masih perlu integrasi. Material/tint adalah kebutuhan eksplisit, tidak ada attachable/entity yang sudah memanggil controller. Dokumen valid secara struktur pemeriksa lokal tidak sama dengan rendering yang sudah diterima client.
+JSON controller mengikat alias geometry dan array texture yang benar. Fragmen description menyediakan clock per source/cycle dengan `query.delta_time * 20`, sekali per PNG dalam satu model. **Clock itu belum clock resource global Java**: fase antar-instance/spawn/pause/reload dan Molang native masih perlu integrasi. Output tahap texture sendiri belum memiliki attachable; **tahap linker berikutnya membuat kandidat yang memanggil controller baru dengan material/display**. Dokumen valid secara struktur pemeriksa lokal tidak sama dengan rendering yang sudah diterima client.
 
 Metadata lama `assets/minecraft/textures/misc/enchanted_item_glint.png.mcmeta` tidak mempunyai PNG pasangan dalam pack maupun index vanilla 26.3. File itu tetap disalin dan ditandai **unbound**, bukan dipasangkan ke path glint yang namanya mirip. Tidak memengaruhi hitungan 0 PNG hilang pada 1.405 binding geometri yang ditinjau.
+
+## Hasil tahap material/display/attachable terbaru
+
+| Pemeriksaan | Hasil aktual |
+|---|---:|
+| Occurrence leaf regular / konteks model+tint unik | **2.527 / 2.208** |
+| Occurrence special tetap tercatat pending | **23** |
+| Authored model / face dipartisi tanpa kehilangan | **2.118 / 66.682** |
+| Part lama / refined material parts | **2.832 / 2.946** |
+| Face alpha sumber opaque / cutout / translucent | **36.678 / 19.460 / 10.544** |
+| Scan UV-region / full-sprite / opaque / forced | **62.708 / 2.494 / 1.470 / 10** |
+| Kandidat attachable dengan seluruh dependensi terhubung | **923**, belum diregistrasi atau diuji native |
+| Part controller / animasi pose kandidat | **1.514 / 4.615** |
+| Face dalam kandidat yang dibandingkan ke geometri sebelumnya | **46.255**; sisa konteks tidak dikeluarkan parsial |
+| Konteks regular yang masih pending | **1.285** |
+| Error evaluator CPU konvensi pose lokal | **0**, bukan error renderer Bedrock |
+| PNG/frame asli dan frame interpolasi | Sama dengan tahap texture, tidak di-resize/repaint |
+
+Kode: [`bedrock_attachables.py`](../tools/bedrock_attachables.py). [18 fingerprint/fakta sumber](../profiles/bedrock-geyser-full/binding-references.json) dipin; tidak ada body upstream baru yang divendor. Klasifikasi mengikuti alpha **per UV face**, bukan menebak dari nama/seluruh sheet saja. Opaque dan cutout memakai **jalur item cutout Java yang sama**, sehingga tidak memisahkan draw yang tidak perlu atau memakai native opaque material untuk opaque-source item. Routing terkoreksi ini menghasilkan 2.946 part; angka 3.294 dari build awal bukan hasil final.
+
+Kandidat mengikat built-in `entity_alphatest`/`entity_alphablend`, glint variant dan inherited custom `ia_port_blend_glint`. **Alpha cutoff Java 0,1, OIT, lighting/culling/mips/glint dan dukungan custom material pada client belum dibuktikan.** Engine glint PNG merupakan dependency native yang dipin; tidak mengganti/mengarang pasangan untuk metadata Java unbound.
+
+Tint dievaluasi per leaf graph. Provider absent/out-of-range memang mengembalikan white ARGB −1 pada source; berbeda dari mengabaikan dye/potion. **1.131 konteks dye + 8 potion** membutuhkan warna runtime—default tidak dipanggang menjadi warna tetap. Geyser menerjemahkan `customColor`, tetapi aksesnya di held-item Molang belum terbukti. Alasan lain (saling overlap): **50 shade=false, 51 signed-size, 4 UV luar sprite, 41 generated dan 49 vanilla-reference contexts**. Shade=false tidak diubah menjadi fullbright; seluruh konteks berisiko ditahan, bukan hanya part yang gagal dibuang.
+
+Java display left→right fallback diselesaikan **pada tiap ancestor sebelum parent**, dengan clamp translation/scale, tanda kiri, serta hierarchy single-axis sesuai komposisi source. Lima pose kandidat: first-/third-person right/left + head. `gui`, `ground`, `fixed`, `on_shelf` tetap tercatat, tidak dipaksakan menjadi attachable slot. **Owner-bone/camera offset, main/off-hand versus physical handedness, native transform order dan worn rig belum diterima melalui uji client.**
+
+Tujuh portal Envy (42 face visible), Doombringer Ultimate dan Avarice Evolution ada dalam kandidat yang terhubung. Itu **bukan bukti cast/plugin/carrier di server akan memakai kandidat tersebut**. Model+graph Java asli tetap utuh dan Evo2 tidak dialias.
 
 ## Yang masih menghalangi pack penuh
 
 1. **Generated items dan GUI:** ekstrusi layer/icon renderer dan special-renderer contexts.
-2. **Texture/animasi:** output frame/jadwal/JSON controller kini tersedia; pemakaian native, clock global/phase, mip/filtering/material dan kesamaan interpolasi GPU belum selesai. Bukan lagi tahap yang sama sekali belum membuat texture/controller.
-3. **Display dan armor:** transform tangan/ground/GUI, attachables, worn armor, shader-equivalent material/tint serta pembuktian pada client. Menyalin GLSL/OptiFine bukan port renderer.
+2. **Texture/animasi:** frame/jadwal/controller kini terhubung pada subset kandidat; pemakaian native, clock global/phase, mip/filtering/material dan kesamaan interpolasi GPU belum selesai.
+3. **Display dan armor:** kalibrasi slot/hand/camera, GUI/ground/fixed, worn rig, runtime tint/shade dan material-equivalent serta pembuktian client. Menyalin GLSL/OptiFine bukan port renderer. 923 kandidat bukan full coverage.
 4. **Geyser mapping:** semua ID, batas rentang/fallback dan state harus sesuai. Mapping belum dibuat, dimuat, atau diuji. Reader JSON yang ditinjau tidak dengan sendirinya menerapkan seluruh state machine visual Java.
 5. **Font/UI, sound dan skill:** named-font/spacing/overlay dan trigger/plugin/entity-carrier integration belum diimplementasikan. Pack source tidak mengungkap seluruh perilaku plugin live.
 6. **Uji client:** import/content log, registration log, inventory, held/worn/dropped/entity, skill/animasi, UI, audio dan world. Belum ada pack penuh untuk menjalankan tes tersebut sekarang.
@@ -106,14 +133,16 @@ Delapan ikon Dracula/Starlight yang source-nya memang hilang dan Evo2 adalah bat
 
 ## Reproduksi dan bukti saat ini
 
-**733 tes repository lulus (851,239 detik)**: 639 regresi sebelumnya + **37 target/geometri + 57 texture/frame/binding**. Angka ini memeriksa converter/source dan regresi Java lama, bukan uji visual/Molang/GPU Bedrock. Input eksplisit dan rekonstruksi offline menghasilkan bundle/arsip/report/index identik.
+**777 tes repository lulus (1.055,684 detik)**: 639 regresi sebelumnya + **37 target/geometri + 57 texture/frame/binding + 44 linker**. Fokus linker: 44 tes / 185,902 detik. Angka ini memeriksa converter/source dan regresi Java lama, bukan uji visual/Molang/GPU Bedrock. Input eksplisit dan rekonstruksi offline menghasilkan bundle/arsip/report/index identik.
 
-- Kode: [`bedrock_geometry.py`](../tools/bedrock_geometry.py), [`bedrock_target.py`](../tools/bedrock_target.py), [`bedrock_textures.py`](../tools/bedrock_textures.py).
-- Tes: [`test_bedrock_geometry.py`](../tests/test_bedrock_geometry.py), [`test_bedrock_textures.py`](../tests/test_bedrock_textures.py).
-- Socket diblokir dalam tes kedua jalur input/offline. Hash artifact, source preservation, alias/frame, error bounds, fresh-only publication, rollback dan concurrent owner-file protection diperiksa.
-- Receipt terbaru: [bedrock-texture-verification.json](bedrock-texture-verification.json). [Receipt 676 tes tahap geometri](bedrock-geometry-verification.json) tetap bukti historis tahap tersebut, bukan diubah menjadi klaim baru.
-- Bundle geometri internal: `build/bedrock-conversion/final/geometry-stage.json.gz`. Arsip texture/controller internal: `build/bedrock-conversion/final/textures.texture-stage.tar.gz`. Keduanya scratch, bukan file instalasi/rilis dan tidak divendor. CLI [panduan offline](../profiles/bedrock-geyser-full/README.md) mereproduksinya; indeks/kode/receipt disimpan.
-- **Exit 2** adalah “tahap selesai, full port masih blocked”; bukan PASS full pack. `.mcpack`/`.zip` ditolak. Arsip texture mewajibkan suffix `.texture-stage.tar.gz` dan tidak berisi manifest/attachables/mapping.
+- Kode: [`bedrock_geometry.py`](../tools/bedrock_geometry.py), [`bedrock_target.py`](../tools/bedrock_target.py), [`bedrock_textures.py`](../tools/bedrock_textures.py), [`bedrock_attachables.py`](../tools/bedrock_attachables.py).
+- Tes: [`test_bedrock_geometry.py`](../tests/test_bedrock_geometry.py), [`test_bedrock_textures.py`](../tests/test_bedrock_textures.py), [`test_bedrock_attachables.py`](../tests/test_bedrock_attachables.py).
+- Socket diblokir dalam tes kedua jalur input/offline. Hash artifact, source preservation, alias/frame, face alpha/partition, tint, inheritance/clamp/handedness/pose, error bounds, fresh-only publication, rollback dan concurrent owner-file protection diperiksa.
+- Audit arsip terpisah: **8.055 artifact**, hash **5.678 payload source**, seluruh **66.682 alpha witness** dihitung ulang tanpa helper linker, preservasi PNG/crop dan dependensi **923 kandidat** dibandingkan tanpa meregenerasi dokumennya. Bukan eksekusi Bedrock.
+- Receipt terbaru: [bedrock-attachable-verification.json](bedrock-attachable-verification.json). [Receipt 733 tes texture](bedrock-texture-verification.json) dan [676 tes geometri](bedrock-geometry-verification.json) tetap bukti historis, bukan diubah menjadi klaim baru.
+- Scratch internal: `build/bedrock-conversion/final/geometry-stage.json.gz`, `textures.texture-stage.tar.gz` dan `bindings.attachable-stage.tar.gz`. Arsip linker **21.719.196 byte**, SHA256 `22343c12ccfc27f9e50d0d6e00c2855a5dda38d73e22312a769add4052ed5d4a`. Bukan file instalasi/rilis dan tidak divendor; [panduan offline](../profiles/bedrock-geyser-full/README.md) mereproduksinya.
+- Indeks linker durable **754.116 byte**, SHA256 `ae112c73465a9fe1022e4898da5eecbbdc130b3f32dd795e81b532a31bea01b2`; berisi setiap konteks, link, tint/display dan alasan pending.
+- **Exit 2** adalah “tahap selesai, full port masih blocked”; bukan PASS full pack. `.mcpack`/`.zip` ditolak. Tahap texture tidak berisi attachable; tahap linker memilikinya tetapi **keduanya tanpa manifest/mapping Geyser**. Suffix khusus stage mencegah penamaan menyesatkan.
 
 ### Catatan kontinuitas workspace
 
