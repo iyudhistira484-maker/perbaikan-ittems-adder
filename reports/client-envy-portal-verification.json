@@ -66,7 +66,11 @@
     },
     "compileall": "PASS",
     "git_diff_check": "PASS",
-    "offline_reconstruction": "Both actual-pack tests build from retained v2 while socket.socket is forbidden. 26.3 reconstructs exact TEST2 first. Exact output bytes, SHA1 and SHA256 match the delivered builds."
+    "offline_reconstruction": "Both actual-pack tests build from retained v2 while socket.socket is forbidden. 26.3 reconstructs exact TEST2 first. Exact output bytes, SHA1 and SHA256 match the delivered builds.",
+    "local_documentation_links_before_release": {
+      "checked": 97,
+      "result": "PASS"
+    }
   },
   "independent_verification": {
     "method": "Independent zipfile/json/hashlib/Pillow comparison; imports no repair or auditor implementation.",
@@ -350,8 +354,34 @@
     }
   },
   "publication": {
-    "verified": false,
-    "pending": "Immutable branch publication and authenticated blob download comparison"
+    "verified": true,
+    "immutable_release_commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+    "archives": {
+      "1.21.11": {
+        "commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+        "git_blob": "ab7a96100ee26608471d5d4cca8cdd1f5f77f71e",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip.download.json"
+      },
+      "26.3": {
+        "commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+        "git_blob": "ad79041ba058134744f196b15490980039764561",
+        "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip",
+        "method": "authenticated gh api Git blob GET",
+        "byte_for_byte_equal_to_verified_build": true,
+        "crc_valid": true,
+        "anonymous_download_tested": false,
+        "minecraft_server_delivery_tested": false,
+        "checkout_duplicate_removed": true,
+        "durable_descriptor": "deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip.download.json"
+      }
+    }
   },
   "acceptance": {
     "minecraft_client_or_gpu_executed_by_agent": false,
@@ -366,7 +396,8 @@
     "server_modified": false,
     "hosting_updated": false,
     "world_or_inventory_modified": false,
-    "automation_enabled": false
+    "automation_enabled": false,
+    "protected_original_sources_builders_runtime_references_unchanged": true
   },
   "limits": [
     "Seven known PAPER CMD ranges only: 61011, 61021, 61031, 61041, 61051, 61061, 61071. Other historical vanilla fallbacks are not rolled back.",

@@ -4,8 +4,10 @@
 
 | Client | Unduh | Dasar yang dipertahankan | Format |
 |---|---|---|---|
-| **Java 1.21.11** | [ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip](../deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip) | OPTIMIZED v2: world, CMD dan atlas fixes | 75.0 |
-| **Java 26.3** | [ItemsAdder-CLIENT-TEST3-26.3.zip](../deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip) | TEST2: seluruh port 26.3 + perbaikan bake | 97.1 |
+| **Java 1.21.11** | [ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip) | OPTIMIZED v2: world, CMD dan atlas fixes | 75.0 |
+| **Java 26.3** | [ItemsAdder-CLIENT-TEST3-26.3.zip](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip) | TEST2: seluruh port 26.3 + perbaikan bake | 97.1 |
+
+Kedua ZIP berada pada commit immutable `be756e5a8659914b43341f1c8c6bb12366138141`. [Descriptor ENVYFIX](../deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip.download.json) dan [descriptor TEST3](../deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip.download.json) menyimpan identitas/rekonstruksi. Unduhan blob GitHub terautentikasi sudah dibandingkan byte-per-byte dan CRC valid; anonymous hosting/delivery Minecraft belum diuji. Binary tidak diduplikasi dalam checkout terbaru; semua input build offline tetap tersedia.
 
 **Pilih sesuai versi client, ganti pack lama—jangan ditumpuk.** Keduanya ZIP client mandiri, bukan overlay kecil atau `SERVER-FILES`. Tidak perlu `iazip`, upgrade server, restart atau perubahan world untuk mencoba pack ini.
 

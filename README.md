@@ -2,7 +2,7 @@
 
 ## Terbaru: portal Envious Whisper Evolution — perbaikan kertas di kedua versi
 
-**[ENVYFIX Java 1.21.11](deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip)** · **[TEST3 Java 26.3](deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip)** · **[Diagnosis dan cara tes](reports/CLIENT-ENVY-PORTAL-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
+**[ENVYFIX Java 1.21.11](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip)** · **[TEST3 Java 26.3](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip)** · **[Diagnosis dan cara tes](reports/CLIENT-ENVY-PORTAL-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
 
 Ditemukan **7 tahap portal Evolution (PAPER CMD 61011–61071, langkah 10)** masih menunjuk `minecraft:item/paper` dalam **v2 maupun TEST2**. Fallback lama salah menilai slot `#missing` pada sisi nol-luas sebagai artwork hilang; kedua renderer justru melewati sisi itu. Model dan PNG portal asli sudah lengkap, sehingga kini **tujuh mapping asli dipulihkan**, bukan diberi gambar pengganti.
 

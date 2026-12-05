@@ -1,0 +1,15 @@
+{
+  "file": "ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+  "target_client": "1.21.11",
+  "bytes": 20426810,
+  "sha256": "be54ae2a4ae6d18c338b4465e31e08d40e295d961143dd2f7fa5422f9ae1cd56",
+  "sha1": "a97b40b801d17689f69eec556ca24b029c0fd621",
+  "immutable_commit": "be756e5a8659914b43341f1c8c6bb12366138141",
+  "git_blob": "ab7a96100ee26608471d5d4cca8cdd1f5f77f71e",
+  "download_url": "https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+  "verification": "Authenticated gh api Git blob download is byte-for-byte equal to the verified build; CRC valid. Anonymous hosting/client delivery not tested.",
+  "checkout_storage": "Duplicate full ZIP intentionally absent from latest checkout; immutable publication, sidecars and offline reconstruction retained to stay within the snapshot budget.",
+  "offline_rebuild_command": ".venv/bin/python tools/restore_envy_portals.py build --version 1.21.11 --output build/envy-rebuilt/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip",
+  "requires_network_or_server_for_offline_rebuild": false,
+  "runtime_status": "Seven original Envy Evolution portal mappings restored; post-restore skill cast/visual test pending. All original artwork/model bytes retained. Other fallbacks and legacy armor/emote shader port unresolved."
+}
