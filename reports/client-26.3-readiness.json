@@ -1,0 +1,192 @@
+{
+  "result": "NOT_READY_FOR_LIVE_26_3_MIGRATION",
+  "scope": {
+    "target": "Minecraft Java 26.3 server and client",
+    "panel_automation": "CANCELLED_BY_OWNER",
+    "owner_cancellation": "udh gausah otomatis",
+    "server_access_performed": false
+  },
+  "current_runtime_from_owner_console": {
+    "minecraft": "1.20.1",
+    "paper_build": "git-Paper-196",
+    "paper_git": "773dd72",
+    "bukkit_api": "1.20.1-R0.1-SNAPSHOT",
+    "itemsadder": "3.5.1",
+    "runtime_inspected_directly_by_agent": false,
+    "java_version_confirmed": false
+  },
+  "version_command_warning": {
+    "stage": "Paper update-distance check",
+    "observed_exception": "java.io.FileNotFoundException",
+    "old_check_endpoint": "https://api.papermc.io/v2/projects/paper/versions/1.20.1",
+    "installed_version_still_reported": true,
+    "does_not_demonstrate_resource_pack_failure": true,
+    "endpoint_cause_or_java_version_not_inferred_from_stack_trace": true
+  },
+  "target_version_reference": {
+    "summary_commit": "6f9f83f093e55e1f06d4511e00de73e89af58e8d",
+    "source": "https://github.com/misode/mcmeta/blob/6f9f83f093e55e1f06d4511e00de73e89af58e8d/versions/data.json",
+    "latest_stable_in_examined_snapshot": {
+      "id": "26.3",
+      "type": "release",
+      "stable": true,
+      "protocol_version": 777,
+      "resource_pack_version": 97,
+      "resource_pack_version_minor": 1
+    },
+    "newest_entry_in_examined_snapshot": {
+      "id": "26.4-rc-1",
+      "type": "snapshot",
+      "stable": false,
+      "resource_pack_version": 104,
+      "resource_pack_version_minor": 0
+    },
+    "release_candidate_selected": false
+  },
+  "working_client_pack": {
+    "path": "deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip",
+    "bytes": 20426800,
+    "sha256": "bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe",
+    "format_range": {
+      "min_format": [
+        75,
+        0
+      ],
+      "max_format": [
+        75,
+        0
+      ]
+    },
+    "crc_checked_again": true,
+    "owner_reported_local_success": true,
+    "intended_client": "1.21.11",
+    "changed": false
+  },
+  "existing_26_3_source_bundle": {
+    "path": "deliverables/ItemsAdder-SERVER-FILES-26.3.zip",
+    "sha256": "7197ef331cf10e7d35e0925ee51be43e3d808d7428b41ba9aaeeb5e4cb69b0f1",
+    "type": "server-source-files, not a generated client pack",
+    "required_named_item_definitions": 1055,
+    "named_definitions_missing_in_working_1_21_11_client": 1055,
+    "historical_broken_item_dependencies": 145,
+    "historical_dependency_report": "reports/TEXTURE-AUDIT-26.3.md",
+    "changed": false
+  },
+  "pairing_scope_limit": "This compares a particular migrated source bundle with the 1.21.11 client; it is not a claim that every newer ItemsAdder build must use these specific generated IDs.",
+  "client_migration_review": {
+    "target_asset_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+    "target_asset_tree_complete": true,
+    "vanilla_atlas_definition_count_1_21_11": 15,
+    "vanilla_atlas_definition_count_26_3": 12,
+    "old_atlas_definition_paths_not_present_in_26_3": [
+      "assets/minecraft/atlases/armor_trims.json",
+      "assets/minecraft/atlases/beds.json",
+      "assets/minecraft/atlases/signs.json"
+    ],
+    "legacy_core_shader_files_retained_in_v2": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ],
+    "legacy_shader_paths_absent_from_26_3_vanilla_core_assets": [
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.fsh",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.json",
+      "assets/minecraft/shaders/core/rendertype_armor_cutout_no_cull.vsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.fsh",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.json",
+      "assets/minecraft/shaders/core/rendertype_entity_translucent.vsh"
+    ],
+    "shader_limit": "Filename/source comparison is not shader compilation or a proof of runtime binding. Old armor/emote behavior remains unported; files were not deleted or arbitrarily enabled under new shader names.",
+    "metadata_bump_would_not_add_missing_named_item_definitions": true,
+    "target_atlas_definitions_checked": [
+      {
+        "path": "assets/minecraft/atlases/banner_patterns.json",
+        "git_blob": "85ec943206585943f88b762b51c408c4dd731ac6",
+        "sha256": "370619a05031ff30fe7d237705d7d184ce2bdb5bb83d2a3116c6556157d3c5bf"
+      },
+      {
+        "path": "assets/minecraft/atlases/blocks.json",
+        "git_blob": "edec6992580c517347daf118995548781f0147fb",
+        "sha256": "48d6bc61f0c777dbe1cece020c799b7d037462f61b70c4391dbb1c40eb40a340"
+      },
+      {
+        "path": "assets/minecraft/atlases/celestials.json",
+        "git_blob": "cad81d0fccd419ef2109aebbeea4fbc6401678d7",
+        "sha256": "1c08a9c8713389da6587e847e5f5b40f7210f50846208c955f135fa70db71f1e"
+      },
+      {
+        "path": "assets/minecraft/atlases/chests.json",
+        "git_blob": "81a68b1cae693407b865d9c248870f7da3f54fb9",
+        "sha256": "031fcfde057870fa2273672878fa30243fdf016604b402aa691671fdd9681ad4"
+      },
+      {
+        "path": "assets/minecraft/atlases/decorated_pot.json",
+        "git_blob": "57356d9851bdcf43b0f21c698f1abc2f87c97740",
+        "sha256": "05cd246c3876ec3fff4ec7d2a0b958510443532e6935a6efd7698eba78ed3dd2"
+      },
+      {
+        "path": "assets/minecraft/atlases/gui.json",
+        "git_blob": "1ad438f000fdec1e56134b1d349de9c26d0c1fa3",
+        "sha256": "8cde8c0260e98480faa0878c0d9e1cb9375a3754d22fe1bbfb79acf3b32b6271"
+      },
+      {
+        "path": "assets/minecraft/atlases/items.json",
+        "git_blob": "879236770f98a0d2511e677ae5c7a4ce6c83114f",
+        "sha256": "55f273bb55475ca62834ae239dbe5111fb623405a910d8e697d54426e40462f3"
+      },
+      {
+        "path": "assets/minecraft/atlases/map_decorations.json",
+        "git_blob": "f5cf7910d62db8dd3eef6e81edda3ea538f2be27",
+        "sha256": "d7f52c09ecf3e838c9bbbd44a4171bacafa745503c91460deb74b81c92c0a6ba"
+      },
+      {
+        "path": "assets/minecraft/atlases/paintings.json",
+        "git_blob": "1345d6d1e7161ad697fe81a73f6d48a86e969cab",
+        "sha256": "e0d33c92641a2037e3d3b466c4be96f58a9b49fab3a32bfef3e0ed7839727553"
+      },
+      {
+        "path": "assets/minecraft/atlases/particles.json",
+        "git_blob": "18229aff0d71af70ed2e3d00e9e4171bb5bb435b",
+        "sha256": "00bd2c08a8751d7b6146c8ad4bd3150f75647e80c4ecbdb9bbaf973e42df6854"
+      },
+      {
+        "path": "assets/minecraft/atlases/shield_patterns.json",
+        "git_blob": "25d453311f51a07bb082a0f78769d5f244bec151",
+        "sha256": "fa812b408b86bc73098c8264168ca85cb8c494548f0b409eafe7fda6f320326c"
+      },
+      {
+        "path": "assets/minecraft/atlases/shulker_boxes.json",
+        "git_blob": "d4ecef71e8e365f0204ca18a44defc3b60e50fd9",
+        "sha256": "46e2e26c9c340e35f1808359cf27442f4bea69a44023fd992e050882d6f74d04"
+      }
+    ]
+  },
+  "vendor_evidence": [
+    {
+      "url": "https://github.com/PluginBugs/Issues-ItemsAdder/issues/5527",
+      "observed_state": "OPEN",
+      "title": "26.3 support"
+    },
+    {
+      "url": "https://github.com/PluginBugs/Issues-ItemsAdder/issues/5603",
+      "observed_state": "OPEN",
+      "reported_itemsadder": "5.0.0-beta-5",
+      "reported_problem": "Resource pack not sent on join after vanilla asset repair: null hash",
+      "limit": "Issue report, not proof that every current or future 5.x build fails. Do not recommend this beta as a verified production baseline."
+    }
+  ],
+  "next_required_input": "A generated.zip and build log from an isolated test server running Paper 26.3 plus an official ItemsAdder build explicitly supporting 26.3 and its required dependencies; exact runtime versions. No API credentials or licensed JAR upload required.",
+  "verification_scope": "Fresh read-only ZIP hashes/CRC, source/client named-definition comparison, and pinned version/atlas/source metadata checks. No new full unittest run or renderer/client test is claimed.",
+  "safety": {
+    "no_metadata_only_zip_released": true,
+    "no_png_model_animation_particle_or_shader_removed": true,
+    "no_pack_rebuilt": true,
+    "no_panel_or_api_access": true,
+    "no_iazip_reload_restart_or_world_changes": true,
+    "old_readonly_request_still_disabled": true
+  },
+  "acceptance_criterion_complete": false
+}

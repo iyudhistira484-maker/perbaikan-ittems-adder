@@ -1,10 +1,12 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Pemasangan ItemsAdder: panel baru dipilih, Secrets belum siap
+## Target berikutnya: server + client 26.3, melalui migrasi manual
 
-Pemilik melaporkan **“oke work”** pada tes lokal OPTIMIZED v2, lalu mengizinkan pemasangan otomatis setelah folder terbaru diperiksa. **[Hasil pemeriksaan upload `main` terbaru](reports/ITEMSADDER-INSTALL-PREFLIGHT.md):** arsip pada commit `82034e9` berisi 4.022 file; **4.021 identik** dengan arsip awal. Hanya URL hosting di `config.yml` berubah menjadi mc-packs. Seluruh 4.007 file `contents/`, 12 file `storage/`, dan 1.016 entri cache CMD tetap sama; semua batas CMD cache ditemukan di v2.
+**Runtime pemilik sudah terkonfirmasi: Paper 1.20.1 build 196 + ItemsAdder 3.5.1.** Error saat `version` adalah kegagalan pengecekan update Paper; versi terpasang tetap berhasil dibaca. Itu bukan bukti texture pack rusak. [Pemeriksaan dan urutan migrasi manual 26.3](reports/CLIENT-26.3-READINESS.md) · [Receipt](reports/client-26.3-readiness.json).
 
-**Belum dipasang ke server.** Pemilik memilih **panel pengganti, tetapi Secrets belum siap**; ikuti [panduan setup environment terpisah `pterodactyl-deploy`](docs/PTERODACTYL-NEW-PANEL-INSTALL.md). **Tidak ada request ke API lama atau panel baru.** [Rencana URL-only](profiles/client-1.21.11/deployment/install-plan-82034e9.json) tidak mengubah ZIP, folder sumber, storage, atau workflow read-only yang masih disabled. Executor write/reload terpisah masih perlu disiapkan dan ditinjau; mengisi Secrets saja tidak memicu deploy. Jangan menjalankan `iazip` atau menyalin seluruh folder repo untuk langkah ini.
+**Belum ada ZIP client 26.3 baru yang siap dipasang.** OPTIMIZED v2 tetap format 75.0 untuk client 1.21.11. Source bundle 26.3 yang terpisah meminta 1.055 definisi `item_model` bernama yang belum ada dalam v2; mengganti `pack_format` saja tidak menjadikan keduanya pasangan. Ada perbedaan referensi atlas/shader dan temuan dependensi source lama yang perlu ditangani. Target tetap **26.3 stabil**, bukan 26.4 release candidate pada snapshot versi yang diperiksa.
+
+**Otomasi panel dibatalkan oleh pemilik.** Jangan lanjut mengisi Secrets atau mengaktifkan request lama; tidak ada executor pemasangan yang dibuat/dijalankan dan tidak ada API panel yang dihubungi. [Preflight folder terbaru](reports/ITEMSADDER-INSTALL-PREFLIGHT.md) tetap catatan historis, bukan izin aktif deploy. Lanjutkan lewat server uji/backup terpisah dengan runtime yang mendukung 26.3 dan audit `generated.zip` barunya, bukan menimpa produksi 1.20.1 atau pack v2 yang sudah bekerja.
 
 ## OPTIMIZED v2 — perbaikan konflik atlas world Java 1.21.11
 
@@ -60,7 +62,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 ## Otomasi akses Pterodactyl (read-only)
 
-[Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik pernah menyatakan Secrets siap untuk panel lama, yang kini dilaporkan down; koneksi panel pengganti belum disiapkan/diverifikasi melalui jalur ini. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
+[Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
 Ada 36 tes automation berbasis mock dalam total 419 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 

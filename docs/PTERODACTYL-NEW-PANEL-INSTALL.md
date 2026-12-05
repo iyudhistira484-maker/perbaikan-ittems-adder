@@ -1,6 +1,8 @@
-# Panel baru: setup Secrets untuk pemasangan pack v2
+# Arsip panduan setup Secrets panel baru — otomasi dibatalkan
 
-## Status saat panduan dibuat
+> **Status terbaru: pemilik membatalkan pemasangan otomatis (“udh gausah otomatis”).** Jangan meneruskan setup atau mengaktifkan akses dari panduan historis ini. Tidak ada executor pemasangan yang dibuat/dijalankan. Request recovery lama tetap disabled; nilai Secrets tidak dibaca dan panel tidak dihubungi. Target 26.3 kini mengikuti [alur migrasi manual](../reports/CLIENT-26.3-READINESS.md).
+
+## Status historis saat panduan dibuat
 
 Pemilik memilih **panel pengganti**, bukan mencoba panel lama yang down, dan mengonfirmasi **Secrets panel baru belum disiapkan**. Izin pemasangan otomatis setelah review folder sudah diberikan. [Review folder terbaru](../reports/ITEMSADDER-INSTALL-PREFLIGHT.md) selesai, tetapi **belum ada koneksi ke panel baru atau perubahan server**.
 

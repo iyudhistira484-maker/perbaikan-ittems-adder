@@ -1,6 +1,8 @@
 # Pemeriksaan folder terbaru sebelum pemasangan ItemsAdder
 
-> **Pembaruan akses setelah preflight:** pemilik memilih **panel pengganti**, dengan **Secrets belum disiapkan**. [Panduan setup `pterodactyl-deploy`](../docs/PTERODACTYL-NEW-PANEL-INSTALL.md) tersedia. Tidak ada koneksi panel/deploy; hasil inspeksi dan receipt asli di bawah tetap tidak diubah menjadi bukti pemasangan.
+> **Status terbaru: pemasangan otomatis dibatalkan pemilik.** Rencana di bawah adalah catatan preflight, bukan izin aktif untuk mengakses panel atau menulis server. Runtime kemudian terkonfirmasi Paper 1.20.1 + ItemsAdder 3.5.1; target upgrade 26.3 mengikuti [alur manual terpisah](CLIENT-26.3-READINESS.md).
+
+> **Pembaruan akses sebelumnya setelah preflight:** pemilik memilih **panel pengganti**, dengan **Secrets belum disiapkan**. [Panduan setup `pterodactyl-deploy`](../docs/PTERODACTYL-NEW-PANEL-INSTALL.md) tersedia. Tidak ada koneksi panel/deploy; hasil inspeksi dan receipt asli di bawah tetap tidak diubah menjadi bukti pemasangan.
 
 **Hasil:** arsip terbaru di `main` sudah diperiksa. Pack **OPTIMIZED v2 tidak perlu dibuat ulang hanya karena upload ini**. Rencana perubahan hanya pada URL resource pack sudah disiapkan, tetapi **belum dipasang ke server**: pemilik menyatakan **panel Pterodactyl lama down**.
 

@@ -2,7 +2,9 @@
 
 ## Status dan batas akses
 
-> **Panel pengganti sudah dipilih; Secrets-nya belum siap.** Untuk pemasangan v2, gunakan [panduan environment terpisah `pterodactyl-deploy`](PTERODACTYL-NEW-PANEL-INSTALL.md). Jangan menambahkan izin tulis ke kredensial read-only lama atau menyalakan request recovery di bawah sebagai cara deploy. Executor write/reload belum tersedia pada workflow ini.
+> **Otomasi panel dibatalkan oleh pemilik.** Jangan membuat request aktif baru atau menggunakan kredensial panel untuk melanjutkan pemasangan. Workflow ini tetap read-only dan request tetap disabled; tidak ada executor install yang dibuat/dijalankan. Target 26.3 dilanjutkan lewat [persiapan manual](../reports/CLIENT-26.3-READINESS.md). Catatan setup di bawah hanya historis.
+
+> **Catatan sebelumnya — panel pengganti sudah dipilih; Secrets-nya belum siap.** Untuk pemasangan v2, gunakan [panduan environment terpisah `pterodactyl-deploy`](PTERODACTYL-NEW-PANEL-INSTALL.md). Jangan menambahkan izin tulis ke kredensial read-only lama atau menyalakan request recovery di bawah sebagai cara deploy. Executor write/reload belum tersedia pada workflow ini.
 
 > **Pembaruan pemasangan:** pemilik menyatakan **panel Pterodactyl lama down**. Jangan memicu request atau memakai ulang endpoint/key/server ID lama tanpa konfirmasi target yang aktif. Pemilik sudah mengizinkan pemasangan v2 setelah review folder; [review upload `main` terbaru dan rencana URL-only](../reports/ITEMSADDER-INSTALL-PREFLIGHT.md) selesai, **belum ada koneksi panel atau deploy**. Workflow di bawah tetap read-only/disabled: izin pemasangan tidak otomatis membuatnya mampu menulis config atau mengirim `iareload`. Jalur tulis dan kredensial panel pengganti harus ditinjau tersendiri.
 
