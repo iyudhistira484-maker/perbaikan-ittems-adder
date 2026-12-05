@@ -1,6 +1,21 @@
-# Profil client Java 26.3 — TEST3, TEST2 dan rekonstruksi TEST1
+# Profil client Java 26.3 — TEST4, TEST3, TEST2 dan rekonstruksi TEST1
 
-## Terbaru: TEST3 — portal Envy Evolution tidak lagi diarahkan ke kertas
+## Terbaru: TEST4 — Doombringer Ultimate dan Avarice Evolution
+
+**[ZIP, bukti, keputusan Evo2 dan cara tes](../../reports/CLIENT-WEAPON-FIX.md)** · [Build offline kedua versi](../client-skill-repairs/README.md).
+
+Dua model diperbaiki sebelum mapping DIAMOND_AXE/DIAMOND_HOE CMD 2 dipulihkan. Hanya 26 binding face, dua UV cap scythe, dua leaf dan label pack berubah; seluruh PNG/geometry/animasi tetap. **Avarice Evolution 2 CMD 3 tetap hoe sesuai pilihan pemilik karena modelnya tidak ada.** TEST4 mencakup seluruh pemulihan portal TEST3 dan workaround bake TEST2.
+
+```sh
+.venv/bin/python tools/restore_axe_hoe_models.py build --version 26.3 \
+  --output build/client-test4-rebuilt/ItemsAdder-CLIENT-TEST4-26.3.zip
+.venv/bin/python tools/restore_axe_hoe_models.py audit --version 26.3 \
+  build/client-test4-rebuilt/ItemsAdder-CLIENT-TEST4-26.3.zip
+```
+
+Baseline TEST3 direkonstruksi offline dari v2 jika `--input` tidak diberikan. **584 tes lulus**, termasuk 34 regresi baru, tetapi uji visual/cast setelah perbaikan belum ada. TEST4 **menggantikan** TEST3, bukan ditumpuk. Shader legacy dan warning lama tetap terbuka; tidak ada perubahan server/panel/hosting/world.
+
+## TEST3 — baseline pemulihan portal Envy Evolution
 
 **[ZIP, diagnosis dan cara tes TEST3](../../reports/CLIENT-ENVY-PORTAL-FIX.md)** · **[Builder/referensi pemulihan portal kedua versi](../client-skill-repairs/README.md)**.
 

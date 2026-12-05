@@ -1,4 +1,39 @@
-# Pemulihan portal Envy Evolution — client 1.21.11 dan 26.3
+# Perbaikan skill dan senjata — client 1.21.11 dan 26.3
+
+## Terbaru: dua senjata tersedia diperbaiki, Evo2 tetap menunggu model asli
+
+**[Unduh WEAPONFIX 1.21.11 / TEST4 26.3, bukti dan cara tes](../../reports/CLIENT-WEAPON-FIX.md)** · [Manifest model/bukti dan pilihan pemilik](axe-hoe.json) · [Receipt verifikasi](../../reports/client-weapon-verification.json).
+
+`tools/restore_axe_hoe_models.py` memperbaiki **24 binding face Doombringer Ultimate**, serta **2 binding + 2 UV cap Avarice Evolution**, lalu mengembalikan masing-masing CMD 2 ke model custom. Axe memakai UV/material pembanding dengan piksel RGBA identik; cap scythe mengikuti segmen kongruen pada model yang sama. Geometry dan seluruh PNG tetap, bukan fallback tekstur arbitrer atau penghapusan face.
+
+**Pemilik memilih `repair_available_only`. DIAMOND_HOE CMD 3 / Avarice Evolution 2 sengaja tetap hoe vanilla.** Modelnya tidak tersedia pada pack dan arsip yang diperiksa. Builder menolak alias ke Evo1 atau model tambahan yang belum direview.
+
+```sh
+.venv/bin/python tools/restore_axe_hoe_models.py build --version 1.21.11 \
+  --output build/weapon-rebuilt/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip
+.venv/bin/python tools/restore_axe_hoe_models.py build --version 26.3 \
+  --output build/weapon-rebuilt/ItemsAdder-CLIENT-TEST4-26.3.zip
+.venv/bin/python tools/restore_axe_hoe_models.py audit --version 1.21.11 \
+  build/weapon-rebuilt/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip
+.venv/bin/python tools/restore_axe_hoe_models.py audit --version 26.3 \
+  build/weapon-rebuilt/ItemsAdder-CLIENT-TEST4-26.3.zip
+.venv/bin/python -m unittest discover -s tests -p 'test_restore_axe_hoe_models.py' -v
+```
+
+Tanpa `--input`, builder merekonstruksi **ENVYFIX (1.21.11) / TEST3 (26.3)** dari v2 dan referensi yang tetap ada di checkout, mengecek hash baseline, kemudian membuat salinan baru. Setelah dependensi `requirements-dev.txt` terpasang, build tidak memerlukan jaringan, Git history, cache `build/`, panel atau server. `--input` opsional hanya menerima baseline ENVYFIX/TEST3 persis, bukan v2 langsung, source ZIP atau SERVER-FILES. ZIP/sidecar yang sudah ada dan symlink input ditolak.
+
+Audit memeriksa dua model/leaf, keputusan Evo2 yang ditahan, **7 portal Envy**, lalu atlas/world/bounds-bake versi target. Baseline ENVYFIX/TEST3 memperoleh exit 1 pada audit senjata karena dua mapping masih vanilla dan modelnya rusak; hasil baru memperoleh status **dua model diperbaiki dengan satu fallback model hilang tetap dinyatakan**. Bukan sertifikasi seluruh artwork.
+
+**5 payload berubah:** 2 model JSON, 2 graph item dan deskripsi pack. Tidak ada file ditambah/dihapus. Semua semantik model selain 26 binding dan 2 UV cap diuji sama; semua asset lain byte-identik. **34 tes baru / 584 tes total lulus**, termasuk exact reconstruction offline dengan socket dilarang. Tidak ada uji Minecraft/GPU setelah patch; port shader armor/emote tetap belum selesai.
+
+| Client | Byte | SHA-256 |
+|---|---:|---|
+| WEAPONFIX 1.21.11 | 20.430.119 | `697296e626bb2a11e966d49a2d99f12b456f3c36a5e154f37c990be9dc415c03` |
+| TEST4 26.3 | 20.437.148 | `57c624dbec0838f36b4976bd1d34f32178736261ba98103af7f7d4b6acc36736` |
+
+ZIP dipublikasikan pada commit immutable; descriptor/sidecar dan semua input rekonstruksi offline tetap di checkout, tanpa duplikasi dua binary 20 MB. Nomor hash/delivery ada di guide/receipt. Full suite juga memerlukan dependensi tes automation lama; menginstalnya tidak mengaktifkan panel.
+
+## Baseline: pemulihan portal Envy Evolution
 
 [Unduh kedua ZIP, diagnosis dan cara tes](../../reports/CLIENT-ENVY-PORTAL-FIX.md) · [Manifest identitas asli](envy-evolution.json) · [Receipt verifikasi](../../reports/client-envy-portal-verification.json).
 

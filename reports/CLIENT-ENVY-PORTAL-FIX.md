@@ -1,5 +1,7 @@
 # Envious Whisper Evolution: portal skill menjadi kertas — 1.21.11 dan 26.3
 
+**Pembaruan:** untuk perbaikan kapak/hoe berikutnya gunakan **[WEAPONFIX 1.21.11 / TEST4 26.3](CLIENT-WEAPON-FIX.md)**. Kedua hasil baru mempertahankan tujuh mapping portal ini. ENVYFIX/TEST3 di bawah tetap baseline historis untuk rekonstruksi/rollback.
+
 ## ZIP pengganti lengkap
 
 | Client | Unduh | Dasar yang dipertahankan | Format |

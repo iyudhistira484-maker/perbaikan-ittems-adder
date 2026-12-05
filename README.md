@@ -1,6 +1,19 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Terbaru: portal Envious Whisper Evolution — perbaikan kertas di kedua versi
+## Terbaru: kapak/hoe vanilla — dua senjata diperbaiki
+
+**[WEAPONFIX Java 1.21.11](deliverables/ItemsAdder-CLIENT-WEAPONFIX-1.21.11.zip)** · **[TEST4 Java 26.3](deliverables/ItemsAdder-CLIENT-TEST4-26.3.zip)** · **[Diagnosis, batasan dan cara tes](reports/CLIENT-WEAPON-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
+
+**Doombringer Ultimate (DIAMOND_AXE CMD 2)** dan **Avarice Evolution (DIAMOND_HOE CMD 2)** kembali memilih model custom setelah sisi yang kehilangan texture slot diperbaiki. Bukan sekadar membatalkan fallback: berbeda dari portal Envy, 26 face yang bermasalah ini memang dirender.
+
+- **24 binding kapak** mengikuti bagian healthy dengan UV sama dan material berpiksel identik. **2 binding + 2 UV penutup gagang scythe** direkonstruksi dari segmen kongruen dalam model yang sama. Tidak ada PNG atau geometri diubah.
+- **5 payload berubah per ZIP**; seluruh PNG, animasi/frame/timing, suara, particle, shader, atlas dan 7 mapping portal Envy tetap. World/atlas fixes v2 serta workaround bake TEST2 tetap dibawa; audit 26.3 masih 0 kegagalan bounds.
+- **Avarice Evolution 2 (DIAMOND_HOE CMD 3) tetap hoe vanilla**, sesuai pilihan **“Perbaiki yang tersedia dulu”**. Modelnya tidak tersedia pada pack maupun kedua arsip sumber `main`; tidak disamakan ke Evo1 dan tidak diklaim sudah pulih.
+- **584 tes lulus**, termasuk **34 regresi senjata baru**. Rekonstruksi offline kedua ZIP identik; [receipt verifikasi](reports/client-weapon-verification.json).
+
+**Pilih sesuai versi client, ganti pack lama—jangan ditumpuk.** Hasil visual/cast setelah patch belum diuji di Minecraft/GPU; shader legacy dan warning lama masih terbuka. Tidak perlu `iazip` atau mengubah server untuk uji lokal. Otomasi tetap dibatalkan.
+
+## Portal Envious Whisper Evolution — baseline sebelum perbaikan senjata
 
 **[ENVYFIX Java 1.21.11](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-ENVYFIX-1.21.11.zip)** · **[TEST3 Java 26.3](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/raw/be756e5a8659914b43341f1c8c6bb12366138141/deliverables/ItemsAdder-CLIENT-TEST3-26.3.zip)** · **[Diagnosis dan cara tes](reports/CLIENT-ENVY-PORTAL-FIX.md)** · [Build ulang offline](profiles/client-skill-repairs/README.md).
 
@@ -49,7 +62,7 @@ Dibangun langsung dari **OPTIMIZED v2 yang sudah bekerja**, bukan dari ZIP sumbe
 
 ## OPTIMIZED v2 — baseline perbaikan konflik atlas world Java 1.21.11
 
-**Untuk keluhan skill portal gunakan ENVYFIX di atas.** V2 tetap input historis untuk reproduksi; pemulihan portal mempertahankan seluruh perbaikan v2.
+**Untuk uji terbaru gunakan WEAPONFIX 1.21.11 di atas; sudah mencakup ENVYFIX.** V2 tetap input historis untuk reproduksi; seluruh perbaikannya dipertahankan.
 
 **[Unduh ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip](deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip)** · **[Diagnosis, cara uji, checksum dan batasan](reports/CLIENT-OPTIMIZED-V2-1.21.11.md)**
 
@@ -105,7 +118,7 @@ Input pemilik, `main`, sumber server, dan dua bundle server lama tidak diubah. Z
 
 [Setup Client API dan GitHub Actions](docs/PTERODACTYL-AUTOMATION.md) tersedia untuk mengambil `generated.zip`, menerapkan **hotfix shader-only** pada salinan, dan mengirim **artifact terenkripsi**. Request tetap **disabled**. Pemilik kemudian membatalkan otomasi panel; jangan melanjutkan setup atau mencoba kredensial dari catatan historis tersebut. Otomasi tidak menjalankan `iazip`, restart, tulis file server, atau upload hosting live. Jalur otomatis hanya mempublikasikan ciphertext; berbeda dari ZIP yang kemudian pemilik unggah sendiri ke repo publik dan salinan recovery di atas.
 
-Ada 36 tes automation berbasis mock dalam total 550 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
+Ada 36 tes automation berbasis mock dalam total 584 tes saat ini, bukan uji panel atau renderer Minecraft. [Bootstrap GitHub Actions berhasil](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464): validasi lulus, akses panel dilewati karena request disabled. Workflow belum diubah untuk menjalankan converter penuh 1.21.11; jangan menganggap hotfix shader-only sebagai migrasi format.
 
 ## Diagnosis shader client 1.21.11
 
@@ -120,9 +133,9 @@ Log memastikan **`rendertype_text` dan `rendertype_leash` gagal dikompilasi** (`
 | **Java 26.3 — server dan client** | [ItemsAdder-SERVER-FILES-26.3.zip](deliverables/ItemsAdder-SERVER-FILES-26.3.zip) | [Panduan migrasi 26.3](profiles/java-26.3/README.md) |
 | Java 1.20.1 — baseline yang diperbaiki | [ItemsAdder-SERVER-FILES-1.20.1.zip](deliverables/ItemsAdder-SERVER-FILES-1.20.1.zip) | Bagian di bawah |
 
-> **Audit tekstur sumber server: BELUM LOLOS.** Pada ZIP **SERVER-FILES-26.3** (bukan client TEST 2), **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **550 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
+> **Audit tekstur sumber server: BELUM LOLOS.** Pada ZIP **SERVER-FILES-26.3** (bukan client TEST 2), **145 dari 1.055 item mempunyai dependensi model/texture rusak atau hilang**. PNG bisa valid tetapi tetap muncul ungu-pink karena rujukannya salah. [Laporan audit dan daftar item terdampak](reports/TEXTURE-AUDIT-26.3.md). **584 tes alat lulus; audit aset paket server 26.3 tetap FAIL.** Tidak ada klaim bahwa pack sudah berhasil dirender client.
 
-**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **550 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, 30 tes fallback sementara, 27 tes blockstate/world fix, 34 tes audit performa read-only, 41 tes optimasi atlas v1, 59 tes aturan/preservasi atlas v2, 48 regresi client TEST 1 26.3, 48 regresi bake/preservasi TEST 2, dan 35 regresi pemulihan portal Envy di kedua versi.
+**Keduanya adalah file server, bukan `generated.zip` untuk pemain.** Versi 26.3 memakai format resource **97.1**, 1.055 item model bernama, native equipment, dan shader leash yang diport. Perubahan tersedia secara reproduktif melalui `tools/migrate_26_3.py`; hasil sumber migrasi berada di dalam ZIP agar ribuan aset tidak diduplikasi lagi di Git. **584 tes otomatis lulus**: 41 tes baseline 1.20.1, 40 tes migrasi 26.3, 27 tes audit dependensi tekstur, 34 tes hotfix shader sementara, 36 tes automation read-only, 50 tes recovery/audit ZIP client 1.21.11, 30 tes fallback sementara, 27 tes blockstate/world fix, 34 tes audit performa read-only, 41 tes optimasi atlas v1, 59 tes aturan/preservasi atlas v2, 48 regresi client TEST 1 26.3, 48 regresi bake/preservasi TEST 2, 35 regresi pemulihan portal Envy, dan 34 regresi perbaikan model kapak/hoe di kedua versi.
 
 Untuk 26.3, gunakan build ItemsAdder yang secara eksplisit mendukung 26.3 beserta config/dependency versi tersebut. **Jangan memakai JAR/config 3.5.1.** Tidak ada server atau Minecraft client yang dijalankan di workspace ini; lihat laporan batasan di [`reports/verification-26.3.json`](reports/verification-26.3.json). Artwork yang hilang dari arsip tetap dilaporkan.
 
@@ -142,7 +155,7 @@ Target dari log awal: **Paper 1.20.1, ItemsAdder 3.5.1**. Langkah di bawah **khu
 - Sumber yang sudah diperbaiki tersedia di folder [`ItemsAdder/`](ItemsAdder/).
 - Arsip masukan `archive-2026-12-03T153809Z.tar.gz` tetap utuh sebagai pembanding/backup.
 - Pemeriksaan sumber: **0 error pada aturan validator**, **181 peringatan** yang tetap dilaporkan.
-- **41 tes baseline lulus** (550 tes total bersama pemulihan portal Envy, client TEST 1/TEST 2 26.3, profil server 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, fallback sementara, world fix, audit performa, optimasi atlas dan perbaikan kepemilikan atlas v2). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
+- **41 tes baseline lulus** (584 tes total bersama perbaikan model kapak/hoe, pemulihan portal Envy, client TEST 1/TEST 2 26.3, profil server 26.3, audit tekstur, hotfix shader, automation, recovery client 1.21.11, fallback sementara, world fix, audit performa, optimasi atlas dan perbaikan kepemilikan atlas v2). Tes baseline mencakup regresi perbaikan, ZIP rusak, respons HTML, redirect unduhan, dan pack host yang tidak cocok dengan hasil build.
 - **Belum teruji di Minecraft client.** Arsip masukan tidak berisi `output/generated.zip`, JAR ItemsAdder/server, atau log client. Tes otomatis bukan bukti pack berhasil diterapkan oleh Minecraft.
 - Link Dropbox lama dipertahankan, **bukan dianggap sudah berisi hasil perbaikan**. File pada host belum diubah dan unduhan Dropbox belum diverifikasi dari lingkungan ini.
 
