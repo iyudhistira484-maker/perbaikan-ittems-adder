@@ -1,0 +1,106 @@
+{
+  "files": [
+    {
+      "body_bundled": false,
+      "bytes": 55849,
+      "commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+      "git_blob": "f27d89e774003486b1161b0578971f686fece0a8",
+      "path": "js/formats/bedrock/bedrock.js",
+      "repository": "JannisX11/blockbench",
+      "sha256": "d77fa9edfaaa042cd5f72211aea34cce19ff88ec477364d9bbc237355374d347",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/formats/bedrock/bedrock.js"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 25743,
+      "commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+      "git_blob": "ede0f8c0fecf24628390433b13082c5657b552e4",
+      "path": "js/formats/bedrock/bedrock_animation.js",
+      "repository": "JannisX11/blockbench",
+      "sha256": "087633fc23e682a15dc4922d5c1f40cb8f0896189aad9daeb944ebb6985f41e1",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/formats/bedrock/bedrock_animation.js"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 56304,
+      "commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+      "git_blob": "8a6d3f47badccabd33c6dee032cc8d528b3592d8",
+      "path": "js/animations/keyframe.js",
+      "repository": "JannisX11/blockbench",
+      "sha256": "53e8222ff5e74829bbe778977310c71fcd7e716c477e8ee141c09f061f782839",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/animations/keyframe.js"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 40001,
+      "commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+      "git_blob": "68f30199e6a561bc87aad9a1efbed98b726db401",
+      "path": "js/animations/timeline_animators.js",
+      "repository": "JannisX11/blockbench",
+      "sha256": "5d360b1915a2dffce3d8a340e0c582d61657524597b57fdc6231675c11b186fb",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/animations/timeline_animators.js"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 48928,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "15b4b0a318e724cff2d24456edbee97d7952b35a",
+      "path": "metadata/doc_modules/animations.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "4bcb8c81620179f350baff9e09e73e4d9f6c2cca4f8de7fae2c605f317b2c5c9",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/metadata/doc_modules/animations.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 10099,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "d58dc384372f3f442804f60eaa0f103cb325fcd7",
+      "path": "resource_pack/animations/allay.animation.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "4af0103837f3d21e6c058a274e85ac130797985e13acf3adb0a828a9acfed542",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/animations/allay.animation.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 57641,
+      "commit": "15701fa9c13923f12662984c32c124327e40e3d3",
+      "git_blob": "a23e25543f51702aa22aa8033e5a164d2996dce9",
+      "path": "resource_pack/animations/fox.animation.json",
+      "repository": "Mojang/bedrock-samples",
+      "sha256": "f84994975520365e2d2c662413c00d3f8212b29107c87b660fe6e57e50d85d15",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/animations/fox.animation.json"
+    },
+    {
+      "body_bundled": false,
+      "bytes": 16356,
+      "commit": "069093268f4d65086c016480a6533940c92bdd05",
+      "git_blob": "329f6a8c77d5a8c38e101b9974aae804b49e1493",
+      "path": "paper/src/main/java/re/imc/geysermodelengine/managers/model/propertyhandler/ModelEnginePropertyHandler.java",
+      "repository": "GeyserExtensionists/GeyserModelEngine",
+      "sha256": "61b7b20e2fcc739536e55b674b55ef06fe2e05823a48277ba14c00dde19e2a07",
+      "url": "https://github.com/GeyserExtensionists/GeyserModelEngine/blob/069093268f4d65086c016480a6533940c92bdd05/paper/src/main/java/re/imc/geysermodelengine/managers/model/propertyhandler/ModelEnginePropertyHandler.java"
+    }
+  ],
+  "native_facts": {
+    "animation_channels": "Position X and rotation X/Y invert; scale preserves all three axes. Names are UUID-derived to prevent sanitized bone-name collisions.",
+    "animation_format": "1.8.0",
+    "animation_override": "Native override_previous_animation resets bind pose; ModelEngine overrides per bone/channel. Native declaration alone is not a full runtime blending adapter.",
+    "catmullrom": "Native lerp_mode is supported; preserve endpoint pre/post boundaries. Curve evaluation in Bedrock and live ModelEngine remains unverified.",
+    "entity_model_coordinates": "Reflect Blockbench X; pivot X is reflected, rotation X/Y signs invert while Z is retained. No Java item-center offset is applied to a source entity rig.",
+    "geometry_format": "1.21.0",
+    "per_texture_logical_uv": "Use texture uv_width/uv_height when declared, otherwise project resolution. Never rescale the PNG or replace these dimensions with the full animated sheet size.",
+    "step": "A discontinuity uses destination pre equal to the previous post; destination post retains its authored value. No epsilon timestamp insertion.",
+    "timing": "Preserve numeric keyframe timestamps and authored lengths without four-decimal rounding. Refuse duplicate or distinct-but-float32-colliding channel times."
+  },
+  "schema": 1,
+  "scope": "Independent mathematical/data-format implementation; upstream bodies are reviewed references only, not copied or executed. No native-renderer or installed-ModelEngine equivalence is claimed.",
+  "source_policy": {
+    "baseline": "TEST5 remains baseline; blueprint-derived meshes are separate candidates, never overwrite repaired Java models.",
+    "no_deduplication_or_lossy_bake": true,
+    "no_live_server_actions": true,
+    "not_a_full_pack_or_runtime_registration": true,
+    "original_blueprints_and_embedded_pngs_retained": true,
+    "script_fields_not_evaluated": true,
+    "whole_clip_refusal": "Orphan animators, duplicate times, unadapted bezier/easing, scripts and out-of-length keys hold the entire clip; no partially exported animation."
+  }
+}

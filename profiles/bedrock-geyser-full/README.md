@@ -1,8 +1,8 @@
-# Full Java → Bedrock port — geometri, texture, attachable dan equipment
+# Full Java → Bedrock port — data native, equipment dan runtime support
 
 **Target pemilik:** Bedrock **26.66**, melalui **Geyser-Spigot 2.12.1-SNAPSHOT**. Pilihan native-vs-Geyser/nomor client tidak perlu diulang. Perangkat/mode grafis serta commit/build JAR Geyser belum diberikan; itu tidak menghalangi build offline.
 
-**Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap ikon/equipment menambah **15 kandidat** pada 923 kandidat linker: **938 kandidat regular gabungan**, serta **4 rig worn armor pemain / 16 rute set-slot**. Ada **15 definisi registrasi API Geyser berbentuk source**, bukan extension siap pakai. **1.270 konteks regular + 23 occurrence special** tetap pending, tanpa substitusi putih/fullbright/vanilla atau mesh sebagian. Runtime tint, warna GUI dyeable, native slot/camera/rig, registration/state dan integrasi lainnya belum lengkap. Output tidak boleh dipasang sebagai pack, diberi label full port, atau diganti ekstensi menjadi `.mcpack`.
+**Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap ikon/equipment menambah **15 kandidat** pada 923 kandidat linker: **938 kandidat regular gabungan**, serta **4 rig worn armor pemain / 16 rute set-slot**. Ada **15 definisi registrasi API Geyser yang kini dikompilasi ke library pendukung**, bukan extension siap pakai atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** tetap pending, tanpa substitusi putih/fullbright/vanilla atau mesh sebagian. Runtime tint, warna GUI dyeable, native slot/camera/rig, registration/state dan integrasi lainnya belum lengkap. Output tidak boleh dipasang sebagai pack, diberi label full port, atau diganti ekstensi menjadi `.mcpack`.
 
 - [Status keseluruhan dan batas pembuktian](../../reports/BEDROCK-FULL-PREFLIGHT.md)
 - [Target pemilik](target.json) · [Verifikasi source Geyser](../../reports/bedrock-target-verification.json)
@@ -11,6 +11,36 @@
 - [Laporan linker attachable](../../reports/bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](../../reports/bedrock-attachable-index.json.gz) · [Receipt historis linker: 777 tes](../../reports/bedrock-attachable-verification.json)
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
+
+## Terbaru: native rig/clip dan public-API pose library
+
+[Dokumentasi implementasi/reproduksi lengkap](../../bridge/modelengine/README.md) · [Laporan rig/clip](../../reports/bedrock-modelengine-stage.json) · [Indeks model](../../reports/bedrock-modelengine-index.json.gz) · [Laporan library](../../reports/bedrock-runtime-bridge-stage.json) · [Receipt terbaru](../../reports/bedrock-modelengine-verification.json).
+
+- **312 proyek / 1.737 bone UUID → 430 native geometry parts**, 4.306 part cuboid dan 24.231 deklarasi face yang diperiksa. Source pivots/hierarchy, signed sizes/UV, rotasi dan logical UV texture dipertahankan. Ini data sumber, bukan 312 actor live atau bukti helper/hitbox harus dirender.
+- **782 klip lengkap / 7.350 track / 27.764 keyframe** memiliki deklarasi native. **36 klip / 1.886 keyframe** ditahan seluruhnya; tidak mengekspor animasi setengah, menebak retarget, deduplikasi, mengurangi frame atau menjalankan marker script. Semua 818 klip asli tetap tersimpan.
+- **632 entri PNG / 397 body PNG unik** dan 312 proyek disalin byte-identik. **563 kandidat texture TEST5** tetap kandidat: tidak mengganti artwork/UV repair TEST5 dengan blueprint yang berbeda.
+- Library pose memakai **API publik Geyser**: 9 float transform, 3 int RGB 0–255 dan visibility per actor independen; budget 32 properti diperiksa. Tidak merata-ratakan skala atau mengurangi RGB menjadi 6 bit. Initial properties diberikan lewat `preSpawnConsumer`; callback memeriksa revision/lifetime dan viewer/UUID.
+- **Compiler sudah berjalan**: 399 class API/reference dari source asli yang dipin, 11 class library Java-21, 15 definisi item lama ikut dikompilasi. Dependensi/API test doubles tidak masuk library. **19 skenario JVM lulus**, tetapi producer ModelEngine, actor catalog/controller/texture binding, lifecycle bootstrap dan installed-snapshot/native acceptance belum ada.
+
+```sh
+# Output internal native, expected exit 2. Omit --input for exact offline TEST5 reconstruction.
+.venv/bin/python tools/bedrock_modelengine.py \
+  --input build/bedrock-conversion/source/ItemsAdder-CLIENT-TEST5-26.3.zip \
+  --output build/bedrock-work/rigs-clips.modelengine-stage.tar.gz
+
+# Explicit build-tool downloads only; no npm/pip hooks or server actions.
+.venv/bin/python tools/bedrock_runtime_bridge.py prepare
+
+# Offline compile + JVM tests; new output required, expected exit 2.
+.venv/bin/python tools/bedrock_runtime_bridge.py build \
+  --output build/bedrock-work/pose-support.runtime-library.jar
+```
+
+[Format/reference pins](modelengine-references.json) · [API/toolchain pins](runtime-bridge-references.json) · [802 original API/dependency files + licenses](runtime-api-sources.json.gz) · [Third-party notice](../../bridge/modelengine/THIRD-PARTY.md). Java/compiler binaries stay in excluded build cache. `prepare` currently supplies a pinned **Linux x86_64** build runtime; this does not change or impose a live server upgrade.
+
+**927 tes repository lulus / 1.602,497 detik, tanpa skip/error/failure**, termasuk 47 tes exporter dan 14 tes runtime builder baru. Kedua jalur source native offline/eksplisit identik; library rebuild juga byte-identik. Audit independen **2,545 detik** membaca raw TAR/JSON/JAR tanpa mengimpor kedua tool baru. Pemeriksaan ini bukan eksekusi renderer/GPU/client.
+
+**Belum ada pack/mapping/plugin full siap pasang.** `.modelengine-stage.tar.gz` dan `.runtime-library.jar` sengaja tidak mempunyai bootstrap/manifest installable. Native rig data dan sink pose belum dihubungkan ke producer ModelEngine serta repaired TEST5 renderer. **938 kandidat / 1.270 regular pending / 23 special tetap tidak bertambah atau ditutup.**
 
 ## Acuan versi
 
@@ -69,7 +99,7 @@ Hasil durable: [audit rinci](../../reports/bedrock-modelengine.blueprint-audit.j
 
 **38 tes intake lulus / 161,056 detik**, termasuk hasil input eksplisit versus rekonstruksi offline byte-identik dengan socket diblokir. Audit terpisah **36,945 detik**, tanpa mengimpor tool baru, membaca TAR/ZIP mentah dan mencocokkan 312 proyek, 632 PNG, 818 klip serta **1.124 model item/leaf graph**. Suite penuh 828 pada milestone equipment adalah **bukti historis**; tidak dijalankan ulang atau diklaim sebagai suite 866 pada langkah intake ini.
 
-**Kendala upload sumber ModelEngine teratasi; full port belum selesai.** Kecocokan nama bukan bukti rig/UV/runtime parity. **938 kandidat, 1.270 konteks regular pending dan 23 special tetap tidak berubah** sampai exporter/bridge/entity-state/tint, adapter lain, registrasi terkompilasi dan uji native selesai. Tidak ada pemasangan/plugin/server yang diubah.
+**Kendala upload sumber ModelEngine teratasi; full port belum selesai.** Kecocokan nama bukan bukti rig/UV/runtime parity. **938 kandidat, 1.270 konteks regular pending dan 23 special tetap tidak berubah** sampai binding repaired TEST5, producer/bridge/entity-state/tint, adapter lain, bootstrap registrasi dan uji native selesai. Exporter dan library pendukung kini tersedia seperti dijelaskan pada bagian terbaru; itu tidak mengubah receipt intake historis. Tidak ada pemasangan/plugin/server yang diubah.
 
 ## Menjalankan tahap geometri
 
@@ -226,11 +256,11 @@ Branch leather biasa, enchanted dan native trim dipertahankan. Texture engine ya
 
 Setiap leaf direct-CMD memakai `customModelData(0, lower)` **AND** `customModelData(0, upper).negate()`, dengan upper eksklusif sesuai entry graph berikutnya. Bukan JSON `expected:false` untuk range—reader yang ditinjau hanya menanganinya untuk condition. Boolean/nonfinite, pembulatan batas, overlap, ID duplikat dan source leaf berubah ditolak.
 
-API source memakai carrier/item-definition yang benar, bukan ID mesh sebagai `item_model`. **Belum dikompilasi**, belum event bootstrap/JAR, belum dimuat atau diintegrasikan dengan seluruh state, komponen server dan kandidat authored. Source ini **tidak meregistrasi Doombringer/Avarice atau 923 kandidat lama**. Evo2 hoe CMD 3–<4 tetap vanilla, tidak dialias.
+API source memakai carrier/item-definition yang benar, bukan ID mesh sebagai `item_model`. **Pada milestone equipment belum dikompilasi.** Tindak lanjut library kini mengompilasi 15 definisi tersebut byte-identik; **belum ada event bootstrap/plugin installable**, belum dimuat atau diintegrasikan dengan seluruh state, komponen server dan kandidat authored. Source ini **tidak meregistrasi Doombringer/Avarice atau 923 kandidat lama**. Evo2 hoe CMD 3–<4 tetap vanilla, tidak dialias.
 
 Delapan definisi leather meneruskan kebutuhan dyeable dengan default `0xA06540`. `CustomItemIcons` memakai default icon jika dyed icon tidak diberikan. **PNG asli yang tidak diubah belum membuktikan GUI native tidak ikut diwarnai** sementara warna worn harus tetap terkirim. Ini gate eksplisit; tidak dibuat grayscale/repainted icon untuk menutupinya.
 
-## Pengujian dan status keluaran
+## Pengujian dan status keluaran — milestone equipment historis
 
 ```sh
 .venv/bin/python -m unittest discover -s tests -p 'test_bedrock_equipment.py' -v
@@ -249,7 +279,7 @@ Output besar tetap scratch `build/`, tidak diduplikasi ke Git. Kode, referensi/f
 
 ## Yang masih menghalangi full pack
 
-**1.270 konteks regular + 23 special occurrence** masih pending. Di antaranya **26 generated vanilla** tersisa dari 41 konteks tahap sebelumnya; 15 custom generated baru ditangani tanpa mengarang PNG vanilla. Model kosong/special-base, authored GUI, kalibrasi display/slot/handedness, rig worn/native dyeable GUI/wearer lain, runtime dye/potion dan shade=false, native material/GPU parity, clock global/mip/sampling, routing/state/fallback Geyser, font/UI, audio/plugin-effect integration dan uji client tetap diperlukan. **938 kandidat dan 15 definisi source-only bukan 938 registrasi item yang selesai.**
+**1.270 konteks regular + 23 special occurrence** masih pending. Di antaranya **26 generated vanilla** tersisa dari 41 konteks tahap sebelumnya; 15 custom generated baru ditangani tanpa mengarang PNG vanilla. Model kosong/special-base, authored GUI, kalibrasi display/slot/handedness, rig worn/native dyeable GUI/wearer lain, runtime dye/potion dan shade=false, native material/GPU parity, clock global/mip/sampling, routing/state/fallback Geyser, font/UI, audio/plugin-effect integration dan uji client tetap diperlukan. **938 kandidat dan 15 definisi yang kini lolos kompilasi bukan 938 registrasi item yang selesai.**
 
 **51 model signed-size / 4 model UV luar sprite** tetap perlu review/uji native; tidak di-clamp. Linker mencatat seluruh face/material tetapi tidak mengeluarkan attachable parsial untuk konteks tersebut. Intent TEST2 force-translucent tetap ada untuk 10 face dalam tiga part, bukan material target yang sudah terbukti.
 
