@@ -1,5 +1,7 @@
 # Native ModelEngine data + public Geyser pose library
 
+> **Lanjutan R4.0.6:** [producer target/factory terkompilasi](../r406/README.md) sekarang membaca JAR pemilik, mempertahankan parser Java dan menambah FIFO/lifetime viewer. Dokumen ini tetap menjelaskan pose sink ABI 13 properti historis; transport/bootstrap Geyser dan full pack belum selesai.
+
 **Internal integration code, not an installable plugin/extension or full `.mcpack`.** No server actions, panels, messages, listeners or scheduled tasks are activated by these files. TEST5 remains the visual baseline. No Java release is changed.
 
 - [Whole-port status](../../reports/BEDROCK-FULL-PREFLIGHT.md)

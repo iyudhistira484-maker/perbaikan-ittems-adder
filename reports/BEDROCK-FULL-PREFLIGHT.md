@@ -8,7 +8,21 @@
 
 [Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
-## Terbaru: file ModelEngine R4.0.6 dari `main` diperiksa langsung
+## Terbaru: producer target R4.0.6 benar-benar diimplementasikan
+
+[Source/cara build/batas integrasi](../bridge/r406/README.md) · [Pin SDK dan fakta parser](../profiles/bedrock-geyser-full/r406-producer-references.json) · [Build report](bedrock-r406-producer-stage.json) · [Receipt](bedrock-r406-producer-verification.json) · [Evidence](bedrock-r406-producer-evidence.json.gz).
+
+Kendala kompilasi Bukkit sebelumnya **sudah diatasi tanpa stub**. Adapter sekarang dikompilasi dengan JAR **R4.0.6 aktual** dan SDK 1.20.1 yang dipin; sembilan surface Bukkit dicocokkan pada dua mirror. Producer factory menyalin tracker di callback parser asli, tetap meneruskan parser Java, dan menyediakan FIFO immutable serta lifetime connection/world/viewer. Tidak ada mutasi dirty/queue saat capture, polling model di thread asing, atau reflection ke registry/private fields.
+
+Koreksi khusus **v1_20_R1** telah diterapkan: raw left tracker dipost-multiply Y-π **sebelum signed scale**, berbeda dari child item-renderer Y-π **setelah right quaternion**. Step tetap Boolean, dengan target duration 0/1 menurut parser ini; waktu receive/start/slerp client belum diimplementasikan. **1.135 threshold** terhubung ke **1.075 target native ABI 16 properti + 49 whole holds**; tidak ada perubahan PNG/geometry/UV atau substitusi warna.
+
+**26 tes Python baru** lulus, termasuk **dua build offline byte-identik**. Per build: **41 skenario JVM / 28.620 checks**, menggunakan data-holder asli dari JAR pemilik, 6.823 boundary vectors serta **1.000 target packet / 8.000 titik affine**. Toleransi uji CPU 0,00002 blok bukan hasil GPU/client. Plugin entrypoint/NMS parser/server/client tidak dijalankan.
+
+Regresi terpilih terbaru: **139 lulus / 141,888 detik / 0 skip/error/failure**, bukan full-suite run. Audit independen **0,541 detik** memeriksa 43 class milik proyek dan menjaga **4.368 file non-Markdown lama byte-identik**. Angka 26 tes baru dan 41 skenario JVM di atas adalah cakupan di dalam run/build tersebut, bukan jumlah yang ditambahkan ke 139.
+
+**Bukan full completion:** wrapper perlu dihubungkan ke factory model yang benar-benar dipakai server; belum ada hook global bagi model yang sudah dibuat, carrier/spawn/transport Geyser, timing/modifier/behavior lengkap, full registration atau native acceptance. CI Geyser pada commit tepat ditemukan, tetapi download artefak berhenti di blob-storage luar akses sandbox; tidak ada SDK binary Geyser baru atau carrier tebakan. **Belum `.mcpack`, 0 registrasi aktif, coverage item 938 / 1.270 pending / 23 special tetap.** Tidak ada perubahan server/main/Java atau permintaan ulang bahan yang sudah tersedia.
+
+## Milestone sebelumnya: file ModelEngine R4.0.6 dari `main` diperiksa langsung
 
 **Permintaan JAR ModelEngine terpenuhi.** File **2.333.728 byte** dari `main` commit **`3b49fff`** memiliki metadata R4.0.6 dan SHA256 `5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0`. Tidak di-merge/dijalankan/disalin sebagai file tracked pada branch kerja.
 

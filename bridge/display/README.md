@@ -1,5 +1,7 @@
 # ModelEngine 4: pemeriksaan binary dan adaptor sampel dua rotasi
 
+> **Lanjutan R4.0.6:** [producer target/factory terkompilasi](../r406/README.md) sekarang membaca JAR pemilik, mempertahankan parser Java dan menambah FIFO/lifetime viewer. Dokumen ini tetap menjelaskan display ABI 16 properti; transport/bootstrap Geyser dan full pack belum selesai.
+
 **Tahap integrasi internal, bukan `.mcpack` atau plugin siap dipasang.** Pemilik kini sudah melaporkan **ModelEngine R4.0.6** dan **Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**. Awalan commit Geyser sesuai source pin. **[JAR ModelEngine dari `main` kini telah diperiksa](MODELENGINE-R406.md)**: 18 type API / 361 method / 91 generic signatures, tanpa memuat plugin. Binary Geyser dan runtime tetap belum diterima. Tidak perlu meminta ulang JAR ModelEngine, versi atau blueprint. [Qualifier dua-kandidat sebelumnya](RUNTIME-QUALIFICATION.md) tetap historis; probe R4.1.0 pada milestone di bawah bukan kontrak universal 4.x.
 
 [Status full port](../../reports/BEDROCK-FULL-PREFLIGHT.md) · [Laporan build](../../reports/bedrock-display-stage.json) · [Indeks](../../reports/bedrock-display-index.json.gz) · [Receipt](../../reports/bedrock-display-verification.json) · [Evidence](../../reports/bedrock-display-evidence.json.gz) · [Pin/kontrak](../../profiles/bedrock-geyser-full/display-references.json) · [Third-party notices](THIRD-PARTY.md).

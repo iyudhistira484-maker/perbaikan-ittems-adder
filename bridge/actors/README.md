@@ -1,5 +1,7 @@
 # Renderer actor dari TEST5 + katalog CMD terkompilasi
 
+> **Lanjutan R4.0.6:** [producer target/factory terkompilasi](../r406/README.md) sekarang membaca JAR pemilik, mempertahankan parser Java dan menambah FIFO/lifetime viewer. Dokumen ini tetap menjelaskan katalog actor historis; transport/bootstrap Geyser dan full pack belum selesai.
+
 **Kode/data integrasi internal, belum `.mcpack`, plugin atau bridge ModelEngine siap dipasang.** Tidak ada pemasangan, listener aktif, world/entity/inventory edit, panel, reload atau restart. Asset dan rilis Java tidak berubah.
 
 **Tindak lanjut terpisah:** [ModelEngine 4 / adaptor sampel dua quaternion](../display/README.md) sekarang menyediakan hierarchy `T*L*S*R` dan child basis item-display Y 180° dengan **16 properti / identifier baru**. Library/ABI 13 properti pada halaman ini tetap historis dan tidak diubah. Tindak lanjut itu juga belum menyediakan producer, timing Java, carrier/transport atau native acceptance.

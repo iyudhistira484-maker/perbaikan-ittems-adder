@@ -16,7 +16,17 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Pada milestone equipment, 828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
-### Terbaru: JAR ModelEngine dari `main` sudah diperiksa
+### Terbaru: producer target R4.0.6 sudah diimplementasikan dan dikompilasi
+
+[Implementasi/cara build](bridge/r406/README.md) · [Laporan build](reports/bedrock-r406-producer-stage.json) · [Receipt tes/preservasi](reports/bedrock-r406-producer-verification.json). Adapter sekarang membaca bone di callback parser asli, menyalin snapshot immutable, mempertahankan parser Java, serta mengelola FIFO dan lifetime connection/world/viewer. Selector lengkap **1.135 threshold → 1.075 target native + 49 whole holds**, ABI **16 properti**, dikompilasi bersama adapter terhadap **JAR R4.0.6 pemilik + SDK Bukkit/Spigot 1.20.1**, tanpa stub.
+
+Temuan penting ditangani dalam kode: parser **v1_20_R1** menambah **Y-π pada left quaternion sebelum scale**, terpisah dari Y-π item renderer setelah right quaternion. Dua quaternion/skala bertanda/RGB penuh tidak diratakan. **26 tes Python baru**, dua build offline identik, dan **41 skenario JVM / 28.620 checks per build** lulus, termasuk data-holder asli JAR pemilik dan 8.000 titik matriks target packet. Pengujian ini tidak menjalankan plugin/server/client atau membuktikan visual native.
+
+Regresi terpilih terbaru: **139 lulus / 141,888 detik / 0 skip/error/failure**, bukan full-suite run. Audit independen **0,541 detik** memeriksa 43 class milik proyek dan menjaga **4.368 file non-Markdown lama byte-identik**. Angka 26 tes baru dan 41 skenario JVM di atas adalah cakupan di dalam run/build tersebut, bukan jumlah yang ditambahkan ke 139.
+
+**Belum full `.mcpack`.** Wrapper bekerja melalui renderer factory API publik; belum mengintersep seluruh factory model server yang ada. Carrier/transport Geyser, client-time interpolation, modifier/behavior lain, full registration dan native acceptance tetap terbuka. Data SDK Geyser dari CI commit yang tepat ditemukan, tetapi unduhannya gagal pada redirect blob-storage di luar akses sandbox; tidak diganti API core palsu. Tidak ada server/main/asset Java berubah, atau permintaan ulang versi/blueprint/JAR ModelEngine.
+
+### Milestone sebelumnya: JAR ModelEngine dari `main` sudah diperiksa
 
 **`ModelEngine-4.0.6.jar` ditemukan pada `main` commit `3b49fff`**, 2.333.728 byte; metadata cocok dengan **R4.0.6**. Pemeriksaan read-only kini mencakup **18 type API / 361 method publik / 91 generic method signatures**. Tidak ada class plugin dimuat/dijalankan atau JAR disalin ulang ke branch kerja.
 

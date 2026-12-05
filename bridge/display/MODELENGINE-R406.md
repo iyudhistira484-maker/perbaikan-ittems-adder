@@ -4,6 +4,10 @@
 
 [Surface API aktual/pin binary](../../profiles/bedrock-geyser-full/modelengine-r406-binary-reference.json) · [Hasil audit file](../../reports/bedrock-modelengine.r406-binary-audit.json) · [Receipt pemeriksaan](../../reports/bedrock-modelengine-r406-verification.json) · [Inspector](../../tools/audit_modelengine_r406.py).
 
+## Tindak lanjut implementasi
+
+**Kendala compile SDK yang tercatat pada audit historis di bawah sudah teratasi.** [Producer R4.0.6](../r406/README.md) kini dikompilasi dengan JAR ini dan SDK Bukkit/Spigot 1.20.1 yang dipin, tanpa stub. Tes baru memuat data-holder asli (bukan plugin entrypoint/NMS/server), menguji capture sebelum parser Java, FIFO/lifetime viewer, serta koreksi target v1_20_R1. Laporan 92 tes di dokumen ini tetap hasil audit historis; [receipt producer](../../reports/bedrock-r406-producer-verification.json) terpisah. Library factory ini belum global bootstrap, Geyser carrier/transport, timing client atau full `.mcpack`.
+
 ## Identitas file yang diberikan
 
 | Field | Hasil |
@@ -76,6 +80,6 @@ CLI audit spesifik selesai **0,164 detik / exit 0**. Qualifier dua-plugin selesa
 
 Kendala **ketiadaan salinan ModelEngine untuk memeriksa API terpilih** sudah teratasi. Ini bukan producer, bootstrap, transport Geyser, rendering test atau hasil konversi baru. Pengujian semantics parser/timing/culling/viewer, snapshot item, lifecycle, native alpha/material/clock/performance dan full item/armor/UI/particle/audio tetap terpisah.
 
-Tidak ada klaim adapter R4.0.6 terkompilasi dari audit ini. Percobaan compile type-surface minimal masih memerlukan dependency Bukkit `ItemStack`/`ItemDisplayTransform` yang memang tidak dibundel JAR plugin; tidak dibuat stub API palsu atau dihapus generic signature agar compiler seolah lulus. Itu bukan bukti JAR yang diunggah rusak.
+Pada milestone audit ini belum ada adapter R4.0.6 terkompilasi: percobaan type-surface masih kekurangan dependency Bukkit `ItemStack`/`ItemDisplayTransform`. Tidak dibuat stub API palsu atau dihapus generic signature. **Tindak lanjut producer di atas sekarang menyelesaikan dependency/kompilasi tersebut**, tanpa menulis ulang receipt kegagalan historis. Tidak ada bukti bahwa JAR yang diunggah rusak.
 
 **Belum full `.mcpack`: 938 kandidat / 1.270 regular pending / 23 special / 0 registrasi aktif tetap sama.** Semua asset/rilis Java, hasil actor/display sebelumnya, dan otomasi nonaktif dipertahankan. [Status keseluruhan](../../reports/BEDROCK-FULL-PREFLIGHT.md).

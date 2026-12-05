@@ -12,7 +12,25 @@
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
-## Terbaru: binary ModelEngine dari `main` sudah diterima
+## Terbaru: producer target R4.0.6 dan lifecycle viewer
+
+[Implementasi dan batas integrasi](../../bridge/r406/README.md) · [Pin SDK/fakta parser](r406-producer-references.json) · [Build report](../../reports/bedrock-r406-producer-stage.json) · [Receipt](../../reports/bedrock-r406-producer-verification.json).
+
+**Adapter sekarang terkompilasi terhadap salinan JAR pemilik**, bukan hanya dibuktikan dari header. Capture berlangsung sebelum parser Java mengonsumsi dirty state; snapshot tidak membawa objek Bukkit/JOML mutable ke thread lain. FIFO tidak menggabungkan target animasi, dan lease viewer mengisolasi disconnect/reconnect/dimension serta ID reuse. Selector lengkap tetap **1.135 threshold / 1.075 target native / 49 holds**, memakai ABI 16 properti. Koreksi left quaternion **Y-π parser v1_20_R1** dan target duration dari flag step ditangani eksplisit; bukan asumsi lintas-versi atau interpolasi client yang sudah selesai.
+
+```sh
+.venv/bin/python tools/bedrock_r406_producer.py prepare
+.venv/bin/python tools/bedrock_r406_producer.py build \
+  --output build/bedrock-work/test5-r406.r406-library.jar
+```
+
+`prepare` memulihkan salinan JAR dari commit main yang sudah diketahui bila cache hilang, tanpa upload ulang/switch/merge. SDK/toolchain hanya di cache build; `build` offline, output wajib baru, exit **2**. **26 tes Python baru / 41 skenario JVM / 28.620 checks per build** telah lulus, termasuk dua build byte-identik dan data-holder actual R4.0.6. Tidak ada premium/API dependency class di library hasil.
+
+Regresi terpilih terbaru: **139 lulus / 141,888 detik / 0 skip/error/failure**, bukan full-suite run. Audit independen **0,541 detik** memeriksa 43 class milik proyek dan menjaga **4.368 file non-Markdown lama byte-identik**. Angka 26 tes baru dan 41 skenario JVM di atas adalah cakupan di dalam run/build tersebut, bukan jumlah yang ditambahkan ke 139.
+
+**Belum installable/full pack:** integrasi factory model server sebenarnya, carrier/transport Geyser, client-time/per-viewer semantics, semua modifier/registration dan native acceptance belum selesai. Tidak ada `.mcpack`/registrasi aktif atau perubahan server/Java. Angka coverage **938 / 1.270 pending / 23 special** tidak berubah.
+
+## Milestone sebelumnya: binary ModelEngine dari `main` sudah diterima
 
 Upload **`ModelEngine-4.0.6.jar`** pada `main` **`3b49fff2d72b73db331b1fbe063f55a5c3b571f5`** dibaca offline, tanpa merge/switch branch atau eksekusi plugin. **18 public API types / 361 methods / 91 generic method signatures** tercatat dari file aktual, bukan ditebak dari Javadoc. [Temuan/reproduksi](../../bridge/display/MODELENGINE-R406.md) · [Referensi binary](modelengine-r406-binary-reference.json) · [Laporan](../../reports/bedrock-modelengine.r406-binary-audit.json) · [Receipt](../../reports/bedrock-modelengine-r406-verification.json).
 

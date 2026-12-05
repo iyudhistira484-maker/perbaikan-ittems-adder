@@ -1,0 +1,179 @@
+{
+  "base_commit": "431e5369717d7685ff8d6e8aa50f1fca042d3713",
+  "cli_build": {
+    "class_count": 43,
+    "command": [
+      ".venv/bin/python",
+      "tools/bedrock_r406_producer.py",
+      "build",
+      "--output",
+      "build/bedrock-conversion/final/test5-r406.r406-library.jar"
+    ],
+    "elapsed_seconds": 6.346,
+    "exit_code": 2,
+    "library": {
+      "bytes": 176765,
+      "path": "build/bedrock-conversion/final/test5-r406.r406-library.jar",
+      "sha256": "301a82fd081eaab9a3438a9b60556d0ef45c8c186bf5a3687e30b8a71888a235"
+    },
+    "log_sha256": "8006e4e8e0021d7201b1a4e581ee24a2d9a50843f4c7ccd533ff123cf1e4982c",
+    "report": {
+      "bytes": 4174,
+      "path": "reports/bedrock-r406-producer-stage.json",
+      "sha256": "2c9b0246c2c619bbee1d1a8bf532ba151e92439ecadcaadc349c41a9be16e53e"
+    },
+    "self_test": {
+      "actual_r406_data_holders": true,
+      "boundary_vectors": 6823,
+      "cases": 41,
+      "checks": 28620,
+      "server_or_client_started": false
+    }
+  },
+  "compilation": {
+    "actual_owner_data_holders_exercised": true,
+    "actual_owner_jar_compiled_against": true,
+    "boundary_vectors_sha256": "608b5082021d62d8ee197559097f74a508f4a97c8a51f71b18850aacd183a70e",
+    "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "generated_catalog_sha256": "5ec79af73db4827ad70b266456727849f76c827807280db46f748630948408ee",
+    "installed_runtime_or_client_tested": false,
+    "java_bytecode_release": 17,
+    "library_classes": 43,
+    "modelengine_or_bukkit_api_stubs": false,
+    "plugin_entrypoint_or_nms_parser_started": false,
+    "sdk_or_owner_classes_in_library": false,
+    "self_test": {
+      "actual_r406_data_holders": true,
+      "boundary_vectors": 6823,
+      "cases": 41,
+      "checks": 28620,
+      "server_or_client_started": false
+    },
+    "self_test_stdout_sha256": "e359a8c4c6cea502f73d8bf67fe052e431331c283cc90add4b96c237374c70a1",
+    "source_hashes": {
+      "bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java": "3e94a4ceab1f2688ed9f30125b60fa817c7940666556b211b5bdd73527ac5a1f",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406DisplayCatalog.java": "64c8d48051714c31ce67b6fa766c4f9742056f80bfdf4a90600b480dbb1d88b1",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406FrameQueue.java": "ca75326613406f0fcca4192ad691803ed3f50dd353933d265cc59a01215c1d24",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406Java1201Targets.java": "4e1deec8316e52fdfcbac6d3f23bf130b0959b7dcec6dceced3c41745771db18",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406ObservedRenderer.java": "7b71c68b7f83343a908d7c7566714414e5cf922c930284a304ccf1bbddd973a0",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406SnapshotReader.java": "be8ac9799e795f009db6f6cb37eca2fc447124b66a8d5282cd65dd2539953ae1",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/RenderSnapshot.java": "de637d06e982da640c8d1a51d4e159d3d5ba342b5cc30fd55950fe596cbe1e27",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/ViewerLifecycle.java": "45611579115222b5ed58a44c8cba53bf5521b90a0626a81bfc16c0364c925ec3",
+      "tests/java/org/itemsadder/port/r406/R406SelfTest.java": "d1881ddb3aac80b036bc64f741101f8ed2b75bcf89b7f13653a10aae820eeb4f"
+    },
+    "test_compile_log_sha256": "60cad95167ebf2609344c2533f31bf6e1df546963a884f3e86d890643f63e772"
+  },
+  "coverage_unchanged": {
+    "active_registrations": 0,
+    "full_mcpack": false,
+    "item_candidates": 938,
+    "regular_pending": 1270,
+    "special_pending": 23
+  },
+  "documentation": {
+    "file_hashes": {
+      "README.md": "e6cb297e71dd6dd4aeed23ed73437fd213ff0315f366790d585a54e14d900f28",
+      "bridge/actors/README.md": "4f6eaf90e9d6cc8df08fde1728bf99831530b77998fcfa82aa26baa1ad328372",
+      "bridge/display/MODELENGINE-R406.md": "4858d86a17947e114371c00154738adb2a06dc5860342357c8c3f19dee02d541",
+      "bridge/display/README.md": "32d2e5814206f981fa4ffe2e31239fd64978fc51a7196247f9b708000e410bda",
+      "bridge/display/THIRD-PARTY.md": "3e140c8c3ac864ac240670c0da6b8bd4b0819c724b0a160378d1af5aa22cc132",
+      "bridge/modelengine/README.md": "9d3d47cba63471b8754dd8949215c356f5591c08a65a018e8e99d519c1bf8de9",
+      "bridge/r406/README.md": "e56ad56251261e8b7fbb03ffee83020a43be1d054c9805a30d580f291716db77",
+      "bridge/r406/THIRD-PARTY.md": "debc4d82e990d11331528413ac4313fb1eeafea7afb43c104798feaab124c661",
+      "profiles/bedrock-geyser-full/README.md": "5507fc2e3fadb5a65740fbb89cf4686fc1a3e6fc61fbd571215810242992e950",
+      "reports/BEDROCK-FULL-PREFLIGHT.md": "10645a3d6b9f03f7e0efdc18d30a62fd6b746b7e2becd2e768c2ce753579baf0"
+    },
+    "local_links_checked": 304
+  },
+  "evidence": {
+    "bytes": 280647,
+    "files": 9,
+    "path": "reports/bedrock-r406-producer-evidence.json.gz",
+    "sha256": "e0032e328ce9891d3e3ca399b48b021b4610091f3879cbabc6fad99ae287dce7"
+  },
+  "independent_audit": {
+    "base_commit": "431e5369717d7685ff8d6e8aa50f1fca042d3713",
+    "catalog_graph_entries": 1135,
+    "elapsed_seconds": 0.541,
+    "library_sha256": "301a82fd081eaab9a3438a9b60556d0ef45c8c186bf5a3687e30b8a71888a235",
+    "native_target_bindings": 1075,
+    "own_java_17_classes": 43,
+    "owner_input_sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0",
+    "prior_tracked_jars": [],
+    "protected_non_markdown_files": 4368,
+    "scope": "independent raw input/library/metadata/Git preservation audit; not NMS/server/client execution",
+    "sdk_mirror_public_types_checked": 9,
+    "server_automation_enabled": false,
+    "version_specific_parser_method_fingerprints_checked": 2,
+    "whole_holds": 49
+  },
+  "licensing_and_runtime_limits": {
+    "geyser_sdk_artifact_download_succeeded": false,
+    "installed_binary_identity_authenticated": false,
+    "owner_and_sdk_binaries_redistributed": false,
+    "plugin_entrypoint_or_nms_parser_executed": false,
+    "selected_owner_data_holders_executed": true,
+    "server_panel_world_inventory_modified": false
+  },
+  "numeric_tests": {
+    "affine_points": 8000,
+    "asserted_point_distance_tolerance_blocks": 2e-05,
+    "native_or_universal_error_bound": false,
+    "packet_target_samples": 1000
+  },
+  "result": "R406_FACTORY_TARGET_PRODUCER_VERIFIED_OFFLINE_NOT_INSTALLED_OR_FULL_PORT",
+  "runtime_gate": {
+    "existing_model_factories_intercepted": false,
+    "full_conversion_complete": false,
+    "installable_plugin": false,
+    "java_assets_modified": false,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "remaining": [
+      "Bootstrap interception of the actual existing model creation paths without live reflection/registry races",
+      "Native carrier/spawn/transport and per-connection/world lifecycle on the pinned Geyser event loop",
+      "Java-client delay/duration/slerp timing and per-viewer cull/force-update semantics",
+      "All held geometry, display contexts, lighting/glow/glint/behavior renderers and texture global-clock parity",
+      "Full item/equipment/UI/effects registration and Bedrock client/performance acceptance"
+    ],
+    "server_modified": false
+  },
+  "schema": 1,
+  "source_hashes": {
+    "bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java": "3e94a4ceab1f2688ed9f30125b60fa817c7940666556b211b5bdd73527ac5a1f",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/R406DisplayCatalog.java": "64c8d48051714c31ce67b6fa766c4f9742056f80bfdf4a90600b480dbb1d88b1",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/R406FrameQueue.java": "ca75326613406f0fcca4192ad691803ed3f50dd353933d265cc59a01215c1d24",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/R406Java1201Targets.java": "4e1deec8316e52fdfcbac6d3f23bf130b0959b7dcec6dceced3c41745771db18",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/R406ObservedRenderer.java": "7b71c68b7f83343a908d7c7566714414e5cf922c930284a304ccf1bbddd973a0",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/R406SnapshotReader.java": "be8ac9799e795f009db6f6cb37eca2fc447124b66a8d5282cd65dd2539953ae1",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/RenderSnapshot.java": "de637d06e982da640c8d1a51d4e159d3d5ba342b5cc30fd55950fe596cbe1e27",
+    "bridge/r406/src/main/java/org/itemsadder/port/r406/ViewerLifecycle.java": "45611579115222b5ed58a44c8cba53bf5521b90a0626a81bfc16c0364c925ec3",
+    "profiles/bedrock-geyser-full/r406-producer-references.json": "dabce0ab78545d375afcd3daf8d5d0f42c1c8736a2e7fd9f3c605a28b3af520d",
+    "tests/java/org/itemsadder/port/r406/R406SelfTest.java": "d1881ddb3aac80b036bc64f741101f8ed2b75bcf89b7f13653a10aae820eeb4f",
+    "tests/test_bedrock_r406_producer.py": "b4c2bd5e068fd24d7d523a7311b940cf06e2a89af88ddcc6895abcf1b9801d42",
+    "tools/bedrock_r406_producer.py": "4ba9bf87a73b534d384cee61cbdf2688caa5743a7f1da46b98b3f6681e2cd6f0"
+  },
+  "specific_advances": [
+    "Exact owner R4.0.6 API and genuine compile-only Bukkit SDK compilation, no fake stubs",
+    "Factory-scoped original-parser-preserving target capture, immutable FIFO and bounded connection/world/viewer lifetimes",
+    "Explicit v1_20_R1 leftYpi packet adjustment, distinct from item-renderer Ypi; step target duration 0/1, not client timing",
+    "Complete 1135-entry graph to 1075 dual-rotation native target bindings plus all 49 existing whole holds"
+  ],
+  "tests": {
+    "elapsed_seconds": 141.888,
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "d70ac8e253ceb2a00e53d5361ecf602667eedeb53fe72e97b433b0849edcd171",
+    "patterns": {
+      "test_audit_bedrock_runtime_jars.py": 35,
+      "test_audit_modelengine_r406.py": 25,
+      "test_bedrock_display_transforms.py": 21,
+      "test_bedrock_r406_producer.py": 26,
+      "test_qualify_bedrock_runtime.py": 32
+    },
+    "scope": "selected genuine producer/API/display regressions, not full repository or native client acceptance",
+    "skips": 0,
+    "source_unchanged": true,
+    "tests_run": 139
+  }
+}

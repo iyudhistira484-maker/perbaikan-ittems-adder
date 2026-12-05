@@ -1,0 +1,74 @@
+{
+  "compilation": {
+    "actual_owner_data_holders_exercised": true,
+    "actual_owner_jar_compiled_against": true,
+    "boundary_vectors_sha256": "608b5082021d62d8ee197559097f74a508f4a97c8a51f71b18850aacd183a70e",
+    "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "generated_catalog_sha256": "5ec79af73db4827ad70b266456727849f76c827807280db46f748630948408ee",
+    "installed_runtime_or_client_tested": false,
+    "java_bytecode_release": 17,
+    "library_classes": 43,
+    "modelengine_or_bukkit_api_stubs": false,
+    "plugin_entrypoint_or_nms_parser_started": false,
+    "sdk_or_owner_classes_in_library": false,
+    "self_test": {
+      "actual_r406_data_holders": true,
+      "boundary_vectors": 6823,
+      "cases": 41,
+      "checks": 28620,
+      "server_or_client_started": false
+    },
+    "self_test_stdout_sha256": "e359a8c4c6cea502f73d8bf67fe052e431331c283cc90add4b96c237374c70a1",
+    "source_hashes": {
+      "bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java": "3e94a4ceab1f2688ed9f30125b60fa817c7940666556b211b5bdd73527ac5a1f",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406DisplayCatalog.java": "64c8d48051714c31ce67b6fa766c4f9742056f80bfdf4a90600b480dbb1d88b1",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406FrameQueue.java": "ca75326613406f0fcca4192ad691803ed3f50dd353933d265cc59a01215c1d24",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406Java1201Targets.java": "4e1deec8316e52fdfcbac6d3f23bf130b0959b7dcec6dceced3c41745771db18",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406ObservedRenderer.java": "7b71c68b7f83343a908d7c7566714414e5cf922c930284a304ccf1bbddd973a0",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/R406SnapshotReader.java": "be8ac9799e795f009db6f6cb37eca2fc447124b66a8d5282cd65dd2539953ae1",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/RenderSnapshot.java": "de637d06e982da640c8d1a51d4e159d3d5ba342b5cc30fd55950fe596cbe1e27",
+      "bridge/r406/src/main/java/org/itemsadder/port/r406/ViewerLifecycle.java": "45611579115222b5ed58a44c8cba53bf5521b90a0626a81bfc16c0364c925ec3",
+      "tests/java/org/itemsadder/port/r406/R406SelfTest.java": "d1881ddb3aac80b036bc64f741101f8ed2b75bcf89b7f13653a10aae820eeb4f"
+    },
+    "test_compile_log_sha256": "60cad95167ebf2609344c2533f31bf6e1df546963a884f3e86d890643f63e772"
+  },
+  "library": {
+    "bytes": 176765,
+    "sha256": "301a82fd081eaab9a3438a9b60556d0ef45c8c186bf5a3687e30b8a71888a235"
+  },
+  "owner_source": {
+    "bytes": 2333728,
+    "cache": "build/bedrock-conversion/owner-runtime/3b49fff2d72b73db331b1fbe063f55a5c3b571f5/ModelEngine-4.0.6.jar",
+    "commit": "3b49fff2d72b73db331b1fbe063f55a5c3b571f5",
+    "git_blob": "b186a8e77a99a02518195530032d0b844254e9bf",
+    "path": "ModelEngine-4.0.6.jar",
+    "sha256": "5ace59c01bde6344feb8d5e244c3e73b0525c951a1a31b96c019df4eabd27ca0"
+  },
+  "reference_sha256": "dabce0ab78545d375afcd3daf8d5d0f42c1c8736a2e7fd9f3c605a28b3af520d",
+  "release_gate": {
+    "existing_model_factories_intercepted": false,
+    "full_conversion_complete": false,
+    "installable_plugin": false,
+    "java_assets_modified": false,
+    "mcpack_created": false,
+    "native_client_tested": false,
+    "remaining": [
+      "Bootstrap interception of the actual existing model creation paths without live reflection/registry races",
+      "Native carrier/spawn/transport and per-connection/world lifecycle on the pinned Geyser event loop",
+      "Java-client delay/duration/slerp timing and per-viewer cull/force-update semantics",
+      "All held geometry, display contexts, lighting/glow/glint/behavior renderers and texture global-clock parity",
+      "Full item/equipment/UI/effects registration and Bedrock client/performance acceptance"
+    ],
+    "server_modified": false
+  },
+  "result": "COMPILED_R406_FACTORY_TARGET_PRODUCER_NOT_GLOBAL_BOOTSTRAP_TIMING_TRANSPORT_OR_FULL_PACK",
+  "schema": 1,
+  "summary": {
+    "active_registrations": 0,
+    "native_target_bindings": 1075,
+    "property_abi": 16,
+    "source_graph_entries": 1135,
+    "source_pieces": 1124,
+    "whole_actor_holds": 49
+  }
+}
