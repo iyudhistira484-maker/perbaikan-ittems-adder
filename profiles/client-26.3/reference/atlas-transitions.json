@@ -1,0 +1,689 @@
+{
+  "old_asset_commit": "c5b876288e0df01b5cd5798434b066ab97eff88c",
+  "target_asset_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+  "notice": "Retain every legacy sprite ID; 72 point to byte-identical relocated vanilla images, 8 rabbit PNGs are copied unchanged because no identical target image exists. No custom image is replaced.",
+  "transitions": [
+    {
+      "sprite": "minecraft:entity/armadillo",
+      "from_path": "assets/minecraft/textures/entity/armadillo.png",
+      "to_path": "assets/minecraft/textures/entity/armadillo/armadillo.png",
+      "old_git_blob": "8d65a120b0a1a88d299db2491e0502b28a28e5a1",
+      "target_git_blob": "8d65a120b0a1a88d299db2491e0502b28a28e5a1",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/armorstand/wood",
+      "from_path": "assets/minecraft/textures/entity/armorstand/wood.png",
+      "to_path": "assets/minecraft/textures/entity/armorstand/armorstand.png",
+      "old_git_blob": "a5dedc87adde71f911b8a82d84fab6787f46069e",
+      "target_git_blob": "a5dedc87adde71f911b8a82d84fab6787f46069e",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/bat",
+      "from_path": "assets/minecraft/textures/entity/bat.png",
+      "to_path": "assets/minecraft/textures/entity/bat/bat.png",
+      "old_git_blob": "7af22bea997d93343745cddb2913f3bb19f39d5c",
+      "target_git_blob": "7af22bea997d93343745cddb2913f3bb19f39d5c",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/beacon_beam",
+      "from_path": "assets/minecraft/textures/entity/beacon_beam.png",
+      "to_path": "assets/minecraft/textures/entity/beacon/beacon_beam.png",
+      "old_git_blob": "cb43fee34c59da9bff2ced8ed2ba593e3778830b",
+      "target_git_blob": "cb43fee34c59da9bff2ced8ed2ba593e3778830b",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/blaze",
+      "from_path": "assets/minecraft/textures/entity/blaze.png",
+      "to_path": "assets/minecraft/textures/entity/blaze/blaze.png",
+      "old_git_blob": "1a8070a362668403380814f68687f7bfb6bf8fb3",
+      "target_git_blob": "1a8070a362668403380814f68687f7bfb6bf8fb3",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/all_black",
+      "from_path": "assets/minecraft/textures/entity/cat/all_black.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_all_black.png",
+      "old_git_blob": "1a8ee368bac5f79fef985caa4907359ea1576292",
+      "target_git_blob": "1a8ee368bac5f79fef985caa4907359ea1576292",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/black",
+      "from_path": "assets/minecraft/textures/entity/cat/black.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_black.png",
+      "old_git_blob": "f414ca698185f75bc14e99885f233e186d231894",
+      "target_git_blob": "f414ca698185f75bc14e99885f233e186d231894",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/british_shorthair",
+      "from_path": "assets/minecraft/textures/entity/cat/british_shorthair.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_british_shorthair.png",
+      "old_git_blob": "df7c95af9f377d1654ab5443d988ac4bbd13f88f",
+      "target_git_blob": "df7c95af9f377d1654ab5443d988ac4bbd13f88f",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/calico",
+      "from_path": "assets/minecraft/textures/entity/cat/calico.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_calico.png",
+      "old_git_blob": "f9b469adaaac34007c7e00886d0ac38e2eda6688",
+      "target_git_blob": "f9b469adaaac34007c7e00886d0ac38e2eda6688",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/jellie",
+      "from_path": "assets/minecraft/textures/entity/cat/jellie.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_jellie.png",
+      "old_git_blob": "bb8e2648be6ee7e80f41c73a2221bd5ca66d5d90",
+      "target_git_blob": "bb8e2648be6ee7e80f41c73a2221bd5ca66d5d90",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/persian",
+      "from_path": "assets/minecraft/textures/entity/cat/persian.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_persian.png",
+      "old_git_blob": "408262564ee33ec0f308172797214a80370c5761",
+      "target_git_blob": "408262564ee33ec0f308172797214a80370c5761",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/ragdoll",
+      "from_path": "assets/minecraft/textures/entity/cat/ragdoll.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_ragdoll.png",
+      "old_git_blob": "60d08651cacd382942c8d3e5edb6281b63b9a6b9",
+      "target_git_blob": "60d08651cacd382942c8d3e5edb6281b63b9a6b9",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/red",
+      "from_path": "assets/minecraft/textures/entity/cat/red.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_red.png",
+      "old_git_blob": "6f36c40fff016d7d16e74a269ebea30ab50e365b",
+      "target_git_blob": "6f36c40fff016d7d16e74a269ebea30ab50e365b",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/siamese",
+      "from_path": "assets/minecraft/textures/entity/cat/siamese.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_siamese.png",
+      "old_git_blob": "3f472eca2f49160c4b707486cd7fc14c615ddb79",
+      "target_git_blob": "3f472eca2f49160c4b707486cd7fc14c615ddb79",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/tabby",
+      "from_path": "assets/minecraft/textures/entity/cat/tabby.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_tabby.png",
+      "old_git_blob": "237a3ba5d4a517f449ebbbea49972d435218a2ed",
+      "target_git_blob": "237a3ba5d4a517f449ebbbea49972d435218a2ed",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cat/white",
+      "from_path": "assets/minecraft/textures/entity/cat/white.png",
+      "to_path": "assets/minecraft/textures/entity/cat/cat_white.png",
+      "old_git_blob": "92726ea6b0440082f6af9779d7c43fc3db6ef112",
+      "target_git_blob": "92726ea6b0440082f6af9779d7c43fc3db6ef112",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/chicken/cold_chicken",
+      "from_path": "assets/minecraft/textures/entity/chicken/cold_chicken.png",
+      "to_path": "assets/minecraft/textures/entity/chicken/chicken_cold.png",
+      "old_git_blob": "417883b52979443de602a47d52f2ab884afab558",
+      "target_git_blob": "417883b52979443de602a47d52f2ab884afab558",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/chicken/temperate_chicken",
+      "from_path": "assets/minecraft/textures/entity/chicken/temperate_chicken.png",
+      "to_path": "assets/minecraft/textures/entity/chicken/chicken_temperate.png",
+      "old_git_blob": "dee09829bad853b928df83107f4b550305a5b64b",
+      "target_git_blob": "dee09829bad853b928df83107f4b550305a5b64b",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/chicken/warm_chicken",
+      "from_path": "assets/minecraft/textures/entity/chicken/warm_chicken.png",
+      "to_path": "assets/minecraft/textures/entity/chicken/chicken_warm.png",
+      "old_git_blob": "241afe78fe060afd8224fd1af5924cc4186ff7fa",
+      "target_git_blob": "241afe78fe060afd8224fd1af5924cc4186ff7fa",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/exposed_copper_golem",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/exposed_copper_golem.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_exposed.png",
+      "old_git_blob": "54aecd5afa54d8dd24dcad2c98d23cf7f5411345",
+      "target_git_blob": "54aecd5afa54d8dd24dcad2c98d23cf7f5411345",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/exposed_copper_golem_eyes",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/exposed_copper_golem_eyes.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_eyes_exposed.png",
+      "old_git_blob": "9b3fb6d285e6b80af22a70b378424cd9d70c1c32",
+      "target_git_blob": "9b3fb6d285e6b80af22a70b378424cd9d70c1c32",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/oxidized_copper_golem",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/oxidized_copper_golem.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_oxidized.png",
+      "old_git_blob": "d4130fd9cdd44fd6ea3898f68a7d4993bc82c136",
+      "target_git_blob": "d4130fd9cdd44fd6ea3898f68a7d4993bc82c136",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/oxidized_copper_golem_eyes",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/oxidized_copper_golem_eyes.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_eyes_oxidized.png",
+      "old_git_blob": "9c1675fefa854c0bc587a7820c32bf7da870ac81",
+      "target_git_blob": "9c1675fefa854c0bc587a7820c32bf7da870ac81",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/weathered_copper_golem",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/weathered_copper_golem.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_weathered.png",
+      "old_git_blob": "96e41bac76891c340e1a3be1a67abb5d55a265f9",
+      "target_git_blob": "96e41bac76891c340e1a3be1a67abb5d55a265f9",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/copper_golem/weathered_copper_golem_eyes",
+      "from_path": "assets/minecraft/textures/entity/copper_golem/weathered_copper_golem_eyes.png",
+      "to_path": "assets/minecraft/textures/entity/copper_golem/copper_golem_eyes_weathered.png",
+      "old_git_blob": "e06ac4c079f9a981ca6613878b46023163d64030",
+      "target_git_blob": "e06ac4c079f9a981ca6613878b46023163d64030",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cow/brown_mooshroom",
+      "from_path": "assets/minecraft/textures/entity/cow/brown_mooshroom.png",
+      "to_path": "assets/minecraft/textures/entity/cow/mooshroom_brown.png",
+      "old_git_blob": "45a43e8d0459cb127aac62d3a3e27ab0bd836cd1",
+      "target_git_blob": "45a43e8d0459cb127aac62d3a3e27ab0bd836cd1",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cow/cold_cow",
+      "from_path": "assets/minecraft/textures/entity/cow/cold_cow.png",
+      "to_path": "assets/minecraft/textures/entity/cow/cow_cold.png",
+      "old_git_blob": "30cde9913daf6e562c2b09254f9dd9235c97cda4",
+      "target_git_blob": "30cde9913daf6e562c2b09254f9dd9235c97cda4",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cow/red_mooshroom",
+      "from_path": "assets/minecraft/textures/entity/cow/red_mooshroom.png",
+      "to_path": "assets/minecraft/textures/entity/cow/mooshroom_red.png",
+      "old_git_blob": "d010b56bff7d45aec490bac87e32304ceef4d259",
+      "target_git_blob": "d010b56bff7d45aec490bac87e32304ceef4d259",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cow/temperate_cow",
+      "from_path": "assets/minecraft/textures/entity/cow/temperate_cow.png",
+      "to_path": "assets/minecraft/textures/entity/cow/cow_temperate.png",
+      "old_git_blob": "084d4083b3150b6b32334ec73e46fbb98b365877",
+      "target_git_blob": "084d4083b3150b6b32334ec73e46fbb98b365877",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/cow/warm_cow",
+      "from_path": "assets/minecraft/textures/entity/cow/warm_cow.png",
+      "to_path": "assets/minecraft/textures/entity/cow/cow_warm.png",
+      "old_git_blob": "4fdc89c515e8f53f1c9177883cfffbfb9ea09ebd",
+      "target_git_blob": "4fdc89c515e8f53f1c9177883cfffbfb9ea09ebd",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/dolphin",
+      "from_path": "assets/minecraft/textures/entity/dolphin.png",
+      "to_path": "assets/minecraft/textures/entity/dolphin/dolphin.png",
+      "old_git_blob": "6fe7be447fa066fcd3973f34935cc300bf66442a",
+      "target_git_blob": "6fe7be447fa066fcd3973f34935cc300bf66442a",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/end_gateway_beam",
+      "from_path": "assets/minecraft/textures/entity/end_gateway_beam.png",
+      "to_path": "assets/minecraft/textures/entity/end_portal/end_gateway_beam.png",
+      "old_git_blob": "00f493f8dce88eddc355fa82bad409dca8bef035",
+      "target_git_blob": "00f493f8dce88eddc355fa82bad409dca8bef035",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/end_portal",
+      "from_path": "assets/minecraft/textures/entity/end_portal.png",
+      "to_path": "assets/minecraft/textures/entity/end_portal/end_portal.png",
+      "old_git_blob": "ffb8fe1f35191db482978b7432d706843e41e88a",
+      "target_git_blob": "ffb8fe1f35191db482978b7432d706843e41e88a",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/endermite",
+      "from_path": "assets/minecraft/textures/entity/endermite.png",
+      "to_path": "assets/minecraft/textures/entity/endermite/endermite.png",
+      "old_git_blob": "14d829acfc72d40704bc88dfab09353c2fb80e60",
+      "target_git_blob": "14d829acfc72d40704bc88dfab09353c2fb80e60",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/experience_orb",
+      "from_path": "assets/minecraft/textures/entity/experience_orb.png",
+      "to_path": "assets/minecraft/textures/entity/experience/experience_orb.png",
+      "old_git_blob": "6dc65a0b47f345f9d8ec015727f782ef9cb9e6fc",
+      "target_git_blob": "6dc65a0b47f345f9d8ec015727f782ef9cb9e6fc",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/fishing_hook",
+      "from_path": "assets/minecraft/textures/entity/fishing_hook.png",
+      "to_path": "assets/minecraft/textures/entity/fishing/fishing_hook.png",
+      "old_git_blob": "e92d4d2779ff964dd9aefb5b6845027529c7f44e",
+      "target_git_blob": "e92d4d2779ff964dd9aefb5b6845027529c7f44e",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/fox/snow_fox",
+      "from_path": "assets/minecraft/textures/entity/fox/snow_fox.png",
+      "to_path": "assets/minecraft/textures/entity/fox/fox_snow.png",
+      "old_git_blob": "c0bb67c5573af11e140112684a57d901b60efe9d",
+      "target_git_blob": "c0bb67c5573af11e140112684a57d901b60efe9d",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/fox/snow_fox_sleep",
+      "from_path": "assets/minecraft/textures/entity/fox/snow_fox_sleep.png",
+      "to_path": "assets/minecraft/textures/entity/fox/fox_snow_sleep.png",
+      "old_git_blob": "45de007e31d1a49d9f65904a8c3b0e08495ff9ec",
+      "target_git_blob": "45de007e31d1a49d9f65904a8c3b0e08495ff9ec",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/frog/cold_frog",
+      "from_path": "assets/minecraft/textures/entity/frog/cold_frog.png",
+      "to_path": "assets/minecraft/textures/entity/frog/frog_cold.png",
+      "old_git_blob": "c9e64a40c3bf910032de82d0d9fbdbbb5ebdc98c",
+      "target_git_blob": "c9e64a40c3bf910032de82d0d9fbdbbb5ebdc98c",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/frog/temperate_frog",
+      "from_path": "assets/minecraft/textures/entity/frog/temperate_frog.png",
+      "to_path": "assets/minecraft/textures/entity/frog/frog_temperate.png",
+      "old_git_blob": "afa2e9fbd87952af78929e140f22b0825634285e",
+      "target_git_blob": "afa2e9fbd87952af78929e140f22b0825634285e",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/frog/warm_frog",
+      "from_path": "assets/minecraft/textures/entity/frog/warm_frog.png",
+      "to_path": "assets/minecraft/textures/entity/frog/frog_warm.png",
+      "old_git_blob": "0dbfe402fc4237a269479bfb994c35807f03e83c",
+      "target_git_blob": "0dbfe402fc4237a269479bfb994c35807f03e83c",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/guardian",
+      "from_path": "assets/minecraft/textures/entity/guardian.png",
+      "to_path": "assets/minecraft/textures/entity/guardian/guardian.png",
+      "old_git_blob": "12e1846b341a1c3235c73482da1fab6f646f4999",
+      "target_git_blob": "12e1846b341a1c3235c73482da1fab6f646f4999",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/guardian_beam",
+      "from_path": "assets/minecraft/textures/entity/guardian_beam.png",
+      "to_path": "assets/minecraft/textures/entity/guardian/guardian_beam.png",
+      "old_git_blob": "68f0109e17b025f9b6fa325564b6686c997a9bae",
+      "target_git_blob": "68f0109e17b025f9b6fa325564b6686c997a9bae",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/guardian_elder",
+      "from_path": "assets/minecraft/textures/entity/guardian_elder.png",
+      "to_path": "assets/minecraft/textures/entity/guardian/guardian_elder.png",
+      "old_git_blob": "c8c827bb94789211e59f55a4d347dd9c4cd27211",
+      "target_git_blob": "c8c827bb94789211e59f55a4d347dd9c4cd27211",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/lead_knot",
+      "from_path": "assets/minecraft/textures/entity/lead_knot.png",
+      "to_path": "assets/minecraft/textures/entity/lead_knot/lead_knot.png",
+      "old_git_blob": "0466326c388c23f89a45c4f611a31a21d1460141",
+      "target_git_blob": "0466326c388c23f89a45c4f611a31a21d1460141",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/llama/brown",
+      "from_path": "assets/minecraft/textures/entity/llama/brown.png",
+      "to_path": "assets/minecraft/textures/entity/llama/llama_brown.png",
+      "old_git_blob": "bdcf4f491a7d0a1d4d26771e6cd6b2c8482939cf",
+      "target_git_blob": "bdcf4f491a7d0a1d4d26771e6cd6b2c8482939cf",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/llama/creamy",
+      "from_path": "assets/minecraft/textures/entity/llama/creamy.png",
+      "to_path": "assets/minecraft/textures/entity/llama/llama_creamy.png",
+      "old_git_blob": "1aa6f43939d0ac9967913f13889f21df100839cd",
+      "target_git_blob": "1aa6f43939d0ac9967913f13889f21df100839cd",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/llama/gray",
+      "from_path": "assets/minecraft/textures/entity/llama/gray.png",
+      "to_path": "assets/minecraft/textures/entity/llama/llama_gray.png",
+      "old_git_blob": "8f1ed22e7540332746d434669a2075a5227d0aff",
+      "target_git_blob": "8f1ed22e7540332746d434669a2075a5227d0aff",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/llama/spit",
+      "from_path": "assets/minecraft/textures/entity/llama/spit.png",
+      "to_path": "assets/minecraft/textures/entity/llama/llama_spit.png",
+      "old_git_blob": "4b6fb8203f19724e9cc8b521002677a9eaaf07a9",
+      "target_git_blob": "4b6fb8203f19724e9cc8b521002677a9eaaf07a9",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/llama/white",
+      "from_path": "assets/minecraft/textures/entity/llama/white.png",
+      "to_path": "assets/minecraft/textures/entity/llama/llama_white.png",
+      "old_git_blob": "623c77b42c4c96168171a916af84a51c45b1622e",
+      "target_git_blob": "623c77b42c4c96168171a916af84a51c45b1622e",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/minecart",
+      "from_path": "assets/minecraft/textures/entity/minecart.png",
+      "to_path": "assets/minecraft/textures/entity/minecart/minecart.png",
+      "old_git_blob": "9efe6a9f9b98108081d060d360c99bc21b416f94",
+      "target_git_blob": "9efe6a9f9b98108081d060d360c99bc21b416f94",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/aggressive_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/aggressive_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_aggressive.png",
+      "old_git_blob": "56ab835104060ecb1d5fbca8b22f2a6575bad779",
+      "target_git_blob": "56ab835104060ecb1d5fbca8b22f2a6575bad779",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/brown_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/brown_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_brown.png",
+      "old_git_blob": "6c8aeb224497f242a79a52553419f3285b87e5f0",
+      "target_git_blob": "6c8aeb224497f242a79a52553419f3285b87e5f0",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/lazy_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/lazy_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_lazy.png",
+      "old_git_blob": "d425854480fce1c0ad1a3b33f7730e7eef433710",
+      "target_git_blob": "d425854480fce1c0ad1a3b33f7730e7eef433710",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/playful_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/playful_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_playful.png",
+      "old_git_blob": "67fab0d1df7db1e1898e6aa4b57532f04dbbb8e0",
+      "target_git_blob": "67fab0d1df7db1e1898e6aa4b57532f04dbbb8e0",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/weak_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/weak_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_weak.png",
+      "old_git_blob": "f8b1b3cfaa598c1ef9231cb688ada434f8529815",
+      "target_git_blob": "f8b1b3cfaa598c1ef9231cb688ada434f8529815",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/panda/worried_panda",
+      "from_path": "assets/minecraft/textures/entity/panda/worried_panda.png",
+      "to_path": "assets/minecraft/textures/entity/panda/panda_worried.png",
+      "old_git_blob": "276dd9f574ef735f2645b41210b4a0d1c4422be7",
+      "target_git_blob": "276dd9f574ef735f2645b41210b4a0d1c4422be7",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/phantom",
+      "from_path": "assets/minecraft/textures/entity/phantom.png",
+      "to_path": "assets/minecraft/textures/entity/phantom/phantom.png",
+      "old_git_blob": "bacac6e9d327f371ae77ff74506fce62233509af",
+      "target_git_blob": "bacac6e9d327f371ae77ff74506fce62233509af",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/phantom_eyes",
+      "from_path": "assets/minecraft/textures/entity/phantom_eyes.png",
+      "to_path": "assets/minecraft/textures/entity/phantom/phantom_eyes.png",
+      "old_git_blob": "4fa35bd672deba1dbce77ba9a0884bb82cddf994",
+      "target_git_blob": "4fa35bd672deba1dbce77ba9a0884bb82cddf994",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/pig/cold_pig",
+      "from_path": "assets/minecraft/textures/entity/pig/cold_pig.png",
+      "to_path": "assets/minecraft/textures/entity/pig/pig_cold.png",
+      "old_git_blob": "ba79c8ec1045716bfc0bc5e8fc8e0552a292392b",
+      "target_git_blob": "ba79c8ec1045716bfc0bc5e8fc8e0552a292392b",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/pig/temperate_pig",
+      "from_path": "assets/minecraft/textures/entity/pig/temperate_pig.png",
+      "to_path": "assets/minecraft/textures/entity/pig/pig_temperate.png",
+      "old_git_blob": "63b78f98d0518c3de5c3f47d7ebd174b66c88f61",
+      "target_git_blob": "63b78f98d0518c3de5c3f47d7ebd174b66c88f61",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/pig/warm_pig",
+      "from_path": "assets/minecraft/textures/entity/pig/warm_pig.png",
+      "to_path": "assets/minecraft/textures/entity/pig/pig_warm.png",
+      "old_git_blob": "7cc2d876b9a69f2574624a0686d26deab2af876c",
+      "target_git_blob": "7cc2d876b9a69f2574624a0686d26deab2af876c",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/projectiles/spectral_arrow",
+      "from_path": "assets/minecraft/textures/entity/projectiles/spectral_arrow.png",
+      "to_path": "assets/minecraft/textures/entity/projectiles/arrow_spectral.png",
+      "old_git_blob": "28e9c2475cd1342916f2b952ef4d7316df5b1593",
+      "target_git_blob": "28e9c2475cd1342916f2b952ef4d7316df5b1593",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/projectiles/tipped_arrow",
+      "from_path": "assets/minecraft/textures/entity/projectiles/tipped_arrow.png",
+      "to_path": "assets/minecraft/textures/entity/projectiles/arrow_tipped.png",
+      "old_git_blob": "913766aa1015a1f9cd83c74333425e00cdba444d",
+      "target_git_blob": "913766aa1015a1f9cd83c74333425e00cdba444d",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/black",
+      "from_path": "assets/minecraft/textures/entity/rabbit/black.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/black.png",
+      "old_git_blob": "5e99fff9b42aed7b86cf99de305b0586a428b56b",
+      "compat_sha256": "a641387c8024609f6d9a39385fc6fa5599ff5fefa921134ac385ce497bde8761",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/brown",
+      "from_path": "assets/minecraft/textures/entity/rabbit/brown.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/brown.png",
+      "old_git_blob": "76d8265af40775c266dbc1bd9b6be967dc088bb1",
+      "compat_sha256": "788418e8b6866675b68e6470474762624ad385d87813ee0b8f13355472ae44c7",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/caerbannog",
+      "from_path": "assets/minecraft/textures/entity/rabbit/caerbannog.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/caerbannog.png",
+      "old_git_blob": "e8f06fdd7d5fbff16c829dae793d4b4e7c16a9de",
+      "compat_sha256": "fdf447e3fbe4da222b4bf5c76a4bef36dfad99e55d08f49e5123812c5a70646a",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/gold",
+      "from_path": "assets/minecraft/textures/entity/rabbit/gold.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/gold.png",
+      "old_git_blob": "68aa6e8209cd9b54688581500c0e62060efaa5de",
+      "compat_sha256": "b5d5afb187609e288d6d7bc31e890996a88caaf09b4bcf59a6ccfa292f5f3055",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/salt",
+      "from_path": "assets/minecraft/textures/entity/rabbit/salt.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/salt.png",
+      "old_git_blob": "b97048955901185d73975d1b2dce5f716977cb82",
+      "compat_sha256": "424cd80360ee74ef4b118bd51e8d97f4a2b3b1b4b1fcf65748c5b6f9ebd46dc7",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/toast",
+      "from_path": "assets/minecraft/textures/entity/rabbit/toast.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/toast.png",
+      "old_git_blob": "1f8cc852b201e0988e32a777f28a7cb83331f98e",
+      "compat_sha256": "5bbcca7b3b5e6556c42732d332b1c72531913d2dea6686990304bb9b862d0876",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/white",
+      "from_path": "assets/minecraft/textures/entity/rabbit/white.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/white.png",
+      "old_git_blob": "96faf53880352de9c9224837725c9ec05002258f",
+      "compat_sha256": "7be57c246af401d139aceb2d94a4e3fdf090198f4413e911f0616ee59bcb725d",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/rabbit/white_splotched",
+      "from_path": "assets/minecraft/textures/entity/rabbit/white_splotched.png",
+      "to_path": "assets/minecraft/textures/entity/rabbit/white_splotched.png",
+      "old_git_blob": "c4d265c31acc605b59d81b72ae9d9b3c1b9b4736",
+      "compat_sha256": "66642e840fc6442b766a078ea1bbf2fd5e67f43e38af3a64160db6a9e20e7784",
+      "mode": "retain_old_vanilla_png_at_legacy_path"
+    },
+    {
+      "sprite": "minecraft:entity/silverfish",
+      "from_path": "assets/minecraft/textures/entity/silverfish.png",
+      "to_path": "assets/minecraft/textures/entity/silverfish/silverfish.png",
+      "old_git_blob": "7d9e98c88bbda723be7b6e5fa53c1b343b672dea",
+      "target_git_blob": "7d9e98c88bbda723be7b6e5fa53c1b343b672dea",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/snow_golem",
+      "from_path": "assets/minecraft/textures/entity/snow_golem.png",
+      "to_path": "assets/minecraft/textures/entity/snow_golem/snow_golem.png",
+      "old_git_blob": "0ab1f65a767daac9d7ce7cfa55c0843d44f3f31a",
+      "target_git_blob": "0ab1f65a767daac9d7ce7cfa55c0843d44f3f31a",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/spider_eyes",
+      "from_path": "assets/minecraft/textures/entity/spider_eyes.png",
+      "to_path": "assets/minecraft/textures/entity/spider/spider_eyes.png",
+      "old_git_blob": "b1df22d387d1642cd59767d6362b1a7f0d0223c5",
+      "target_git_blob": "b1df22d387d1642cd59767d6362b1a7f0d0223c5",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/trident",
+      "from_path": "assets/minecraft/textures/entity/trident.png",
+      "to_path": "assets/minecraft/textures/entity/trident/trident.png",
+      "old_git_blob": "62364dd44c5c638678ae0718858ea9b1f30a01ae",
+      "target_git_blob": "62364dd44c5c638678ae0718858ea9b1f30a01ae",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/trident_riptide",
+      "from_path": "assets/minecraft/textures/entity/trident_riptide.png",
+      "to_path": "assets/minecraft/textures/entity/trident/trident_riptide.png",
+      "old_git_blob": "3147cbbe3d3651421ae8d2e5ab4829bed5d850a8",
+      "target_git_blob": "3147cbbe3d3651421ae8d2e5ab4829bed5d850a8",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/turtle/big_sea_turtle",
+      "from_path": "assets/minecraft/textures/entity/turtle/big_sea_turtle.png",
+      "to_path": "assets/minecraft/textures/entity/turtle/turtle.png",
+      "old_git_blob": "15d1ede5639b76f83f1f705d914038a3621573ee",
+      "target_git_blob": "15d1ede5639b76f83f1f705d914038a3621573ee",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/wandering_trader",
+      "from_path": "assets/minecraft/textures/entity/wandering_trader.png",
+      "to_path": "assets/minecraft/textures/entity/wandering_trader/wandering_trader.png",
+      "old_git_blob": "200d21840717ed63ecc8bbdcf3ab9b427f35469a",
+      "target_git_blob": "200d21840717ed63ecc8bbdcf3ab9b427f35469a",
+      "mode": "identical_vanilla_png_relocation"
+    },
+    {
+      "sprite": "minecraft:entity/witch",
+      "from_path": "assets/minecraft/textures/entity/witch.png",
+      "to_path": "assets/minecraft/textures/entity/witch/witch.png",
+      "old_git_blob": "ebef47874922b5538d73992c7bcc04446980b6ab",
+      "target_git_blob": "ebef47874922b5538d73992c7bcc04446980b6ab",
+      "mode": "identical_vanilla_png_relocation"
+    }
+  ],
+  "compatibility_files": {
+    "assets/minecraft/textures/entity/rabbit/black.png": {
+      "git_blob": "5e99fff9b42aed7b86cf99de305b0586a428b56b",
+      "sha256": "a641387c8024609f6d9a39385fc6fa5599ff5fefa921134ac385ce497bde8761",
+      "bytes": 503
+    },
+    "assets/minecraft/textures/entity/rabbit/brown.png": {
+      "git_blob": "76d8265af40775c266dbc1bd9b6be967dc088bb1",
+      "sha256": "788418e8b6866675b68e6470474762624ad385d87813ee0b8f13355472ae44c7",
+      "bytes": 514
+    },
+    "assets/minecraft/textures/entity/rabbit/caerbannog.png": {
+      "git_blob": "e8f06fdd7d5fbff16c829dae793d4b4e7c16a9de",
+      "sha256": "fdf447e3fbe4da222b4bf5c76a4bef36dfad99e55d08f49e5123812c5a70646a",
+      "bytes": 513
+    },
+    "assets/minecraft/textures/entity/rabbit/gold.png": {
+      "git_blob": "68aa6e8209cd9b54688581500c0e62060efaa5de",
+      "sha256": "b5d5afb187609e288d6d7bc31e890996a88caaf09b4bcf59a6ccfa292f5f3055",
+      "bytes": 519
+    },
+    "assets/minecraft/textures/entity/rabbit/salt.png": {
+      "git_blob": "b97048955901185d73975d1b2dce5f716977cb82",
+      "sha256": "424cd80360ee74ef4b118bd51e8d97f4a2b3b1b4b1fcf65748c5b6f9ebd46dc7",
+      "bytes": 588
+    },
+    "assets/minecraft/textures/entity/rabbit/toast.png": {
+      "git_blob": "1f8cc852b201e0988e32a777f28a7cb83331f98e",
+      "sha256": "5bbcca7b3b5e6556c42732d332b1c72531913d2dea6686990304bb9b862d0876",
+      "bytes": 598
+    },
+    "assets/minecraft/textures/entity/rabbit/white.png": {
+      "git_blob": "96faf53880352de9c9224837725c9ec05002258f",
+      "sha256": "7be57c246af401d139aceb2d94a4e3fdf090198f4413e911f0616ee59bcb725d",
+      "bytes": 512
+    },
+    "assets/minecraft/textures/entity/rabbit/white_splotched.png": {
+      "git_blob": "c4d265c31acc605b59d81b72ae9d9b3c1b9b4736",
+      "sha256": "66642e840fc6442b766a078ea1bbf2fd5e67f43e38af3a64160db6a9e20e7784",
+      "bytes": 625
+    }
+  }
+}

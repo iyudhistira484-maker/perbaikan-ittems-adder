@@ -1,0 +1,70 @@
+# Profil CLIENT TEST 1 — Java 26.3, build langsung dari v2
+
+**[ZIP dan panduan uji lokal](../../reports/CLIENT-TEST1-26.3.md)** · [Receipt](../../deliverables/ItemsAdder-CLIENT-TEST1-26.3.zip.report.json).
+
+Ini **pack client mandiri**, sesuai klarifikasi pemilik: “buat pack kaya tadi, tapi versi 26.3 dulu”. Tidak memerlukan server 26.3/generator baru untuk dibangun. Profil `java-26.3` yang lama adalah migrasi **sumber server** dengan named `item_model`, bukan input build ini. Jangan mencampur kedua mapping.
+
+## Build ulang offline
+
+Dari root repo, gunakan Python 3.11+ dan dependensi di `requirements-dev.txt`:
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/python tools/client_pack_26_3.py build \
+  --output build/client-test1-rebuilt/ItemsAdder-CLIENT-TEST1-26.3.zip
+.venv/bin/python tools/client_pack_26_3.py audit \
+  build/client-test1-rebuilt/ItemsAdder-CLIENT-TEST1-26.3.zip
+```
+
+Setelah dependensi tersedia, **build tidak menggunakan jaringan**, panel, Secrets, `iazip`, JAR berlisensi atau folder sementara dari sesi sebelumnya. ZIP v2 dan seluruh referensi ada di tree repo. Output dan sidecar harus **baru**; file yang sudah ada tidak ditimpa. `build/` hanya untuk output rekonstruksi, bukan satu-satunya salinan referensi.
+
+Input terkunci pada `deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip`, SHA-256 `bfc13e1843f22e7f48fcdfdc6c021307d806043b3e6fdbfc46781094892951fe`.
+
+Output TEST 1:
+
+- 20.433.137 byte / 5.669 file.
+- SHA-256 `4c1851d5d273f65b16698e2cc0b7a2c6195c5faca7e521472af49044bf18dc70`.
+- SHA-1 `bab2b95d9986128d00e9bb69029955063b9ab1a7`.
+- Preservasi 5.656 payload asli; 5 file asli diubah dan 8 gambar vanilla lama ditambahkan. Tidak ada penghapusan.
+- Header ZIP lama dipertahankan; file baru mempunyai waktu tetap dan kompresi DEFLATE. Exact ZIP diuji dengan Python 3.11 / zlib yang dicatat di receipt verifikasi; implementasi kompresi lain dapat memerlukan pemeriksaan checksum ulang.
+
+## Mengapa auditor terpisah?
+
+`tools/client_pack_26_3.py` memakai **referensi target** untuk seluruh atlas, blockstate, item, parent models dan property domains. Hanya fungsi geometri/graph versi sebelumnya yang telah dibandingkan dengan source target yang digunakan ulang.
+
+Perbedaan penting:
+
+- 12 atlas target, bukan 15; palette IDs memakai `textures/palettes/`.
+- Material model menerima bentuk `{sprite, force_translucent}`. Flag dicatat/diterima tanpa menganggapnya sebagai pemilihan atlas. JSON asli tidak dinormalisasi dalam ZIP.
+- Lookup normal tetap **items dahulu, lalu blocks**, tetapi `minecraft:missingno` eksplisit kini langsung memakai fallback **blocks**, berbeda dari pemeriksaan 1.21.11.
+- Block quad harus memakai atlas blocks; setiap leaf cuboid item harus homogen. Particle dan special-renderer internals terpisah.
+- Domain note block sekarang 27 instrumen; seluruh enam keluarga override mencakup **2.118** state, bukan 1.918 state versi lama.
+- Basis transformasi special head/shield diambil dari item definitions vanilla target. Base custom player-head tetap memakai geometry renderer `minecraft:player_head`; display/mesh file asli tidak ditulis ulang. Custom **regular** item meshes tidak diputar/diubah.
+
+## Isi referensi yang dipin
+
+Identitas, jumlah, Git blob, ukuran dan SHA-256 berada di [`reference/sources.json`](reference/sources.json).
+
+- `vanilla-consumers.json.gz`: referensi target **7.318 body JSON** dari asset commit `79962f2b091fb6213b425b277a8725d737f3def8`; mencakup semua file dalam tujuh folder yang dinyatakan. Untuk menghindari duplikasi, file ini menyimpan 1.235 body baru/berubah dan daftar 6.083 body yang **terbukti byte-identik pada tree target** lalu dibaca dari bundle 1.21.11 yang sudah ada. Hash bundle lama dan peta Git blob target dikunci. Ini deduplikasi penyimpanan, **bukan asumsi aturan renderer lama masih benar**. Tidak membawa ribuan PNG vanilla ke pack.
+- `runtime-sources.json.gz`: 27 body source terverifikasi Git blob dari mirror `0khs/minecraft_source_26.3` commit `74720c2890f22942b72d7d84958eff1b3f72b95b`. **Mirror pihak ketiga, bukan client resmi yang dieksekusi**; digunakan sebagai bukti aturan terbatas, tidak untuk klaim runtime.
+- Index aset lengkap dipakai bersama dari `profiles/java-26.3/reference/vanilla-file-index.json`, dengan checksum terkunci.
+- `atlas-transitions.json`: 72 pemindahan ke PNG byte-identik dan 8 gambar rabbit vanilla lama tanpa padanan identik. Seluruh ID sprite tetap dipertahankan.
+- `legacy-compat/`: delapan PNG tersebut, Git-blob/SHA-256 terverifikasi, untuk build tanpa jaringan. Tidak ada PNG custom yang di-resample/crop.
+- `block-properties.json`: subset enam domain blockstate dari summary commit `d96c75fec200c4580dd75e033a76341521165461`; `version.json` mengunci 97.1.
+
+## Tes dan batas klaim
+
+```sh
+.venv/bin/python -m unittest discover -s tests -p 'test_client_pack_26_3.py' -v
+# Untuk seluruh suite, dependency tes automation lama juga diperlukan.
+# Instal dependency saja TIDAK mengaktifkan panel/workflow:
+.venv/bin/pip install --only-binary=:all: --require-hashes -r requirements-automation.txt
+.venv/bin/python -m unittest discover -s tests
+```
+
+**48 regresi baru** mencakup perubahan material/missingno, palsu metadata-only, 80 sumber atlas lama, transformasi per leaf, unknown-loader rejection, preservasi semua aset, checksum, build ulang, output collision/tamper dan keselamatan input.
+
+**Belum ada tes Minecraft/GPU atau penerimaan semua komponen.** Enam shader armor/emote legacy tetap byte-identik tetapi tidak dipakai pipeline vanilla 26.3 yang diperiksa. Port shader itu belum selesai; sengaja tidak diaktifkan dengan rename berisiko ke `core/entity`. Warning particle/sound/artwork lama tetap terbuka. Lihat [panduan utama](../../reports/CLIENT-TEST1-26.3.md) sebelum mencoba.
+
+Tidak ada perubahan server, world, hosting atau request automation. Runtime/generator server baru baru dibutuhkan untuk integrasi/migrasi server berikutnya, **bukan untuk menghasilkan kandidat client ini**.

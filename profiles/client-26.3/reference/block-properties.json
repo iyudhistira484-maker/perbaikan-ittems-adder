@@ -1,0 +1,269 @@
+{
+  "version": "26.3",
+  "summary_commit": "d96c75fec200c4580dd75e033a76341521165461",
+  "blocks": {
+    "brown_mushroom_block": [
+      {
+        "down": [
+          "true",
+          "false"
+        ],
+        "east": [
+          "true",
+          "false"
+        ],
+        "north": [
+          "true",
+          "false"
+        ],
+        "south": [
+          "true",
+          "false"
+        ],
+        "up": [
+          "true",
+          "false"
+        ],
+        "west": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    ],
+    "chorus_plant": [
+      {
+        "down": [
+          "true",
+          "false"
+        ],
+        "east": [
+          "true",
+          "false"
+        ],
+        "north": [
+          "true",
+          "false"
+        ],
+        "south": [
+          "true",
+          "false"
+        ],
+        "up": [
+          "true",
+          "false"
+        ],
+        "west": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    ],
+    "fire": [
+      {
+        "age": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "east": [
+          "true",
+          "false"
+        ],
+        "north": [
+          "true",
+          "false"
+        ],
+        "south": [
+          "true",
+          "false"
+        ],
+        "up": [
+          "true",
+          "false"
+        ],
+        "west": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "age": "0",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    ],
+    "mushroom_stem": [
+      {
+        "down": [
+          "true",
+          "false"
+        ],
+        "east": [
+          "true",
+          "false"
+        ],
+        "north": [
+          "true",
+          "false"
+        ],
+        "south": [
+          "true",
+          "false"
+        ],
+        "up": [
+          "true",
+          "false"
+        ],
+        "west": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    ],
+    "note_block": [
+      {
+        "instrument": [
+          "harp",
+          "basedrum",
+          "snare",
+          "hat",
+          "bass",
+          "flute",
+          "bell",
+          "guitar",
+          "chime",
+          "xylophone",
+          "iron_xylophone",
+          "cow_bell",
+          "didgeridoo",
+          "bit",
+          "banjo",
+          "pling",
+          "trumpet",
+          "trumpet_exposed",
+          "trumpet_oxidized",
+          "trumpet_weathered",
+          "zombie",
+          "skeleton",
+          "creeper",
+          "dragon",
+          "wither_skeleton",
+          "piglin",
+          "custom_head"
+        ],
+        "note": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24"
+        ],
+        "powered": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "instrument": "harp",
+        "note": "0",
+        "powered": "false"
+      }
+    ],
+    "red_mushroom_block": [
+      {
+        "down": [
+          "true",
+          "false"
+        ],
+        "east": [
+          "true",
+          "false"
+        ],
+        "north": [
+          "true",
+          "false"
+        ],
+        "south": [
+          "true",
+          "false"
+        ],
+        "up": [
+          "true",
+          "false"
+        ],
+        "west": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    ]
+  }
+}

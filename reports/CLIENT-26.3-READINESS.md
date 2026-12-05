@@ -1,5 +1,7 @@
 # Upgrade 26.3 — runtime saat ini belum siap, pemasangan manual
 
+> **Klarifikasi setelah laporan ini: pemilik meminta ZIP pack client 26.3 dulu, bukan upgrade server sekarang.** [CLIENT TEST 1 sudah dibangun dari v2 untuk uji lokal](CLIENT-TEST1-26.3.md). Tidak memerlukan `generated.zip`/runtime server baru untuk membangunnya. Kebutuhan staging/generator di laporan historis berikut berlaku untuk **migrasi dan integrasi server penuh**, bukan prasyarat pack client mandiri. Status runtime/panel dalam laporan ini tetap tidak berubah.
+
 **Target tetap server dan client Java 26.3. Otomasi panel sudah dibatalkan oleh pemilik.** Tidak ada API key yang diperlukan untuk tahap ini, tidak ada workflow pemasangan, dan request recovery lama tetap disabled.
 
 ## Versi yang sekarang terkonfirmasi
