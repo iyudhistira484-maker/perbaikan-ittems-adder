@@ -33,7 +33,7 @@ CACHE = ROOT/'build/bedrock-conversion/producer-r406/deps'
 RESULT = 'COMPILED_R406_FACTORY_TARGET_PRODUCER_NOT_GLOBAL_BOOTSTRAP_TIMING_TRANSPORT_OR_FULL_PACK'
 MAX_INDEX = 24 * 1024 * 1024
 SOURCE_DIR = ROOT/'bridge/r406/src/main/java'
-TEST_DIR = ROOT/'tests/java/org/itemsadder/port/r406'
+TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/R406SelfTest.java'
 DISPLAY_SOURCE = ROOT/'bridge/display/src/main/java/org/itemsadder/port/display/DisplayPose.java'
 
 
@@ -187,7 +187,7 @@ def compile_library(work, modelengine=None, cache=CACHE, toolchain=runtime.CACHE
     runtime.write_new(generated_path, generated)
     vector_path = work/'graph-boundaries.tsv'; runtime.write_new(vector_path, vectors)
     own = sorted(SOURCE_DIR.rglob('*.java')) + [DISPLAY_SOURCE]
-    tests = sorted(TEST_DIR.rglob('*.java'))
+    tests = [TEST_FILE] if TEST_FILE.is_file() else []
     if len(own) != 8 or len(tests) != 1:
         raise ValueError('Unreviewed R4.0.6 source/test inventory')
     before = {p.relative_to(ROOT).as_posix(): digest(p.read_bytes()) for p in own+tests}

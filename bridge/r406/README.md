@@ -4,6 +4,8 @@
 
 [Pin input/dependensi/fakta parser](../../profiles/bedrock-geyser-full/r406-producer-references.json) · [Builder](../../tools/bedrock_r406_producer.py) · [Laporan build](../../reports/bedrock-r406-producer-stage.json) · [Receipt pengujian/preservasi](../../reports/bedrock-r406-producer-verification.json) · [Evidence](../../reports/bedrock-r406-producer-evidence.json.gz) · [Status full port](../../reports/BEDROCK-FULL-PREFLIGHT.md).
 
+The Geyser bridge now also compiles an **optional host-registerable R4.0.6 `AddModelEvent`/`RemoveModelEvent` observer** against the exact owner JAR. The events are cancellable pre-commit requests, not proof of committed state, and do not intercept a renderer factory or its parser callback. The adapter is exercised using the actual event classes (**6 JVM cases / 44 checks**) without starting Bukkit/ModelEngine/Geyser; it remains unbootstrapped and non-deployable. [Event contract and test boundary](../r406-geyser/README.md).
+
 ## Jalur yang sekarang diimplementasikan
 
 ```text
