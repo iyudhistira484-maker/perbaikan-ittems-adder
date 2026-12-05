@@ -1,6 +1,6 @@
 # Full Java → Bedrock port — data native, equipment dan runtime support
 
-**Target pemilik:** Bedrock **26.66**, melalui **Geyser-Spigot 2.12.1-SNAPSHOT**. Pilihan native-vs-Geyser/nomor client tidak perlu diulang. Perangkat/mode grafis serta commit/build JAR Geyser belum diberikan; itu tidak menghalangi build offline.
+**Target pemilik:** Bedrock **26.66**, melalui **Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**, dengan **ModelEngine R4.0.6**. Versi tepat, mode Geyser dan blueprint sudah diberikan—tidak perlu ditanyakan ulang. Awalan commit Geyser cocok dengan source yang sudah dipin. Hash/ABI binary aktual serta perangkat/mode grafis dan native acceptance belum diperiksa.
 
 **Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap ikon/equipment menambah **15 kandidat** pada 923 kandidat linker: **938 kandidat regular gabungan**, serta **4 rig worn armor pemain / 16 rute set-slot**. Ada **15 definisi registrasi API Geyser yang kini dikompilasi ke library pendukung**, bukan extension siap pakai atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** tetap pending, tanpa substitusi putih/fullbright/vanilla atau mesh sebagian. Runtime tint, warna GUI dyeable, native slot/camera/rig, registration/state dan integrasi lainnya belum lengkap. Output tidak boleh dipasang sebagai pack, diberi label full port, atau diganti ekstensi menjadi `.mcpack`.
 
@@ -12,9 +12,17 @@
 - [Laporan ikon/armor/API source](../../reports/bedrock-equipment-stage.json) · [Indeks delta equipment](../../reports/bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](../../reports/bedrock-equipment-verification.json)
 - [Provenance format/protokol](references.json) · [Body Geyser MIT + LICENSE](target-references.json.gz) · [Provenance animasi/controller](texture-references.json) · [Provenance material/display](binding-references.json) · [32 fingerprint/fakta ikon/armor/API](equipment-references.json)
 
-## Terbaru: ModelEngine 4 dan adaptor sampel dua rotasi
+## Terbaru: target R4.0.6 / b1318 dan qualifier binary read-only
 
-**ModelEngine 4.x sudah dikonfirmasi pemilik**, bukan lagi versi mayor yang perlu ditanyakan. Exact build/JAR dan binary Geyser tetap belum diketahui. [Konfirmasi](modelengine-runtime-target.json) · [Kontrak dokumentasi/classfile](modelengine4-api-contract.json) · [Implementasi dan cara audit JAR tanpa menjalankannya](../../bridge/display/README.md).
+[Observasi pemilik](runtime-observation.json) · [Konfirmasi ModelEngine](modelengine-runtime-target.json) · [Referensi dua bentuk API dan build Geyser](runtime-compatibility-references.json) · [Panduan qualifier](../../bridge/display/RUNTIME-QUALIFICATION.md) · [Laporan current intake](../../reports/bedrock-owner.runtime-qualification.json) · [Receipt tes](../../reports/bedrock-runtime-qualification-verification.json).
+
+Versi tepat kini diketahui. Pemeriksa baru membaca kedua kandidat API yang berbeda pada dokumentasi R4.0.4/R4.1.0, **tanpa menebak salah satunya adalah R4.0.6**, serta lima konstanta core Geyser untuk build 1318/commit penuh. Tidak menjalankan JAR/plugin, tidak meminta ulang versi/blueprint, dan tidak mengubah server. Binary aktual belum disediakan/diperiksa; kecocokan fixture bukan bukti runtime. **Tidak menambah coverage atau menghasilkan pack.** `target.json` tetap input historis yang dipin untuk rekonstruksi; observasi baru di atas adalah current runtime intake.
+
+**125 tes terpilih lulus / 248,069 detik / 0 skip/error/failure**, terdiri dari 32 qualifier baru + 35 probe lama + 37 target/geometri + 21 display. Ini bukan rerun seluruh suite. Source tools/references tidak berubah sepanjang run; rekonstruksi display eksplisit/offline tetap identik.
+
+## Milestone display: adaptor sampel dua rotasi
+
+[Kontrak dokumentasi/classfile R4.1.0 historis](modelengine4-api-contract.json) · [Implementasi sampel transformasi](../../bridge/display/README.md). Kontrak R4.1.0 tersebut **bukan** kontrak otomatis untuk ModelEngine R4.0.6.
 
 Tahap baru memasang hierarchy **`T * L * S * R * item-Y-180°`** pada **1.075 actor / 1.185 part**, memakai **16 properti** dan identifier terpisah dari ABI lama. Seluruh cube/UV/material TEST5 dipertahankan; 1.770 artifact lama byte-identik, termasuk 359 PNG, 558 frame, 1.124 model sumber dan graph 1.135 entri. **49 whole actor holds tetap sama.**
 
@@ -86,7 +94,7 @@ Exit **2** berarti data tahap berhasil dibangun, **bukan** full-pack PASS. Tidak
 
 - `gradle.properties` acuan berlabel `2.12.1-SNAPSHOT`.
 - `GameProtocol.java` secara eksplisit mendaftarkan **26.66**, memakai `Bedrock_v2225`.
-- Label SNAPSHOT tidak mengidentifikasi commit JAR terpasang. Tidak ada koneksi/login client.
+- Label SNAPSHOT sendiri tidak mengidentifikasi commit JAR terpasang. Laporan pemilik terbaru **b1318 / git-master-dad26db** sudah memberi nomor build/prefix yang cocok dengan source pin; hash/ABI binary dan native acceptance tetap belum diperiksa. Tidak ada koneksi/login client.
 - Format geometri acuan **1.21.0** mendukung per-face UV rotation. Manifest contoh Bedrock memakai `min_engine_version: [1,26,60]`; UI client 26.66 bukan alasan membuat `[26,66,0]`.
 - Body dokumentasi/shader Mojang yang ditinjau untuk tahap ini tidak divendor; manifest menyimpan identitas dan fakta format. Referensi konvensi Blockbench ditinjau, bukan implementasi GPL yang disalin.
 - Referensi Java `SpriteContents`/`AnimationMetadataSection` dipakai ulang dari bundle Java yang sudah dipin. Shader Java 26.3 yang ditinjau **mencampur RGBA**, termasuk alpha, dengan bobot float32 yang dikuantisasi ke 1/1000. Bukan algoritma lama RGB-only yang membekukan alpha.

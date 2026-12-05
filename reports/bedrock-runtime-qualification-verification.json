@@ -1,0 +1,138 @@
+{
+  "current_runtime": {
+    "bedrock_client": "26.66",
+    "geyser": "2.12.1-b1318",
+    "geyser_commit_abbreviation": "dad26db",
+    "modelengine": "R4.0.6",
+    "reference_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "source_of_identity": "normalized owner console fields, not binary inspection"
+  },
+  "evidence": {
+    "bytes": 11963,
+    "file": "reports/bedrock-runtime-qualification-evidence.json.gz",
+    "files": 8,
+    "sha256": "3d3eccddb57e42ce12db23baafc079762374bd3ea2de5bc41dbd0add99cad5c6",
+    "uncompressed_bytes": 47944
+  },
+  "independent_audit": {
+    "actual_plugin_files_inspected": 0,
+    "automatic_installation_enabled": false,
+    "base_commit": "bee505f9ea6b45b62835b3b0164e49455f7e0664",
+    "final_display_archive_unchanged": true,
+    "full_conversion_complete": false,
+    "historical_target_and_receipts_preserved": true,
+    "intentional_non_markdown_update": [
+      "profiles/bedrock-geyser-full/modelengine-runtime-target.json"
+    ],
+    "legacy_documented_classes": 8,
+    "legacy_javadoc_files_verified": 12,
+    "legacy_selected_declarations_present": 25,
+    "native_client_tested": false,
+    "observation_cli_exit_code": 2,
+    "original_geyser_source_files_verified": 6,
+    "owner_commit_prefix_matches_pin": true,
+    "protected_preexisting_non_markdown_files_unchanged": 4352,
+    "schema": 1,
+    "scope": "independent raw JSON/Gzip/Git/doc source and preservation audit; no converter/probe imports, server or actual plugin inspection",
+    "seconds": 0.561,
+    "selected_tests_passed": 125,
+    "server_modified": false,
+    "test_source_fingerprints_verified": 12
+  },
+  "intentional_current_target_update": {
+    "current_sha256": "a1fd1092f57dd7621bfc2e8f6616fd6badd7f4193dab7b04aa874c55de088e0d",
+    "file": "profiles/bedrock-geyser-full/modelengine-runtime-target.json",
+    "previous_sha256": "cd88eb8a2b04670b5dd00ef46f8c713c479953cb0f5170c6ab37fd189f9e5581",
+    "reason": "owner now provided exact R4.0.6 and b1318 identities; historical data-build target and receipts are not rewritten"
+  },
+  "limits": {
+    "actual_plugin_files_inspected": 0,
+    "binary_authenticity_proven": false,
+    "full_conversion_complete": false,
+    "full_repository_suite_rerun": false,
+    "geyser_spawn_transport_implemented": false,
+    "mcpack_created": false,
+    "modelengine_producer_implemented": false,
+    "modelengine_r4_0_6_abi_established": false,
+    "native_client_tested": false,
+    "new_item_coverage": 0,
+    "registered_item_or_entity_instances": 0,
+    "server_modified": false
+  },
+  "observation_command": {
+    "command": [
+      ".venv/bin/python",
+      "tools/qualify_bedrock_runtime.py",
+      "--output",
+      "reports/bedrock-owner.runtime-qualification.json"
+    ],
+    "exit_code": 2,
+    "native_client_tested": false,
+    "report": {
+      "bytes": 4698,
+      "file": "reports/bedrock-owner.runtime-qualification.json",
+      "sha256": "33283ce2e4b9983fefe6ca747ba71323f2eea74df2b1e1033ea5b7c8a1d81763"
+    },
+    "schema": 1,
+    "scope": "owner console observation and pinned source alignment; no actual plugin supplied",
+    "seconds": 0.114,
+    "server_modified": false,
+    "stdout_matches_report": true
+  },
+  "preserved_coverage": {
+    "actor_definitions": 1075,
+    "regular_contexts_pending": 1270,
+    "regular_item_candidates": 938,
+    "special_occurrences_pending": 23,
+    "whole_actor_holds": 49
+  },
+  "previous_published_commit": "bee505f9ea6b45b62835b3b0164e49455f7e0664",
+  "result": "EXACT_OWNER_RUNTIME_OBSERVATION_AND_READ_ONLY_QUALIFIER_TESTED_NOT_RUNTIME_OR_FULL_PACK",
+  "runtime_observation_report": {
+    "bytes": 4698,
+    "file": "reports/bedrock-owner.runtime-qualification.json",
+    "sha256": "33283ce2e4b9983fefe6ca747ba71323f2eea74df2b1e1033ea5b7c8a1d81763"
+  },
+  "schema": 1,
+  "tests": {
+    "errors": 0,
+    "expected_failures": 0,
+    "failures": 0,
+    "log": {
+      "bytes": 22918,
+      "file": "qualification-tests-v1.log",
+      "sha256": "447120da74767ed569f7444de7c9226bb9f8861a2bb2b45cbe9109d8c451a77e"
+    },
+    "modules": {
+      "test_audit_bedrock_runtime_jars": 35,
+      "test_bedrock_display_transforms": 21,
+      "test_bedrock_geometry": 37,
+      "test_qualify_bedrock_runtime": 32
+    },
+    "native_client_tested": false,
+    "real_plugin_files_supplied_or_executed": false,
+    "schema": 1,
+    "scope": "selected exact-target qualifier, legacy probe, target/geometry and complete display regressions; not a full repository suite",
+    "seconds": 248.069,
+    "server_modified": false,
+    "skipped": 0,
+    "source_sha256": {
+      "profiles/bedrock-geyser-full/modelengine-runtime-target.json": "a1fd1092f57dd7621bfc2e8f6616fd6badd7f4193dab7b04aa874c55de088e0d",
+      "profiles/bedrock-geyser-full/runtime-compatibility-references.json": "3e3613dc74418e86173512edfc0f6e09ab6274b820bff49c7cf84828140f18cb",
+      "profiles/bedrock-geyser-full/runtime-observation.json": "923751ff46aa5b311a7d7ad83c6f4a0cef8c5b33536f95e8a0b1c2cb1cfcdc4d",
+      "profiles/bedrock-geyser-full/runtime-qualification-sources.json.gz": "6e626ab19c170bc0f580b41f17ff3db1025f1a5a31c3829f9e38c8d2be3bdf7d",
+      "tests/test_audit_bedrock_runtime_jars.py": "c3fe63eaa97c05b7d6b91d1c07682e77c361579a24ed09d7688a6d002e4dc748",
+      "tests/test_bedrock_display_transforms.py": "158c786672ccbcf447c06ef3fb583846e5cafd2c9bd181a52790257c71782518",
+      "tests/test_bedrock_geometry.py": "c6564b17518bd619c849442d127f4f8e120cc9b401c25d5a64b0640a0f9cc4f6",
+      "tests/test_qualify_bedrock_runtime.py": "afaa54058f7f6df589bd0f5a2cbba96dd0ae4a65a96ce9560e77cf15de54ce3b",
+      "tools/audit_bedrock_runtime_jars.py": "3159cae5138e492a267c3deee7da269e56978ec3be2805c9d4e9f0cf4eeef55d",
+      "tools/bedrock_display_transforms.py": "e9af698312ebcad679923e44433b89d80e1a93d85abd59237e4c01166687e72e",
+      "tools/bedrock_target.py": "415691b85c29e946dc2deafe1f7cdb8a5f4df3d02de4c3e3c6b31f83c148471e",
+      "tools/qualify_bedrock_runtime.py": "8d9f72f8dd70a2681bc3032952c895502d9ebb425adea723fa1d3b7c5843a23d"
+    },
+    "sources_unchanged_during_tests": true,
+    "successful": true,
+    "tests_run": 125,
+    "unexpected_successes": 0
+  }
+}

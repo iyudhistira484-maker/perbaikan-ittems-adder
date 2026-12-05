@@ -1,10 +1,10 @@
 # Perbaikan dan migrasi ItemsAdder
 
-## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
+## Permintaan terbaru: full port Bedrock 26.66 / Geyser-Spigot 2.12.1-b1318
 
 **[Status port dan batas pembuktian](reports/BEDROCK-FULL-PREFLIGHT.md)** · [Build offline data/runtime](profiles/bedrock-geyser-full/README.md) · [Verifikasi target](reports/bedrock-target-verification.json) · [Hasil geometri](reports/bedrock-geometry-stage.json) · [Hasil texture/frame](reports/bedrock-texture-stage.json) · [Hasil linker attachable](reports/bedrock-attachable-stage.json) · [Hasil ikon/armor/API source](reports/bedrock-equipment-stage.json) · [Receipt equipment: 828 tes](reports/bedrock-equipment-verification.json) · [Sumber ModelEngine baru: 312 blueprint](profiles/bedrock-geyser-full/README.md#sumber-modelengine-baru-dari-main-permintaan-blueprint-sudah-terpenuhi).
 
-Nomor client/plugin sudah diterima. **26.66 terdaftar pada source Geyser acuan berlabel 2.12.1-SNAPSHOT**; ini belum memverifikasi commit JAR terpasang. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
+Nomor tepat sudah diterima: **ModelEngine R4.0.6 / Geyser 2.12.1-b1318 (`git-master-dad26db`)**. Prefix Geyser cocok dengan source pin yang mendaftarkan **Bedrock 26.66**; source Gradle tetap berlabel `2.12.1-SNAPSHOT`. Hash/ABI binary aktual belum diperiksa. **[Observasi dan qualifier target tepat](bridge/display/RUNTIME-QUALIFICATION.md)** menggantikan field unknown-build untuk intake sekarang, tanpa menulis ulang receipt historis. Label Java 26.3 pada Geyser bukan bukti upgrade Paper/JVM. Geometri: **2.118 definisi authored / 2.832 part / 66.682 face** diperiksa numeric round-trip, tanpa meratakan model multi-texture atau membuang rotasi UV/tint intent.
 
 Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang terdaftar. **2.656 PNG asli disalin byte-identik**, termasuk 21 HUD 16-bit; **1.375 slot frame animasi** dipertahankan, dengan **148 frame interpolasi RGBA turunan** menurut model mip-0 CPU Java 26.3, tanpa resize/repaint.
 
@@ -16,9 +16,15 @@ Tahap texture menyelesaikan binding **1.405 sprite geometri** ke PNG sumber yang
 
 **Pada milestone equipment, 828 tes repository lulus**: 639 regresi lama + 37 target/geometri + 57 texture + 44 linker + **51 ikon/armor/API source**. Audit terpisah memeriksa **8.140 file**, membandingkan seluruh 8.055 artifact lama byte-identik, serta mengecek ekstrusi dan **17.770 evaluasi batas registrasi**—bukan uji visual/GPU Bedrock. Pack Java di bawah tetap utuh; Evo2 tidak dialias dan otomasi tetap nonaktif.
 
-### Terbaru: ModelEngine 4, pemeriksaan JAR dan adaptor dua rotasi
+### Terbaru: qualifier ModelEngine R4.0.6 / Geyser b1318
 
-Pemilik sudah mengonfirmasi **ModelEngine 4.x**; exact build/JAR belum diketahui. Pemeriksa baru membaca metadata/classfile **tanpa menjalankan plugin atau mengubah server**. Dokumentasi resmi berlabel R4.1.0 dipin sebagai referensi, bukan dianggap versi terpasang.
+Pemeriksa baru membandingkan **dua** bentuk API dokumentasi (nested bone lama versus `DisplayBone/BoneData` baru), mewajibkan versi metadata ModelEngine **R4.0.6**, dan memeriksa **lima konstanta core Geyser** untuk build/commit yang dilaporkan. Dua bentuk API sama-sama cocok atau tidak cocok tidak dipilih otomatis. JAR tidak dieksekusi/dimuat, server tidak diubah. **Binary aktual belum diperiksa**; dokumentasi R4.0.4/R4.1.0 bukan bukti ABI R4.0.6.
+
+**125 tes terpilih lulus / 248,069 detik / 0 skip/error/failure**: 32 qualifier baru dan 93 regresi probe/target/geometri/display. Bukan rerun full suite. [Detail/cara pemeriksaan privat](bridge/display/RUNTIME-QUALIFICATION.md) · [Laporan versi/source terbaru](reports/bedrock-owner.runtime-qualification.json) · [Receipt tes/preservasi](reports/bedrock-runtime-qualification-verification.json). Tidak ada perubahan coverage atau `.mcpack` pada langkah ini; hasil internal tidak diserahkan sebagai full pack.
+
+### Milestone display: adaptor dua rotasi
+
+Pemeriksa historis pada milestone ini memakai dokumentasi resmi **R4.1.0**, bukan semua ModelEngine 4.x. Versi pemilik kini sudah diketahui R4.0.6; gunakan qualifier terbaru di atas untuk pemeriksaan binary.
 
 **Adaptor sampel dua quaternion kini dibangun untuk 1.075 actor / 1.185 material parts**, mempertahankan urutan **translation → left rotation → signed scale → right rotation → item-display Y 180°**. Geometri/UV TEST5 tidak diganti; **1.770 artifact sebelumnya byte-identik**, termasuk 359 PNG, 558 frame dan graph 1.135 entri. ABI baru 16 properti memakai identifier terpisah, tanpa menimpa ABI lama atau membuat registrasi aktif.
 

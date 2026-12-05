@@ -1,16 +1,26 @@
-# Full port Bedrock — target 26.66 / Geyser-Spigot 2.12.1-SNAPSHOT
+# Full port Bedrock — target 26.66 / Geyser-Spigot 2.12.1-b1318 / ModelEngine R4.0.6
 
 ## Status terbaru
 
-**Nomor versi sudah diterima.** Pemilik melaporkan output `version geyser-spigot`: **Geyser-Spigot 2.12.1-SNAPSHOT**, serta client **Bedrock 26.66**. Target bukan lagi sekadar “26.x belum diketahui”. Tidak ada permintaan akses panel, token, install atau upgrade server.
+**Nomor tepat sudah diterima.** Bukti terbaru pemilik: **ModelEngine R4.0.6 / Ticxo** dan **Geyser 2.12.1-b1318 (`git-master-dad26db`)**, label protokol Java **26.3**, Bedrock **26.40–26.66**, `No updates available.` Target client tetap **Bedrock 26.66**. Awalan commit cocok dengan source pin, bukan autentikasi hash binary. Label Java Geyser tidak membuktikan upgrade Paper/JVM. **Tidak perlu meminta ulang perintah versi atau blueprint.** Tidak ada permintaan panel/token/instalasi/upgrade server.
 
 **Full conversion belum selesai. Belum ada `.mcpack` atau mapping Geyser siap pakai.** Tahap baru menambahkan **15 kandidat generated-item dengan ikon asli** pada 923 kandidat linker sebelumnya: **938 kandidat regular gabungan**. Ada pula **4 rig worn armor pemain / 16 rute set-slot** dan **15 definisi registrasi API Geyser yang kini dikompilasi dalam library pendukung**, belum bootstrap/plugin installable atau registrasi aktif. **1.270 konteks regular + 23 occurrence special** masih pending. Semua output tetap bahan integrasi internal, bukan full pack siap pasang; tidak ada substitusi putih/fullbright/vanilla atau pemotongan model untuk menyembunyikan bagian yang belum ditangani.
 
 [Target/profile](../profiles/bedrock-geyser-full/target.json) · [Verifikasi kompatibilitas source](bedrock-target-verification.json) · [Laporan geometri](bedrock-geometry-stage.json) · [Indeks model](bedrock-geometry-model-index.json.gz) · [Laporan texture/controller](bedrock-texture-stage.json) · [Indeks texture/binding](bedrock-texture-index.json.gz) · [Laporan linker sebelumnya](bedrock-attachable-stage.json) · [Indeks dasar konteks/link/pending](bedrock-attachable-index.json.gz) · [Laporan ikon/armor/API source](bedrock-equipment-stage.json) · [Indeks delta equipment](bedrock-equipment-index.json.gz) · [Receipt equipment: 828 tes](bedrock-equipment-verification.json) · [Build ulang offline](../profiles/bedrock-geyser-full/README.md).
 
-## Terbaru: ModelEngine 4 dan sampel transformasi dua quaternion
+## Terbaru: qualifier R4.0.6 / b1318 tanpa menebak ABI
 
-**Pemilik sudah mengonfirmasi ModelEngine 4.x.** Exact build/JAR ModelEngine dan commit binary Geyser belum terverifikasi. [Pemeriksa JAR read-only](../tools/audit_bedrock_runtime_jars.py) kini tersedia: metadata/signature/class-vs-interface diperiksa tanpa memuat/menjalankan plugin, ekstraksi atau akses server. Dokumentasi resmi R4.1.0 bukan identitas versi pemilik.
+[Observasi yang dinormalisasi](../profiles/bedrock-geyser-full/runtime-observation.json) · [Laporan offline](bedrock-owner.runtime-qualification.json) · [Panduan](../bridge/display/RUNTIME-QUALIFICATION.md) · [Referensi](../profiles/bedrock-geyser-full/runtime-compatibility-references.json) · [Receipt tes](bedrock-runtime-qualification-verification.json).
+
+Pemeriksa baru memilih kandidat **berdasarkan classfile yang benar-benar diberikan**, bukan nomor mayor/minor: dokumentasi R4.0.4 memakai `DisplayRenderer.Bone`/satu item tracker; R4.1.0 memakai `DisplayBone`/beberapa `BoneData`, dengan parser/full-update API berbeda. Tidak ada yang otomatis dianggap ABI R4.0.6. Hash/ABI JAR pemilik **belum** diperiksa; tidak ada plugin dijalankan atau registry/queue server disentuh.
+
+Untuk Geyser, qualifier memeriksa API dan lima `BuildData` constants termasuk build **1318** dan commit penuh; label SNAPSHOT saja tidak cukup. Exit 0 hanya jika **dua** file cocok sebagai kandidat review, bukan full-port PASS. Tanpa file hanya observasi/source alignment, exit 2. Receipt terdahulu dan `target.json` tetap historis/pinned agar rekonstruksi deterministik tidak berubah. **Tidak ada coverage baru, registrasi aktif atau `.mcpack`.**
+
+**125 tes terpilih lulus / 248,069 detik / 0 skip/error/failure**: 32 qualifier baru, 35 probe historis, 37 target/geometri, dan 21 display. Dua tes qualifier membaca classfile hasil kompilasi template Geyser asli; fixture lain hanya header, bukan plugin. Regresi display mencakup rekonstruksi eksplisit/offline byte-identik. Seluruh suite repository tidak dijalankan ulang pada langkah ini.
+
+## Milestone display: sampel transformasi dua quaternion
+
+Probe JAR pada milestone historis berikut memakai **referensi R4.1.0**, bukan kontrak universal ModelEngine 4.x. [Qualifier terbaru](../tools/qualify_bedrock_runtime.py) di atas memperhitungkan target R4.0.6 yang kini dilaporkan.
 
 [Implementasi/batasan/reproduksi](../bridge/display/README.md) · [Laporan](bedrock-display-stage.json) · [Indeks](bedrock-display-index.json.gz) · [Receipt 56 tes](bedrock-display-verification.json) · [Evidence](bedrock-display-evidence.json.gz).
 
@@ -108,7 +118,7 @@ Source acuan Geyser commit `dad26db885a0a5ef53f244a4e1b635b5f275d7a2`:
 - Secara eksplisit mendaftarkan **26.66** pada `GameProtocol.java`, kelas codec `Bedrock_v2225`.
 - Kedua body dipin dan diverifikasi berdasarkan Git blob/SHA256. [Provenance dan referensi lain](../profiles/bedrock-geyser-full/references.json).
 
-Ini membuktikan kecocokan **source acuan**, bukan bahwa JAR pemilik identik. Label SNAPSHOT bisa dipakai banyak build; commit/build/hash JAR terpasang belum diketahui. Tidak ada login Bedrock, pemuatan mapping atau pengujian protokol ke server pemilik. Detail perangkat/grafis belum ada, tetapi tidak dijadikan alasan menghentikan tahap geometri offline ini.
+Ini membuktikan kecocokan **source acuan**, bukan bahwa JAR pemilik identik. Label SNAPSHOT sendiri bisa dipakai banyak build; **laporan terbaru pemilik kini menyebut b1318 / git-master-dad26db**, yang cocok dengan prefix pin. Hash/ABI JAR aktual belum diperiksa. Tidak ada login Bedrock, pemuatan mapping atau pengujian protokol ke server pemilik. Detail perangkat/grafis belum ada, tetapi tidak dijadikan alasan menghentikan build offline. `target.json` dan receipt lama tetap input historis; observasi/qualifier terbaru di atas menggantikan unknown-build untuk intake sekarang.
 
 ## Source Java tetap sama
 

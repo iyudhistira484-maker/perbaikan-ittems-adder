@@ -1,6 +1,6 @@
 # ModelEngine 4: pemeriksaan binary dan adaptor sampel dua rotasi
 
-**Tahap integrasi internal, bukan `.mcpack` atau plugin siap dipasang.** Pemilik sudah mengonfirmasi **ModelEngine 4.x**. Exact build/JAR ModelEngine dan commit binary Geyser-Spigot masih belum terverifikasi; tidak perlu meminta ulang versi mayor atau blueprint.
+**Tahap integrasi internal, bukan `.mcpack` atau plugin siap dipasang.** Pemilik kini sudah melaporkan **ModelEngine R4.0.6** dan **Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**. Awalan commit sesuai source pin; hash/ABI binary aktual belum diperiksa. Tidak perlu meminta ulang perintah versi atau blueprint. **[Qualifier baru untuk target tepat ini](RUNTIME-QUALIFICATION.md)** memisahkan kandidat API lama dan baru; probe R4.1.0 di milestone historis bawah bukan kontrak universal 4.x.
 
 [Status full port](../../reports/BEDROCK-FULL-PREFLIGHT.md) · [Laporan build](../../reports/bedrock-display-stage.json) · [Indeks](../../reports/bedrock-display-index.json.gz) · [Receipt](../../reports/bedrock-display-verification.json) · [Evidence](../../reports/bedrock-display-evidence.json.gz) · [Pin/kontrak](../../profiles/bedrock-geyser-full/display-references.json) · [Third-party notices](THIRD-PARTY.md).
 
@@ -72,13 +72,13 @@ Internal archive **7.392.693 byte**, SHA256 `75413196c8e062894cea357183bcf8b587a
 .venv/bin/python -m unittest discover -s tests -p test_bedrock_display_transforms.py -v
 ```
 
-Untuk memeriksa salinan JAR **secara lokal tanpa menjalankannya**, setelah exact binaries tersedia:
+Untuk target pemilik **R4.0.6 / b1318**, gunakan qualifier baru, bukan menganggap kontrak R4.1.0 di probe historis sebagai semua 4.x:
 
 ```sh
-.venv/bin/python tools/audit_bedrock_runtime_jars.py \
+.venv/bin/python tools/qualify_bedrock_runtime.py \
   --modelengine /path/to/ModelEngine.jar \
   --geyser /path/to/Geyser-Spigot.jar \
-  --output build/bedrock-review/server.runtime-jars-audit.json
+  --output build/bedrock-review/server.runtime-qualification.json
 ```
 
-Exit `0` hanya berarti semua file yang diberikan cocok sebagai **kandidat peninjauan binary lanjutan**; tidak membuktikan kedua plugin sudah diberikan, terpasang, kompatibel runtime atau full port selesai. Exit `2` berarti shape/metadata belum cocok, `1` berarti input/audit ditolak. Lihat `both_plugins_supplied` dan setiap limitation, bukan exit code saja. Bila perlu dibagikan, cukup laporannya—**jangan menaruh JAR plugin berlisensi atau kredensial ke repository publik**. Perintah contoh ini belum dijalankan terhadap plugin pemilik.
+Exit `0` qualifier baru mewajibkan **kedua** file cocok sebagai kandidat review binary, tetapi tetap tidak membuktikan file terpasang, semantics/native runtime atau full port selesai. Exit `2` mencakup observasi tanpa JAR, satu file saja atau metadata/shape/build belum cocok; `1` input ditolak. [Detail pemeriksaan dua layout, konstanta build dan privasi](RUNTIME-QUALIFICATION.md). Probe lama tetap tersedia untuk reproduksi referensi historis; exit `0` tool lama tidak mewajibkan kedua file. **Jangan menaruh JAR plugin berlisensi atau kredensial ke repository publik**; cukup bagikan laporan pemeriksaan lokal. Contoh di atas belum dijalankan terhadap binary pemilik.

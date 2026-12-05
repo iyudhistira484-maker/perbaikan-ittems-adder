@@ -62,7 +62,7 @@ Producer untuk build ModelEngine/Geyser yang benar masih harus menyediakan:
 - lifecycle, despawn, disconnect, multi-model, head/manual/blend/phase, dan penggantian item-model. Pergantian mesh bukan hanya update `PoseFrame` pada route lama;
 - bootstrap registration dan validasi native. Tidak ada polling nama entity, reflection ke build plugin yang tidak diketahui, pemilihan model pertama atau channel payload fiktif.
 
-**Mayor ModelEngine 4.x sudah dikonfirmasi pemilik.** Exact version/build ModelEngine terpasang dan identitas binary Geyser masih belum diberikan. Seluruh blueprint/texture sudah ada; **tidak perlu meminta ulang asset atau versi mayor tersebut**. Data build native dapat dibuat offline; [probe JAR read-only](../display/README.md#reproduksi) membantu pemeriksaan binary tanpa menjalankannya, tetapi memilih adapter plugin live yang tepat tidak boleh berdasarkan asumsi.
+**Pemilik kini melaporkan ModelEngine R4.0.6 dan Geyser-Spigot 2.12.1-b1318 (`git-master-dad26db`)**; awalan commit cocok dengan source pin. Versi bukan lagi unknown, tetapi hash/ABI binary aktual belum diperiksa. Seluruh blueprint/texture sudah ada; **tidak perlu meminta ulang asset atau perintah versi**. Data build native dapat dibuat offline; [qualifier target tepat, read-only](../display/RUNTIME-QUALIFICATION.md) membedakan kandidat API legacy/modern tanpa menganggap dokumentasi R4.1.0 sebagai API R4.0.6.
 
 ## Reproduksi offline
 

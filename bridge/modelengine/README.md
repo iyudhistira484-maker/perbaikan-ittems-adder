@@ -63,7 +63,7 @@ The producer must supply final **native actor-local** values: position in geomet
 
 ### Explicitly missing integration
 
-- Actual installed ModelEngine version/build and a compatible authoritative producer of final per-bone transforms, color, visibility, animation blend/phase/head state and utility-bone behavior.
+- Actual R4.0.6 binary API shape and a compatible authoritative producer of final per-bone transforms, color, visibility, animation blend/phase/head state and utility-bone behavior. **The owner has now reported ModelEngine R4.0.6 and Geyser 2.12.1-b1318 / git-master-dad26db; do not request the version commands again.** The commit prefix matches the reference. See the [exact-target read-only qualifier](../display/RUNTIME-QUALIFICATION.md); version output does not establish the binary ABI or runtime acceptance.
 - Verified live TEST5 actor catalog, source-piece/rig/UV/material mapping and client acceptance. The newer actor builder supplies TEST5 renderer/catalog **data**, not a working backend. The 312 blueprint rigs are not silently routed into this 13-property independent-actor layout.
 - Lifecycle/spawn/disconnect/despawn wiring; a producer must announce routes **before** spawn and close them when tracking ends. Closing a route stops updates; it does not despawn a Java entity or retroactively change a spawned definition.
 - Registration bootstrap, remaining custom items/states and full resource pack.
