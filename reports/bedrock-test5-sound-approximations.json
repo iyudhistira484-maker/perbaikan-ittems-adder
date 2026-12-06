@@ -3,8 +3,8 @@
   "user_approved_approximations": true,
   "original_source_audio_found": false,
   "source_pack_sha256_before": "a990f8453069fb3b3e9b247b178527317c94367c31701732b4ec9ac3aab7a6f6",
-  "output_pack_sha256": "747eec6bd100c5a4a9f19e0c4d139d43cbac1d9d20125d504f30a871f0685305",
-  "output_pack_bytes": 47386045,
+  "output_pack_sha256": "ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0",
+  "output_pack_bytes": 47386046,
   "choices": [
     {
       "missing_name": "sounds/doombringer_axe/samus/doombringer_axe/ror",
@@ -64,5 +64,10 @@
     "empty_sound_events": 0,
     "unresolved_sound_references": 0
   },
-  "warning": "The four replacement clips are explicit approximations from other TEST5 pack audio; they are not recovered original assets. Actual playback was not tested in Bedrock/Geyser."
+  "warning": "The four replacement clips are explicit approximations from other TEST5 pack audio; they are not recovered original assets. Actual playback was not tested in Bedrock/Geyser.",
+  "resource_pack_manifest_version": [
+    1,
+    58,
+    65
+  ]
 }

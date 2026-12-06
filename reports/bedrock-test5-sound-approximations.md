@@ -13,6 +13,8 @@ All 12 aliases for these four events now reference the selected clips. Static ch
 
 Updated pack: `deliverables/ItemsAdder-TEST5-26.3.mcpack`
 
-SHA-256: `747eec6bd100c5a4a9f19e0c4d139d43cbac1d9d20125d504f30a871f0685305`
+SHA-256: `ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0`
+
+Manifest version bumped to `[1, 58, 65]` so Bedrock clients can recognize the updated pack.
 
 The machine-readable per-event and per-clip hash audit is `reports/bedrock-test5-sound-approximations.json`.
