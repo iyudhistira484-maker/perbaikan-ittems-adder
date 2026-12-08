@@ -1,0 +1,274 @@
+{
+  "extension": {
+    "bytes": 231983,
+    "class_count": 69,
+    "compile": {
+      "extension_class_count": 5,
+      "extension_compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "extension_source_hashes": {
+        "bridge/r406-geyser-extension/src/main/java/org/itemsadder/port/r406/geyser/extension/Test5ProbeExtension.java": "e7f165d91ca397c3617c32d48ba21c2b9d8fc1592b15e30b88bd963667ec41c1",
+        "bridge/r406-geyser-extension/src/main/resources/extension.yml": "232618295e5eee190840228fb6e81f37d8439867b8b362f3f2ee093337a55cc3"
+      },
+      "geyser_api_compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "geyser_api_reference_classes": 404,
+      "geyser_api_source_files": 277,
+      "host_api_classes_packaged": false,
+      "installed_geyser_binary_used": false,
+      "owner_or_modelengine_classes_packaged": false,
+      "project_class_release": 17,
+      "project_support_class_count": 64
+    },
+    "embedded_contract": {
+      "actor": {
+        "context_id": "8afbbeee9a77f19a312ba7e02617c744",
+        "count": 1,
+        "default_rgb": 10511680,
+        "identifier": "ia_port:me4_8afbbeee9a77f19a312ba7e02617c744",
+        "source_model": "modelengine:chest_aqua/button",
+        "source_model_sha256": "ddfa925e11c0a3493db657e9649d9ad268be2c3df746e8928721c56f492614ae"
+      },
+      "carrier": {
+        "ModelEngine_instance_producer": false,
+        "automatic_java_item_display_translation": false,
+        "created_only_after_operator_probe_command": true,
+        "frame_source": "synthetic single-bone test frames; no live ModelEngine renderer",
+        "java_type": "minecraft:armor_stand",
+        "movement_yaw_and_single_bone_pose_probe": true,
+        "per_viewer_session_disconnect_and_world_change_lifecycle": true,
+        "predeclared_route_consumed_by_server_spawn_event": true,
+        "real_bukkit_entity_and_pre_spawn_route": true
+      },
+      "extension_id": "ia-port-test5-probe",
+      "extension_name": "ItemsAdder-TEST-Runtime-Probe",
+      "extension_version": "0.2.1",
+      "gates": {
+        "bedrock_client_tested": false,
+        "bukkit_carrier_lifecycle_bootstrapped_in_probe_extension": true,
+        "full_conversion_complete": false,
+        "full_test5_pack": false,
+        "installed_geyser_binary_tested": false,
+        "itemsadder_model_factory_wired": false,
+        "java_item_display_translator_added": false,
+        "modelengine_runtime_connected": false,
+        "per_viewer_session_and_world_lifecycle_bootstrapped_in_probe_extension": true,
+        "server_modified_by_build": false,
+        "synthetic_carrier_frame_not_live_modelengine": true
+      },
+      "geyser_source_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "minimum_api": "2.11.0",
+      "pack": {
+        "bytes": 4301,
+        "entries": {
+          "animations/ia_port/displays/pose.animation.json": {
+            "bytes": 1440,
+            "sha256": "04a695d4c7e358f0d76a54448edae33cb0c27873ad814bd6593ba177a2af47b6"
+          },
+          "entity/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.entity.json": {
+            "bytes": 798,
+            "sha256": "1ecfc25d7e51edeb3596a223d343b0b0af20594952d14b603cb953f01e9b659f"
+          },
+          "manifest.json": {
+            "bytes": 625,
+            "sha256": "206469831dd09c15bbfdaae082c378e43ae617b8dbc7f3ea0e51c01845eceb0a"
+          },
+          "materials/ia_actor.material": {
+            "bytes": 252,
+            "sha256": "29a3999fffc3860456c140d23a26a6488790c76b7634ba34baf006f84aea0403"
+          },
+          "models/entity/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.geo.json": {
+            "bytes": 4163,
+            "sha256": "285f6aa0cdd70dbea66cca0764c35c1be8a4e1639aac8535e11859b98624c8f9"
+          },
+          "render_controllers/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.json": {
+            "bytes": 558,
+            "sha256": "47613f5a1665dd6308ab3c589ef12ae2ae31ed2b5f9f98fe3a907f9c4458a403"
+          },
+          "textures/ia_port/source/73a07dcf91cf25a178c5c7d5a520d9a8.png": {
+            "bytes": 1168,
+            "sha256": "7a9ac747ed765a8bcebaa940d850dde507f8dd61efd2b11e9130af9f0a6822f9"
+          }
+        },
+        "entry_count": 7,
+        "file": "ItemsAdder-TEST5-26.3-carrier-display-probe-v0.2.1.mcpack",
+        "manifest_min_engine_version": [
+          1,
+          21,
+          0
+        ],
+        "module_uuid": "d5ca7024-166c-57d4-bdd8-e98158f14612",
+        "scope": "One TEST5 source actor (modelengine:chest_aqua/button) and its original generated resources only; not a full pack.",
+        "sha256": "826e7aaeb6e036374e29fd94a243ad63cc11479f36c8a4b3ae576a091f890a3f",
+        "uuid": "a44ab00e-6d05-593b-b78b-2ff41398af0c"
+      },
+      "result": "BUILT_TEST5_SINGLE_ACTOR_GEYSER_RUNTIME_PROBE_NOT_FULL_PORT",
+      "schema": 1
+    },
+    "extension_id": "ia-port-test5-probe",
+    "extension_name": "ItemsAdder-TEST-Runtime-Probe",
+    "file": "ItemsAdder-TEST5-26.3-carrier-probe-v0.2.1-geyser-probe-extension.jar",
+    "sha256": "42152b1808a34558a4f662ca930c78b2d51dd7fc2fdae54abe679a3c4897ed85",
+    "version": "0.2.1"
+  },
+  "input": {
+    "bytes": 20467595,
+    "file": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81"
+  },
+  "pack": {
+    "bytes": 4301,
+    "entries": {
+      "animations/ia_port/displays/pose.animation.json": {
+        "bytes": 1440,
+        "sha256": "04a695d4c7e358f0d76a54448edae33cb0c27873ad814bd6593ba177a2af47b6"
+      },
+      "entity/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.entity.json": {
+        "bytes": 798,
+        "sha256": "1ecfc25d7e51edeb3596a223d343b0b0af20594952d14b603cb953f01e9b659f"
+      },
+      "manifest.json": {
+        "bytes": 625,
+        "sha256": "206469831dd09c15bbfdaae082c378e43ae617b8dbc7f3ea0e51c01845eceb0a"
+      },
+      "materials/ia_actor.material": {
+        "bytes": 252,
+        "sha256": "29a3999fffc3860456c140d23a26a6488790c76b7634ba34baf006f84aea0403"
+      },
+      "models/entity/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.geo.json": {
+        "bytes": 4163,
+        "sha256": "285f6aa0cdd70dbea66cca0764c35c1be8a4e1639aac8535e11859b98624c8f9"
+      },
+      "render_controllers/ia_port/displays/8afbbeee9a77f19a312ba7e02617c744.json": {
+        "bytes": 558,
+        "sha256": "47613f5a1665dd6308ab3c589ef12ae2ae31ed2b5f9f98fe3a907f9c4458a403"
+      },
+      "textures/ia_port/source/73a07dcf91cf25a178c5c7d5a520d9a8.png": {
+        "bytes": 1168,
+        "sha256": "7a9ac747ed765a8bcebaa940d850dde507f8dd61efd2b11e9130af9f0a6822f9"
+      }
+    },
+    "entry_count": 7,
+    "file": "ItemsAdder-TEST5-26.3-carrier-display-probe-v0.2.1.mcpack",
+    "manifest_min_engine_version": [
+      1,
+      21,
+      0
+    ],
+    "module_uuid": "d5ca7024-166c-57d4-bdd8-e98158f14612",
+    "scope": "One TEST5 source actor (modelengine:chest_aqua/button) and its original generated resources only; not a full pack.",
+    "sha256": "826e7aaeb6e036374e29fd94a243ad63cc11479f36c8a4b3ae576a091f890a3f",
+    "uuid": "a44ab00e-6d05-593b-b78b-2ff41398af0c"
+  },
+  "pinned_source": {
+    "geyser_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+    "geyser_repository": "GeyserMC/Geyser",
+    "reported_target": "Geyser-Spigot 2.12.1-b1318 / git-master-dad26db; owner-reported, not authenticated by this build"
+  },
+  "probe_actor": {
+    "context_id": "8afbbeee9a77f19a312ba7e02617c744",
+    "default_rgb": 10511680,
+    "identifier": "ia_port:me4_8afbbeee9a77f19a312ba7e02617c744",
+    "native_probe_actor_count": 1,
+    "pose": "operator-controlled synthetic single-bone carrier frames; no live ModelEngine frame/timing producer",
+    "source_model": "modelengine:chest_aqua/button",
+    "source_model_sha256": "ddfa925e11c0a3493db657e9649d9ad268be2c3df746e8928721c56f492614ae",
+    "source_visible_faces": 6,
+    "stage_texture_path": "resource_pack/textures/ia_port/source/73a07dcf91cf25a178c5c7d5a520d9a8.png",
+    "stage_texture_sha256": "7a9ac747ed765a8bcebaa940d850dde507f8dd61efd2b11e9130af9f0a6822f9"
+  },
+  "release_gate": {
+    "bedrock_client_tested": false,
+    "full_conversion_complete": false,
+    "full_test5_mcpack": false,
+    "installable_probe_extension_candidate_built": true,
+    "installed_geyser_binary_tested": false,
+    "items_armor_ui_effect_font_audio_full_registration": false,
+    "itemsadder_model_factory_wired": false,
+    "java_item_display_translator_added": false,
+    "modelengine_instance_producer": false,
+    "probe_bukkit_carrier_lifecycle_bootstrapped": true,
+    "probe_frame_source_is_synthetic_not_modelengine": true,
+    "probe_per_viewer_join_disconnect_world_change_bootstrapped": true,
+    "probe_predeclared_carrier_spawn_route_dispatched": true,
+    "remaining": [
+      "Run this one-actor carrier probe with the exact target Geyser binary and Bedrock client; this build compiles against pinned public sources only",
+      "At the ItemsAdder/ModelEngine host creation site, call R406ModelEngineProducer.createActiveModel with that site's actual renderer and animation factories, then call R406GeyserSnapshotTransport.acceptBatch(producer.drain()) on the serialized Bukkit owner; other/default factory paths are not intercepted",
+      "Complete every TEST5 item, armor, skill/effect, font/UI, audio, mapping, resource-pack and runtime behavior without silent drops",
+      "Resolve all 49 whole geometry holds, 1,270 regular pending contexts and 23 special occurrences",
+      "Validate visual parity, alpha/material/light/texture clock, performance, full pack import and installed Geyser/Paper runtime"
+    ],
+    "server_modified": false
+  },
+  "result": "BUILT_TEST5_SINGLE_ACTOR_GEYSER_RUNTIME_PROBE_NOT_FULL_PORT",
+  "schema": 1,
+  "server_or_client_actions": false,
+  "support_build_self_tests": {
+    "bukkit_carrier_factory": {
+      "cases": 8,
+      "checks": 36,
+      "result": "R406_BUKKIT_ARMOR_STAND_CARRIER_FACTORY_CONTRACT_TESTS_PASSED_NOT_LIVE_BUKKIT_GEYSER_OR_BEDROCK",
+      "server_or_client_started": false
+    },
+    "geyser_api_subscriptions": {
+      "cases": 3,
+      "checks": 24,
+      "result": "PINNED_GEYSER_PUBLIC_EVENT_SUBSCRIPTION_TESTS_PASSED_NOT_LIVE_GEYSER_STARTUP_OR_SERVER",
+      "server_or_client_started": false
+    },
+    "geyser_public_api_transport": {
+      "cases": 7,
+      "checks": 321,
+      "native_actor_registrations": 1075,
+      "result": "PINNED_GEYSER_PUBLIC_API_16_PROPERTY_TRANSPORT_TESTS_PASSED_NOT_CORE_BINARY_SERVER_OR_CLIENT",
+      "server_or_client_started": false
+    },
+    "modelengine_event_adapter": {
+      "cases": 6,
+      "checks": 44,
+      "result": "PINNED_R406_MODELENGINE_ADD_REMOVE_EVENT_ADAPTER_TESTS_PASSED_NOT_SERVER_FACTORY_OR_GEYSER_RUNTIME",
+      "server_or_client_started": false
+    },
+    "snapshot_transport": {
+      "cases": 7,
+      "checks": 28,
+      "result": "R406_FRAME_TO_GEYSER_CARRIER_ROUTE_PROJECTION_TESTS_PASSED_NOT_CARRIER_SPAWNER_OR_LIVE_SERVER",
+      "server_or_client_started": false
+    }
+  },
+  "test5_stages": {
+    "actor_binding_result": "TEST5_ACTOR_RENDERER_AND_COMPILED_SELECTOR_DATA_NOT_PRODUCER_OR_FULL_PACK",
+    "actor_binding_summary": {
+      "compiled_selector_entries": 1135,
+      "complete_cmd_graph_entries": 1135,
+      "held_source_faces": 2752,
+      "jvm_boundary_vectors": 6823,
+      "native_actor_definitions": 1075,
+      "native_bound_faces": 14923,
+      "native_material_parts": 1185,
+      "source_degenerate_face_declarations_not_drawn_like_java": 902,
+      "source_faces": 17675,
+      "source_item_pieces": 1124,
+      "test5_animated_texture_schedules_preserved": 41,
+      "test5_authored_frame_slots_preserved": 558,
+      "test5_rgba_intermediate_frames_unchanged": 0,
+      "test5_texture_files_preserved": 359,
+      "transparent_original_part_draws_disabled": 3,
+      "whole_actor_holds": 49
+    },
+    "display_sample_result": "TEST5_DUAL_ROTATION_SAMPLE_LAYER_NOT_MODELENGINE_PRODUCER_TIMING_OR_FULL_PACK",
+    "display_sample_summary": {
+      "all_source_frame_slots_unchanged": 558,
+      "all_source_texture_files_unchanged": 359,
+      "bones_per_material_part": 9,
+      "bound_faces_unchanged": 14923,
+      "complete_cmd_graph_entries_unchanged": 1135,
+      "dual_rotation_actor_definitions": 1075,
+      "native_material_parts": 1185,
+      "native_properties_per_actor": 16,
+      "new_item_coverage": 0,
+      "preserved_prior_files_byte_identical": 1770,
+      "source_item_pieces": 1124,
+      "whole_actor_holds": 49
+    },
+    "full_conversion_complete": false
+  }
+}

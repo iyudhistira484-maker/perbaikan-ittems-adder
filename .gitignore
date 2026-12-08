@@ -5,6 +5,8 @@
 __pycache__/
 *.pyc
 build/
+/private-inputs/
 ItemsAdder/storage/
 ItemsAdder/output/
 ItemsAdder/resource_pack/
+/google_drive/

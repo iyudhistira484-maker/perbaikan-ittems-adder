@@ -1,0 +1,220 @@
+{
+  "actor_stage": {
+    "actor_binding_result": "TEST5_ACTOR_RENDERER_AND_COMPILED_SELECTOR_DATA_NOT_PRODUCER_OR_FULL_PACK",
+    "dual_rotation_result": "TEST5_DUAL_ROTATION_SAMPLE_LAYER_NOT_MODELENGINE_PRODUCER_TIMING_OR_FULL_PACK",
+    "reference_sha256": "71861783d47b09f7054158ea209ec31ff7b27180e0a2bf4b8e78ac6b6312dfa6",
+    "resource_paths": {
+      "animations": 1,
+      "entity": 1075,
+      "materials": 1,
+      "models": 1075,
+      "render_controllers": 1075,
+      "textures": 599
+    },
+    "summary": {
+      "actor_controller_files": 1075,
+      "actor_entity_files": 1075,
+      "actor_geometry_files": 1075,
+      "native_actor_definitions": 1075,
+      "resource_pack_files": 3826,
+      "resource_pack_path_counts": {
+        "animations": 1,
+        "entity": 1075,
+        "materials": 1,
+        "models": 1075,
+        "render_controllers": 1075,
+        "textures": 599
+      },
+      "resource_pack_uncompressed_bytes": 16323739,
+      "source_item_pieces": 1124,
+      "whole_actor_holds": 49
+    }
+  },
+  "base_geyser_mapping": {
+    "bytes": 780495,
+    "file": "ItemsAdder-TEST5-26.3-items_v2.json",
+    "java_carriers": 30,
+    "mapped_entries": 2350,
+    "mapping_types": {
+      "definition": 12,
+      "legacy": 2338
+    },
+    "sha256": "17baf000fdd589dcfacb0a11fef4f03b2f4f8fc825536c08262f70b394770ad4",
+    "type": "separate Geyser custom-item mapping; included in deliverables, not embedded into mcpack"
+  },
+  "base_pack": {
+    "bytes": 47386046,
+    "entry_count": 11334,
+    "file": "ItemsAdder-TEST5-26.3.mcpack",
+    "module_uuid": "af87da8b-ece0-524b-9625-e7569fc1735a",
+    "sha256": "ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0",
+    "uuid": "143730c1-c43f-5637-98e2-906090a67d1a",
+    "version": [
+      1,
+      58,
+      65
+    ]
+  },
+  "combined_pack": {
+    "base": {
+      "bytes": 47386046,
+      "entry_count": 11334,
+      "file": "ItemsAdder-TEST5-26.3.mcpack",
+      "module_uuid": "af87da8b-ece0-524b-9625-e7569fc1735a",
+      "sha256": "ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0",
+      "uuid": "143730c1-c43f-5637-98e2-906090a67d1a",
+      "version": [
+        1,
+        58,
+        65
+      ]
+    },
+    "base_payloads_preserved_except_manifest": true,
+    "bytes": 54845727,
+    "entry_count": 15160,
+    "file": "ItemsAdder-TEST5-26.3-geyser-actor-candidate.mcpack",
+    "header_uuid": "143730c1-c43f-5637-98e2-906090a67d1a",
+    "identical_path_collisions": [],
+    "module_uuid": "af87da8b-ece0-524b-9625-e7569fc1735a",
+    "new_resource_entries": 3826,
+    "scope": "Existing TEST5 Bedrock conversion candidate plus 1,075 reviewed custom actor resources. Not full ModelEngine runtime/feature parity; 49 actors are held and no Bedrock visual acceptance is claimed.",
+    "sha256": "97a3fcffb47e20f3d6be1439af59bb1e70e0ecdb804b4a54229392478c266cc3",
+    "version": [
+      1,
+      58,
+      66
+    ]
+  },
+  "geyser_extension": {
+    "bytes": 211277,
+    "compile": {
+      "extension_class_count": 4,
+      "extension_compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "extension_source_hashes": {
+        "bridge/r406-geyser-candidate-extension/src/main/java/org/itemsadder/port/r406/geyser/extension/Test5ActorCatalogExtension.java": "2db5003095891ff18aebf2c80a0305c3dd79f2998593b3853368f0a4becca5bb",
+        "bridge/r406-geyser-candidate-extension/src/main/resources/extension.yml": "b9a8150490eabdc6ccd1b0cd5a104fff0d2c12028e670ba68c9641940a23b727"
+      },
+      "geyser_api_compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "geyser_api_reference_classes": 404,
+      "geyser_api_source_files": 277,
+      "host_api_classes_packaged": false,
+      "installed_geyser_binary_used": false,
+      "java_bytecode_release": 17,
+      "owner_or_modelengine_classes_packaged": false,
+      "support_class_count": 53
+    },
+    "embedded_contract": {
+      "actor_catalog": {
+        "bedrock_client_entities_are_static_resource_definitions": true,
+        "properties_per_actor": 16,
+        "registered_actor_definitions": 1075,
+        "source_graph_entries": 1135,
+        "source_item_pieces": 1124,
+        "whole_actor_holds": 49
+      },
+      "carrier_preview": {
+        "automatic_java_item_display_translation": false,
+        "default_context_id": "8afbbeee9a77f19a312ba7e02617c744",
+        "java_type": "minecraft:armor_stand",
+        "live_modelengine_producer": false,
+        "operator_command_only": true,
+        "static_identity_pose": true
+      },
+      "extension": {
+        "api": "2.11.0",
+        "id": "ia-port-test5-actors",
+        "main": "org.itemsadder.port.r406.geyser.extension.Test5ActorCatalogExtension",
+        "name": "ItemsAdder-TEST-Actor-Catalog",
+        "version": "0.2.0"
+      },
+      "geyser_repository": "GeyserMC/Geyser",
+      "geyser_source_commit": "dad26db885a0a5ef53f244a4e1b635b5f275d7a2",
+      "release_gates": {
+        "all_source_actors_supported": false,
+        "bedrock_visual_acceptance": false,
+        "full_conversion_complete": false,
+        "full_mcpack_candidate": true,
+        "installed_geyser_binary_tested": false,
+        "java_item_display_translator_added": false,
+        "runtime_modelengine_connected": false,
+        "server_modified_by_build": false
+      },
+      "resource_pack": {
+        "base": {
+          "bytes": 47386046,
+          "entry_count": 11334,
+          "file": "ItemsAdder-TEST5-26.3.mcpack",
+          "module_uuid": "af87da8b-ece0-524b-9625-e7569fc1735a",
+          "sha256": "ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0",
+          "uuid": "143730c1-c43f-5637-98e2-906090a67d1a",
+          "version": [
+            1,
+            58,
+            65
+          ]
+        },
+        "base_payloads_preserved_except_manifest": true,
+        "bytes": 54845727,
+        "entry_count": 15160,
+        "file": "ItemsAdder-TEST5-26.3-geyser-actor-candidate.mcpack",
+        "header_uuid": "143730c1-c43f-5637-98e2-906090a67d1a",
+        "identical_path_collisions": [],
+        "module_uuid": "af87da8b-ece0-524b-9625-e7569fc1735a",
+        "new_resource_entries": 3826,
+        "scope": "Existing TEST5 Bedrock conversion candidate plus 1,075 reviewed custom actor resources. Not full ModelEngine runtime/feature parity; 49 actors are held and no Bedrock visual acceptance is claimed.",
+        "sha256": "97a3fcffb47e20f3d6be1439af59bb1e70e0ecdb804b4a54229392478c266cc3",
+        "version": [
+          1,
+          58,
+          66
+        ]
+      },
+      "result": "BUILT_TEST5_BASE_PACK_PLUS_1075_ACTOR_CANDIDATE_NOT_FULL_RUNTIME_PORT",
+      "schema": 1
+    },
+    "extension_id": "ia-port-test5-actors",
+    "extension_name": "ItemsAdder-TEST-Actor-Catalog",
+    "file": "ItemsAdder-TEST5-26.3-geyser-actor-candidate-extension.jar",
+    "sha256": "ff0d065fc5f107e7c68b7a3c4c4224dc3d15ab94b83b986ff26df40e308fa601",
+    "total_class_count": 57
+  },
+  "input": {
+    "bytes": 20467595,
+    "file": "ItemsAdder-CLIENT-TEST5-26.3.zip",
+    "sha256": "0465dd190079ea6d9547f7edd697ed06a5d7fa8c85cbc8e8416c8f66e9f68d81"
+  },
+  "registration_catalog": {
+    "file": "TEST5.r406-geyser-registration.json",
+    "native_entity_definitions": 1075,
+    "registered_during_build": 0,
+    "sha256": "0e0e4f4218cba72ff8d311dab086b14e641f5a5620b39e750a0b5e947507f1a5",
+    "source_held_actors": 49
+  },
+  "release_gate": {
+    "all_source_modelengine_pieces_supported": false,
+    "automatic_modelengine_runtime_bridge": false,
+    "bedrock_client_visual_acceptance": false,
+    "combined_resource_pack_candidate_built": true,
+    "full_conversion_complete": false,
+    "geyser_custom_item_mapping_already_present": true,
+    "items_armor_ui_effect_font_audio_full_runtime_parity": false,
+    "java_item_display_translator_added": false,
+    "remaining": [
+      "Test pack import/content log and the custom actor probe on Bedrock 26.66; static offline JSON checks cannot certify native geometry/material/UV acceptance.",
+      "Connect actual R4.0.6 committed ModelEngine renderer frames to per-viewer Geyser carrier lifecycle; the current extension only provides explicit operator previews.",
+      "Implement/review a supported carrier strategy for live ModelEngine display output; pinned Geyser still has no Java item_display translator.",
+      "Resolve or explicitly exclude 49 held source actors and 1,270 pending item/display contexts; review remaining generated/equipment/UI/effect/font/audio systems.",
+      "Validate animation clock, alpha/material, dye/pose, inventory/held/worn/drop cases, multi-viewer lifecycle, and performance on real staging clients."
+    ],
+    "server_modified": false,
+    "source_held_actor_count": 49
+  },
+  "result": "BUILT_TEST5_BASE_PACK_PLUS_1075_ACTOR_CANDIDATE_NOT_FULL_RUNTIME_PORT",
+  "runtime_acceptance": {
+    "bedrock_visual_result_received": false,
+    "command_screenshot_confirms_probe_carrier_spawn_accepted": true,
+    "dynamic_modelengine_producer_or_display_translator": false,
+    "staging_server_modified_by_build": false
+  },
+  "schema": 1
+}

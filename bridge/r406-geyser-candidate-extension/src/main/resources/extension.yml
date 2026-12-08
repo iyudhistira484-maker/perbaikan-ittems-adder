@@ -1,0 +1,7 @@
+id: ia-port-test5-actors
+name: ItemsAdder-TEST-Actor-Catalog
+main: org.itemsadder.port.r406.geyser.extension.Test5ActorCatalogExtension
+api: 2.11.0
+version: 0.2.0
+authors:
+  - iyudhistira484-maker

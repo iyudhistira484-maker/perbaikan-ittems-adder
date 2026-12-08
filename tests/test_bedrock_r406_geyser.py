@@ -42,6 +42,23 @@ class GeyserRegistrationCatalogTests(unittest.TestCase):
         self.assertFalse(self.manifest['gates']['modelengine_event_listener_bootstrapped'])
         self.assertFalse(self.manifest['gates']['modelengine_server_event_dispatch_tested'])
         self.assertFalse(self.manifest['gates']['existing_model_factories_intercepted'])
+        transport=self.manifest['snapshot_transport_contract']
+        self.assertEqual(transport['projector'],'R406GeyserSnapshotTransport')
+        self.assertIn('bounded FIFO drain',transport['input'])
+        self.assertIn('pre-spawn',transport['carrier_factory'])
+        self.assertTrue(self.manifest['gates']['snapshot_transport_compiled'])
+        self.assertTrue(self.manifest['gates']['supported_carrier_factory_implemented'])
+        self.assertFalse(self.manifest['gates']['bukkit_carrier_factory_server_tested'])
+        self.assertTrue(transport['carrier_spawner_included'])
+        self.assertFalse(transport['carrier_factory_server_tested'])
+        self.assertIn('R406BukkitArmorStandCarrierFactory', transport['carrier_factory'])
+        subscription=self.manifest['geyser_api_subscription_contract']
+        self.assertTrue(subscription['subscription_helper_included'])
+        self.assertFalse(subscription['registered_during_build'])
+        self.assertTrue(subscription['lifecycle_definition_subscription_must_precede_geyser_startup'])
+        self.assertIn('SessionJoinEvent', subscription['subscribed_events'])
+        self.assertIn('SessionDisconnectEvent', subscription['subscribed_events'])
+        self.assertIn('stale connection identity', subscription['join_callback_thread'])
 
     def test_registration_lists_1075_exact_native_files_and_all_49_whole_holds(self):
         counts=self.manifest['counts']
@@ -67,10 +84,13 @@ class GeyserRegistrationCatalogTests(unittest.TestCase):
         self.assertEqual(len(contract['float_names'])+len(contract['integer_rgb_names'])+1,16)
         self.assertEqual(contract['initial_visibility'],False)
         self.assertTrue(contract['no_clamping'])
-        self.assertEqual(self.manifest['spawn_contract']['carrier_identifier'],None)
+        self.assertEqual(self.manifest['spawn_contract']['carrier_identifier'],'minecraft:armor_stand')
+        self.assertTrue(self.manifest['spawn_contract']['carrier_selected'])
+        self.assertTrue(self.manifest['spawn_contract']['carrier_factory_included'])
+        self.assertFalse(self.manifest['spawn_contract']['carrier_factory_invoked_during_build'])
         self.assertEqual(set(self.manifest['spawn_contract']['unsupported_java_types']),
                          {'minecraft:item_display','minecraft:block_display','minecraft:marker'})
-        self.assertFalse(self.manifest['spawn_contract']['carrier_created_by_this_library'])
+        self.assertFalse(self.manifest['spawn_contract']['carrier_created_by_this_build'])
 
     def test_held_actor_cannot_silently_acquire_resources_or_definition(self):
         actor=next(row for row in self.display['actors'] if row['held_reasons'])
@@ -127,7 +147,8 @@ class ActualGeyserPublicApiBuildTests(unittest.TestCase):
 
     def test_only_java17_project_classes_are_packaged(self):
         classes=[name for name in self.files if name.endswith('.class')]
-        self.assertEqual(len(classes),53)
+        self.assertEqual(len(classes),76)
+        self.assertEqual(len(classes),self.first['library']['class_count'])
         for name in classes:
             self.assertTrue(name.startswith('org/itemsadder/port/'))
             raw=self.files[name]
@@ -146,6 +167,31 @@ class ActualGeyserPublicApiBuildTests(unittest.TestCase):
         self.assertEqual(compilation['self_test']['checks'],321)
         self.assertEqual(compilation['self_test']['native_actor_registrations'],1075)
         self.assertFalse(compilation['self_test']['server_or_client_started'])
+        snapshot=compilation['snapshot_transport_self_test']
+        self.assertEqual(snapshot['result'],'R406_FRAME_TO_GEYSER_CARRIER_ROUTE_PROJECTION_TESTS_PASSED_NOT_CARRIER_SPAWNER_OR_LIVE_SERVER')
+        self.assertEqual(snapshot['cases'],7)
+        self.assertEqual(snapshot['checks'],28)
+        self.assertFalse(snapshot['server_or_client_started'])
+        self.assertFalse(compilation['snapshot_transport_live_carrier_spawn_tested'])
+        pipeline=compilation['modelengine_to_geyser_pipeline_self_test']
+        self.assertEqual(pipeline['result'],'R406_MODELENGINE_PRODUCER_QUEUE_TO_GEYSER_CARRIER_PIPELINE_TESTS_PASSED_NOT_LIVE_SERVER_OR_CLIENT')
+        self.assertEqual(pipeline['cases'],2)
+        self.assertEqual(pipeline['checks'],13)
+        self.assertFalse(pipeline['server_or_client_started'])
+        self.assertTrue(compilation['modelengine_to_geyser_pipeline_carrier_factory_is_test_double'])
+        self.assertFalse(compilation['modelengine_to_geyser_pipeline_live_carrier_spawn_tested'])
+        carrier=compilation['bukkit_carrier_factory_self_test']
+        self.assertEqual(carrier['result'],'R406_BUKKIT_ARMOR_STAND_CARRIER_FACTORY_CONTRACT_TESTS_PASSED_NOT_LIVE_BUKKIT_GEYSER_OR_BEDROCK')
+        self.assertEqual(carrier['cases'],8)
+        self.assertEqual(carrier['checks'],36)
+        self.assertFalse(carrier['server_or_client_started'])
+        self.assertFalse(compilation['bukkit_carrier_spawn_tested_with_server'])
+        subscriptions=compilation['geyser_api_subscription_self_test']
+        self.assertEqual(subscriptions['result'],'PINNED_GEYSER_PUBLIC_EVENT_SUBSCRIPTION_TESTS_PASSED_NOT_LIVE_GEYSER_STARTUP_OR_SERVER')
+        self.assertEqual(subscriptions['cases'],3)
+        self.assertEqual(subscriptions['checks'],24)
+        self.assertFalse(subscriptions['server_or_client_started'])
+        self.assertFalse(compilation['geyser_api_subscriptions_bootstrapped'])
 
     def test_registration_manifest_is_embedded_and_separate_sidecar_matches(self):
         embedded=self.files['META-INF/r406-geyser-registration.json']
@@ -155,7 +201,13 @@ class ActualGeyserPublicApiBuildTests(unittest.TestCase):
         self.assertEqual(manifest['counts']['native_custom_entity_definitions'],1075)
         self.assertEqual(manifest['counts']['whole_holds'],49)
         self.assertEqual(manifest['counts']['registered_during_build'],0)
+        self.assertTrue(manifest['snapshot_transport_contract']['carrier_spawner_included'])
+        self.assertFalse(manifest['snapshot_transport_contract']['carrier_factory_server_tested'])
+        self.assertTrue(manifest['geyser_api_subscription_contract']['subscription_helper_included'])
+        self.assertFalse(manifest['geyser_api_subscription_contract']['host_bootstrap_included'])
         self.assertFalse(manifest['gates']['full_mcpack'])
+        self.assertTrue(manifest['gates']['supported_carrier_factory_implemented'])
+        self.assertFalse(manifest['gates']['bukkit_carrier_factory_server_tested'])
 
     def test_actual_r406_add_remove_event_adapter_is_tested_without_server_dispatch(self):
         compilation=self.first['geyser_public_api_compilation']
@@ -177,6 +229,12 @@ class ActualGeyserPublicApiBuildTests(unittest.TestCase):
         self.assertFalse(gate['installable_plugin_or_extension']);self.assertFalse(gate['live_geyser_registered'])
         self.assertFalse(gate['server_modified']);self.assertFalse(gate['native_client_tested'])
         self.assertTrue(gate['modelengine_add_remove_event_observer_compiled'])
+        self.assertTrue(gate['snapshot_transport_compiled'])
+        self.assertTrue(gate['supported_carrier_factory_implemented'])
+        self.assertFalse(gate['bukkit_carrier_factory_server_tested'])
+        self.assertTrue(gate['geyser_api_subscriptions_compiled'])
+        self.assertFalse(gate['geyser_api_subscriptions_bootstrapped'])
+        self.assertFalse(gate['server_carrier_created_or_spawned'])
         self.assertFalse(gate['modelengine_event_listener_bootstrapped'])
         self.assertFalse(gate['modelengine_server_event_dispatch_tested'])
         self.assertFalse(gate['existing_model_factories_intercepted'])

@@ -46,6 +46,14 @@ class R406ProducerContractTests(unittest.TestCase):
             self.assertEqual(len(method['code_sha256']), 64)
             self.assertNotIn('code', method)
 
+    def test_producer_calls_the_public_modelengine_factory_with_its_decorated_renderer(self):
+        source = (producer.ROOT/'bridge/r406/src/main/java/org/itemsadder/port/r406/R406ModelEngineProducer.java').read_text()
+        self.assertIn('api.createActiveModel(blueprintId, rendererFactory(actualRendererFactory)', source)
+        self.assertIn('api.createActiveModel(blueprint, rendererFactory(actualRendererFactory)', source)
+        self.assertIn('actualAnimationFactory', source)
+        self.assertIn('does not retrofit models made', source)
+        self.assertNotIn('setModelRenderer', source)
+
     def test_contract_is_factory_only_no_global_registry_or_private_field_patch(self):
         row = producer.references()['callback_contract']
         self.assertTrue(row['factory_only'])
@@ -240,8 +248,8 @@ class ActualR406ProducerTests(unittest.TestCase):
         self.assertFalse(row['modelengine_or_bukkit_api_stubs'])
         self.assertFalse(row['plugin_entrypoint_or_nms_parser_started'])
         self.assertFalse(row['installed_runtime_or_client_tested'])
-        self.assertEqual(row['self_test']['cases'], 41)
-        self.assertEqual(row['self_test']['checks'], 28620)
+        self.assertEqual(row['self_test']['cases'], 45)
+        self.assertEqual(row['self_test']['checks'], 28637)
         self.assertEqual(row['self_test']['boundary_vectors'], 6823)
 
     def test_only_own_release_17_classes_no_premium_or_sdk_redistribution(self):

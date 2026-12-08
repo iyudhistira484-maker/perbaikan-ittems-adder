@@ -2,12 +2,6 @@
 
 ## Status dan batas akses
 
-> **Otomasi panel dibatalkan oleh pemilik.** Jangan membuat request aktif baru atau menggunakan kredensial panel untuk melanjutkan pemasangan. Workflow ini tetap read-only dan request tetap disabled; tidak ada executor install yang dibuat/dijalankan. Target 26.3 dilanjutkan lewat [persiapan manual](../reports/CLIENT-26.3-READINESS.md). Catatan setup di bawah hanya historis.
-
-> **Catatan sebelumnya — panel pengganti sudah dipilih; Secrets-nya belum siap.** Untuk pemasangan v2, gunakan [panduan environment terpisah `pterodactyl-deploy`](PTERODACTYL-NEW-PANEL-INSTALL.md). Jangan menambahkan izin tulis ke kredensial read-only lama atau menyalakan request recovery di bawah sebagai cara deploy. Executor write/reload belum tersedia pada workflow ini.
-
-> **Pembaruan pemasangan:** pemilik menyatakan **panel Pterodactyl lama down**. Jangan memicu request atau memakai ulang endpoint/key/server ID lama tanpa konfirmasi target yang aktif. Pemilik sudah mengizinkan pemasangan v2 setelah review folder; [review upload `main` terbaru dan rencana URL-only](../reports/ITEMSADDER-INSTALL-PREFLIGHT.md) selesai, **belum ada koneksi panel atau deploy**. Workflow di bawah tetap read-only/disabled: izin pemasangan tidak otomatis membuatnya mampu menulis config atau mengirim `iareload`. Jalur tulis dan kredensial panel pengganti harus ditinjau tersendiri.
-
 Workflow [`pterodactyl-pack.yml`](../.github/workflows/pterodactyl-pack.yml) disiapkan untuk **GitHub-hosted runner**, bukan koneksi SSH langsung dari Arena. Request tetap **disabled**. Pemilik sudah menyatakan Secrets siap, tetapi akses API panel/transfer artifact belum diuji langsung. Pemilik kemudian mengunggah ZIP hasil `iazip` ke `main`; **[recovery ZIP aktual](../reports/CLIENT-RECOVERY-1.21.11.md)** dikerjakan langsung dari repo tanpa membaca Secrets atau menghubungi panel. Workflow ini masih menjalankan hotfix **shader-only**, bukan converter model/atlas penuh 1.21.11.
 
 **Bootstrap sudah terverifikasi di GitHub:** [run 47166361464](https://github.com/iyudhistira484-maker/perbaikan-ittems-adder/actions/runs/47166361464) pada commit `5a7f5f0e827e223264ef8f49b2882bd3cadfe2c4` berhasil; job `validate` lulus, job `recover` dilewati sesuai request disabled, tanpa annotation. Actions dipin ke versi Node 24. Ini bukti workflow bisa berjalan di branch sesi, **bukan bukti koneksi panel atau pengambilan artifact berhasil**. [Receipt verifikasi](../reports/pterodactyl-automation-verification.json).
