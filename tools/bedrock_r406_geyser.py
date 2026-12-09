@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the pinned Geyser public-API route stage plus a ModelEngine R4.0.6 event observer.
 
-This is NOT a Geyser core patch, Bukkit plugin, Geyser extension, carrier
-spawner, installable pack, or native-client acceptance. The offline build uses
+This is NOT a Geyser core patch, Bukkit plugin/bootstrap, Geyser extension,
+installable pack, or native-client acceptance. It contains a Bukkit ArmorStand
+carrier adapter whose spawn path is only contract-tested with a fake host. The offline build uses
 original Geyser/API source pinned in the existing source bundle and compiles
 ModelEngine event classes against the pinned owner JAR; it does not require or
 pretend to have the failed-to-download installed Geyser jar or a running server.
@@ -30,6 +31,10 @@ RESULT = 'COMPILED_PINNED_GEYSER_PUBLIC_API_16_PROPERTY_ROUTE_AND_R406_MODELENGI
 SOURCE_DIR = ROOT/'bridge/r406-geyser/src/main/java'
 TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406GeyserBridgeSelfTest.java'
 MODELENGINE_EVENT_TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406ModelEngineEventsSelfTest.java'
+SNAPSHOT_TRANSPORT_TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406GeyserSnapshotTransportSelfTest.java'
+PIPELINE_TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406ModelEngineToGeyserPipelineSelfTest.java'
+BUKKIT_CARRIER_TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406BukkitArmorStandCarrierFactorySelfTest.java'
+API_SUBSCRIPTIONS_TEST_FILE = ROOT/'tests/java/org/itemsadder/port/r406/geyser/R406GeyserApiSubscriptionsSelfTest.java'
 DISPLAY_PROPERTIES = ROOT/'bridge/display/src/main/java/org/itemsadder/port/display/DisplayProperties.java'
 FLOAT_NAMES = ('dp_px','dp_py','dp_pz','dp_lx','dp_ly','dp_lz','dp_sx','dp_sy','dp_sz','dp_rx','dp_ry','dp_rz')
 COLOR_NAMES = ('red','green','blue')
@@ -56,10 +61,12 @@ def sources():
             or contract['actor_identifier_prefix']!='ia_port:me4_'):
         raise ValueError('Dual-rotation actor property contract differs')
     bridge_sources=sorted(SOURCE_DIR.rglob('*.java'))
-    expected_bridge_sources={'R406GeyserBridge.java','R406ModelEngineEvents.java'}
+    expected_bridge_sources={'R406GeyserBridge.java','R406ModelEngineEvents.java','R406GeyserSnapshotTransport.java','R406BukkitArmorStandCarrierFactory.java','R406GeyserApiSubscriptions.java'}
     if ({path.name for path in bridge_sources}!=expected_bridge_sources
             or len(bridge_sources)!=len(expected_bridge_sources) or not TEST_FILE.is_file()
-            or not MODELENGINE_EVENT_TEST_FILE.is_file()):
+            or not MODELENGINE_EVENT_TEST_FILE.is_file() or not SNAPSHOT_TRANSPORT_TEST_FILE.is_file()
+            or not PIPELINE_TEST_FILE.is_file() or not BUKKIT_CARRIER_TEST_FILE.is_file()
+            or not API_SUBSCRIPTIONS_TEST_FILE.is_file()):
         raise ValueError('Unreviewed public Geyser/ModelEngine event bridge source/test inventory')
     return geyser_sources, before, actor_index, generated, vectors, bridge_sources
 
@@ -100,10 +107,25 @@ def registration_manifest(actor_index, api_bundle, api_repositories):
              'visibility_name':'visible','initial_visibility':False,'position_pixels_limit':128.0,
              'signed_scale_factor_limit':16.0,'single_axis_rotation_degrees_limit':180.0,'no_clamping':True},
        'spawn_contract':{'event':'ServerSpawnEntityEvent','route_key':'connection object identity + real per-session Java ID + UUID',
-             'binding':'route is declared before spawn; replace only the exact original default definition; apply complete initial pose in preSpawnConsumer with immediate property update',
-             'carrier_identifier':None,'carrier_selected':False,'carrier_created_by_this_library':False,
+             'binding':'Bukkit ArmorStand carrier route is declared in the World.spawn pre-spawn Consumer; replace only its exact original default definition; apply complete initial pose in Geyser preSpawnConsumer with immediate property update',
+             'carrier_identifier':'minecraft:armor_stand','carrier_selected':True,'carrier_factory_included':True,
+             'carrier_factory_invoked_during_build':False,'carrier_created_by_this_build':False,
              'unsupported_java_types':['minecraft:item_display','minecraft:block_display','minecraft:marker'],
              'unsupported_type_reason':'Pinned Java translator does not emit a public spawn event for these types; a custom Bedrock definition does not add a Java translator.'},
+       'geyser_api_subscription_contract':{'adapter':'R406GeyserApiSubscriptions','owner':'EventRegistrar.of(host extension/plugin)',
+             'subscribed_events':['GeyserDefineEntitiesEvent','GeyserDefineEntityPropertiesEvent','ServerSpawnEntityEvent','SessionJoinEvent','SessionDisconnectEvent'],
+             'lifecycle_definition_subscription_must_precede_geyser_startup':True,
+             'join_callback_thread':'Geyser event thread; provided bukkitJoinHandler resolves the live Bukkit player/world on the primary thread and rejects stale connection identity',
+             'disconnect_callback_thread':'Geyser event thread; provided bukkitDisconnectHandler marshals exact-connection viewer/carrier cleanup to the primary thread',
+             'subscription_helper_included':True,'registered_during_build':False,'host_bootstrap_included':False},
+       'snapshot_transport_contract':{'projector':'R406GeyserSnapshotTransport',
+             'input':'complete immutable R4.0.6 frames after bounded FIFO drain',
+             'lifecycle':'connection identity + player/world token + renderer stream + per-bone carrier lease',
+             'target':'reviewed v1_20_R1 target transform and complete me4 property pose',
+             'cull':'non-NO_CULL states retire carrier routes; freeze/movement-only parity is not inferred',
+             'carrier_factory':'R406BukkitArmorStandCarrierFactory spawns a supported minecraft:armor_stand on the Bukkit primary thread, hides it from other players, and declares the exact Geyser route in the Bukkit pre-spawn callback',
+             'carrier_spawner_included':True,'carrier_factory_server_tested':False,'live_geyser_or_client_tested':False,
+             'remaining_bootstrap':'A host must construct R406GeyserApiSubscriptions before Geyser definition startup, wire its join/disconnect callbacks, refresh the viewer token after Bukkit world changes, drain producer frames on one serialized server owner, and close every service on plugin/extension disable'},
        'modelengine_event_contract':{'owner_jar_sha256':owner['sha256'],'listener':'R406ModelEngineEvents',
              'add_event':'com.ticxo.modelengine.api.events.AddModelEvent','remove_event':'com.ticxo.modelengine.api.events.RemoveModelEvent',
              'priority':'MONITOR','ignore_cancelled':True,'meaning':'Non-cancelled add/remove requests observed inline before ModelEngine commits the corresponding mutation; later generation/mutation can still fail.',
@@ -111,7 +133,10 @@ def registration_manifest(actor_index, api_bundle, api_repositories):
              'server_plugin_manager_dispatch_tested':False},
        'actors':actors,
        'gates':{'full_mcpack':False,'plugin_or_extension':False,'native_client_tested':False,
-                'installed_geyser_binary_tested':False,'modelengine_event_listener_bootstrapped':False,
+                'installed_geyser_binary_tested':False,'snapshot_transport_compiled':True,
+                'supported_carrier_factory_implemented':True,'bukkit_carrier_factory_server_tested':False,
+                'geyser_api_subscriptions_compiled':True,'geyser_api_subscriptions_bootstrapped':False,
+                'modelengine_event_listener_bootstrapped':False,
                 'modelengine_server_event_dispatch_tested':False,'existing_model_factories_intercepted':False,
                 'server_modified':False,'active_registrations':0}}
     return (json.dumps(manifest,ensure_ascii=True,sort_keys=True,indent=2)+'\n').encode(),manifest
@@ -170,7 +195,7 @@ def build(output,registration_output=None):
     for parent in {path.parent for path in pathset.values()}:parent.mkdir(parents=True,exist_ok=True)
     refs, before, actor_index, generated_catalog, vectors, bridge_sources=sources()
     toolchain=runtime.verify_toolchain()
-    bridge_inputs=bridge_sources+[TEST_FILE,MODELENGINE_EVENT_TEST_FILE,DISPLAY_PROPERTIES]
+    bridge_inputs=bridge_sources+[TEST_FILE,MODELENGINE_EVENT_TEST_FILE,SNAPSHOT_TRANSPORT_TEST_FILE,PIPELINE_TEST_FILE,BUKKIT_CARRIER_TEST_FILE,API_SUBSCRIPTIONS_TEST_FILE,DISPLAY_PROPERTIES]
     source_hashes={p.relative_to(ROOT).as_posix():digest(p.read_bytes()) for p in bridge_inputs}
     with tempfile.TemporaryDirectory(prefix='.r406-geyser-build-',dir=pathset['library'].parent.resolve()) as workspace:
         temp=Path(workspace)
@@ -202,7 +227,7 @@ def build(output,registration_output=None):
         bridge_log=clean_run([toolchain['java'],'-Xmx768m','-jar',toolchain['compiler'],'-source','17','-target','17',
                  '-encoding','UTF-8','-proc:none','-nowarn','-d',bridge_classes,'-classpath',bridge_cp,*bridge_sources],temp)
         test_classes=temp/'test-classes';test_cp=os.pathsep.join(map(str,[api_classes,display_classes,bridge_classes,producer_jar_path,owner_jar,spigot_api]))
-        test_sources=[TEST_FILE,MODELENGINE_EVENT_TEST_FILE]
+        test_sources=[TEST_FILE,MODELENGINE_EVENT_TEST_FILE,SNAPSHOT_TRANSPORT_TEST_FILE,PIPELINE_TEST_FILE,BUKKIT_CARRIER_TEST_FILE,API_SUBSCRIPTIONS_TEST_FILE]
         test_compile_log=clean_run([toolchain['java'],'-Xmx768m','-jar',toolchain['compiler'],'-source','17','-target','17',
                  '-encoding','UTF-8','-proc:none','-nowarn','-d',test_classes,'-classpath',test_cp,*test_sources],temp)
         runtime_cp=os.pathsep.join(map(str,[test_classes,bridge_classes,display_classes,producer_jar_path,api_classes,owner_jar,spigot_api]))
@@ -218,6 +243,30 @@ def build(output,registration_output=None):
         if modelengine_event_result!={'result':'PINNED_R406_MODELENGINE_ADD_REMOVE_EVENT_ADAPTER_TESTS_PASSED_NOT_SERVER_FACTORY_OR_GEYSER_RUNTIME',
                     'cases':6,'checks':44,'server_or_client_started':False}:
             raise ValueError('Pinned ModelEngine R4.0.6 lifecycle-event self-test inventory differs')
+        snapshot_transport_output=clean_run([toolchain['java'],'-Xmx512m','-cp',runtime_cp,
+                    'org.itemsadder.port.r406.geyser.R406GeyserSnapshotTransportSelfTest'],temp,120)
+        snapshot_transport_result=bp.strict_json(snapshot_transport_output)
+        if (snapshot_transport_result.get('result')!='R406_FRAME_TO_GEYSER_CARRIER_ROUTE_PROJECTION_TESTS_PASSED_NOT_CARRIER_SPAWNER_OR_LIVE_SERVER'
+                or snapshot_transport_result.get('server_or_client_started') is not False):
+            raise ValueError('R4.0.6 frame-to-Geyser snapshot transport self-test did not complete')
+        pipeline_output=clean_run([toolchain['java'],'-Xmx512m','-cp',runtime_cp,
+                    'org.itemsadder.port.r406.geyser.R406ModelEngineToGeyserPipelineSelfTest'],temp,120)
+        pipeline_result=bp.strict_json(pipeline_output)
+        if pipeline_result!={'result':'R406_MODELENGINE_PRODUCER_QUEUE_TO_GEYSER_CARRIER_PIPELINE_TESTS_PASSED_NOT_LIVE_SERVER_OR_CLIENT',
+                'cases':2,'checks':13,'server_or_client_started':False}:
+            raise ValueError('R4.0.6 ModelEngine producer-to-Geyser carrier pipeline self-test inventory differs')
+        bukkit_carrier_output=clean_run([toolchain['java'],'-Xmx512m','-cp',runtime_cp,
+                    'org.itemsadder.port.r406.geyser.R406BukkitArmorStandCarrierFactorySelfTest'],temp,120)
+        bukkit_carrier_result=bp.strict_json(bukkit_carrier_output)
+        if (bukkit_carrier_result.get('result')!='R406_BUKKIT_ARMOR_STAND_CARRIER_FACTORY_CONTRACT_TESTS_PASSED_NOT_LIVE_BUKKIT_GEYSER_OR_BEDROCK'
+                or bukkit_carrier_result.get('server_or_client_started') is not False):
+            raise ValueError('Bukkit ArmorStand carrier-factory contract self-test did not complete')
+        api_subscriptions_output=clean_run([toolchain['java'],'-Xmx512m','-cp',runtime_cp,
+                    'org.itemsadder.port.r406.geyser.R406GeyserApiSubscriptionsSelfTest'],temp,120)
+        api_subscriptions_result=bp.strict_json(api_subscriptions_output)
+        if (api_subscriptions_result.get('result')!='PINNED_GEYSER_PUBLIC_EVENT_SUBSCRIPTION_TESTS_PASSED_NOT_LIVE_GEYSER_STARTUP_OR_SERVER'
+                or api_subscriptions_result.get('server_or_client_started') is not False):
+            raise ValueError('Pinned Geyser public event-subscription self-test did not complete')
         if source_hashes!={p.relative_to(ROOT).as_posix():digest(p.read_bytes()) for p in bridge_inputs}:
             raise ValueError('Geyser/ModelEngine bridge source changed while building')
         archive_entries={}
@@ -234,7 +283,7 @@ def build(output,registration_output=None):
         if any(name.startswith(('org/geysermc/','com/ticxo/','org/bukkit/','org/joml/')) for name in archive_entries):
             raise ValueError('Premium/server/API dependencies cannot enter the library')
         archive_entries['META-INF/MANIFEST.MF']=b'Manifest-Version: 1.0\r\nImplementation-Title: TEST5 R4.0.6 ModelEngine event and Geyser public API support stage\r\nImplementation-Version: 0.2-internal\r\n\r\n'
-        archive_entries['NOT-INSTALLABLE.txt']=(b'Internal Java 17 support library only. Includes a manually host-registered ModelEngine R4.0.6 AddModelEvent/RemoveModelEvent observer, not a plugin bootstrap or renderer-factory hook. Public Geyser API sources were compiled from the pinned source bundle; no Geyser core/JAR, supported carrier producer/spawner, resource-pack importer, or native client is included or tested. Not a full mcpack.\n')
+        archive_entries['NOT-INSTALLABLE.txt']=(b'Internal Java 17 support library only. Includes a host-invoked ModelEngine R4.0.6 renderer-factory decorator, AddModelEvent/RemoveModelEvent observer, bounded snapshot projector, Bukkit ArmorStand carrier adapter, and opt-in public Geyser event-subscription helper. No plugin/extension bootstrap is included. Public Geyser API sources were compiled from the pinned source bundle; no Geyser core/JAR, live Bukkit/Geyser carrier spawn, resource-pack importer, or native client is included or tested. Not a full mcpack.\n')
         registration,manifest=registration_manifest(actor_index,runtime.references()['source_bundle'],refs['repositories'])
         archive_entries['META-INF/r406-geyser-registration.json']=registration
         archive_entries['META-INF/r406-compile-contract.json']=encode({'schema':1,'result':RESULT,
@@ -244,6 +293,16 @@ def build(output,registration_output=None):
             'display_support_class_count':len(display_added),'geyser_bridge_class_count':len(bridge_added),
             'modelengine_event_test_cases':modelengine_event_result['cases'],'modelengine_event_test_checks':modelengine_event_result['checks'],
             'modelengine_event_dispatch_tested_with_server':False,
+            'snapshot_transport_test_cases':snapshot_transport_result.get('cases'),
+            'snapshot_transport_test_checks':snapshot_transport_result.get('checks'),
+            'modelengine_to_geyser_pipeline_test_cases':pipeline_result.get('cases'),
+            'modelengine_to_geyser_pipeline_test_checks':pipeline_result.get('checks'),
+            'bukkit_carrier_factory_test_cases':bukkit_carrier_result.get('cases'),
+            'bukkit_carrier_factory_test_checks':bukkit_carrier_result.get('checks'),
+            'geyser_api_subscription_test_cases':api_subscriptions_result.get('cases'),
+            'geyser_api_subscription_test_checks':api_subscriptions_result.get('checks'),
+            'bukkit_carrier_spawn_tested_with_server':False,
+            'snapshot_transport_live_carrier_spawn_tested':False,
             'test_cases':result['cases'],'test_checks':result['checks'],'packaged_third_party_classes':False,
             'geyser_core_binary_used':False,'plugin_or_extension_descriptor':False,'installable':False,'full_mcpack':False})
         library_path=temp/pathset['library'].name;write_jar(library_path,archive_entries)
@@ -262,25 +321,43 @@ def build(output,registration_output=None):
                 'display_properties_compiler_log_sha256':digest(display_log),'bridge_compiler_log_sha256':digest(bridge_log),
                 'test_compiler_log_sha256':digest(test_compile_log),'test_output_sha256':digest(test_output),
                 'modelengine_event_test_output_sha256':digest(modelengine_event_output),
+                'snapshot_transport_test_output_sha256':digest(snapshot_transport_output),
+                'modelengine_to_geyser_pipeline_test_output_sha256':digest(pipeline_output),
+                'bukkit_carrier_factory_test_output_sha256':digest(bukkit_carrier_output),
+                'geyser_api_subscription_test_output_sha256':digest(api_subscriptions_output),
                 'source_api_only_no_geyser_core_binary':True,'annotation_processors_enabled':False,
                 'modelengine_owner_jar_compiled_against':producer.references()['owner_jar'],
                 'modelengine_compile_only_spigot_sdk':producer.references()['compile_only_sdks'][0],
                 'modelengine_event_self_test':modelengine_event_result,
                 'modelengine_server_event_dispatch_tested':False,
+                'snapshot_transport_self_test':snapshot_transport_result,
+                'snapshot_transport_carrier_factory_is_test_double':True,
+                'snapshot_transport_live_carrier_spawn_tested':False,
+                'modelengine_to_geyser_pipeline_self_test':pipeline_result,
+                'modelengine_to_geyser_pipeline_carrier_factory_is_test_double':True,
+                'modelengine_to_geyser_pipeline_live_carrier_spawn_tested':False,
+                'bukkit_carrier_factory_self_test':bukkit_carrier_result,
+                'bukkit_carrier_factory_uses_test_server_access':True,
+                'bukkit_carrier_spawn_tested_with_server':False,
+                'geyser_api_subscription_self_test':api_subscriptions_result,
+                'geyser_api_subscriptions_bootstrapped':False,
                 'java_bytecode_release_for_new_library':17,'self_test':result},
             'library':{'bytes':len(raw),'sha256':digest(raw),'class_count':sum(name.endswith('.class') for name in archive_entries),
                 'third_party_or_owner_classes_packaged':False},
             'registration_manifest':{'sha256':digest(registration),'bytes':len(registration),'actor_definitions':manifest['counts']['native_custom_entity_definitions'],
                 'whole_holds':manifest['counts']['whole_holds'],'sidecar_name':pathset['registration'].name},
             'release_gate':{'full_conversion_complete':False,'mcpack_created':False,'installable_plugin_or_extension':False,
-                'modelengine_add_remove_event_observer_compiled':True,'modelengine_event_listener_bootstrapped':False,
+                'modelengine_add_remove_event_observer_compiled':True,'snapshot_transport_compiled':True,
+                'supported_carrier_factory_implemented':True,'bukkit_carrier_factory_server_tested':False,
+                'geyser_api_subscriptions_compiled':True,'geyser_api_subscriptions_bootstrapped':False,
+                'modelengine_event_listener_bootstrapped':False,
                 'modelengine_server_event_dispatch_tested':False,'existing_model_factories_intercepted':False,
                 'java_item_display_spawn_translator_added':False,'server_carrier_created_or_spawned':False,
                 'live_geyser_registered':False,'native_client_tested':False,
                 'geyser_installed_binary_tested':False,'server_modified':False,'active_registrations':0,
-                'remaining':['Register the lifecycle listener from a real host plugin and independently hook the actual ModelEngine existing-model renderer factory; Add/Remove events are pre-commit notifications, not a factory or committed-state hook',
-                    'Choose and implement a supported Java carrier or obtain a reviewed Geyser translator; item_display remains unsupported',
-                    'Provide a real carrier producer with identity/lifetime/world/yaw/cull semantics and no Java-visible side effects',
+                'remaining':['The bounded frame-to-viewer projector and Bukkit ArmorStand carrier factory are compiled, but no Paper/Geyser server has spawned the carrier; verify Bukkit pre-spawn callback ordering, hideEntity behavior, yaw, movement, and Java-client side effects at staging',
+                    'Implement an installable host bootstrap that constructs R406GeyserApiSubscriptions before Geyser definition startup, wires ModelEngine renderer factories for supported model creation paths, refreshes viewer tokens after Bukkit world changes, drains frames serially, and closes services on shutdown; Add/Remove events remain pre-commit notifications',
+                    'Run real per-viewer carrier spawn/despawn with the exact connection/entity identity and validate world anchor/yaw/cull and Bedrock visual behavior; item_display remains unsupported as a Java spawn type',
                     'Assemble original dual-rotation actor files plus preserved TEST5 resources into the complete mcpack',
                     'Complete item/equipment/UI/particle/audio registration, native client visual and performance acceptance']}}
         # Source references/manifests are inside the JAR solely as metadata; they

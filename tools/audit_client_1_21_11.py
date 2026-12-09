@@ -1,15 +1,9 @@
 #!/usr/bin/env python3
-"""Historical per-atlas dependency audit of the recovered 1.21.11 client ZIP.
-
-IMPORTANT: this v1 audit does NOT model item-first cross-atlas selection. A pass
-here cannot certify rendering. Use audit_atlas_ownership_1_21_11.py for the v2
-ownership/quad rules; retain this implementation for exact historical rebuilds.
+"""Offline dependency/atlas audit of the exact recovered 1.21.11 client ZIP.
 
 Uses only pinned 1.21.11 vanilla data, never the separate 26.3 source audit.
 Audits every emitted CMD range and interactive/fallback branch. Reports missing
 artwork instead of substituting unrelated models or claiming a rendering test.
-This does NOT enumerate world blockstate coverage: use the separate audit in
-fix_world_blocks_1_21_11.py for the six overridden vanilla block families.
 Requires the repository's Pillow/PyYAML test dependencies; no network access.
 """
 from __future__ import annotations

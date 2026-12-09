@@ -1,8 +1,6 @@
 # Perbaikan ZIP aktual — client Minecraft Java 1.21.11
 
-> **Update:** setelah memilih **[fallback item sementara](CLIENT-FALLBACK-1.21.11.md)** dan mendapat **[WORLDFIX](CLIENT-WORLDFIX-1.21.11.md)**, pemilik menyetujui optimasi loading. File terbaru **[CLIENT-OPTIMIZED v2](CLIENT-OPTIMIZED-V2-1.21.11.md)** sudah mencakup kedua tahap itu, dengan pendaftaran atlas ganda dikurangi tanpa pengurangan PNG/model/animasi. File recovery, hash, dan audit historis di bawah **tidak diubah**; ini tetap jalur pemulihan tanpa substitusi tampilan vanilla. **V1 melewatkan konflik pemilik atlas yang dibuktikan oleh log client berikutnya; v2 memperbaiki routing tanpa mengubah aset.**
-
-## File recovery sebelum substitusi fallback
+## File yang harus dipakai untuk uji client
 
 **[`ItemsAdder-CLIENT-RECOVERY-1.21.11.zip`](../deliverables/ItemsAdder-CLIENT-RECOVERY-1.21.11.zip)** — 20.461.265 byte, 5.661 entri.
 

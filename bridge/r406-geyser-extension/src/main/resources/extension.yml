@@ -1,0 +1,7 @@
+id: ia-port-test5-probe
+name: ItemsAdder-TEST-Runtime-Probe
+main: org.itemsadder.port.r406.geyser.extension.Test5ProbeExtension
+api: 2.11.0
+version: 0.2.1
+authors:
+  - iyudhistira484-maker

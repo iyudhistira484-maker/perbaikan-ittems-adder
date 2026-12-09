@@ -1,33 +1,37 @@
 # Producer target ModelEngine R4.0.6 — implementasi, bukan audit versi lagi
 
-**Adapter kini benar-benar dikompilasi terhadap JAR R4.0.6 yang diunggah pemilik dan SDK Bukkit/Spigot 1.20.1**, tanpa stub API. Implementasi membaca target bone, mempertahankan parser Java, membuat snapshot immutable, mengelola antrean/lifetime viewer, dan menghubungkan selector TEST5 ke ABI **16 properti**. Ini **library integrasi lewat renderer factory**, belum plugin yang otomatis menangkap model server yang sudah ada, transport Geyser, evaluator waktu client atau full `.mcpack`.
+**Adapter kini benar-benar dikompilasi terhadap JAR R4.0.6 yang diunggah pemilik dan SDK Bukkit/Spigot 1.20.1**, tanpa stub API. `R406ModelEngineProducer` punya helper yang meneruskan factory terdekorasi ke overload `ModelEngineAPI.createActiveModel` yang benar-benar membuat instance, selama host memberikan factory renderer/animasi yang memang dipakainya. Itu tidak mencegat model yang melewati factory lain/default. Bootstrap Geyser extension 0.2.1 untuk satu carrier probe kini tersedia sebagai kandidat test-only; audit source sebelumnya menemukan lalu memperbaiki dispatch spawn-route 0.2.0. Kandidat ini tetap belum menghubungkan producer ke instance ModelEngine atau diuji pada server live, dan bukan plugin bridge produksi/full `.mcpack`.
 
 [Pin input/dependensi/fakta parser](../../profiles/bedrock-geyser-full/r406-producer-references.json) · [Builder](../../tools/bedrock_r406_producer.py) · [Laporan build](../../reports/bedrock-r406-producer-stage.json) · [Receipt pengujian/preservasi](../../reports/bedrock-r406-producer-verification.json) · [Evidence](../../reports/bedrock-r406-producer-evidence.json.gz) · [Status full port](../../reports/BEDROCK-FULL-PREFLIGHT.md).
 
-The Geyser bridge now also compiles an **optional host-registerable R4.0.6 `AddModelEvent`/`RemoveModelEvent` observer** against the exact owner JAR. The events are cancellable pre-commit requests, not proof of committed state, and do not intercept a renderer factory or its parser callback. The adapter is exercised using the actual event classes (**6 JVM cases / 44 checks**) without starting Bukkit/ModelEngine/Geyser; it remains unbootstrapped and non-deployable. [Event contract and test boundary](../r406-geyser/README.md).
+The Geyser bridge compiles an **optional host-registerable R4.0.6 `AddModelEvent`/`RemoveModelEvent` observer** against the exact owner JAR. Those are cancellable pre-commit requests, not proof of committed state, and do not intercept a renderer factory. Fake-only checks cover the event adapter, route projector, integrated ModelEngine-producer→FIFO→carrier pipeline, Bukkit carrier factory, and public Geyser subscriptions. Geyser extension 0.2.1 bootstraps that transport/factory for a bounded operator test and now dispatches predeclared carrier routes from `ServerSpawnEntityEvent`; 0.2.0 lacked that dispatch and is superseded. The builder compiles against pinned Geyser API source and Spigot API, but actual Paper spawn, installed Geyser binary, Java-client side effects, and Bedrock visuals remain untested. It is an installable **probe**, not a producer host or deployable conversion. [Probe, event, carrier and test boundary](../r406-geyser/README.md) · [Staging procedure](../r406-geyser-extension/README.md).
 
 ## Jalur yang sekarang diimplementasikan
 
 ```text
-Renderer factory milik integrasi
-  -> R406ObservedRenderer (membungkus DisplayRenderer asli)
+Renderer factory yang diberikan host ke R406ModelEngineProducer
+  -> R406ObservedRenderer (membungkus DisplayRenderer asli; hanya untuk ActiveModel factory ini)
   -> lookup parser pada sendToClient(RenderParsers), di thread callback aslinya
   -> R406SnapshotReader: salin target sebelum parser Java mengonsumsi dirty state
   -> parser Java asli tetap dipanggil
   -> R406FrameQueue: FIFO immutable, berbatas, tidak menggabungkan target animasi
+  -> R406GeyserSnapshotTransport.acceptBatch(producer.drain()): serial handoff, queue fault closes all routes
   -> ViewerLifecycle: token connection/world dan lease per incarnation
   -> R406Java1201Targets: konvensi target packet v1_20_R1
   -> R406DisplayCatalog: graph TEST5 lengkap + target pose dual-quaternion
-  -> BELUM: native carrier/transport/timing/registrasi/acceptance Geyser
+  -> R406GeyserSnapshotTransport + R406BukkitArmorStandCarrierFactory: per-viewer supported-ArmorStand strategy
+  -> Geyser probe extension 0.2.1: join/disconnect/world-change lifecycle + predeclared spawn-route dispatch + operator-only synthetic carrier test
+  -> BELUM: bind producer into the ItemsAdder factory path actually used, drain live producer frames in a complete host, installed-binary/server/client acceptance, client-time interpolation and full resource/item registration
 ```
 
 ### Snapshot dan callback
 
 - [Reader](src/main/java/org/itemsadder/port/r406/R406SnapshotReader.java) menyalin **position, left quaternion, signed/nonuniform scale, right quaternion, item selector, display context, render, step, visibility, glowing, glow color, brightness dan dirty flags**. Vector/quaternion/ItemStack/Player/collection mutable tidak keluar ke consumer.
-- World UUID dan posisi pivot world-space disalin, bukan menambahkan eye-height/body-yaw lagi. Rendered, spawning, destroying, tracking/cull, starting dan stopping dicatat **terpisah**. Behavior renderer lain ditandai; hitbox/shadow/behavior bukan dianggap sudah mempunyai renderer native dari snapshot bone ini.
+- World UUID, posisi pivot world-space, dan yaw base entity disalin pada callback yang sama; factory carrier memakainya sebagai anchor, tetapi konvensi yaw/teleport Geyser tetap memerlukan visual test. Tidak menambahkan eye-height/body-yaw lagi ke pose lokal. Rendered, spawning, destroying, tracking/cull, starting dan stopping dicatat **terpisah**. Behavior renderer lain ditandai; hitbox/shadow/behavior bukan dianggap sudah mempunyai renderer native dari snapshot bone ini.
 - [Observer](src/main/java/org/itemsadder/port/r406/R406ObservedRenderer.java) membaca **di callback parser**, bukan men-scan map ModelEngine dari task Bukkit/Geyser yang tidak memiliki state itu. Tidak memanggil `readModelData`, `pollFirstSpawn`, `pollFullUpdate`, `ifDirty`, setter atau `clearDirty` untuk melakukan capture.
 - Parser Java asli dan behavior-parser lookup tetap berjalan. Capture/sink/diagnostic failure menghentikan **observasi** dan menghasilkan terminal/diagnostic, tidak menggantikan exception parser Java atau menghancurkan model Java. VM-fatal errors tidak diklaim dapat dipulihkan.
-- Wrapper mengimplementasikan `DisplayRenderer`, bukan mengubah registry global. Integrasi harus membungkus renderer **saat membuat ActiveModel melalui factory API publik**. Memuat JAR library ini saja **tidak** mengintersep model yang dibuat otomatis oleh plugin lain. Tidak ada penulisan private/final field, penggantian model live, atau registrasi predicate yang bergantung urutan `HashMap`.
+- `R406ModelEngineProducer.createActiveModel(api, blueprintId/blueprint, actualRendererFactory, actualAnimationFactory)` sekarang memanggil overload publik `ModelEngineAPI.createActiveModel(...)` yang mengembalikan `ActiveModel` nyata, dengan renderer factory yang didekorasi diteruskan sebagai argumen factory ModelEngine. Alternatif `rendererFactory(...)` tetap tersedia jika host yang membungkus pemanggilannya sendiri. Factory renderer/animasi yang diberikan harus factory yang benar-benar dipakai pada creation site itu. Hasil renderer non-`DisplayRenderer` diteruskan apa adanya; model yang dibuat melalui overload terintegrasi menghasilkan snapshot ke `R406FrameQueue` dan terminal cleanup dengan budget eksplisit.
+- Ini **bukan** global factory replacement. ModelEngine R4.0.6 tidak menyediakan public hook untuk mengganti default renderer factory atau menulis renderer pada ActiveModel yang sudah hidup. Memuat library ini atau mendengar AddModelEvent saja **tidak** mengintersep model plugin lain. Tidak ada penulisan private/final field, penggantian model live, atau registrasi predicate yang bergantung urutan `HashMap`.
 
 ### Koreksi penting dari parser file aktual
 
@@ -77,7 +81,7 @@ Konteks selain NONE/FIXED, glowing outline, brightness override, enchantment gli
 
 Compiler ECJ memakai **`-source 17 -target 17 -proc:none`**. Runtime build Java 21 lokal tidak mengganti/mengukur JVM server. Dua SDK mirror compile-only dipin dengan Git blob/SHA256; **sembilan type Bukkit** memiliki public descriptors yang sama di keduanya. Itu bukan autentikasi vendor atau bukti binary Paper terpasang. Lihat [notices](THIRD-PARTY.md).
 
-**26 tes Python baru** mencakup dua build offline byte-identik, input/output refusal dan graph integrity. Setiap build menjalankan **41 skenario JVM / 28.620 checks**, termasuk holder `BoneImpl`/`PivotImpl`/tracker **asli dari JAR pemilik**, dengan test doubles yang diberi label untuk renderer, viewer dan item meta. Tidak ada kelas API pengganti didefinisikan. Tes juga membandingkan **1.000 target packet / 8.000 titik affine** terhadap JOML dengan toleransi jarak **0,00002 blok**; ini batas uji CPU, bukan maximum error GPU atau jaminan semua model live.
+**26 tes Python baru** mencakup dua build offline byte-identik, input/output refusal dan graph integrity. Setiap build menjalankan **45 skenario JVM / 28.637 checks**, termasuk holder `BoneImpl`/`PivotImpl`/tracker **asli dari JAR pemilik**, dengan test doubles yang diberi label untuk renderer, viewer dan item meta. Tambahan empat skenario memeriksa wrapper factory, FIFO terminal, overflow, budget/identitas, dan passthrough renderer non-display. Tidak ada kelas API pengganti didefinisikan. Tes juga membandingkan **1.000 target packet / 8.000 titik affine** terhadap JOML dengan toleransi jarak **0,00002 blok**; ini batas uji CPU, bukan maximum error GPU atau jaminan semua model live.
 
 **Regresi terpilih terbaru: 139 tes lulus / 141,888 detik / 0 skip, error atau failure** (26 producer + 25 audit R4.0.6 + 35 probe + 32 qualifier + 21 display). Bukan rerun full suite. Audit stdlib independen **0,541 detik** memverifikasi dua fingerprint parser, kedua SDK, 43 class Java-17, konstanta semua piece/hold, dan **4.368 file non-Markdown lama tetap byte-identik**. JAR internal 176.765 byte hanya berisi class proyek; tidak ada premium/SDK class atau descriptor installable.
 
@@ -86,7 +90,7 @@ Plugin entrypoint, NMS parser, server dan client tidak dimulai. Build membutuhka
 ## Yang masih menghalangi hasil full
 
 1. Hook **factory model yang benar-benar dipakai server**, tidak hanya wrapper yang dapat dipanggil lewat API publik.
-2. Carrier/spawn/transport Geyser yang benar dan event-loop lifecycle native. Source `dad26db` tidak punya translator Java ITEM_DISPLAY; menambah custom definition bukan perbaikan translator.
+2. Uji staging pada Paper+Geyser untuk extension probe 0.2.1 (carrier spawn/move/clear, disconnect, reconnect, world change) masih perlu runtime eksternal. Probe bootstrap dan predeclared spawn-route dispatch sudah dikompilasi terhadap pinned public API, tetapi belum pernah ter-load di Geyser binary terpasang. Tidak ditemukan source host ItemsAdder di workspace untuk wiring factory/drain; host lengkap tetap harus memanggil factory overload pada creation site yang dipakai, menguras queue secara serial ke transport, dan mengelola lifecycle service. Source `dad26db` tetap tidak punya translator Java ITEM_DISPLAY; custom definition saja bukan perbaikan translator.
 3. Client-time interpolation, per-viewer cull/full-update, seluruh modifier/behavior serta clock texture global.
 4. Seluruh item/equipment/UI/particle/audio dan geometry holds, kemudian penerimaan visual/performa client Bedrock.
 

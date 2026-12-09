@@ -1,9 +1,5 @@
 # Migrasi resource pack ItemsAdder ke Minecraft Java 26.3
 
-> **Untuk ZIP client 26.3 dulu, gunakan [profil CLIENT TEST 1 dari v2](../client-26.3/README.md).** Profil di bawah tetap khusus **sumber server** dan memakai mapping named `item_model` yang berbeda. Client TEST 1 dibuat tanpa menunggu generator/runtime server baru; jangan menganggapnya output `/iazip` dari bundle ini.
-
-> **Runtime pemilik sudah terkonfirmasi masih Paper 1.20.1 build 196 + ItemsAdder 3.5.1.** Ikuti [pemeriksaan dan urutan migrasi manual terbaru](../../reports/CLIENT-26.3-READINESS.md). Otomasi panel dibatalkan. ZIP sumber di bawah meminta 1.055 definisi `item_model` bernama yang tidak ada dalam pack client v2 1.21.11; **jangan memasangkan keduanya hanya dengan mengganti `pack_format`**. Belum ada generated client ZIP 26.3 baru yang diterima/diterbitkan sebagai siap pakai.
-
 > **Audit tekstur lanjutan: BELUM LOLOS.** ZIP server yang dibagikan masih memiliki **145 item dengan dependensi rusak/hilang** (119 model hilang, 22 texture hilang, 4 model memakai slot `#missing`). [Laporan dan CSV lengkap](../../reports/TEXTURE-AUDIT-26.3.md). Angka “0 error struktural” di bawah bukan bukti bebas ungu-pink; hasil `/iazip` dan uji client tetap diperlukan.
 
 **Target yang dipilih: server DAN client Java 26.3. Bukan Bedrock, bukan server 1.20.1 + ViaVersion.**

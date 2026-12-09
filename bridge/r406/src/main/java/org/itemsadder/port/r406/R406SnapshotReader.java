@@ -79,7 +79,7 @@ public final class R406SnapshotReader {
             if (!behaviors.add(name)) throw new IllegalArgumentException("Ambiguous behavior renderer ID");
         }
         return new RenderSnapshot.Frame(stream, sequence, renderer.getTick(), nanos, world,
-                new RenderSnapshot.EntityKey(base.getEntityId(), base.getUUID()),
+                new RenderSnapshot.EntityKey(base.getEntityId(), base.getUUID()), location.getYaw(),
                 new RenderSnapshot.Pivot(new RenderSnapshot.EntityKey(pivot.getId(), pivot.getUuid()),
                         tracked(pivot.getPosition(), R406SnapshotReader::vector), passengerCopy, passengers.isDirty()),
                 live, spawn, dead, new RenderSnapshot.Audience(tracking, starting, stopping), behaviors);

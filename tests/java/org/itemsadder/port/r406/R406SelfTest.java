@@ -102,7 +102,7 @@ public final class R406SelfTest {
         final World world = proxy(World.class, (n, a) -> n.equals("getUID") ? WORLD : unexpected(n));
         final IEntityData data = proxy(IEntityData.class, (n, a) -> switch (n) {
             case "isDataValid" -> this.valid;
-            case "getLocation" -> new Location(world, 1, 2, 3);
+            case "getLocation" -> new Location(world, 1, 2, 3, 37.5f, 0.0f);
             case "getTracking" -> tracking;
             case "getStartTracking" -> starting;
             case "getStopTracking" -> stopping;
@@ -181,6 +181,7 @@ public final class R406SelfTest {
         test(() -> {
             Renderer r = new Renderer(); var f = frame(r, 0); var b = f.rendered().get("body");
             check(f.sourceTick() == 71 && f.capturedNanos() == 123, "raw tick/nanos");
+            check(f.baseYaw() == 37.5f, "sampled base yaw accompanies the same frame and pivot anchor");
             check(f.pivot().worldPosition().value().equals(new DisplayPose.Vec3(100, 62, -200)), "world pivot is not eye-adjusted twice");
             check(b.position().value().equals(new DisplayPose.Vec3(1, 2, 3)), "full translation");
             check(b.scale().value().equals(new DisplayPose.Vec3(-2, 3, .5f)), "signed nonuniform scale");
@@ -506,6 +507,67 @@ public final class R406SelfTest {
         });
     }
 
+    private static void producerFactory() {
+        test(() -> {
+            Renderer source = new Renderer(); JavaParser parser = new JavaParser();
+            R406FrameQueue queue = new R406FrameQueue(8, 4); AtomicInteger streams = new AtomicInteger();
+            R406ModelEngineProducer producer = new R406ModelEngineProducer(READER, queue, () -> 123,
+                    () -> new UUID(90, streams.incrementAndGet()), failure -> { }, 4);
+            ModelRenderer wrapped = producer.rendererFactory(model -> source).apply(source.active);
+            check(wrapped instanceof R406ObservedRenderer && producer.observing(source.active), "public factory creates a tracked observed renderer");
+            check(producer.activeModels() == 1, "one bounded renderer incarnation registered");
+            wrapped.sendToClient(parsers(parser));
+            check(source.sends == 1 && parser.sends == 1, "producer leaves original Java renderer/parser path intact");
+            R406FrameQueue.Batch captured = producer.drain();
+            check(!captured.retireAll() && captured.events().size() == 1 && captured.events().get(0) instanceof RenderSnapshot.Frame,
+                    "immutable frame reaches the bounded FIFO");
+            RenderSnapshot.Frame first = (RenderSnapshot.Frame) captured.events().get(0);
+            check(first.sequence() == 0 && first.stream().equals(new UUID(90, 1)), "new factory incarnation starts at sequence zero");
+            wrapped.destroy(parsers(parser));
+            R406FrameQueue.Batch ended = producer.drain();
+            check(ended.events().size() == 1 && ended.events().get(0) instanceof RenderSnapshot.End
+                    && ended.events().get(0).sequence() == 1, "real renderer destroy emits one terminal event");
+            check(source.destroys == 1 && parser.destroys == 1 && producer.activeModels() == 0,
+                    "terminal cleanup preserves Java destroy and releases producer identity");
+            producer.close();
+            check(producer.drain().fault() == R406FrameQueue.Fault.CLOSED, "producer shutdown retires downstream queue for route cleanup");
+        });
+        test(() -> {
+            R406FrameQueue queue = new R406FrameQueue(1, 2); AtomicInteger streams = new AtomicInteger();
+            R406ModelEngineProducer producer = new R406ModelEngineProducer(READER, queue, () -> 123,
+                    () -> new UUID(91, streams.incrementAndGet()), failure -> { }, 2);
+            Renderer source = new Renderer(); ModelRenderer wrapped = producer.rendererFactory(model -> source).apply(source.active);
+            JavaParser parser = new JavaParser(); wrapped.sendToClient(parsers(parser)); wrapped.sendToClient(parsers(parser));
+            R406FrameQueue.Batch faulted = producer.drain();
+            check(faulted.fault() == R406FrameQueue.Fault.CAPACITY && faulted.events().isEmpty(), "overflow never leaks a partial snapshot batch");
+            check(!((R406ObservedRenderer) wrapped).observing() && producer.activeModels() == 0,
+                    "producer quarantines the stream and releases it after overflow");
+            producer.close();
+        });
+        test(() -> {
+            R406FrameQueue queue = new R406FrameQueue(8, 2); AtomicInteger streams = new AtomicInteger();
+            R406ModelEngineProducer producer = new R406ModelEngineProducer(READER, queue, () -> 123,
+                    () -> new UUID(92, streams.incrementAndGet()), failure -> { }, 1);
+            Renderer first = new Renderer(); Renderer second = new Renderer();
+            var factory = producer.rendererFactory(model -> first);
+            factory.apply(first.active);
+            fails(IllegalStateException.class, () -> producer.rendererFactory(model -> second).apply(first.active));
+            check(producer.activeModels() == 1, "duplicate ActiveModel identity is rejected without replacing the first wrapper");
+            fails(IllegalStateException.class, () -> factory.apply(second.active));
+            check(producer.activeModels() == 1, "model budget is checked before publishing a second wrapper");
+            producer.close(); check(queue.drain().fault() == R406FrameQueue.Fault.CLOSED, "close faults the queue for downstream retirement");
+        });
+        test(() -> {
+            R406FrameQueue queue = new R406FrameQueue(8, 2); AtomicInteger streams = new AtomicInteger();
+            R406ModelEngineProducer producer = new R406ModelEngineProducer(READER, queue, () -> 123,
+                    () -> new UUID(93, streams.incrementAndGet()), failure -> { }, 2);
+            ModelRenderer foreign = proxy(ModelRenderer.class, (name, args) -> unexpected(name));
+            ModelRenderer result = producer.rendererFactory(model -> foreign).apply(proxy(ActiveModel.class, (name, args) -> unexpected(name)));
+            check(result == foreign && producer.activeModels() == 0, "non-DisplayRenderer factory result passes through unchanged");
+            producer.close();
+        });
+    }
+
     private static void packetTargets() {
         test(() -> {
             Renderer r = new Renderer(); var bone = frame(r, 0).rendered().get("body");
@@ -616,7 +678,7 @@ public final class R406SelfTest {
         catch (InterruptedException e) { Thread.currentThread().interrupt(); throw new AssertionError(e); }
     }
     public static void main(String[] args) throws Exception {
-        snapshots(); observers(); forwardingAndThreads(); queues(); viewers(); packetTargets(); catalog(Path.of(args[0]));
+        snapshots(); observers(); forwardingAndThreads(); queues(); viewers(); producerFactory(); packetTargets(); catalog(Path.of(args[0]));
         System.out.println("{\"cases\":" + cases + ",\"checks\":" + checks + ",\"boundary_vectors\":6823,\"actual_r406_data_holders\":true,\"server_or_client_started\":false}");
     }
 }

@@ -188,7 +188,7 @@ def compile_library(work, modelengine=None, cache=CACHE, toolchain=runtime.CACHE
     vector_path = work/'graph-boundaries.tsv'; runtime.write_new(vector_path, vectors)
     own = sorted(SOURCE_DIR.rglob('*.java')) + [DISPLAY_SOURCE]
     tests = [TEST_FILE] if TEST_FILE.is_file() else []
-    if len(own) != 8 or len(tests) != 1:
+    if len(own) != 9 or len(tests) != 1:
         raise ValueError('Unreviewed R4.0.6 source/test inventory')
     before = {p.relative_to(ROOT).as_posix(): digest(p.read_bytes()) for p in own+tests}
     compiler = [c['java'], '-Xmx512m', '-jar', c['compiler'], '-source', '17', '-target', '17', '-proc:none', '-encoding', 'UTF-8']
@@ -198,8 +198,8 @@ def compile_library(work, modelengine=None, cache=CACHE, toolchain=runtime.CACHE
     output = run([c['java'], '-Xmx384m', '-Djoml.nounsafe=true', '-cp', os.pathsep.join(map(str, [classes, test_classes, owner, sdks[0]])),
                   'org.itemsadder.port.r406.R406SelfTest', vector_path], work/'empty-home')
     result = bp.strict_json(output)
-    if result != {'cases': 41, 'checks': 28620, 'boundary_vectors': 6823, 'actual_r406_data_holders': True, 'server_or_client_started': False}:
-        raise ValueError('R4.0.6 self-test did not complete the reviewed scenario/check inventory')
+    if result != {'cases': 45, 'checks': 28637, 'boundary_vectors': 6823, 'actual_r406_data_holders': True, 'server_or_client_started': False}:
+        raise ValueError(f'R4.0.6 self-test inventory differs: expected 45 cases / 28,637 checks; got {result!r}')
     if before != {p.relative_to(ROOT).as_posix(): digest(p.read_bytes()) for p in own+tests}:
         raise ValueError('Source changed while building')
     entries = {}

@@ -86,12 +86,13 @@ public final class RenderSnapshot {
     }
 
     public record Frame(UUID stream, long sequence, int sourceTick, long capturedNanos,
-                        UUID world, EntityKey base, Pivot pivot,
+                        UUID world, EntityKey base, float baseYaw, Pivot pivot,
                         Map<String, Bone> rendered, Map<String, Bone> spawning,
                         Map<String, EntityKey> destroying, Audience audience,
                         Set<String> behaviorRenderers) implements Event {
         public Frame {
             key(stream, sequence); Objects.requireNonNull(world); Objects.requireNonNull(base); Objects.requireNonNull(pivot);
+            if (!Float.isFinite(baseYaw)) throw new IllegalArgumentException("Nonfinite source body yaw");
             rendered = Map.copyOf(rendered); spawning = Map.copyOf(spawning); destroying = Map.copyOf(destroying);
             Objects.requireNonNull(audience); behaviorRenderers = Set.copyOf(behaviorRenderers);
             var ids = new HashSet<Integer>(); var uuids = new HashSet<UUID>();
@@ -108,6 +109,16 @@ public final class RenderSnapshot {
                 if (ids.contains(dead.javaId()) || uuids.contains(dead.uuid())) throw new IllegalArgumentException("Destroyed bone still live");
             }
             for (String name : behaviorRenderers) text(name);
+        }
+
+        /** Test/legacy constructor for synthetic frames without a sampled body yaw. */
+        public Frame(UUID stream, long sequence, int sourceTick, long capturedNanos,
+                     UUID world, EntityKey base, Pivot pivot,
+                     Map<String, Bone> rendered, Map<String, Bone> spawning,
+                     Map<String, EntityKey> destroying, Audience audience,
+                     Set<String> behaviorRenderers) {
+            this(stream, sequence, sourceTick, capturedNanos, world, base, 0.0f, pivot,
+                    rendered, spawning, destroying, audience, behaviorRenderers);
         }
     }
 

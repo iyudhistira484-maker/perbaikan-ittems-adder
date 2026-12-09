@@ -1,0 +1,73 @@
+{
+  "status": "APPROXIMATIONS_APPLIED_STATIC_VALIDATION_PASSED_RUNTIME_PENDING",
+  "user_approved_approximations": true,
+  "original_source_audio_found": false,
+  "source_pack_sha256_before": "a990f8453069fb3b3e9b247b178527317c94367c31701732b4ec9ac3aab7a6f6",
+  "output_pack_sha256": "ca4744ca392d43b0bb234e8c9dd11b22cf9f0b128131d3ab889156bdb92fcfe0",
+  "output_pack_bytes": 47386046,
+  "choices": [
+    {
+      "missing_name": "sounds/doombringer_axe/samus/doombringer_axe/ror",
+      "events": [
+        "doombringer_axe_sounds:samus.ror",
+        "doombringer_axe_sounds.samus.ror",
+        "samus.ror"
+      ],
+      "replacement": "sounds/dragon_warrior/samus/dragon_warrior/dragon_roar_1",
+      "reason": "A dragon roar is the closest available roar-like effect in the existing pack; not original audio.",
+      "replacement_file": "sounds/dragon_warrior/samus/dragon_warrior/dragon_roar_1.ogg",
+      "replacement_sha256": "423ca0a292dbb586695db03b2c7053151593a6917950e40c8ab8910cd816fc72"
+    },
+    {
+      "missing_name": "sounds/surthar_sounds/cns/aysel/dragon_arrow_hit",
+      "events": [
+        "surthar_sounds:cns.dragon_arrow_hit",
+        "surthar_sounds.cns.dragon_arrow_hit",
+        "cns.dragon_arrow_hit"
+      ],
+      "replacement": "sounds/dragon_warrior/samus/dragon_warrior/dragon_impact",
+      "reason": "A dragon impact sound is the closest available projectile-hit/impact effect; not original audio.",
+      "replacement_file": "sounds/dragon_warrior/samus/dragon_warrior/dragon_impact.ogg",
+      "replacement_sha256": "d2fb701d4ed01177909ef91c7ec399349a734d90440c8fada4d4fcdd54eec130"
+    },
+    {
+      "missing_name": "sounds/sympathy/brutal/sympathy/judgement_pierce",
+      "events": [
+        "sympathy_sounds:brutal.judgement_pierce",
+        "sympathy_sounds.brutal.judgement_pierce",
+        "brutal.judgement_pierce"
+      ],
+      "replacement": "sounds/sympathy/brutal/sympathy/judgement_heaven_rage_pierce",
+      "reason": "Same Sympathy sound family and explicit pierce variant; close semantic match, not original audio.",
+      "replacement_file": "sounds/sympathy/brutal/sympathy/judgement_heaven_rage_pierce.ogg",
+      "replacement_sha256": "b2daee4d709e6206e84b25915485622b1118904f5cbfa00e9bee7317b7995be0"
+    },
+    {
+      "missing_name": "sounds/warrior/samus/warrior/judgement_smash1",
+      "events": [
+        "warrior_sounds:samus.judgement_smash1",
+        "warrior_sounds.samus.judgement_smash1",
+        "samus.judgement_smash1"
+      ],
+      "replacement": "sounds/warrior/samus/warrior/judgement_smash2",
+      "reason": "Same Warrior judgement-smash sound family; nearest available variant, not original audio.",
+      "replacement_file": "sounds/warrior/samus/warrior/judgement_smash2.ogg",
+      "replacement_sha256": "b25a97a37127b53bf22b8975d0422181e96c1ec3dd08256e51edeefcb2fe91db"
+    }
+  ],
+  "updated_event_count": 12,
+  "static_validation": {
+    "zip_entries": 11334,
+    "crc_valid": true,
+    "audio_files": 292,
+    "non_empty_sound_references": 2489,
+    "empty_sound_events": 0,
+    "unresolved_sound_references": 0
+  },
+  "warning": "The four replacement clips are explicit approximations from other TEST5 pack audio; they are not recovered original assets. Actual playback was not tested in Bedrock/Geyser.",
+  "resource_pack_manifest_version": [
+    1,
+    58,
+    65
+  ]
+}
