@@ -1,11 +1,11 @@
 {
   "generated": "2026-12-12",
   "deliverable": "deliverables/PLUGINS-FURNITURE-91-FINAL.zip",
-  "drive_file_id": "1S7oaxsSo3yWKZLUGZORt66f3zy71ErUK",
+  "drive_file_id": "1ed5R2faBjLEdm05DyB0bdst9ur0rT4J7",
   "drive_name": "PLUGINS-FURNITURE-93-FINAL.zip",
-  "size_bytes": 290654,
-  "md5": "0e787f9717a4727a79937f3679035489",
-  "sha256_prefix": "2fb113cc6b4713cf",
+  "size_bytes": 290634,
+  "md5": "fa17abd0d3de52d1c829cac5d30ec424",
+  "sha256_prefix": "543bb4ecaed3c685",
   "entries": 323,
   "namespaces": {
     "iadeco": "iadeco",
@@ -27,7 +27,11 @@
     "vladimir": 10,
     "reason": "pack RPG senjata/armor; 22 di antaranya IRON_SWORD tanpa model_path -> render item/handheld (anak panah) di GUI"
   },
-  "kept_furniture_from_weapon_packs": ["dracula_chest", "starlight_chest", "vladimir_chest"],
+  "kept_furniture_from_weapon_packs": [
+    "dracula_chest",
+    "starlight_chest",
+    "vladimir_chest"
+  ],
   "per_namespace_furniture": {
     "iadeco": 56,
     "furnituresplusfree": 25,
@@ -41,5 +45,13 @@
     "9 painting parent minecraft:item/base/furniture_painting* (bawaan ItemsAdder) - sah, bukan 0-elements error",
     "190 referensi tekstur 'block/...' = vanilla Minecraft, tidak perlu di-pack",
     "fabrics.yml 8 item generate:true = bahan kain, sah"
-  ]
+  ],
+  "categories": {
+    "references": 64,
+    "dangling": 0,
+    "removed_phantom_items": [
+      "iadeco:alchemy_candles",
+      "iadeco:mysterious_stone"
+    ]
+  }
 }

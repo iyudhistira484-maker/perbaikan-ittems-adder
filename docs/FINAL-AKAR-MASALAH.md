@@ -1,8 +1,8 @@
 # Akar Masalah GUI Berisi "Anak Panah" — TERPECAHKAN
 
 **Tanggal:** 2026-12-12
-**Deliverable:** `deliverables/PLUGINS-FURNITURE-91-FINAL.zip` (290.654 B)
-**Drive:** https://drive.google.com/file/d/1S7oaxsSo3yWKZLUGZORt66f3zy71ErUK/view
+**Deliverable:** `deliverables/PLUGINS-FURNITURE-91-FINAL.zip` (290.634 B)
+**Drive:** https://drive.google.com/file/d/1ed5R2faBjLEdm05DyB0bdst9ur0rT4J7/view
 
 ---
 

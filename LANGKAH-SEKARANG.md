@@ -1,7 +1,7 @@
 # LANGKAH SEKARANG — Pasang Furniture (93 item)
 
 Deliverable: **`deliverables/PLUGINS-FURNITURE-91-FINAL.zip`** (291 KB)
-Download: https://drive.google.com/file/d/1S7oaxsSo3yWKZLUGZORt66f3zy71ErUK/view
+Download: https://drive.google.com/file/d/1ed5R2faBjLEdm05DyB0bdst9ur0rT4J7/view
 
 ---
 
