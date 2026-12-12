@@ -80,8 +80,7 @@ Geyser tidak merender item pada armor stand bertanda Marker — status *Can't Fi
 - **Fungsi: 3 hal tidak bisa** — semuanya batas arsitektur Bedrock / Geyser,
   bukan pekerjaan yang terlewat.
 
-### Satu-satunya cara memperbaiki #1
-
-Pindahkan 372 panel menu ke halaman PUA yang masih kosong, lalu **ubah config
-DeluxeMenus di server** agar memakai karakter PUA baru. Itu menyentuh 315 file
-config yang ada di VPS, berisiko tinggi, imbalan kosmetik. Tidak disarankan.
+> **KOREKSI 2026-12-12:** bagian ini keliru. Slot PUA yang kosong ada
+> **5.577 dari 6.144** — cukup untuk 145 panel yang benar-benar dipakai.
+> Perbaikan **realistis** dan bisa dikerjakan: 1 baris per file, 236 file.
+> Lihat [`APA-YANG-HILANG.md`](APA-YANG-HILANG.md) untuk analisis lengkap.
