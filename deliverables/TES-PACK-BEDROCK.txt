@@ -5,12 +5,13 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r7-ukuran-sama-lebih-tajam.mcpack
+  [A] PremiumSetup-Bedrock-GUI-r8-posisi-benar.mcpack
                                                   2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r7-ukuran-sama-lebih-tajam.mcpack)
-      r7 = UKURAN sama seperti r5 (halaman 512px), tapi NEAREST:
-           gradasi LANCZOS dibuang. Panel 362 -> 44 warna.
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r8-posisi-benar.mcpack)
+      r8 = posisi glyph diperbaiki: semua naik ~3px sel sehingga duduk
+           di baseline. Ukuran & ketajaman sama seperti r7.
+      r7 = ukuran sama r5 (512px) + NEAREST, tapi glyph masih turun.
       r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
       r3 GAGAL (LANCZOS). r4/r5 masih burem.
 
@@ -24,8 +25,9 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r7  (path <= 79 char, 0 id duplikat,
-                                ikon item 16px, glyph 512px NEAREST)
+  Versi pack yang dipakai: r8  (path <= 79 char, 0 id duplikat,
+                                ikon item 16px, glyph 512px NEAREST,
+                                baseline glyph = benar)
 
   LANGKAH 1 — PASANG DI SERVER (Geyser)
 ════════════════════════════════════════════════════════════════
