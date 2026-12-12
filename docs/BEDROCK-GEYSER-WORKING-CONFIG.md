@@ -253,6 +253,98 @@ jauh lebih murah dan tidak menyentuh dunia sama sekali.
 
 ---
 
+## Jebakan #2: ForcePack kick pemain Bedrock (bug 2026-12-11)
+
+**Gejala.** Pemain Bedrock berhasil masuk, bisa main beberapa detik, lalu:
+
+```
+[packetevents] forcepack.libs.pe.api.exception.PacketProcessException:
+  Failed to map the Packet ID 67 to a PacketType constant.
+  Bound: SERVER, Connection state: PLAY, Server version: 1.21.11
+[Geyser-Spigot] PiuPiwuu has disconnected from the Java server because of Invalid packet
+```
+
+Kadang tidak muncul sama sekali, hanya `End of stream` di sisi Bedrock.
+
+**Bukti bahwa ini ForcePack, bukan plugin lain.** Namespace package pada log:
+
+```
+forcepack.libs.pe.api.exception.PacketProcessException
+```
+
+`pe` = PacketEvents yang **di-shade di dalam ForcePack**. Jadi yang crash adalah
+PacketEvents bawaan ForcePack (`com.convallyria.forcepack.spigot.libs.pe`), bukan
+PacketEvents standalone dan bukan ProtocolLib.
+
+**Penyebab.** ForcePack (SNAPSHOT 1.3.74) memakai fork PacketEvents yang mengenali
+protocol **774 (1.21.11)**, tetapi Geyser mengirim paket dengan protocol **777 (26.3)**
+karena ViaVersion menerjemahkannya. Kombinasi *ViaVersion + Geyser + ForcePack* ini
+sudah dilaporkan berulang di thread ForcePack (Packet ID 11/63/67, berbagai versi).
+
+**Perbaikan — UJI DENGAN URUTAN INI.** Hentikan server sebelum memindahkan jar.
+
+### Langkah 1: buktikan penyebabnya
+Pindahkan `ForcePack.jar` keluar dari `plugins/`, start, lalu masuk dari Bedrock.
+
+- **Berhasil main normal** → terbukti ForcePack penyebabnya. Lanjut langkah 2.
+- **Masih putus** → bukan ForcePack; cek bagian "Jebakan #3" di bawah.
+
+Konsekuensi sementara: pemain Java tidak lagi dipaksa memakai resource pack, jadi
+tekstur custom mereka hilang sampai ForcePack dipasang kembali untuk pemain Java saja.
+
+### Langkah 2: pasang lagi HANYA untuk pemain Java
+Kalau tujuan ForcePack adalah memaksa pemain Java memakai pack:
+Matikan integrasi Geyser, lalu **kecualikan pemain Bedrock** lewat permission.
+Cek `plugins/ForcePack/config.yml` untuk opsi bypass/permission berbasis Floodgate
+(ForcePack sudah mendeteksi Floodgate — lihat baris log `Geyser is installed but
+Geyser support is not enabled`). Cari kunci seperti `bypass-permission` atau
+`ignored-permission`, lalu berikan permission itu ke grup Bedrock di LuckPerms.
+
+### Langkah 3: kalau ForcePack dibutuhkan untuk Bedrock juga
+Ganti mekanismenya ke jalur resmi Geyser:
+
+1. Taruh pack sebagai `plugins/Geyser-Spigot/packs/PremiumSetupTexturepack.mcpack`
+   (Geyser mengirimkannya ke pemain Bedrock, tanpa ForcePack).
+2. Pemain Java tetap dilayani ForcePack.
+3. Pastikan `force-resource-packs` di `server.properties` sesuai kebutuhan.
+
+Dengan cara ini pemain Bedrock **tidak lagi melewati pipeline ForcePack**, sehingga
+crash PacketEvents tidak terpicu.
+
+**Jangan** sekadar menaikkan versi ForcePack sebagai satu-satunya perbaikan — bug ini
+ada di kode paketnya, dan laporan yang sama berulang di beberapa versi.
+
+---
+
+## Jebakan #3: `ExcellentEnchants` + `getGameMode` temporary player
+
+**Gejala** (ERROR berulang tiap pemain join, **tidak** memutus koneksi):
+
+```
+[ExcellentEnchants] Unhandled exception occurred in onPacketSending(PacketEvent)
+java.lang.UnsupportedOperationException:
+  The method getGameMode is not supported for temporary players.
+  at ...temporary.TemporaryPlayerFactory$1.delegate(TemporaryPlayerFactory.java:150)
+  at ...excellentenchants.tooltip.TooltipManager.isReadyForTooltipUpdate
+```
+
+**Penyebab.** ProtocolLib membuat objek `Player` sementara saat paket pertama dikirim
+(sebelum pemain benar-benar ada). ExcellentEnchants memanggil `getGameMode()` pada
+objek itu, dan ProtocolLib melempar `UnsupportedOperationException` untuk method tersebut.
+
+**Dampak.** Hanya spam log. Tooltip enchant tidak diperbarui pada paket awal; pemain
+tetap masuk dan bermain normal. Bukan penyebab kick.
+
+**Pilihan penanganan.**
+
+1. **Biarkan** (paling aman) — kosmetik, tidak merusak.
+2. Kurangi spam: `su.nightexpress.excellentenchants.tooltip.handler` → set ke `AUTO`
+   atau matikan tooltip bila tidak dipakai.
+3. Laporkan ke nightexpress (ExcellentEnchants) — ini bug mereka memanggil API
+   yang tidak boleh dipakai pada temporary player.
+
+---
+
 ## Catatan startup time
 
 Geyser mengunduh JAR Minecraft 1.21.11 saat pertama kali untuk ekstraksi aset
