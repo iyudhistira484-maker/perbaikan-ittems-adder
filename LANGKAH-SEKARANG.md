@@ -1,178 +1,157 @@
-# Maaf. Saya salah arah. Ini yang sebenarnya terjadi.
+# Katalog 91 Furniture — yang kamu dapat
 
-Kamu benar. Saya terus menambal file satu per satu, padahal keluhanmu
-sudah berubah jadi **client berat dan freeze**. Itu bukan gejala pack
-rusak — itu gejala **pack kebesaran**.
-
----
-
-## Angkanya
-
-```
-Total contents/                    38,3 MB
-  iadeco (furniture)                0,71 MB
-  furnituresplusfree (furniture)    0,55 MB
-  ------------------------------------------
-  FURNITURE                          1,26 MB   (3%)
-  pack RPG/armor/senjata lain       37,0 MB   (97%)
-```
-
-Yang dipakai: **88 furniture**. Yang ikut kepasang dan bikin client
-kerja keras: **30+ pack premium** — mage, martial_artist, avarice,
-wrath, gluttony_evo, draculaset, starlight, michael, dragon_warrior,
-doombringer_axe, paladin, flamos, warrior, archmage, dan seterusnya.
-
-Dan dari 128 model yang hilang di log, **semuanya** dari pack-pack itu.
-Jadi kamu membayar 37 MB berat client untuk sesuatu yang **setengahnya
-tidak bisa tampil**.
+Lima namespace. **Semua model ada** (92/92 terverifikasi). **Semua tekstur
+lokal ada** (15/15 untuk 3 chest, +17 untuk iadeco/fplus). 6 tekstur
+vanilla (`block/*`) memang dari Minecraft, bukan dari pack.
 
 ---
 
-## Kenapa freeze
+# 1. `iadeco` — 64 furniture
 
-Client Minecraft memuat satu pack 17 MB yang isinya:
-- 2.249 PNG
-- ~4.100 file model JSON
-- shader yang menimpa vanilla
-- `optifine/emissive.properties` terduplikasi 20+ kali
+## Kursi bar (16 warna) — `bar_chair`
+```
+white · orange · magenta · light_blue · yellow · lime · pink · gray
+light_gray · cyan · purple · blue · brown · green · red · black
+```
 
-Kompilasi shader + parsing ribuan JSON itu yang membekukan client.
-Dan tiap kali gagal, Minecraft **harus memuat ulang** pack — makin
-berat, makin lama, dan freeze-nya makin kelihatan.
+## Kursi kayu (16 warna) — `wood_chair`
+```
+white · orange · magenta · light_blue · yellow · lime · pink · gray
+light_gray · cyan · purple · blue · brown · green · red · black
+```
 
-Menambal 1 file shader tidak mengubah beban itu. Yang harus berubah
-adalah **jumlah isinya**.
+## Kursi khusus (5)
+| nama | item ID |
+|---|---|
+| Kursi komputer | `iadeco:computer_chair` |
+| Kursi sekolah | `iadeco:school_chair` |
+| Kursi sekolah santai | `iadeco:school_chair_lazy` |
+| Kursi sederhana | `iadeco:simple_chair` |
+| Kursi putih | `iadeco:white_chair` |
+
+## Meja & permukaan (4)
+| nama | item ID |
+|---|---|
+| Meja | `iadeco:table` |
+| Meja kaca | `iadeco:glass_table` |
+| Meja komputer | `iadeco:computer_desk` |
+| Tahta gelap | `iadeco:dark_throne` |
+
+## Lampu (5)
+| nama | item ID |
+|---|---|
+| Lampu | `iadeco:lamp` |
+| Lava lamp | `iadeco:lava_lamp` |
+| Lampu gantung putih | `iadeco:white_chandeliers` |
+| Lampu gantung hitam | `iadeco:black_chandeliers` |
+| Lampu gantung hitam-merah | `iadeco:black_and_red_chandeliers` |
+
+## Elektronik (4)
+| nama | item ID |
+|---|---|
+| TV | `iadeco:tv` |
+| Monitor | `iadeco:monitor` |
+| Kulkas mini | `iadeco:mini_fridge` |
+| Mesin kopi | `iadeco:coffee_machine` |
+
+## Mesin & dekorasi (6)
+| nama | item ID |
+|---|---|
+| Mesin vending | `iadeco:vending_machine` |
+| Jam kuno | `iadeco:old_clock` |
+| Peti terbuka | `iadeco:opened_chest` |
+| Api unggun menyala | `iadeco:lit_campfire` |
+| Air mancur kecil | `iadeco:small_fountain` |
+| Kategori mesin | `iadeco:machines` · `iadeco:furnitures` |
+
+## Lukisan (9)
+| nama | item ID |
+|---|---|
+| Burst | `iadeco:painting_burst` |
+| Courbet | `iadeco:painting_courbet` |
+| Graham | `iadeco:painting_graham` |
+| Match | `iadeco:painting_match` |
+| Pool | `iadeco:painting_pool` |
+| Skull and Roses | `iadeco:painting_skull_and_roses` |
+| Stage | `iadeco:painting_stage` |
+| Void | `iadeco:painting_void` |
+| Wanderer | `iadeco:painting_wanderer` |
 
 ---
 
-## Solusi: buang 97% isinya
+# 2. `furnituresplusfree` — 24 furniture
 
-Saya sudah siapkan `contents/` versi ringan, berisi **hanya**:
+4 koleksi × 6 item (sofa kiri, sofa kanan, meja rendah, lampu):
 
-```
-iadeco              64 furniture
-furnituresplusfree  24 furniture
--------------------------------
-                    88 furniture
-```
+| koleksi | item ID |
+|---|---|
+| **Merah** (`redvibecollection`) | `furnituresplusfree:red_wooden_sofa_left` · `red_wooden_sofa_right` · `red_lowtable` · `red_wooden_lamp` |
+| **Putih** (`blankacollection`) | `furnituresplusfree:white_wooden_sofa_left` · `white_wooden_sofa_right` · `white_wooden_lowtable` · `white_wooden_lamp` |
+| **Cyan** (`summercollection`) | `furnituresplusfree:cyan_wooden_sofa_left` · `cyan_wooden_sofa_right` · `cyan_lowtable` · `cyan_wooden_lamp` |
+| **Abu** (`graycollection`) | `furnituresplusfree:gray_wooden_sofa_left` · `gray_wooden_sofa_right` · `gray_wooden_lowtable` · `gray_wooden_lamp` |
+| **Besi** (`ironcollection`) | `furnituresplusfree:iron_sofa_left` · `iron_sofa_right` · `iron_lowtable` · `iron_lamp` |
+| **Amethyst** (`amethystcollection`) | `furnituresplusfree:amethyst_sofa_left` · `amethyst_sofa_right` · `amethyst_lowtable` · `amethyst_lamp` |
 
-Tidak ada shader. Tidak ada file ber-spasi. Tidak ada pack RPG yang
-modelnya hilang. Nol referensi ke namespace lain (sudah saya verifikasi
-— kedua pack ini berdiri sendiri).
+> Tabel di atas adalah 6 koleksi × 4 item = **24**. Nama koleksi di
+> kurung adalah folder model aslinya.
 
-### Hasilnya
+---
 
-| | sekarang | setelah |
+# 3. Peti (3) — dari pack lain, diekstrak selektif
+
+| nama | item ID | namespace asal |
 |---|---|---|
-| isi `contents/` | 38,3 MB | **1,3 MB** |
-| pack hasil `/iazip` | 17 MB | **~0,5 MB** |
-| file PNG | 2.249 | ~400 |
-| shader | 3 (rusak) | **0** |
-| warning 128 model hilang | ada | **hilang** |
-| duplicate CustomModelData | ada | **hilang** |
-| waktu muat client | berat | ringan |
+| Dracula Chest | `draculaset:dracula_chest` | draculaset |
+| Star Light Chest | `starlight:starlight_chest` | starlight |
+| Vladimir Chest | `vladimir:vladimir_chest` | vladimir |
 
-Pack 0,5 MB dimuat Minecraft dalam hitungan detik. Tidak ada shader
-untuk dikompilasi. Tidak ada yang bisa gagal.
+Ketiganya **model + tekstur lengkap** (6/6, 5/5, 4/4 — total 15/15
+tekstur, nol hilang). Yang saya ambil hanya file peti itu sendiri;
+armor, senjata, dan sisa pack-nya tidak ikut.
 
 ---
 
-## File
+# Ringkasan
 
 ```
-PLUGINS-ItemsAdder-FURNITURE-ONLY.zip
+iadeco               64 furniture
+furnituresplusfree   24 furniture
+draculaset            1 furniture  (dracula_chest)
+starlight             1 furniture  (starlight_chest)
+vladimir              1 furniture  (vladimir_chest)
+──────────────────────────────────
+TOTAL                91 furniture
+```
+
+Semua memakai `item_display` (bukan armor stand) — tampil sebagai model
+3D penuh, ada hitbox, dan **beberapa kursi bisa diduduki**
+(`furniture_sit`, `sit_height: 0.5`).
+
+---
+
+# Cara ambil
+
+Nol referensi lintas-namespace. Berdiri sendiri. Tidak butuh pack lain.
+
+```
+PLUGINS-ItemsAdder-FURNITURE-ONLY-v2.zip   <- PAKAI INI (91 furniture)
+292.016 byte   1.523 KB isi   MD5 d1f965975ee0261dbe854db9fb81bce0
+https://drive.google.com/uc?export=download&id=1UhQkuMkwbIZTU3sntcuVcCZ-U3rQIMml
+
+PLUGINS-ItemsAdder-FURNITURE-ONLY.zip       <- versi lama (88, tanpa chest)
 234.420 byte   MD5 5b4fac8afbed3d432f8bfefa7e8b685f
 https://drive.google.com/uc?export=download&id=1zIGy2_KmrMzcmr8q99ll-0LVIfy5YnXb
 ```
 
-Isi ZIP: `ItemsAdder/contents/{iadeco,furnituresplusfree}`
-
----
-
-## Langkah — ini yang penting, beda dari sebelumnya
-
-Kali ini **harus hapus**, bukan unarchive. Kalau kamu cuma unarchive,
-38 MB yang lama tetap tinggal dan tidak ada yang berubah.
-
-### 1. Matikan server
-
-### 2. File Manager, buka `plugins/ItemsAdder/`
-
-### 3. Masuk folder `contents`
-
-### 4. Pilih SEMUA folder di dalam `contents`, lalu **Delete**
-
-Ya, semua. Jangan sisakan satu pun.
-
-Daftarnya (49 folder): `iadeco`, `furnituresplusfree`, `mage`,
-`martial_artist`, `avarice`, `wrath`, `gluttony_evo`, `draculaset`,
-`starlight`, `michael`, `dragon_warrior`, `doombringer_axe`, `paladin`,
-`flamos`, `warrior`, `archmage`, `arctic_knight`, `assassin`,
-`barbarian`, `cleric`, `druid`, `gale_glaive`, `illusionist`, `monk`,
-`reaper`, `summoner`, `artificer`, `ᴄᴏsᴍᴇᴛɪᴄs`, `null`, `lust`,
-`pride`, `righteousness`, `principality`, `avarice`, `darkness_armor`,
-`LostAssets_*`, `- ᴀɴɢᴇʟ [...]`, `sɪɴs ᴏғ ᴇɴᴠʏ*`, `surthar`, dan
-sisanya.
-
-**Aman dihapus** — semuanya ada di repo GitHub, bisa dipulihkan kapan
-saja dari ZIP v4 kalau nanti kamu mau lagi.
-
-### 5. Upload `PLUGINS-ItemsAdder-FURNITURE-ONLY.zip` ke `plugins/ItemsAdder/`
-
-### 6. Klik kanan → **Unarchive**
-
-Sekarang isinya cuma `iadeco` + `furnituresplusfree`.
-
-### 7. Hapus file `.zip`-nya
-
-### 8. Start server
-
-### 9. Tunggu `Done (xxs)!`
-
-### 10. `/iazip`
-
-Yang harus kamu lihat:
-
-```
-[Pack] Compressed in xxxxms          <- jauh lebih cepat dari 9729ms
-Size: 0 MB/250 MB (0%)               <- angka kecil, itu benar
-```
-
-Kalau masih `17 MB`, berarti langkah 4 belum bersih.
-
-### 11. Join Java
-
-Ini akan terasa beda: pack dimuat **dalam hitungan detik**, tidak
-ada layar "gagal", tidak ada freeze.
-
-### 12. Bedrock
+Ambil satu:
 
 ```
 /iagive NamaKamu iadeco:simple_chair 1
+/iagive NamaKamu furnituresplusfree:red_wooden_sofa_left 1
 ```
 
----
+Atau buka menu kategori:
 
-## Yang kamu korbankan
-
-Senjata & armor RPG premium: `mage`, `paladin`, `dragon_warrior`,
-`doombringer_axe`, `draculaset`, `starlight`, dan kawan-kawan.
-
-Tapi dengarkan: **128 model mereka memang sudah hilang** di log. Jadi
-sebagian besar sudah tidak tampil dengan benar sekarang pun. Yang kamu
-dapat dengan membuangnya: client ringan, pack cepat, dan **furniture
-yang benar-benar jalan**.
-
-Kalau nanti kamu mau balik, isinya masih utuh di repo — ZIP v4 masih
-tersedia.
-
----
-
-## Kenapa saya yakin kali ini beda
-
-Sebelumnya saya menambal **isi** pack (1 file shader, 4 file ber-spasi).
-Beban pack tidak berubah: tetap 17 MB, tetap 2.249 PNG, tetap ribuan
-JSON.
-
-Sekarang yang berubah adalah **jumlah isinya**: 38,3 MB → 1,3 MB. Itu
-satu-satunya perubahan yang menyentuh penyebab freeze-nya.
+```
+/iainv
+```

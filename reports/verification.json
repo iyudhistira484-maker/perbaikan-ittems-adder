@@ -54,7 +54,10 @@
   "furniture_packs": {
     "iadeco": 64,
     "furnituresplusfree": 24,
-    "total": 88
+    "draculaset": 1,
+    "starlight": 1,
+    "vladimir": 1,
+    "total": 91
   },
   "cross_namespace_refs": 0,
   "deliverable_furniture_only": {
@@ -62,5 +65,18 @@
     "bytes": 234420,
     "md5": "5b4fac8afbed3d432f8bfefa7e8b685f",
     "drive_id": "1zIGy2_KmrMzcmr8q99ll-0LVIfy5YnXb"
-  }
+  },
+  "deliverable_furniture_only_v2": {
+    "name": "PLUGINS-ItemsAdder-FURNITURE-ONLY-v2.zip",
+    "bytes": 292016,
+    "md5": "d1f965975ee0261dbe854db9fb81bce0",
+    "drive_id": "1UhQkuMkwbIZTU3sntcuVcCZ-U3rQIMml",
+    "furniture_count": 91
+  },
+  "extracted_chests": {
+    "draculaset:dracula_chest": "6/6 textures",
+    "starlight:starlight_chest": "5/5 textures",
+    "vladimir:vladimir_chest": "4/4 textures"
+  },
+  "models_verified": "92/92 model_path found"
 }
