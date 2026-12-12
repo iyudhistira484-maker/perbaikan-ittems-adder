@@ -84,14 +84,21 @@ def load_java_glyphs(zip_path: Path):
                 if sub.getbbox() is None:
                     continue
                 per_page[cp >> 8].append(
-                    dict(cp=cp, img=sub, height=height, ascent=ascent)
+                    dict(cp=cp, img=sub, height=height, ascent=ascent, path=rel)
                 )
     return per_page
 
 
-def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False) -> Image.Image:
+def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False,
+          lift_badge: float | None = None, badge_max_h: int = 11) -> Image.Image:
     page = Image.new("RGBA", (cell * 16, cell * 16), (0, 0, 0, 0))
     baseline = cell - round(cell * 3 / 32)
+
+    # Prefix rank: dasar bersama. Semua badge diletakkan dengan tepi bawah
+    # yang sama tinggi, supaya baris rank tidak terlihat melompat-lompat.
+    lb_ = lift if lift_badge is None else lift_badge
+    badge_bottom = baseline - round(lb_ * cell)
+    badge_th = []
 
     for g in glyphs:
         sw, sh = g["img"].size
@@ -129,14 +136,40 @@ def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False) -> Image
         #   coin 7x7  : 14 > 7  -> th jadi 7  (kebetulan BENAR)
         #   king 39x14: 14 > 14 ? tidak -> th tetap 14 (SALAH, 2x)
         # Itu sebabnya ikon benar tapi badge 2x terlalu tinggi.
-        th = max(1, min(cell, round(g["height"] * scale_h)))
-
-        # LEBAR sebanding, dipotong 1 sel.
-        tw = max(1, min(cell, round(sw * th / max(1, sh))))
-
-        art = g["img"] if (tw, th) == (sw, sh) else g["img"].resize(
-            (tw, th), Image.NEAREST
-        )
+        # --- Prefix rank (badge nama rank) -------------------------------
+        # Badge rank punya masalah khusus: sumbernya 40-72 x 14 px, sedangkan
+        # sel Bedrock hanya 32x32. Kalau th dipaksa = height Java (7), badge
+        # dikecilkan jadi setengah lalu lebarnya masih dipotong ke 32 -> dua
+        # kali dirusak, huruf hilang ("DUKE" -> "DUKE" buram).
+        #
+        # Aturan badge: ambil tinggi MAKSIMUM yang masih muat di lebar sel,
+        # supaya detail tidak hilang sia-sia. Batas bawah 7 (jangan sampai
+        # lebih kecil dari sebelumnya), batas atas badge_max_h.
+        is_badge = "prefixes/" in g.get("path", "") and g["height"] <= 8
+        if is_badge:
+            b = g["img"].getbbox() or (0, 0, sw, sh)
+            cw_, ch_ = b[2] - b[0], b[3] - b[1]
+            muat = (cell * ch_) // max(1, cw_)
+            th = max(7, min(badge_max_h, muat))
+            tw = max(1, min(cell, round(cw_ * th / max(1, ch_))))
+            art = g["img"].crop(b)
+            if art.size != (tw, th):
+                # Badge dikecilkan ~setengah (14 -> 7..11 px). NEAREST membuang
+                # separuh piksel sehingga huruf hilang ("DUKE" -> "DUKE" cacat,
+                # "MEMBER" -> "MEMEER"). Java sendiri mengecilkan dengan filter
+                # halus, jadi badge memakai LANCZOS. Ikon/emoji TETAP NEAREST
+                # supaya ketajaman pixel-art-nya tidak berubah (r7 diterima).
+                art = art.resize((tw, th), Image.LANCZOS)
+            src_w, src_h = cw_, ch_
+            badge_th.append(th)
+        else:
+            th = max(1, min(cell, round(g["height"] * scale_h)))
+            # LEBAR sebanding, dipotong 1 sel.
+            tw = max(1, min(cell, round(sw * th / max(1, sh))))
+            art = g["img"] if (tw, th) == (sw, sh) else g["img"].resize(
+                (tw, th), Image.NEAREST
+            )
+            src_w, src_h = sw, sh
 
         asc_scaled = g["ascent"] * (th / max(1, g["height"]))
         y = round(baseline - asc_scaled)
@@ -155,9 +188,16 @@ def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False) -> Image
         # TIDAK digeser. Glyph setinggi sel sudah menempati sel penuh, jadi
         # menggeser hanya memindahkannya keluar sel dan akan dijepit balik
         # (lihat clamp di bawah) — tidak ada efek, jadi dilewati.
-        kena_lift = bool(lift) and th < cell and (lift_all or sw / sh <= 1.5)
-        if kena_lift:
-            y -= round(lift * cell)
+        if is_badge:
+            # Semua badge berbagi DASAR yang sama (badge_bottom), supaya
+            # badge pendek & tinggi tidak saling meleset seperti r14 awal
+            # (LORD/DUKE/KING th=11 dasar 19 vs YOUTUBER th=7 dasar 19+).
+            lb = lift if lift_badge is None else lift_badge
+            y = badge_bottom - th
+        else:
+            kena_lift = bool(lift) and th < cell and (lift_all or sw / sh <= 1.5)
+            if kena_lift:
+                y -= round(lift * cell)
 
         idx = g["cp"] & 0xFF
         sx = (idx & 0x0F) * cell
@@ -177,14 +217,22 @@ def main() -> int:
     ap.add_argument("--lift", type=float, default=0.0,
                     help="geser glyph NAIK sebesar ini x cell. 0 = duduk di baseline. "
                          "0.125 = naik 1/8 sel.")
+    ap.add_argument("--lift-badge", type=float, default=None,
+                    help="lift khusus prefix rank (badge). Default ikut --lift.")
+    ap.add_argument("--badge-max-h", type=int, default=11,
+                    help="tinggi maksimum prefix rank dalam sel (default 11 px).")
     ap.add_argument("--lift-all", action="store_true",
                     help="kenakan lift ke SEMUA glyph, termasuk badge rank/prefix "
                          "lebar. Tanpa ini hanya glyph persegi (ikon/emoji) yang naik.")
     a = ap.parse_args()
 
     per_page = load_java_glyphs(a.java)
-    pages = {f"font/glyph_{pg:02X}.png": place(v, CELL, a.lift, a.lift_all)
-             for pg, v in per_page.items()}
+    pages = {
+        f"font/glyph_{pg:02X}.png": place(
+            v, CELL, a.lift, a.lift_all, a.lift_badge, a.badge_max_h
+        )
+        for pg, v in per_page.items()
+    }
 
     base = zipfile.ZipFile(a.base)
     with zipfile.ZipFile(a.out, "w", zipfile.ZIP_DEFLATED) as zo:
