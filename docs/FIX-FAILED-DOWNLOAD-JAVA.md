@@ -1,139 +1,73 @@
-# TERBUKTI: pack gagal karena ItemsAdder `simple_self_host` pakai IP `0.0.0.0`
+# Bukti terakhir: `Host type: simple-self-host`
 
-Diagnosis **definitif** dari log client + bytecode ItemsAdder 4.0.18.
-Dua teori saya sebelumnya (**hash ForcePack** dan **Dropbox ForcePack**)
-**SALAH**. ForcePack tidak bersalah.
+Output `/iainfo`-mu menyegel diagnosis ini:
+
+```
+ItemsAdder » ResourcePack
+ItemsAdder »  - Path: /container/plugins/ItemsAdder/output/generated.zip
+ItemsAdder »  - Download: http://0.0.0.0:25567/resourcepack
+ItemsAdder »  - Size: 1 MB/250 MB (0%)
+      Last update: 2026-12-12 13:15:20
+      Host type: simple-self-host
+```
+
+Cocok **100%** dengan log client:
+
+```
+Failed to download http://0.0.0.0:25567/resourcepack
+Connection refused
+```
+
+**Selesai. Ini bukan ForcePack, bukan Dropbox, bukan hash.**
 
 ---
 
-## Bukti 1 — log client menyebut alamat yang tidak ada
+## Masalahnya cuma satu baris: `0.0.0.0` bukan alamat
 
-```
-[21:40:32] [Download-4/WARN]: Existing file
-  C:\Users\HP PROBOOK\AppData\Roaming\.minecraft\downloads\
-  d69238f2-b7ce-30b0-8262-17cd9490f29d\
-  4e47a3eca3dd5b482bc8e32cb75f165d2dbb2190 not found or had mismatched hash
+`0.0.0.0` artinya "dengarkan di semua interface". Itu **alamat untuk bind**,
+bukan alamat untuk **dihubungi**. Client tidak bisa connect ke sana.
 
-[21:40:34] [Download-4/INFO]: Pack 1 failed to download
-[21:40:34] [Download-4/ERROR]: Failed to download http://0.0.0.0:25567/resourcepack
-Caused by: java.net.ConnectException: Connection refused: connect
-```
-
-Tiga fakta dari baris itu:
-
-| fakta | arti |
-|---|---|
-| `http://0.0.0.0:25567/resourcepack` | server menyuruh client unduh dari **`0.0.0.0`** |
-| port **25567** | itu **port game**, bukan port pack terpisah |
-| `Connection refused` | client mencoba connect dan **ditolak** — bukan 404, bukan timeout |
-
-`0.0.0.0` bukan alamat. Di protokol IP, `0.0.0.0` artinya "semua interface
-lokal" — hanya bisa dipakai untuk **mendengarkan** (bind), **tidak bisa
-dijadikan tujuan** (connect). Jadi client mencoba menghubungi alamat yang
-secara teknis tidak ada → `Connection refused`.
-
-Ini juga persis jawaban resmi ItemsAdder untuk kasus yang sama
-([Issue #3867](https://github.com/PluginBugs/Issues-ItemsAdder/issues/3867)):
-
-> *"0.0.0.0 Is an invalid IP. This is a local IP, not the external IP."*
-> — LoneDev6, author ItemsAdder
+ItemsAdder mengambil IP dari `Bukkit.getServer().getIp()`, yang membaca
+`server-ip` di `server.properties`. Kalau isinya `0.0.0.0`, IA memakainya
+mentah-mentah jadi `http://0.0.0.0:25567/resourcepack`.
 
 ---
 
-## Bukti 2 — `d69238f2-…` itu UUID pack ItemsAdder
+## Petunjuk baru: kenapa mode-nya `simple-self-host`
 
-Dari `ItemsAdder-4.0.18.jar`, class `itemsadder/m/ae.class`, urutan string
-persis seperti ini:
-
-```
-resource-pack.uuid
-d69238f2-b7ce-30b0-8262-17cd9490f29d
-```
-
-Dan folder tempat client menyimpan unduhannya:
+Ini bagian yang penting. Di `ItemsAdder-4.0.18.jar`
+(`itemsadder/m/ae.class`) ada string ini, berurutan:
 
 ```
-.minecraft\downloads\d69238f2-b7ce-30b0-8262-17cd9490f29d\
+hosting.simple_self_host.enabled
+hosting.no-host.enabled
+hosting.lobfile.enabled
+hosting.external-host.enabled
+hosting.self-host.enabled
+"You have multiple hosting methods enabled at the same time,
+ please select only one. Defaulting to simple_self_host."
 ```
 
-**Sama.** Client mencoba mengunduh pack UUID `d69238f2…` — itu pack
-**ItemsAdder**, bukan pack ForcePack.
+**Kalau lebih dari satu metode hosting `enabled: true`, ItemsAdder diam-diam
+memilih `simple_self_host`** — mengabaikan pilihanmu.
 
----
+Itu menjelaskan kenapa config-mu terlihat memakai `external-host` (Dropbox),
+tapi `iainfo` bilang `simple-self-host`.
 
-## Bukti 3 — mode hostingnya `simple_self_host`
-
-Masih di class yang sama, urutan string:
-
-```
-resource-pack.hosting.simple_self_host.server_address
-127.0.0.1  ->  replaceFirst  ->  auto  ->  equals
-getIp()  ->  isEmpty  ->  127.0.1.1
-http://
-/generated.zip        (dipakai self-host)
-/resourcepack         (dipakai simple_self_host)
-```
-
-Dua mode itu memang beda path:
-
-| mode | URL yang dibuat | port |
-|---|---|---|
-| `self-host` | `http://<server-ip>:<pack-port>/generated.zip` | port **terpisah** (8163) |
-| `simple_self_host` | `http://<ip>:<port-game>/resourcepack` | **port game** |
-
-Log client menunjukkan `/resourcepack` di port **25567** → yang aktif
-**`simple_self_host`**, bukan `self-host`.
-
-Cara `simple_self_host` menentukan IP-nya: `Bukkit.getServer().getIp()`.
-Kalau `server.properties` berisi
-
-```properties
-server-ip=0.0.0.0
-```
-
-maka `getIp()` mengembalikan `0.0.0.0` **apa adanya**, lalu ditempel jadi URL.
-
----
-
-## Kenapa ini bisa terjadi meski sebelumnya "pernah jalan"
-
-Dua kandidat, cek keduanya:
+### Cek dulu — tepat satu yang boleh `true`
 
 ```bash
-# 1. server.properties
-grep server-ip server.properties
-
-# 2. konfigurasi ItemsAdder
-grep -A6 "simple_self_host" plugins/ItemsAdder/config.yml
-grep -A6 "self-host" plugins/ItemsAdder/config.yml
+grep -A10 "hosting:" plugins/ItemsAdder/config.yml
 ```
 
-Kalau nomor 1 berisi `0.0.0.0` atau kosong, itu sumbernya.
-Kalau nomor 2 berisi `server_address: 0.0.0.0`, itu sumbernya.
-
-Cek juga di dalam game:
-
-```
-/iainfo
-```
-
-Perintah itu menampilkan mode hosting dan URL lengkap yang sedang dipakai.
-Kalau URL-nya berisi `0.0.0.0` atau `127.0.0.1`, **pasti ini masalahnya.**
+Hitung berapa `enabled: true` di bawah `hosting:`. **Harus tepat satu.**
 
 ---
 
-## Perbaikan
+## Perbaikan A — paling cepat, tanpa port baru
 
-### Opsi A — pindah ke `self-host` dengan port sendiri (rekomendasi)
-
-Ini jalur resmi ItemsAdder dan tidak bergantung pada port game.
-
-**1. Alokasi port di panel**
-
-Panel → server → **Network** → **Allocate Port** → **8163**
-Lalu **Restart container** dari panel.
-
-**2. `plugins/ItemsAdder/config.yml`**
+`simple_self_host` **tidak butuh port terpisah**. Dia menumpang di port game
+lewat handler Netty ItemsAdder. Yang salah cuma alamatnya.
 
 ```yaml
 resource-pack:
@@ -143,119 +77,150 @@ resource-pack:
     lobfile:
       enabled: false
     simple_self_host:
-      enabled: false          # <- matikan ini (penyebabnya)
-      server_address: auto
+      enabled: true
+      server_address: 'cp1.cipismp.my.id'    # domain yang dipakai player
     self-host:
-      enabled: true           # <- nyalakan ini
-      server-ip: 140.245.99.8 # IP publik, BUKAN 0.0.0.0
-      pack-port: 8163         # port terpisah, bukan 25567
+      enabled: false                        # WAJIB false
+      server-ip: 140.245.99.8
+      pack-port: 8163
     external-host:
+      enabled: false                        # WAJIB false
+    auto-external-host:
       enabled: false
 ```
 
-**3. `server.properties`**
+Tiga hal yang wajib benar:
+
+1. **Hanya `simple_self_host` yang `enabled: true`.** Sisanya `false`.
+2. **`server_address` diisi eksplisit** — jangan `auto`. Kalau `auto`, IA
+   kembali membaca `server-ip` dari `server.properties` dan masalahnya balik.
+3. Pakai **domain** (`cp1.cipismp.my.id`) kalau player connect lewat domain,
+   atau IP `140.245.99.8` kalau lewat IP. Harus sama dengan yang dipakai
+   player.
+
+Lalu:
+
+```
+/iazip
+/iainfo
+```
+
+`Download:` harus berubah jadi:
+
+```
+http://cp1.cipismp.my.id:25567/resourcepack
+```
+
+**Tes di browser dulu** — bukan di Minecraft:
+
+```
+http://cp1.cipismp.my.id:25567/resourcepack
+```
+
+Harus langsung mengunduh ZIP. Kalau unduh, client pasti bisa.
+
+> Catatan: port game 25567 diproksikan panel sebagai TCP, jadi HTTP lewat
+> port itu ikut jalan. Tidak perlu alokasi port tambahan.
+
+---
+
+## Perbaikan B — port terpisah (lebih tahan lama)
+
+Kalau A bermasalah, pakai metode resmi `self-host`:
+
+```
+1. Panel -> Network -> Allocate Port -> 8163 -> Restart container
+2. config.yml:
+
+   simple_self_host:
+     enabled: false
+   self-host:
+     enabled: true
+     server-ip: 140.245.99.8
+     pack-port: 8163
+   external-host:
+     enabled: false
+
+3. /iazip
+4. Browser: http://140.245.99.8:8163/generated.zip
+```
+
+Bedanya: `self-host` memakai `/generated.zip`, `simple_self_host` memakai
+`/resourcepack`.
+
+---
+
+## `server.properties` — jangan biarkan `0.0.0.0`
+
+```bash
+grep server-ip server.properties
+```
+
+Kalau `server-ip=0.0.0.0`, **kosongkan**:
 
 ```properties
 server-ip=
 ```
 
-Kosongkan. `0.0.0.0` di situ membuat ItemsAdder membangun URL yang salah.
-Mengosongkannya **tidak** mengubah cara server menerima koneksi.
-
-**4. Terapkan**
-
-```
-/iazip
-```
-
-**5. Verifikasi dari browser (bukan dari server)**
-
-```
-http://140.245.99.8:8163/generated.zip
-```
-
-Harus langsung mengunduh ZIP. Kalau *connection refused* → port 8163 belum
-teralokasi atau firewall VPS menutupnya.
-
-Lalu `/iainfo` harus menampilkan URL berawalan `http://140.245.99.8:8163/`.
-
-### Opsi B — tetap `simple_self_host`, betulkan IP-nya
-
-Kalau tidak bisa menambah port:
-
-```yaml
-    simple_self_host:
-      enabled: true
-      server_address: '140.245.99.8'   # BUKAN auto, BUKAN 0.0.0.0
-```
-
-Plus `server-ip=` dikosongkan di `server.properties`, lalu `/iazip`.
-
-Ini memakai port game 25567. Lebih rapuh — panel harus meneruskan HTTP ke
-port game — tapi bisa jalan.
+Ini tidak mengubah cara server menerima koneksi (default tetap semua
+interface), tapi mencegah ItemsAdder membangun URL dari alamat tak valid.
+Butuh restart untuk berlaku.
 
 ---
 
-## Efek samping: ForcePack ikut tertahan
-
-Ini menjelaskan kenapa **pack utamamu tidak muncul sama sekali.**
+## Jangan lupa: ForcePack masih menunggu
 
 ```yaml
+# plugins/ForcePack/config.yml
 await-items-adder-host: true
 ```
 
-ForcePack **menunggu** ItemsAdder selesai hosting sebelum mengirim pack-nya.
-ItemsAdder tidak pernah berhasil hosting (URL-nya `0.0.0.0`), jadi ForcePack
-**menunggu selamanya** — pack utama tidak pernah dikirim.
-
-Makanya di log client hanya ada **satu** pack, yaitu punya ItemsAdder:
-
-```
-Pack 1 failed to download   <- ItemsAdder
-```
-
-Tidak ada pack kedua. Dan tidak ada kick dari ForcePack, karena ForcePack
-memang belum sempat mengirim apa pun.
-
-**Dua perbaikan, pilih satu atau dua-duanya:**
+Selama ItemsAdder gagal hosting, ForcePack **tidak pernah mengirim pack
+utama**. Setelah A atau B berhasil, ForcePack ikut jalan sendiri. Kalau mau
+langsung jalan tanpa menunggu:
 
 ```yaml
-# supaya ForcePack tidak bergantung pada ItemsAdder
 await-items-adder-host: false
 ```
 
-Atau selesaikan Opsi A di atas — setelah ItemsAdder berhasil hosting,
-ForcePack akan jalan sendiri.
-
-**Config ForcePack-mu sendiri sudah benar.** `generate-hash: true` + URL
-Dropbox itu sah. Jangan diubah.
+**Config ForcePack-mu selebihnya sudah benar.** Jangan diubah.
 
 ---
 
-## Yang TIDAK perlu dilakukan
+## Soal `Size: 1 MB` — bukan masalah furniture
 
-- ❌ jangan ganti URL Dropbox ForcePack — bukan itu yang gagal
-- ❌ jangan ubah `hashes` ForcePack — `generate-hash` sudah benar
-- ❌ jangan hapus `ForcePack.jar`
-- ❌ jangan bersihkan `server-resource-packs` di client — bukan masalah cache
+Saya cek isi repo:
 
-`Existing file … had mismatched hash` di log itu **normal**: client hanya
-membuang cache pack lama sebelum mengunduh yang baru. Bukan error.
+| bagian | ukuran |
+|---|---|
+| seluruh PNG di `contents/` (51 pack) | **10,2 MB** (2249 file) |
+| PNG khusus 5 pack furniture | **0,13 MB** (148 file) |
+| model JSON furniture | 163 file |
+
+Jadi pack 1 MB itu **wajar** untuk furniture — teksturnya memang kecil
+(16x16 sampai 64x64). Yang tidak masuk adalah sebagian tekstur pack class
+RPG (mage, wrath, dll). Itu isu terpisah, **bukan** penyebab furniture
+hilang di Java.
+
+Kalau setelah download berhasil furniture masih jadi paper, baru cek:
+
+```bash
+unzip -l plugins/ItemsAdder/output/generated.zip | grep -c iadeco
+```
+
+Harus > 0.
 
 ---
 
-## Urutan verifikasi
+## Urutan kerja
 
 ```
-1. grep server-ip server.properties        -> kosongkan kalau 0.0.0.0
-2. /iainfo                                 -> lihat mode + URL sebenarnya
-3. alokasi port 8163 di panel
-4. config.yml: simple_self_host false, self-host true, server-ip 140.245.99.8
-5. /iazip
-6. buka http://140.245.99.8:8163/generated.zip di browser  -> harus unduh
-7. await-items-adder-host: false (kalau tidak mau menunggu ItemsAdder)
-8. join Java, lihat %appdata%\.minecraft\logs\latest.log
+1. grep -A10 "hosting:" plugins/ItemsAdder/config.yml   <- hitung enabled: true
+2. sisakan HANYA simple_self_host.enabled: true
+3. server_address: 'cp1.cipismp.my.id'   (bukan auto)
+4. /iazip
+5. /iainfo                               <- Download harus http://cp1...:25567/resourcepack
+6. Browser: buka URL itu                 <- harus unduh
+7. Join Java                             <- cek apakah masih failed
+8. (kalau perlu) await-items-adder-host: false
 ```
-
-Langkah 6 yang menentukan. Kalau browser bisa mengunduh, client Minecraft
-pasti bisa juga — keduanya memakai URL dan port yang sama.

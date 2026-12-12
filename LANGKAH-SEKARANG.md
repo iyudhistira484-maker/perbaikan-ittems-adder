@@ -75,63 +75,73 @@ teralokasi / firewall VPS nutup. Perbaiki itu dulu.
 
 ---
 
-## TERBUKTI: penyebabnya ItemsAdder, BUKAN ForcePack
+## SELESAI DIAGNOSA: `simple_self_host` pakai `0.0.0.0`
 
-Log client-mu menyebut ini:
-
-```
-[Download-4/ERROR]: Failed to download http://0.0.0.0:25567/resourcepack
-Caused by: java.net.ConnectException: Connection refused
-```
-
-**`0.0.0.0` bukan alamat tujuan yang sah.** Client mencoba connect ke alamat
-yang secara teknis tidak ada -> ditolak.
-
-Dan UUID-nya ketemu di bytecode ItemsAdder 4.0.18 (`itemsadder/m/ae.class`):
+`/iainfo` menyegelnya:
 
 ```
-resource-pack.uuid
-d69238f2-b7ce-30b0-8262-17cd9490f29d
+Download: http://0.0.0.0:25567/resourcepack
+Host type: simple-self-host
 ```
 
-Persis nama folder cache di log-mu. Jadi yang gagal itu **pack ItemsAdder**,
-mode **`simple_self_host`** (path `/resourcepack`, port game 25567).
+`0.0.0.0` itu alamat untuk **bind**, bukan untuk **dihubungi**. Client
+connect ke sana -> `Connection refused`.
 
-Penulis ItemsAdder sendiri bilang begitu:
-> *"0.0.0.0 Is an invalid IP. This is a local IP, not the external IP."*
+### Kenapa mode-nya berubah sendiri
 
-Dan ini menjelaskan kenapa pack utamamu tidak muncul: `await-items-adder-host: true`
-membuat **ForcePack menunggu** ItemsAdder hosting - yang tidak pernah berhasil.
-ForcePack tidak pernah mengirim apa pun. Config ForcePack-mu **sudah benar**,
-jangan diubah.
+Di bytecode ItemsAdder ada pesan:
 
-### Perbaikan
+> "You have multiple hosting methods enabled at the same time, please select
+> only one. **Defaulting to simple_self_host.**"
 
-```
-1. grep server-ip server.properties     -> harus KOSONG (bukan 0.0.0.0)
-2. /iainfo                              -> lihat mode + URL sebenarnya
-3. Panel -> Network -> Allocate Port -> 8163 -> Restart container
-4. plugins/ItemsAdder/config.yml:
+Jadi kalau lebih dari satu metode `enabled: true`, IA diam-diam pilih
+`simple_self_host` — mengabaikan pilihanmu.
 
-   simple_self_host:
-     enabled: false
-     server_address: auto
-   self-host:
-     enabled: true
-     server-ip: 140.245.99.8
-     pack-port: 8163
-   external-host:
-     enabled: false
+### Perbaikan tercepat (tanpa port baru)
 
-5. /iazip
-6. Buka browser: http://140.245.99.8:8163/generated.zip   <- harus unduh
-7. plugins/ForcePack/config.yml: await-items-adder-host: false
-8. Join Java
+```yaml
+resource-pack:
+  hosting:
+    no-host:
+      enabled: false
+    lobfile:
+      enabled: false
+    simple_self_host:
+      enabled: true
+      server_address: 'cp1.cipismp.my.id'   # BUKAN auto
+    self-host:
+      enabled: false                        # wajib false
+    external-host:
+      enabled: false                        # wajib false
 ```
 
-Langkah 6 yang menentukan. Browser bisa = client Minecraft pasti bisa.
+```
+/iazip
+/iainfo      -> Download harus http://cp1.cipismp.my.id:25567/resourcepack
+```
 
-Detail lengkap: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
+Tes di **browser**: buka URL itu. Harus langsung unduh ZIP.
+Kalau browser bisa, client Minecraft pasti bisa.
+
+### Sekalian
+
+```
+grep server-ip server.properties     -> kosongkan kalau 0.0.0.0
+```
+```yaml
+# plugins/ForcePack/config.yml
+await-items-adder-host: false    # biar pack utama tidak menunggu IA
+```
+
+Config ForcePack selebihnya **sudah benar**, jangan diubah.
+
+### Soal `Size: 1 MB`
+
+Sudah saya ukur dari repo: seluruh PNG di 51 pack = 10,2 MB suara asli
+(kompresi PNG), furniture sendiri cuma 0,13 MB. Jadi 1 MB **wajar** untuk
+furniture. Bukan penyebab furniture hilang.
+
+Detail: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
 
 ## Masih menunggu: restart KEDUA
 
