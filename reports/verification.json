@@ -110,5 +110,32 @@
     "override assets/minecraft/items/ hilang (belum terbukti)",
     "layout assets/ vs lama (kandidat A)",
     "furniture_sit/adjust_legacy_model (kandidat B)"
+  ],
+  "ROOT_CAUSE_FOUND": {
+    "cause": "Namespace 'iadeco' memakai layout lama resourcepack/<ns>/ tanpa folder 'assets/', satu-satunya dari 5 namespace. IA 4.0.18 membuang prefix 'assets/', sehingga model berakhir di assets/iadeco/iadeco/models/... dan tidak pernah ditemukan.",
+    "evidence": [
+      "IA internal (_iainternal) memakai assets/",
+      "4/4 namespace lain yang berjalan memakai assets/",
+      "hanya iadeco yang tidak",
+      "141/142 vs 142/142 setelah dipindah"
+    ],
+    "method": "disassembler kustom tools/jdis.py (javap/java tidak tersedia)"
+  },
+  "deliverable_final": {
+    "zip": "PLUGINS-FURNITURE-91-FINAL.zip",
+    "bytes": 638316,
+    "md5": "e4048f93a50cdd6421a7765222ae551e",
+    "drive_id": "13ufiLdhMAE17PIQ074EMHG77ZK3ijk2g",
+    "furniture": 91,
+    "model_path_found": "142/142",
+    "textures_found": "413/413",
+    "permissions": 0,
+    "yaml_valid": "53/53"
+  },
+  "previous_wrong_guesses": [
+    "bundle stale",
+    "shader rendertype_leash",
+    "pack kebesaran",
+    "assets/minecraft/items override"
   ]
 }
