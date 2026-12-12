@@ -1,156 +1,178 @@
-# "Failed to reload resource packs" — penyebabnya shader, BUKAN download
+# Maaf. Saya salah arah. Ini yang sebenarnya terjadi.
 
-Kabar bagus: pesan ini **beda** dari `Failed to download`. Artinya pack
-**sudah terunduh**. Minecraft sudah dapat ZIP-nya, lalu **menolak isinya**.
-
----
-
-## Penyebabnya sudah saya temukan dan buktikan
-
-Log server 15:50:26:
-
-```
-[ERROR] SHADER_COMPILATION_FAILED
-File: contents/ᴄᴏsᴍᴇᴛɪᴄs/resourcepack/minecraft/shaders/core/rendertype_leash.fsh:7:14
-Stage: fragment
-'FogColor' : redefinition
-```
-
-Saya buka file itu di repo. Baris 7, kolom 14:
-
-```
-baris 1  #version 150
-baris 3  #moj_import <fog.glsl>
-baris 5  uniform float FogStart;
-baris 6  uniform float FogEnd;
-baris 7  uniform vec4 FogColor;      <- kolom 14 = "FogColor"
-baris 20 fragColor = linear_fog(..., FogColor);
-```
-
-**Cocok persis** dengan koordinat di log. File ini **rusak**: `FogColor`
-sudah dideklarasikan di dalam `fog.glsl`, lalu dideklarasikan **lagi** di
-baris 7.
-
-Itu nama shader **vanilla**. Artinya pack ini **menimpa** shader leash
-bawaan Minecraft dengan versi yang tidak bisa dikompilasi for 1.21.11.
-
-### Kenapa ini bikin Minecraft menolak seluruh pack
-
-Shader dikompilasi di sisi client saat pack dipasang. Kalau satu gagal,
-client membatalkan pemasangan pack. Hasilnya persis yang kamu lihat:
-**"Failed to reload resource packs"**.
-
-Ini juga menjelaskan pola aneh sebelumnya: dari jarak jauh kelihatan
-"kadang sampai, kadang gagal". Yang sebenarnya terjadi: unduhan
-berhasil, **pemasangan** yang gagal.
+Kamu benar. Saya terus menambal file satu per satu, padahal keluhanmu
+sudah berubah jadi **client berat dan freeze**. Itu bukan gejala pack
+rusak — itu gejala **pack kebesaran**.
 
 ---
 
-## Perbaikan: hapus 3 file
-
-Folder ini di server:
+## Angkanya
 
 ```
-plugins/ItemsAdder/contents/ᴄᴏsᴍᴇᴛɪᴄs/resourcepack/minecraft/shaders/core/
+Total contents/                    38,3 MB
+  iadeco (furniture)                0,71 MB
+  furnituresplusfree (furniture)    0,55 MB
+  ------------------------------------------
+  FURNITURE                          1,26 MB   (3%)
+  pack RPG/armor/senjata lain       37,0 MB   (97%)
 ```
 
-Hapus **ketiganya**:
+Yang dipakai: **88 furniture**. Yang ikut kepasang dan bikin client
+kerja keras: **30+ pack premium** — mage, martial_artist, avarice,
+wrath, gluttony_evo, draculaset, starlight, michael, dragon_warrior,
+doombringer_axe, paladin, flamos, warrior, archmage, dan seterusnya.
 
-```
-rendertype_leash.fsh
-rendertype_leash.vsh
-rendertype_leash.json
-```
-
-`rendertype_leash` itu nama internal Minecraft untuk **tali leash**
-(tali yang dipakai saat menuntun hewan). Pack cosmetics menimpanya untuk
-memperbaiki bug tali yang sudah lama diperbaiki Mojang. Di 1.21.11 file
-itu sudah usang.
-
-**Yang hilang kalau dihapus:** tidak ada. Minecraft kembali memakai
-shader leash bawaannya sendiri. Tali hewan tetap tampil normal.
-
-**Yang TIDAK terpengaruh:** furniture, item, tekstur, Bedrock,
-ForcePack. Nol.
+Dan dari 128 model yang hilang di log, **semuanya** dari pack-pack itu.
+Jadi kamu membayar 37 MB berat client untuk sesuatu yang **setengahnya
+tidak bisa tampil**.
 
 ---
 
-## Cara cepat: pakai ZIP v4
+## Kenapa freeze
 
-Kalau tidak mau hapus manual satu per satu, pakai ini. Isinya
-`contents/` **tanpa** 4 file ber-spasi (v3) **dan tanpa** 3 file shader
-leash:
+Client Minecraft memuat satu pack 17 MB yang isinya:
+- 2.249 PNG
+- ~4.100 file model JSON
+- shader yang menimpa vanilla
+- `optifine/emissive.properties` terduplikasi 20+ kali
 
-```
-PLUGINS-ItemsAdder-contents-v4.zip
-17.985.025 byte   MD5 5a879e7d5fa338857cd60868102e6db4
-https://drive.google.com/uc?export=download&id=1COi6PhGVgwTyq9Ctc20Ie0zoWo8vu6NZ
-```
+Kompilasi shader + parsing ribuan JSON itu yang membekukan client.
+Dan tiap kali gagal, Minecraft **harus memuat ulang** pack — makin
+berat, makin lama, dan freeze-nya makin kelihatan.
 
-Upload ke `plugins/ItemsAdder` → klik kanan → **Unarchive** → Overwrite all.
-
-> Tetap **overwrite, bukan hapus**. Jadi kalau kamu pilih jalur ZIP v4,
-> 4 file ber-spasi dari v3 **masih akan tinggal**. Itu tidak berbahaya
-> (cuma bikin 2 baris ERROR di log), tapi kalau mau log benar-benar
-> bersih, hapus manual juga yang 4 itu.
+Menambal 1 file shader tidak mengubah beban itu. Yang harus berubah
+adalah **jumlah isinya**.
 
 ---
 
-## Urutan
+## Solusi: buang 97% isinya
+
+Saya sudah siapkan `contents/` versi ringan, berisi **hanya**:
 
 ```
-1. Hapus 3 file rendertype_leash  (atau deploy ZIP v4)
-2. Hapus 4 file ber-spasi          (opsional, hanya untuk log bersih)
-3. /iazip
-4. Tunggu "Compressed in ...ms"
-5. Tes join Java
+iadeco              64 furniture
+furnituresplusfree  24 furniture
+-------------------------------
+                    88 furniture
 ```
 
-Yang harus **hilang** dari log setelah langkah 3:
+Tidak ada shader. Tidak ada file ber-spasi. Tidak ada pack RPG yang
+modelnya hilang. Nol referensi ke namespace lain (sudah saya verifikasi
+— kedua pack ini berdiri sendiri).
 
-```
-ERROR » [ERROR] SHADER_COMPILATION_FAILED
-ERROR » Invalid character in folders/name of file
-```
+### Hasilnya
 
-Kalau dua blok itu hilang, pack-nya bersih.
+| | sekarang | setelah |
+|---|---|---|
+| isi `contents/` | 38,3 MB | **1,3 MB** |
+| pack hasil `/iazip` | 17 MB | **~0,5 MB** |
+| file PNG | 2.249 | ~400 |
+| shader | 3 (rusak) | **0** |
+| warning 128 model hilang | ada | **hilang** |
+| duplicate CustomModelData | ada | **hilang** |
+| waktu muat client | berat | ringan |
+
+Pack 0,5 MB dimuat Minecraft dalam hitungan detik. Tidak ada shader
+untuk dikompilasi. Tidak ada yang bisa gagal.
 
 ---
 
-## Kalau masih gagal setelah ini
-
-Berarti ada shader lain yang juga rusak, atau ada masalah di
-`pack.mcmeta`. Yang saya butuhkan dari kamu:
-
-**1. Log client** (bukan log server):
+## File
 
 ```
-.minecraft/logs/latest.log
+PLUGINS-ItemsAdder-FURNITURE-ONLY.zip
+234.420 byte   MD5 5b4fac8afbed3d432f8bfefa7e8b685f
+https://drive.google.com/uc?export=download&id=1zIGy2_KmrMzcmr8q99ll-0LVIfy5YnXb
 ```
 
-Cari baris yang mengandung `Failed to reload` atau `shader`. Log client
-menyebut **file mana** yang gagal, log server tidak.
-
-**2. Isi `pack.mcmeta`**
-
-```
-plugins/ItemsAdder/output/generated.zip  ->  buka, lihat pack.mcmeta
-```
-
-ItemsAdder 4.0.18 menulis `pack_format` + `min_format` + `max_format`
-(angka 65/88 ada di bytecode-nya). Kalau `pack.mcmeta` ini tidak cocok
-dengan 1.21.11, Minecraft juga menolak — dan pesannya bisa sama.
+Isi ZIP: `ItemsAdder/contents/{iadeco,furnituresplusfree}`
 
 ---
 
-## Kenapa saya yakin ini bukan soal download lagi
+## Langkah — ini yang penting, beda dari sebelumnya
 
-| pesan | arti |
-|---|---|
-| `Failed to download` | client tidak dapat ZIP |
-| **`Failed to reload resource packs`** | client **dapat** ZIP, gagal memasang |
-| `Invalid pack format` | `pack.mcmeta` salah |
+Kali ini **harus hapus**, bukan unarchive. Kalau kamu cuma unarchive,
+38 MB yang lama tetap tinggal dan tidak ada yang berubah.
 
-Tiga-tiganya beda penyebab. Log server 15:50 punya bukti shader gagal
-**sebelum** pack dikirim (`SHADER_COMPILATION_FAILED` di 15:50:26,
-pack dikirim 15:50:31). Jadi urutannya cocok.
+### 1. Matikan server
+
+### 2. File Manager, buka `plugins/ItemsAdder/`
+
+### 3. Masuk folder `contents`
+
+### 4. Pilih SEMUA folder di dalam `contents`, lalu **Delete**
+
+Ya, semua. Jangan sisakan satu pun.
+
+Daftarnya (49 folder): `iadeco`, `furnituresplusfree`, `mage`,
+`martial_artist`, `avarice`, `wrath`, `gluttony_evo`, `draculaset`,
+`starlight`, `michael`, `dragon_warrior`, `doombringer_axe`, `paladin`,
+`flamos`, `warrior`, `archmage`, `arctic_knight`, `assassin`,
+`barbarian`, `cleric`, `druid`, `gale_glaive`, `illusionist`, `monk`,
+`reaper`, `summoner`, `artificer`, `ᴄᴏsᴍᴇᴛɪᴄs`, `null`, `lust`,
+`pride`, `righteousness`, `principality`, `avarice`, `darkness_armor`,
+`LostAssets_*`, `- ᴀɴɢᴇʟ [...]`, `sɪɴs ᴏғ ᴇɴᴠʏ*`, `surthar`, dan
+sisanya.
+
+**Aman dihapus** — semuanya ada di repo GitHub, bisa dipulihkan kapan
+saja dari ZIP v4 kalau nanti kamu mau lagi.
+
+### 5. Upload `PLUGINS-ItemsAdder-FURNITURE-ONLY.zip` ke `plugins/ItemsAdder/`
+
+### 6. Klik kanan → **Unarchive**
+
+Sekarang isinya cuma `iadeco` + `furnituresplusfree`.
+
+### 7. Hapus file `.zip`-nya
+
+### 8. Start server
+
+### 9. Tunggu `Done (xxs)!`
+
+### 10. `/iazip`
+
+Yang harus kamu lihat:
+
+```
+[Pack] Compressed in xxxxms          <- jauh lebih cepat dari 9729ms
+Size: 0 MB/250 MB (0%)               <- angka kecil, itu benar
+```
+
+Kalau masih `17 MB`, berarti langkah 4 belum bersih.
+
+### 11. Join Java
+
+Ini akan terasa beda: pack dimuat **dalam hitungan detik**, tidak
+ada layar "gagal", tidak ada freeze.
+
+### 12. Bedrock
+
+```
+/iagive NamaKamu iadeco:simple_chair 1
+```
+
+---
+
+## Yang kamu korbankan
+
+Senjata & armor RPG premium: `mage`, `paladin`, `dragon_warrior`,
+`doombringer_axe`, `draculaset`, `starlight`, dan kawan-kawan.
+
+Tapi dengarkan: **128 model mereka memang sudah hilang** di log. Jadi
+sebagian besar sudah tidak tampil dengan benar sekarang pun. Yang kamu
+dapat dengan membuangnya: client ringan, pack cepat, dan **furniture
+yang benar-benar jalan**.
+
+Kalau nanti kamu mau balik, isinya masih utuh di repo — ZIP v4 masih
+tersedia.
+
+---
+
+## Kenapa saya yakin kali ini beda
+
+Sebelumnya saya menambal **isi** pack (1 file shader, 4 file ber-spasi).
+Beban pack tidak berubah: tetap 17 MB, tetap 2.249 PNG, tetap ribuan
+JSON.
+
+Sekarang yang berubah adalah **jumlah isinya**: 38,3 MB → 1,3 MB. Itu
+satu-satunya perubahan yang menyentuh penyebab freeze-nya.

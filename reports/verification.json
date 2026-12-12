@@ -47,5 +47,20 @@
     "bytes": 17985025,
     "md5": "5a879e7d5fa338857cd60868102e6db4",
     "drive_id": "1COi6PhGVgwTyq9Ctc20Ie0zoWo8vu6NZ"
+  },
+  "root_cause_note": "Client freeze/berat = pack 17 MB berisi 38.3 MB isi (97% pack RPG premium, 3% furniture). Bukan bug file tunggal.",
+  "contents_total_kb": 39219,
+  "furniture_contents_kb": 1309,
+  "furniture_packs": {
+    "iadeco": 64,
+    "furnituresplusfree": 24,
+    "total": 88
+  },
+  "cross_namespace_refs": 0,
+  "deliverable_furniture_only": {
+    "name": "PLUGINS-ItemsAdder-FURNITURE-ONLY.zip",
+    "bytes": 234420,
+    "md5": "5b4fac8afbed3d432f8bfefa7e8b685f",
+    "drive_id": "1zIGy2_KmrMzcmr8q99ll-0LVIfy5YnXb"
   }
 }
