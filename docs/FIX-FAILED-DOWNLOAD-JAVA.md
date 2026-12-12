@@ -1,4 +1,17 @@
-# Bukti terakhir: `Host type: simple-self-host`
+# `server.address` — kunci yang BENAR (koreksi)
+
+> **Koreksi dari log 15:16.** Dokumen ini sebelumnya menyuruh mengubah
+> `simple_self_host.server_address`. Itu kunci yang salah. Log startup
+> menyebut kunci lain:
+>
+> ```
+> ItemsAdder » Using default server address: 0.0.0.0. Consider setting it in the `config.yml`
+> ItemsAdder » Using default server port: 25567. Consider setting it in the `config.yml`
+> ```
+>
+> Yang dibaca adalah **`server.address`** dan **`server.port`** di **paling
+> atas** `config.yml` — di luar blok `resource-pack`. Lihat
+> `docs/HASIL-LOG-1516.md` untuk perbaikan terbaru.
 
 Output `/iainfo`-mu menyegel diagnosis ini:
 
@@ -30,6 +43,34 @@ bukan alamat untuk **dihubungi**. Client tidak bisa connect ke sana.
 ItemsAdder mengambil IP dari `Bukkit.getServer().getIp()`, yang membaca
 `server-ip` di `server.properties`. Kalau isinya `0.0.0.0`, IA memakainya
 mentah-mentah jadi `http://0.0.0.0:25567/resourcepack`.
+
+### Perbaikan yang benar — 2 tempat
+
+```yaml
+# paling atas config.yml
+server:
+  address: cp1.cipismp.my.id
+  port: 25567
+```
+
+```yaml
+# di resource-pack.hosting
+    no-host:
+      enabled: false
+    simple_self_host:
+      enabled: true
+      server_address: 'cp1.cipismp.my.id'
+      optimization:
+        block_non_game_requests: false   # supaya bisa dites dari browser
+    lobfile:
+      enabled: false
+    external-host:
+      enabled: false
+    self-host:
+      enabled: false
+```
+
+Hanya **satu** `enabled: true`. Lalu `/iazip` dan `/iainfo`.
 
 ---
 
