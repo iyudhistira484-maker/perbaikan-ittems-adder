@@ -33,5 +33,10 @@
   "hosting_config_accepted": true,
   "bedrock_bundle_items": 1204,
   "itemsadder_pack_size_mb": 17,
-  "pack_rebuilt_after_v3_contents": false
+  "pack_rebuilt_after_v3_contents": true,
+  "pack_rebuilt_evidence": "log 15:50:31 [Pack] Compressed in 9729ms; Size 17 MB; Download http://cp1.cipismp.my.id:25567/resourcepack",
+  "invalid_character_files_still_present": true,
+  "invalid_character_evidence": "log 15:50:21 still logs DIGNITY PACK + cyansummer - Copie.png; unarchive overwrites, does not delete",
+  "bedrock_needs_restart": true,
+  "bedrock_restart_evidence": "log 15:50:30 BedrockBundler: Restart Geyser (or the server running it)"
 }
