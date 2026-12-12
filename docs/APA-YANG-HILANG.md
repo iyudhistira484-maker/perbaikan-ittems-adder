@@ -143,8 +143,13 @@ container". **Itu kurang tepat.** Bedrock bisa di-restyle lewat:
    `inventory.png` — semua layar disusun dari satu panel nine-slice yang sama.
    Jadi 341 gambar `guis/menus/*` tidak punya tempat di arsitektur Bedrock.
 
-**Verdict tetap:** tidak bisa di-port apa adanya. Beda antara "tidak ada API"
-dan "API-nya ada tapi bentuknya beda total" — dan saya harus bilang yang kedua.
+**Verdict tetap:** tidak bisa di-port apa adanya lewat glyph.
+
+> **KOREKSI KEDUA 2026-12-12:** ternyata *ada* jalur lain — JSON UI
+> (`ui/chest_screen.json`), dipakai VoxelCore/Twilight/BedrockGen. Panel
+> 176x133 tidak muat sebagai glyph, tapi bisa ditempel di ukuran asli lewat
+> control JSON UI. Usahanya besar (hari-an, butuh tes klien langsung).
+> Lihat [`CONTOH-2-DAN-3.md`](CONTOH-2-DAN-3.md).
 
 Bisa dibuat *sesuatu* (panel generik bergaya mirip), tapi itu bukan port,
 itu redesign. Butuh keputusan desain tersendiri.
