@@ -75,42 +75,69 @@ teralokasi / firewall VPS nutup. Perbaiki itu dulu.
 
 ---
 
-## ForcePack = pack UTAMA — beresin, jangan dibuang
+## ForcePack = pack UTAMA — diagnosis dari config asli
 
-Semua tekstur GUI/prison/RPG bergantung di pack ini. Kalau dia gagal,
-pemain kehilangan semua tekstur. Dua pack (ForcePack + ItemsAdder) itu
-**sah** di 1.20.3+, bukan penyebabnya. Host-nya yang salah.
+**Koreksi:** dua klaim saya sebelumnya salah. `hashes: ["118AFFFC…"]` tidak
+dipakai (`generate-hash: true` sudah hitung sendiri), dan `st=` itu security
+token, **bukan** token kedaluwarsa. Jangan kejar dua hal itu.
 
-**Sebab utama:** Dropbox mengubah isi ZIP saat diunggah, jadi hash
-`581A7366…` tidak akan pernah cocok dengan file yang dilayani Dropbox.
-Ditambah `st=` yang kedaluwarsa.
+**Yang benar-benar terjadi:**
 
-**Perbaikan (isi pack tidak berubah sama sekali):**
+1. **`FAILED_DOWNLOAD.kick: true`** -> apa pun yang bikin pack gagal, kamu
+   langsung ditendang. Itu sebab tulisan "failed to download" kelihatan keras.
+2. **`hashes` diisi contoh dari dokumentasi** -> kalau generate-hash sekali
+   gagal, ForcePack pakai `118AFFFC…` (hash `BlankPack.zip`) -> mismatch ->
+   buang file -> kick. Ranjau.
+3. **`await-items-adder-host: true`** tapi ItemsAdder tidak hosting apa pun
+   (dia external-host ke Dropbox basi).
+4. **ItemsAdder `apply-on-join: true`** -> dua ACCEPTED di detik yang sama.
+   Dokumentasi ForcePack menyebut inkompatibilitas ItemsAdder eksplisit.
+5. **`debug: false`** -> konsol tidak memberi tahu pack mana yang gagal.
+
+### Tes 30 detik (paling menentukan)
+
+Buka di browser HP/PC:
+
+https://www.dropbox.com/scl/fi/x6cbksk4blgoa565qoq0v/PremiumSetupTexturepack-1.21.4.zip?rlkey=9seu20hr30xip2ovxkkm9crs0&st=lloqfei6&dl=1
+
+- ZIP 20 MB terunduh -> Dropbox sehat, sebabnya di client/hash/dua-pack
+- "Link temporarily disabled" -> kuota bandwidth Dropbox habis (20 GB/hari)
+- "expired" / minta login / 404 -> masalah link
+
+### Perbaikan permanen
 
 ```
-1. Upload ke plugins/ForcePack/PremiumSetupTexturepack-1.21.4.zip
-2. Panel -> Network -> Allocate Port -> 8080 -> Restart container
-3. plugins/ForcePack/config.yml:
+1. Unduh zip-nya dari Dropbox lewat browser
+2. Upload ke plugins/ForcePack/PremiumSetupTexturepack-1.21.4.zip
+3. Panel -> Network -> Allocate Port -> 8080 -> Restart container
+4. plugins/ForcePack/config.yml:
 
    web-server:
      enabled: true
      server-ip: 140.245.99.8
      port: 8080
 
-   packs:
-     all:
-       urls: ["forcepack://PremiumSetupTexturepack-1.21.4.zip"]
-       generate-hash: true
-       hashes: [""]
+   Server:
+     packs:
+       all:
+         urls: ["forcepack://PremiumSetupTexturepack-1.21.4.zip"]
+         generate-hash: true
+         hashes: [""]
 
-4. STOP -> START
-5. Cek browser: http://140.245.99.8:8080/PremiumSetupTexturepack-1.21.4.zip
+   debug: true
+   load-last: true
+
+   Actions:
+     FAILED_DOWNLOAD:
+       kick: false
+
+5. STOP -> START
+6. Cek: http://140.245.99.8:8080/PremiumSetupTexturepack-1.21.4.zip
 ```
 
-`generate-hash: true` = hash dihitung dari file yang benar-benar dikirim.
-Tidak akan mismatch lagi, tidak perlu update manual.
+Isi pack **tidak berubah sama sekali**. Cuma host-nya.
 
-Detail lengkap + cara gabung jadi satu pack: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
+Detail + cara gabung jadi satu pack: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
 
 ## Masih menunggu: restart KEDUA
 
