@@ -89,6 +89,29 @@ def load_java_glyphs(zip_path: Path):
     return per_page
 
 
+def snap_to_palette(src: Image.Image, tw: int, th: int) -> Image.Image:
+    """Perkecil LANCZOS, lalu kembalikan tiap piksel ke warna PALET SUMBER.
+
+    Kenapa perlu: prefix rank sumbernya hanya 5 warna (pixel-art). LANCZOS
+    murni menghasilkan 234-264 warna -> terlihat berbintik/burik di klien.
+    Dengan snap, bentuk tetap halus (hasil LANCZOS) tapi warnanya kembali
+    tajam 5 warna asli, jadi tidak ada bintik.
+    """
+    small = src.resize((tw, th), Image.LANCZOS)
+    pal = [p for p in src.get_flattened_data() if p[3] > 0]
+    if not pal:
+        return small
+    out = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    for y in range(th):
+        for x in range(tw):
+            r, g, b, a = small.getpixel((x, y))
+            if a < 80:
+                continue
+            c = min(pal, key=lambda p: (p[0] - r) ** 2 + (p[1] - g) ** 2 + (p[2] - b) ** 2)
+            out.putpixel((x, y), (c[0], c[1], c[2], 255))
+    return out
+
+
 def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False,
           lift_badge: float | None = None, badge_max_h: int = 11) -> Image.Image:
     page = Image.new("RGBA", (cell * 16, cell * 16), (0, 0, 0, 0))
@@ -154,12 +177,16 @@ def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False,
             tw = max(1, min(cell, round(cw_ * th / max(1, ch_))))
             art = g["img"].crop(b)
             if art.size != (tw, th):
-                # Badge dikecilkan ~setengah (14 -> 7..11 px). NEAREST membuang
-                # separuh piksel sehingga huruf hilang ("DUKE" -> "DUKE" cacat,
-                # "MEMBER" -> "MEMEER"). Java sendiri mengecilkan dengan filter
-                # halus, jadi badge memakai LANCZOS. Ikon/emoji TETAP NEAREST
-                # supaya ketajaman pixel-art-nya tidak berubah (r7 diterima).
-                art = art.resize((tw, th), Image.LANCZOS)
+                # Badge dikecilkan ~setengah (14 -> 7..10 px).
+                #  NEAREST : membuang separuh piksel -> huruf hilang
+                #            ("DUKE" -> "DUKE" cacat, "MEMBER" -> "MEMEER")
+                #  LANCZOS : huruf jelas, TAPI 5 warna jadi 234-264 warna
+                #            -> berbintik/burik (ditolak klien di r14)
+                #  SNAP    : LANCZOS untuk bentuk + snap ke palet asli,
+                #            hasilnya 5 warna tetap, bentuk halus. DIPAKAI.
+                # Ikon/emoji TETAP NEAREST supaya ketajaman pixel-art-nya
+                # tidak berubah (r7 diterima).
+                art = snap_to_palette(art, tw, th)
             src_w, src_h = cw_, ch_
             badge_th.append(th)
         else:
@@ -219,8 +246,8 @@ def main() -> int:
                          "0.125 = naik 1/8 sel.")
     ap.add_argument("--lift-badge", type=float, default=None,
                     help="lift khusus prefix rank (badge). Default ikut --lift.")
-    ap.add_argument("--badge-max-h", type=int, default=11,
-                    help="tinggi maksimum prefix rank dalam sel (default 11 px).")
+    ap.add_argument("--badge-max-h", type=int, default=10,
+                    help="tinggi maksimum prefix rank dalam sel (default 10 px).")
     ap.add_argument("--lift-all", action="store_true",
                     help="kenakan lift ke SEMUA glyph, termasuk badge rank/prefix "
                          "lebar. Tanpa ini hanya glyph persegi (ikon/emoji) yang naik.")
