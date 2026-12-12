@@ -1,172 +1,83 @@
-# Akar masalah ditemukan — dan dibuktikan, bukan ditebak
+# LANGKAH SEKARANG — Pasang Furniture (93 item)
 
-Saya bongkar ulang `ItemsAdder-4.0.18.jar` dengan disassembler yang saya
-tulis sendiri (`tools/jdis.py`), karena `javap`/`java` tidak ada di
-lingkungan ini. Bacaannya lengkap: `ldc_w`, `tableswitch`,
-`lookupswitch`, `wide` — semuanya.
+Deliverable: **`deliverables/PLUGINS-FURNITURE-91-FINAL.zip`** (291 KB)
+Download: https://drive.google.com/file/d/1S7oaxsSo3yWKZLUGZORt66f3zy71ErUK/view
 
 ---
 
-## Penyebabnya: SATU namespace salah struktur folder
+## Langkah
 
-Bandingkan sendiri:
+### 1. Backup dulu
+Rename folder `plugins/ItemsAdder/` jadi `plugins/ItemsAdder-LAMA/`.
+Jangan dihapus — kalau ada yang salah, tinggal balik.
+
+### 2. Hapus isi lama
+```
+plugins/ItemsAdder/contents/   →  HAPUS SEMUA ISINYA
+```
+Ini wajib. Kalau tidak, 46 pack senjata lama masih ada dan anak panah muncul lagi.
+
+**Jangan** hapus `config.yml`, `storage/`, atau `data/` — itu pengaturan server.
+
+### 3. Ekstrak ZIP
+Isi ZIP sudah berbentuk folder `ItemsAdder/`. Ekstrak **ke dalam** `plugins/`:
 
 ```
-❌ iadeco            resourcepack/iadeco/models/...
-✅ furnituresplusfree resourcepack/assets/furnituresplusfree/models/...
-✅ draculaset        resourcepack/assets/draculaset/models/...
-✅ starlight         resourcepack/assets/starlight/models/...
-✅ vladimir          resource_pack/assets/vladimir_pack/models/...
-✅ _iainternal (IA)  resourcepack/assets/_iainternal/models/...
+plugins/ItemsAdder/contents/iadeco/
+plugins/ItemsAdder/contents/furnituresplusfree/
+plugins/ItemsAdder/contents/draculaset/
+plugins/ItemsAdder/contents/starlight/
+plugins/ItemsAdder/contents/vladimir/
 ```
 
-**`iadeco` satu-satunya yang tidak punya folder `assets/`.** Ia pakai
-layout lama (`resourcepack/<ns>/`). IA 4.0.18 membuang folder `assets/`
-saat menyusun pack, jadi yang sampai ke Minecraft adalah:
+Kalau hasilnya `plugins/ItemsAdder/ItemsAdder/contents/...` → **salah**, ekstrak satu level lebih naik.
 
+### 4. Muat ulang
 ```
-assets/iadeco/iadeco/models/simple_chair.json   <- path ngawur
-```
-
-bukan
-
-```
-assets/iadeco/models/simple_chair.json
+/iareload
+/iazip
 ```
 
-Minecraft mencari `iadeco:simple_chair` → tidak ketemu → jatuh ke model
-item vanilla → **kertas polos** untuk 64 furniture `iadeco`.
+`/iazip` **wajib**. Tanpa ini client tidak dapat resource pack baru, dan ikon tetap lama.
 
-Itu juga sebabnya `furnituresplusfree` tampil sebagai hoe: model
-`iadeco` yang rusak tidak ada hubungannya, tapi strukturnya sama-sama
-tidak konsisten. FurniturePlus sendiri punya `assets/` — tapi ikon
-inventori-nya memang dirancang memakai gambar hoe oleh pembuat pack
-(lihat bagian berikutnya).
+### 5. Keluar-masuk server
+Tutup Minecraft **sepenuhnya**, buka lagi, join. Resource pack baru hanya dipakai saat client start.
+
+### 6. Cek
+```
+/iagive iadeco:red_wood_chair
+```
+Taruh di lantai → jadi kursi 3D.
+Buka `/iazip` → tab **All** → **tidak boleh ada anak panah lagi.**
 
 ---
 
-## Kenapa 4 tebakan saya sebelumnya salah
+## Kalau masih ada anak panah
 
-Saya catat supaya jelas mana yang terpakai:
-
+Berarti ada sisa pack lama. Cek:
 ```
-1. "bundle stale"              -> salah
-2. "shader rendertype_leash"   -> nyata rusak, tapi bukan penyebab ikon
-3. "pack kebesaran"            -> nyata, tapi bukan penyebab ikon
-4. "override items/ hilang"    -> belum terbukti, dan bukan penyebab
+/iainfo
 ```
-
-Yang **terbukti** sekarang:
-- IA sendiri memakai `assets/` untuk namespace internalnya
-- semua namespace yang berjalan memakai `assets/`
-- hanya `iadeco` yang tidak
+Lihat daftar namespace. **Hanya boleh ada 5:** `iadeco`, `furnituresplusfree`, `draculaset`, `starlight`, `vladimir_pack`.
+Kalau muncul nama lain (`archmage`, `assassin`, `doombringer_axe`, ...) → `contents/` belum bersih, ulangi langkah 2.
 
 ---
 
-## Yang diperbaiki di versi FINAL
+## Capek install manual? Pakai ForcePack
 
-### 1. `iadeco` dipindah ke layout yang benar
+Isi `config.yml` (folder `plugins/ItemsAdder/`):
+```yaml
+resource-pack:
+  hosting:
+    enabled: true
+    force: true
 ```
-resourcepack/iadeco/        -> resourcepack/assets/iadeco/
-```
-65 model + 22 tekstur, tidak ada yang hilang.
-
-### 2. SEMUA permission dihapus
-Penyebab gembok di GUI. Pack aslinya memang menuntut:
-```
-itemsadder.furnituresplus         (58 item)
-iadeco.*                          (65 item)
-draculaset.* / starlight.*        (masing-masing 1)
-```
-Tanpa LuckPerms, semuanya tampil bergembok. Sekarang **0 permission** —
-91 furniture langsung bisa dipakai siapa pun di server.
-
-### 3. Tidak ada shader
-`rendertype_leash` dihapus. Itu shader vanilla yang ditimpa dengan versi
-tidak bisa dikompilasi — penyebab `Failed to reload resource packs`.
+Lalu `/iazip`. Client otomatis download, tidak perlu kirim file.
 
 ---
 
-## Verifikasi (dijalankan, bukan diklaim)
+## Yang TIDAK perlu dilakukan
 
-```
-namespace         : iadeco, furnituresplusfree, draculaset, starlight, vladimir
-model_path        : 142 ADA, 0 HILANG
-tekstur           : 413 ADA, 0 HILANG
-permission        : 0
-total file        : 387
-rendertype_leash  : 0
-DIGNITY PACK      : 0
-cyansummer - Copie: 0
-assets/minecraft  : 0
-YAML valid        : 53/53
-```
-
-Cara verifikasi `model_path`: untuk setiap item, saya ambil namespace
-dari `info.namespace`, lalu cek `resourcepack/assets/<ns>/models/<model_path>.json`.
-**142 dari 142 ketemu.** Itu jalur yang persis dipakai IA saat menulis
-pack.
-
----
-
-## Cara pasang
-
-```
-PLUGINS-FURNITURE-91-FINAL.zip
-638.316 byte (623 KB)   MD5 e4048f93a50cdd6421a7765222ae551e
-https://drive.google.com/uc?export=download&id=13ufiLdhMAE17PIQ074EMHG77ZK3ijk2g
-```
-
-```
-1. Matikan server
-2. File Manager -> plugins/ItemsAdder/contents/
-3. HAPUS SEMUA folder di dalam contents/   (jangan unarchive saja)
-4. Upload PLUGINS-FURNITURE-91-FINAL.zip ke plugins/ItemsAdder/
-5. Klik kanan -> Unarchive
-6. Hapus file .zip-nya
-7. Start server, tunggu "Done"
-8. /iazip
-9. Join
-```
-
-Lalu uji:
-```
-/iagive Namamu iadeco:simple_chair 1
-```
-
----
-
-## Yang harus muncul di log setelah `/iazip`
-
-```
-[Pack] Started generation
-[Pack] Generated resourcepack assets.
-[Pack] Compressed in ...ms            <- angka KECIL, bukan 9000-an
-Size: 0 MB/250 MB                     <- bukan 17 MB
-Registered 87 recipes.                <- tetap
-- Download: http://cp1.cipismp.my.id:25567/resourcepack
-```
-
-Yang harus **hilang**:
-```
-[ERROR] SHADER_COMPILATION_FAILED
-ERROR Invalid character in folders/name of file
-```
-
----
-
-## Kalau ternyata masih belum benar
-
-Kalau setelah ini masih salah, saya sudah tidak punya tebakan lagi —
-jadi saya butuh data, bukan asumsi. Kirim:
-
-1. **Log `/iazip` lengkap** (semua baris, bukan ringkasan)
-2. **Screenshot GUI** setelah restart
-
-Dari log itu saya bisa lihat apakah IA:
-- `Registered ... items` — berapa item yang benar-benar terdaftar
-- menyebut `iadeco` sama sekali atau tidak
-- mengeluh soal model/tekstur
-
-Selama ini saya hanya menerima keluhan, bukan output IA. Itu sebabnya
-saya menebak terus dan membuang waktumu.
+- ❌ Tidak perlu install plugin lain (FurnitureLib dll) — ItemsAdder sudah cukup.
+- ❌ Tidak perlu Java/Bedrock patch terpisah — `/iazip` sudah bikin dua-duanya.
+- ❌ Tidak perlu ubah `config.yml` lain selain ForcePack di atas.
