@@ -1,0 +1,22 @@
+info:
+  namespace: iadeco
+items:
+  old_clock:
+    enabled: true
+    display_name: display-name-old_clock
+    permission: iadeco.decorations.old_clock
+    lore:
+      - lore-decorative-item
+    resource:
+      material: PAPER
+      generate: false
+      model_path: old_clock
+    behaviours:
+      furniture:
+        entity: item_display
+        solid: true
+        adjust_legacy_model: armor_stand
+        hitbox:
+          length: 1
+          width: 1
+          height: 3
