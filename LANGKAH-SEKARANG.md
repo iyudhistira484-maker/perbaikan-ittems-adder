@@ -1,118 +1,105 @@
 # LANGKAH SEKARANG
 
-## ✅ Bedrock: BERHASIL
+## ✅ Config hosting sudah BENAR
 
-Log 15:16 akhirnya menunjukkannya:
+Log 15:26 membuktikannya — 4 baris error/warning ini **hilang semua**:
 
+| 15:16 | 15:26 |
+|---|---|
+| `ERROR » multiple host types` | ✅ hilang |
+| `ERROR » Defaulting to simple_self_host` | ✅ hilang |
+| `WARN » Using default server address: 0.0.0.0` | ✅ hilang |
+| `WARN » Using default server port: 25567` | ✅ hilang |
+
+Startup sekarang bersih:
 ```
-[bedrockbundler] Loaded BedrockBundler bundle a8cfc48dd734: 1204 items, 0 blocks
-[bedrockbundler] Registered 1204 custom items
-[bedrockbundler] Registered resource pack BedrockBundler.mcpack
+[15:26:37] INFO [ItemsAdder] Enabling ItemsAdder v4.0.18
+[15:26:37] INFO » (banner ItemsAdder 4.0.18)
 ```
 
-**1.204 item**, bukan 58 lagi. Restart kedua berhasil.
-
-| log | bundle | item |
-|---|---|---|
-| 14:28 | `2039c1d88d62` | 58 (stale) |
-| 15:16 | `a8cfc48dd734` | **1.204** ✅ |
-
-**Sekarang tes:** masuk Bedrock ->
-```
-/iagive <namamu> iadeco:simple_chair 1
-```
-klik kanan ke lantai. Kursi muncul = **tuntas seluruh proyek**.
+**Nol ERROR, nol WARN soal hosting.** Blok `server:` dan `hosting:` yang
+kamu pasang sudah terbaca.
 
 ---
 
-## ❌ Resource pack Java: masih gagal
+## ⚠️ Bedrock — baca ini dulu
 
 ```
-ERROR: ItemsAdder » You have multiple hosting methods enabled at the same time,
-                    please select only one. Defaulting to simple_self_host.
-WARN:  ItemsAdder » Using default server address: 0.0.0.0. Consider setting it in the `config.yml`
-WARN:  ItemsAdder » Using default server port: 25567. Consider setting it in the `config.yml`
+[15:26:17] [User Authenticator #0/INFO]: UUID of player CellCrist is 157b59a2-...
+[15:27:21] [Server thread/INFO]: CellCrist (/202.136.82.225:34791) lost connection: Disconnected
 ```
 
-**Koreksi dari saya:** kunci yang benar bukan `simple_self_host.server_address`
-seperti yang saya tulis sebelumnya. Ini **`server.address`** di **paling atas**
-`config.yml`.
+Join jam **15:27:17**, putus jam **15:27:21** — **4 detik**, sebelum
+`Done (73.860s)` jam 15:27:20.
 
-### Perbaikan — 2 blok
+Artinya: **kamu join SEBELUM server selesai start.** Server belum siap
+menerima, jadi koneksi diputus. Bukan bug plugin.
 
-```yaml
-# paling atas config.yml
-server:
-  address: cp1.cipismp.my.id
-  port: 25567
+Kalau tadi itu percobaan Bedrock, ulangi **setelah** server penuh jalan
+(lihat `Done (73.860s)`), baru join.
+
+Yang sudah benar sejak startup:
+
+```
+[15:26:20] [bedrockbundler] Loaded BedrockBundler bundle a8cfc48dd734: 1204 items
+[15:27:12] [bedrockbundler] Registered 1204 custom items
+[15:27:13] [bedrockbundler] Registered resource pack BedrockBundler.mcpack
 ```
 
-```yaml
-# di resource-pack.hosting
-    no-host:
-      enabled: false
-    simple_self_host:
-      enabled: true
-      server_address: 'cp1.cipismp.my.id'
-      optimization:
-        block_non_game_requests: false
-    lobfile:
-      enabled: false
-    external-host:
-      enabled: false
-    self-host:
-      enabled: false
-```
+---
 
-**Hanya satu `enabled: true`.** Kalau ada dua, ItemsAdder mengulang error
-yang sama.
+## Tinggal verifikasi URL resource pack
 
 ```
 /iazip
-/iainfo      -> Download harus http://cp1.cipismp.my.id:25567/resourcepack
+/iainfo
 ```
 
-Lalu tes browser URL itu. Harus langsung unduh ZIP.
+Lihat baris `Download:`. Yang benar:
+
+```
+http://cp1.cipismp.my.id:25567/resourcepack
+```
+
+Kalau masih `0.0.0.0` → `server.address` belum terbaca (harus **top-level**,
+tanpa spasi di depan).
+
+Lalu tes di browser:
+
+```
+http://cp1.cipismp.my.id:25567/resourcepack
+```
+
+Harus langsung mengunduh ZIP. Kalau unduh → **client Minecraft pasti bisa**.
 
 ---
 
-## ⚠️ ForcePack: hash OK, ukuran perlu dicek
+## Catatan: log ini terpotong
+
+Log 15:26 berhenti di:
 
 ```
-[ForcePack] Auto-generating resource pack hash.
-[ForcePack] Size of resource pack: 2 MB
-[ForcePack] Auto-generated resource pack hash: 581A73667DF7A044AFBB4A4DE9079CAC79980A72
-[ForcePack] Hash verification complete.
+[15:27:26] [ForcePack] Auto-generating resource pack hash.
 ```
 
-`generate-hash` **bekerja** — hitung ulang + verifikasi lolos. Kekhawatiran
-saya soal `hashes: ["118AFFFC…"]` tidak jadi masalah.
+Belum kelihatan:
+- `[ForcePack] Size of resource pack: …`
+- `[ForcePack] Generated resource pack (…)`
+- `[BedrockBundler-Converter] Content is unchanged`
 
-Yang perlu dicek: **2 MB itu benar?** Buka URL Dropbox-nya di browser, lihat
-ukuran unduhan. Kalau aslinya jauh lebih besar, Dropbox mengirim file
-terpotong.
-
----
-
-## ⚠️ 8 warning path texture — BUKAN furniture
-
-`arctic_knight_*` dan `doombringer_axe_*` = senjata class RPG.
-
-Saya cek 5 namespace furniture: path terpanjang **78 char** (batas 80).
-Furniture aman, warning ini bukan urusan kita.
+**Kirim bagian sesudah baris itu** supaya saya bisa cek ukuran pack
+ForcePack (yang tadi `2 MB`) dan konfirmasi konverter tidak mengulang kerja.
 
 ---
 
 ## Masih ada: 7 resep error
 
-Perbaikannya sudah di repo (`7625cba`) tapi belum terpasang di server.
-ZIP v2 kalau mau sekalian:
+Masih muncul di 15:27:26 — fix-nya ada di repo (`7625cba`) tapi belum
+terpasang di server:
 
 ```
 https://drive.google.com/uc?export=download&id=16WZr2Y-z9PbcLUf6PLjjwi27DUR0gl3r
 ```
-
-Tidak memblokir — `/iagive` tetap jalan.
 
 ---
 
@@ -121,9 +108,9 @@ Tidak memblokir — `/iagive` tetap jalan.
 | klaim | status |
 |---|---|
 | 1.204 item termuat Geyser | ✅ **TERBUKTI** |
-| Bundle tidak stale lagi | ✅ `a8cfc48dd734` |
-| Furniture tampil di Bedrock | ⬜ **belum** — tes `/iagive` |
-| ForcePack hash | ✅ lolos verifikasi |
-| ForcePack 2 MB wajar? | ⬜ cek ukuran asli |
-| Resource pack Java | ❌ masih `0.0.0.0` |
+| Config hosting multi-method | ✅ **BERES** (0 ERROR) |
+| `Download:` pakai domain | ⬜ cek `/iainfo` |
+| Browser bisa unduh pack | ⬜ cek URL |
+| Join Java tanpa failed download | ⬜ belum dicoba |
+| Furniture tampil di Bedrock | ⬜ belum — join tadi cuma 4 detik |
 | 7 resep `iasurvival` | ❌ fix ada di repo, belum di server |

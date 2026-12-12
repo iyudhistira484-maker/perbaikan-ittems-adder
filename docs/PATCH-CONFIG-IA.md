@@ -2,6 +2,33 @@
 
 **Bukan di repo ini.** Di **server**.
 
+---
+
+## ✅ Hasilnya sudah terlihat di log 15:26
+
+Perbandingan startup ItemsAdder, baris per baris:
+
+| 15:16 (sebelum) | 15:26 (sesudah) |
+|---|---|
+| `ERROR » Please check your config.yml and see if you have enabled multiple host types.` | **hilang** |
+| `ERROR » You have multiple hosting methods enabled… Defaulting to simple_self_host.` | **hilang** |
+| `WARN » Using default server address: 0.0.0.0` | **hilang** |
+| `WARN » Using default server port: 25567` | **hilang** |
+
+Sekarang blok ItemsAdder langsung:
+
+```
+[15:26:37] INFO [ItemsAdder] Enabling ItemsAdder v4.0.18
+[15:26:37] INFO » InteractiveChat detected, disabling `cache_font_images_and_effects_replacements`.
+[15:26:37] INFO » (banner ItemsAdder 4.0.18)
+```
+
+**Nol ERROR, nol WARN** soal hosting. Config-nya sekarang valid.
+
+Yang tinggal satu langkah: **verifikasi URL-nya**.
+
+---
+
 ## Path-nya
 
 Dari log-mu sendiri:
