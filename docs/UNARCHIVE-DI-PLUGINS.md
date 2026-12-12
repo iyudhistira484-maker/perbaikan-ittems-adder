@@ -3,11 +3,14 @@
 ## Download
 
 ```
-https://drive.google.com/uc?export=download&id=1svHwUkr29nmR0XmIyug2mjGW_5yfnpw5
+https://drive.google.com/uc?export=download&id=16WZr2Y-z9PbcLUf6PLjjwi27DUR0gl3r
 ```
 
-`PLUGINS-ItemsAdder-contents-91furniture.zip`
-17.988.079 B (17,2 MB) · MD5 `e6b6a47b13842499c3cdefed1b1f9400`
+`PLUGINS-ItemsAdder-contents-v2.zip`
+17.988.070 B (17,2 MB) · MD5 `ab13d3a94f54881f0cd5b60368a0249e`
+
+**v2** = isinya sama, tapi **7 resep `iadeco` yang error sudah diperbaiki**
+(`iasurvival:*` -> bahan vanilla). Lihat `docs/ANALISIS-LOG-1428.md`.
 
 ---
 
@@ -19,7 +22,7 @@ hasilnya `plugins/contents/` — **salah**, ItemsAdder tidak akan membacanya.
 ZIP ini berakar di **`ItemsAdder/`**:
 
 ```
-PLUGINS-ItemsAdder-contents-91furniture.zip
+PLUGINS-ItemsAdder-contents-v2.zip
 └── ItemsAdder/
     └── contents/
         ├── iadeco/

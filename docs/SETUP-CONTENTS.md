@@ -55,12 +55,14 @@ restart server        <- WAJIB PENUH
 ### Kalau mau satu berkas
 
 ```
-deliverables/ItemsAdder-CONTENTS-91furniture.zip
-16,6 MB · 4892 file · MD5 09c6d56e8e031a13b29399606fc258fa
+deliverables/PLUGINS-ItemsAdder-contents-v2.zip
+17,2 MB · 51 pack · MD5 ab13d3a94f54881f0cd5b60368a0249e
+https://drive.google.com/uc?export=download&id=16WZr2Y-z9PbcLUf6PLjjwi27DUR0gl3r
 ```
 
-Isinya = seluruh `ItemsAdder/contents/` (51 pack). Ekstrak ke
-`plugins/ItemsAdder/contents/`.
+Isinya = seluruh `ItemsAdder/contents/` (51 pack), **dan 7 resep `iadeco`
+yang dulu error sudah diganti bahan vanilla**. Berakar di `ItemsAdder/`,
+jadi ekstrak **di `plugins/`** (bukan di `contents/`).
 
 ### Kalau cuma mau furniture-nya
 

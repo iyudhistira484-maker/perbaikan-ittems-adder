@@ -92,7 +92,7 @@ recipes:
         - XIX
       ingredients:
         L: LAVA_BUCKET
-        I: iasurvival:iron_plate
+        I: IRON_INGOT
       result:
         item: iadeco:lava_lamp
         amount: 1
@@ -147,7 +147,7 @@ recipes:
         - POP
         - XIX
       ingredients:
-        P: iasurvival:plastic_plate
+        P: GRAY_CONCRETE
         O: REDSTONE
         I: IRON_INGOT
       result:
@@ -161,7 +161,7 @@ recipes:
         - POP
         - XIX
       ingredients:
-        P: iasurvival:plastic_plate
+        P: GRAY_CONCRETE
         O: REDSTONE
         I: IRON_INGOT
       result:
@@ -175,7 +175,7 @@ recipes:
         - ROB
         - POP
       ingredients:
-        P: iasurvival:iron_plate
+        P: IRON_INGOT
         B: STONE_BUTTON
         O: SNOW_BLOCK
         R: REDSTONE
@@ -191,7 +191,7 @@ recipes:
         - III
       ingredients:
         R: REDSTONE
-        I: iasurvival:iron_plate
+        I: IRON_INGOT
       result:
         item: iadeco:vending_machine
         amount: 1
@@ -205,7 +205,7 @@ recipes:
       ingredients:
         R: REDSTONE
         B: WATER_BUCKET
-        I: iasurvival:iron_plate
+        I: IRON_INGOT
       result:
         item: iadeco:coffee_machine
         amount: 1
@@ -220,7 +220,7 @@ recipes:
         - PWP
         - PXP
       ingredients:
-        P: iasurvival:plastic
+        P: WHITE_STAINED_GLASS
         B: IRON_BARS
         W: IRON_BLOCK
       result:
