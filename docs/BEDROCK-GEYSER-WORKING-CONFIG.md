@@ -1,0 +1,221 @@
+# Geyser + Floodgate — Konfigurasi Terbukti Jalan
+
+Status: **VERIFIED**. Pemain Bedrock berhasil masuk ke server (dikonfirmasi 2026-12-11).
+
+Runtime yang dipakai:
+
+| Komponen | Versi |
+|---|---|
+| Paper | 1.21.11-132-ver/1.21.11@c5eb079 |
+| Java | Temurin 25.0.5.1+2-LTS |
+| Geyser-Spigot | 2.12.2-SNAPSHOT (build 2.12.2-b1333, git-master-52e8a8a) |
+| Floodgate | 2.2.5-SNAPSHOT (b141-81b65cc) |
+| Bedrock client | 1.26.70 |
+
+---
+
+## Kenapa `transport: nethernet` wajib
+
+Bedrock 26.60 (27 Okt 2026) **menghapus RakNet**. Geyser versi lama yang memakai
+RakNet tidak akan bisa menerima koneksi dari client 26.x. Geyser 2.12.1+ memakai
+**NetherNet/WebRTC** lewat `transport: nethernet`.
+
+Bedrock 26.70 (target kita) hanya bicara NetherNet. Tidak ada opsi lain.
+
+## Kenapa port harus 25568, bukan 19132
+
+Allocation Pterodactyl server ini hanya **25567–25569**:
+
+| Port | Dipakai oleh |
+|---|---|
+| 25567 | Paper (`server-port`, TCP) |
+| 25568 | **Geyser NetherNet signaling (TCP) + media (UDP)** |
+| 25569 | squaremap web map (TCP) |
+
+Default Geyser 19132 **di luar allocation**, jadi paketnya tidak pernah sampai ke
+container. Bedrock player akan "Connecting…" selamanya tanpa pesan error apa pun.
+
+### Jangan pakai 25567 untuk Geyser
+
+Built-in signaling Geyser butuh **TCP di port Bedrock**, dan port itu tidak boleh
+sama dengan listener Java. Kalau dipaksa 25567, Geyser otomatis fallback ke NXS
+(`https://agent.warden.cloud`) — hop ekstra, latensi naik, dan bergantung pada
+layanan pihak ketiga. **25568 memisahkan keduanya dengan benar.**
+
+## Ini yang terjadi kalau `stun-discovery: false` → salah
+
+Percobaan pertama memakai port 19132 dan STUN melaporkan:
+
+```
+STUN maps this host to 140.245.99.8:36607, a different port than udp/19132
+```
+
+Port `36607` itu hasil NAT docker-proxy yang **berbeda** dari port yang benar-benar
+di-forward. Kalau alamat itu yang dikirim ke client, client menembak port yang salah
+→ gagal konek.
+
+Setelah port dipindah ke 25568 (yang memang ada di allocation dan di Security List),
+STUN jadi konsisten:
+
+```
+STUN discovery through stun.cloudflare.com:3478 maps this host to 140.245.99.8:25568
+STUN discovery through stun.l.google.com:19302  maps this host to 140.245.99.8:25568
+Built-in signaling started on http://0.0.0.0:25568
+```
+
+**Aturan:** STUN hanya bisa benar kalau port Bedrock = port yang di-forward 1:1 oleh
+infrastruktur. Di sini itu 25568. Jangan matikan `stun-discovery` — justru log STUN
+adalah alat verifikasi tercepat bahwa mapping port benar.
+
+---
+
+## `plugins/Geyser-Spigot/config.yml` — bagian yang penting
+
+```yaml
+bedrock:
+  address: 0.0.0.0
+  port: 25568
+  transport: nethernet
+  clone-remote-port: false
+
+  # WAJIB untuk server di belakang NAT/docker (Oracle Cloud).
+  # Tanpa ini, client diberi alamat privat container.
+  broadcast-port: 25568
+
+  # Hanya menerima client Bedrock terbaru; client lebih lama ditolak
+  # dengan pesan jelas, bukan hang.
+  # (opsional — hapus kalau ingin menerima versi lama juga)
+
+  motd1: "CipisMP"
+  motd2: "Bedrock 1.26.70"
+
+  # JANGAN dimatikan. Lihat penjelasan STUN di atas.
+  # stun-discovery: true  (default)
+
+  server-name: "CipisMP"
+
+  # Signaling NetherNet
+  signaling:
+    mode: builtin
+    # advertise-addresses tidak perlu diisi manual selama stun-discovery
+    # bekerja. Isi manual hanya kalau STUN gagal / IP publik statis.
+    # advertise-addresses:
+    #   - 140.245.99.8:25568
+```
+
+Catatan: `server-port` global (di luar `bedrock:`) harus tetap **25567** (port Paper),
+  bukan 25568. Geyser mengabaikannya, tapi salah isi bisa membingungkan.
+
+---
+
+## Oracle Cloud — Security List (INGRESS)
+
+Wajib **dua baris**. Bedrock memakai keduanya sekaligus:
+
+| Source | IP Protocol | Destination Port Range | Dipakai untuk |
+|---|---|---|---|
+| `0.0.0.0/0` | **TCP** | `25568` | NetherNet signaling (HTTP/WebSocket) |
+| `0.0.0.0/0` | **UDP** | `25568` | media WebRTC (voice/data plane) |
+
+Ini kesalahan paling umum: orang hanya membuka TCP, lalu bingung kenapa
+"Trust on First Use" muncul tapi koneksi putus di tangan. `ufw`/`iptables` di dalam
+VPS **tidak cukup** — Oracle Security List ada di lapisan sebelum instance.
+
+## Port allocation Pterodactyl
+
+Bedrock port harus **sudah ada di allocation** sebelum dipakai. Kalau nanti pindah
+port, tambahkan dulu di panel (Admin → Allocations), baru ubah config Geyser.
+
+---
+
+## Floodgate
+
+Server ini **offline mode** (`online-mode=false`), jadi Floodgate tidak wajib untuk
+mengizinkan login. Tetapi Floodgate tetap dipakai karena:
+
+1. Menandai pemain Bedrock dengan prefix `.` (contoh `.Budi`) → membedakan asal platform.
+2. Plugin lain (InteractiveChat, Geyser) memakai hook Floodgate untuk menyesuaikan
+   perilaku per-platform.
+3. `auth-type: floodgate` di config Geyser mencegah pemain Bedrock ditanya password
+   Java yang tidak mereka punya.
+
+Tanda Floodgate bekerja: nama pemain Bedrock di chat dan tab list berawalan `.`.
+
+> **Risiko yang perlu disadari:** `online-mode=false` berarti siapa pun bisa masuk
+> dengan nama Java apa saja. Keamanan bergantung sepenuhnya pada whitelist /
+> AdvancedBan / LuckPerms. Ini bukan masalah Geyser, tapi perlu diketahui.
+
+---
+
+## Cara pemain masuk (instruksi untuk pemain)
+
+1. Bedrock → **Play** → **Servers** → **Add Server**
+2. **Server Address**: `140.245.99.8`
+3. **Port**: `25568`
+4. Simpan, lalu join.
+5. Muncul dialog **"Trust on First Use?"** → **Accept** / **Terima**.
+   Ini adalah TOFU WebRTC: sertifikat signaling di-pin saat pertama kali. Wajar.
+6. Nama pemain otomatis berawalan `.` di server.
+
+Domain bisa dipakai sebagai alternatif address: `play.cipismp.my.id:25568`
+(atau subdomain apa pun yang A-record-nya mengarah ke `140.245.99.8`).
+
+---
+
+## Verifikasi setelah restart
+
+Console harus menampilkan tepat ini:
+
+```
+[Geyser-Spigot] Loading Geyser version 2.12.2-b1333 (git-master-52e8a8a)
+[Geyser-Spigot] Built-in signaling started on http://0.0.0.0:25568
+[Geyser-Spigot] Done (4.4s)! Run /geyser help for help!
+```
+
+Yang **tidak** boleh muncul:
+
+| Log | Arti |
+|---|---|
+| `Built-in signaling started on http://0.0.0.0:19132` | config belum terbaca — cek file & namanya `config.yml` di `plugins/Geyser-Spigot/` |
+| `Address already in use` | port 25568 dipakai plugin lain (cek `query.port` di `server.properties`) |
+| `… a different port than udp/25568` | Security List / allocation belum cocok |
+| `Falling back to NXS` | port Bedrock = port Java (25567) — pindahkan ke 25568 |
+
+Cek di VPS:
+
+```bash
+sudo ss -tlnp | grep 25568     # harus ada, TCP
+sudo ss -ulnp  | grep 25568    # harus ada, UDP
+```
+
+Dua-duanya muncul = server siap, sisa masalah pasti di jaringan luar VPS.
+
+---
+
+## Catatan startup time
+
+Geyser mengunduh JAR Minecraft 1.21.11 saat pertama kali untuk ekstraksi aset
+(blok, item, translation). Di VPS ini butuh ~4–7 detik dan hasilnya di-cache.
+
+Setelah cache ada, startup total ~71 detik (dari ~77 detik saat cache belum ada).
+Kalau ingin menghindari unduhan ulang di masa depan, JAR vanilla bisa disalin ke
+`plugins/Geyser-Spigot/cache/`.
+
+---
+
+## ForcePack + Geyser (opsional, belum diaktifkan)
+
+ForcePack punya integrasi Geyser yang memungkinkan resource pack Java ikut
+dikirim ke client Bedrock. Saat ini **nonaktif** — log menampilkan:
+
+```
+[ForcePack] Geyser is installed but Geyser support is not enabled.
+```
+
+Kalau diaktifkan, pack `PremiumSetupTexturepack` akan dikonversi dan dikirim ke
+pemain Bedrock. Tetapi karena server ini **tidak memakai ItemsAdder**, 267
+`custom_model_data` di pack tersebut tidak pernah dikirim oleh server, sehingga
+toolskin / GUI prison / RPG tidak akan muncul di Bedrock sekalipun pack terkirim.
+
+Yang tetap bisa tampil: tekstur vanilla yang namanya cocok (9 PNG item) dan
+glyph font. Jadi nilainya kecil — aman dibiarkan mati.
