@@ -5,9 +5,10 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r2.mcpack    3,58 MB  ← PAKAI INI
+  [A] PremiumSetup-Bedrock-GUI-r3.mcpack    5,10 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r2.mcpack)
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r3.mcpack)
+      r3 = glyph 4x lebih tajam; r2 sudah dipindah ke trash.
 
   [B] premium.json                          124 KB   ← WAJIB, jangan lupa
       deliverables/bedrock-full/custom_mappings/premium.json
@@ -19,7 +20,8 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r2  (path <= 79 char, 0 id duplikat)
+  Versi pack yang dipakai: r3  (path <= 79 char, 0 id duplikat,
+                                glyph 64-128 px per sel)
 
   LANGKAH 1 — PASANG DI SERVER (Geyser)
 ════════════════════════════════════════════════════════════════
@@ -79,7 +81,7 @@ FILE YANG DIPAKAI
   Saat masuk, Minecraft akan menawarkan download pack.
   Terima. Kalau muncul peringatan, tunggu sampai selesai.
 
-  ⚠ Pack 3,58 MB — butuh beberapa detik di koneksi lambat.
+  ⚠ Pack 5,10 MB — butuh beberapa detik di koneksi lambat.
 
 
 ════════════════════════════════════════════════════════════════
