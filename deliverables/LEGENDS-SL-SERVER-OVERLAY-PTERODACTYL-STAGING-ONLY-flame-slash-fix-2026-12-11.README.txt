@@ -1,0 +1,105 @@
+LEGENDS SL SERVER OVERLAY — STAGING ONLY (FLAME-SLASH FIX APPLIED)
+Tanggal build: 2026-12-11 (Asia/Jakarta context; tanggal lokal user)
+Basis: LEGENDS-SL-SERVER-OVERLAY-PTERODACTYL-STAGING-ONLY.zip (Drive id 14HUDIMy06RcpPG2HLYYpyxcCIcXHTGqK) + verifikasi silang terhadap plugin-audit snapshot, ItemsAdder doombringer_axe.yml, MythicMobs flamos_mobs.yml/flamos_items.yml, ATLAS-TEST resource pack, dan log klien [071254].
+
+STATUS
+- Paket ini adalah overlay konfigurasi server-side untuk STAGING. Belum diuji runtime di server.
+- Jangan pakai di production.
+- CrazySurvival.zip TIDAK diubah, TIDAK diganti, TIDAK dikemas ulang.
+
+APA YANG DIPERBAIKI (minimal, terbukti)
+File yang diubah: MythicMobs/items/flamos_items.yml (hanya 4 entri)
+
+Temuan (dengan bukti):
+- ItemsAdder (sumber/overlay doombringer_axe.yml) mendefinisikan:
+  - doombringer_axe_flame_slash_1..3  => material AMETHYST_SHARD, model_id 8,9,10
+  - doombringer_axe_flame_slash_4..7  => material AMETHYST_SHARD, model_id 12,13,14,15 (model_id 11 tidak dipakai)
+- MythicMobs mob flamos_mobs.yml (Flame_Slash_1/2/3/4) men-equip flamos_flame_slash_1..7 secara berurutan.
+- MythicMobs overlay lama (sebelum fix ini) memiliki:
+  - flamos_flame_slash_4: Id paper, Model 11   (SALAH: material tidak terisolasi + model_id tidak cocok)
+  - flamos_flame_slash_5: Id amethyst_shard, Model 12 (SALAH: model_id harus 13)
+  - flamos_flame_slash_6: Id amethyst_shard, Model 13 (SALAH: model_id harus 14)
+  - flamos_flame_slash_7: Id amethyst_shard, Model 14 (SALAH: model_id harus 15)
+- Resource pack ATLAS-TEST amethyst_shard.json memetakan threshold 8/9/10/12/13/14/15 ke model doombringer_axe_flame_slash_1..7 (tanpa 11), sehingga mapping yang benar adalah 12/13/14/15.
+- Dampak nyata (bukti dari CrazySurvival.zip paper.json): paper.json CrazySurvival memetakan threshold 8=item/kits/reward5, 9=item/dailyquests/easy, 10=item/dailyquests/medium, 11=item/dailyquests/hard, 12=item/cosmetics/button_next, 13=item/cosmetics/button_previous, 14=item/rewards/daily-close, 15=item/rewards/monthly-close. Karena server saat ini masih mengirim material PAPER (overlay server belum dipasang), custom_model_data 8-15 bentrok dengan item GUI/dailyquest/reward milik CrazySurvival — inilah alasan kuat mengapa efek flame slash tampil salah/tidak terlihat di server.
+
+Perubahan yang diterapkan:
+- flamos_flame_slash_4: Id paper -> amethyst_shard, Model 11 -> 12
+- flamos_flame_slash_5: Model 12 -> 13
+- flamos_flame_slash_6: Model 13 -> 14
+- flamos_flame_slash_7: Model 14 -> 15
+
+TIDAK diubah: skill damage/sound/mekanik, mob, item lain, ItemsAdder config lain, resource pack, ForcePack, CrazySurvival.zip.
+
+DIAGNOSIS AKAR MASALAH (dua sisi, berdasarkan bukti)
+A. Masalah pack klien (sudah diperbaiki oleh ATLAS-TEST, tapi harus dipakai bersama server overlay):
+   - Log klien [071254] menunjukkan 2807 warning "Missing textures in model sl_isolasi_fx..." dan 350 "Missing texture references in model sl_isolasi_fx..." saat overlay FIXED dimuat (sesi 07:17:21+). Ini membuktikan model sl_isolasi_fx ada tapi teksturnya tidak ter-resolve pada pack itu.
+   - ATLAS-TEST menambah atlas blocks + alias particle (sesuai README ATLAS-TEST) dan user melaporkan warning missing-texture/reference sl_isolasi_fx hilang saat ATLAS-TEST dimuat lokal. Ini sisi klien yang teratasi.
+   - "Unused frames ... ia:250: [3]" dan "ia:497: [3]" terlihat di log [071254]. "Unused frames ... shadow_spin: [3]" (yang disebut user untuk ATLAS-TEST) TIDAK muncul di log [071254]; jangan anggap itu penyebab efek slash hilang tanpa bukti.
+
+B. Masalah konfigurasi server (belum terpasang / belum teruji runtime) — ini penyebab efek tetap tidak terlihat saat bermain di server:
+   - Overlay server ini mengubah material efek SL dari PAPER -> AMETHYST_SHARD (ItemsAdder) dan Id paper -> amethyst_shard (MythicMobs). Ini WAJIB karena CrazySurvival.zip memiliki assets/minecraft/items/paper.json dan TIDAK memiliki amethyst_shard.json.
+   - ATLAS-TEST resource pack hanya menyediakan assets/minecraft/items/amethyst_shard.json (tidak ada paper.json). Jadi jika server masih mengirim PAPER, dispatcher amethyst_shard tidak pernah dipakai; klien tetap memakai paper.json milik CrazySurvival yang memetakan CMD 8-15 ke item lain (reward/quest/cosmetic).
+   - Sampai overlay server dipasang dan server direstart/reload sesuai kebutuhan, gejala "tidak terlihat" di server tetap bisa terjadi meskipun pack klien benar.
+   - Selain itu, log [071254] menunjukkan server pack 5c4a4aa9-c28a-332f-8ba6-2bf293e14bb6 gagal dimuat: "Pack declares support for version newer than 64, but is missing mandatory fields min_format and max_format". Ini bukti pack metadata tidak kompatibel untuk klien 1.21.11 pada saat log itu. Versi ATLAS-TEST/FIXED pack.mcmeta sudah memiliki min_format/max_format, tetapi urutan/penyajian ForcePack di server produksi TIDAK bisa dipastikan dari bahan ini.
+
+C. Yang BELUM dibuktikan / tidak boleh diklaim:
+   - Tidak ada bukti runtime in-game bahwa efek sudah tampil setelah patch ini.
+   - Tidak ada bukti urutan ForcePack/server pack stack saat ini di server staging/produksi.
+   - Tidak ada bukti bahwa semua efek slash lain (selain keluarga flame_slash flamos) punya mismatch model_id; audit nama-cocok pada 8 file MM overlay menunjukkan 0 mismatch nama-cocok, dan flamos (prefix beda) sudah diperiksa khusus.
+   - dragon_warrior/shadow_slash/hellrider_slash dll. ada di resource pack, tetapi tidak termasuk dalam 8 file MM / 11 file IA overlay ini; status server-sidenya perlu dicek terpisah jika memang bermasalah.
+
+CARA PASANG (STAGING ONLY, lewat Pterodactyl File Manager)
+1) Pastikan target adalah server STAGING, bukan production.
+2) Stop server STAGING.
+3) Backup dulu (wajib): download/salin folder
+   - plugins/ItemsAdder
+   - plugins/MythicMobs
+   - plugins/MythicLib
+   Simpan backup di tempat aman di luar folder plugins.
+4) Di Pterodactyl > File Manager, buka direktori: /home/container/plugins/ (atau path plugins server staging Anda).
+5) Upload file ZIP overlay ini ke folder plugins/.
+6) Klik file ZIP -> Extract / Unarchive di folder plugins/ (current directory).
+7) Pastikan hasil extract membentuk/menimpa:
+   - plugins/ItemsAdder/contents/...
+   - plugins/MythicMobs/items/...
+   - plugins/MythicLib/skill/...
+   BUKAN plugins/server-overlay/... (jika muncul folder ekstra, berarti extract salah lokasi).
+8) Jangan sentuh CrazySurvival.zip. Jangan ubah ForcePack.
+9) Start server STAGING.
+10) Jika memakai ItemsAdder pack hosting internal: lakukan regenerasi pack HANYA bila memang prosedur staging Anda mengharuskannya, dan pastikan tidak menimpa CrazySurvival.zip. Catat hash pack sebelum/sesudah.
+11) Untuk tes klien: pakai resource pack ATLAS-TEST (LEGENDS-SL-EFFECTS-AMETHYST-RESOURCEPACK-ATLAS-TEST-MC1.21.11.zip) sebagai pack tambahan prioritas lebih tinggi dari CrazySurvival. Jangan replace CrazySurvival.zip.
+
+VERIFIKASI HASH SEBELUM OVERWRITE (disarankan)
+- Overlay ini didasarkan pada snapshot server 2026-12-09 (sesuai audit). Jika file server staging sudah berbeda dari snapshot itu, STOP dan bandingkan dulu.
+- SHA-256 file yang diubah oleh fix ini (isi file baru):
+  (lihat SHA256SUMS.txt di dalam ZIP / daftar di bawah)
+- Untuk file lain yang tidak diubah oleh fix ini, hash "before/after" mengikuti paket overlay asli yang menjadi basis.
+
+ROLLBACK
+1) Stop server STAGING.
+2) Hapus/restore file yang tertimpa dengan salinan dari backup langkah (3).
+   Minimal jika hanya fix ini yang dipasang: restore `plugins/MythicMobs/items/flamos_items.yml` dari backup.
+3) Start server STAGING.
+4) Lepas resource pack ATLAS-TEST dari klien test (jika ditambahkan manual).
+
+CHECKLIST UJI STAGING (minimal)
+- [ ] Server STAGING saja (bukan production).
+- [ ] Backup plugins/ItemsAdder, MythicMobs, MythicLib sudah diambil.
+- [ ] ZIP diextract langsung di folder plugins/ (bukan membuat folder server-overlay).
+- [ ] CrazySurvival.zip tidak diubah.
+- [ ] Server start tanpa error YAML baru untuk flamos_items.yml / doombringer_axe.yml.
+- [ ] Klien 1.21.11 memuat ATLAS-TEST tanpa warning "Missing textures in model sl_isolasi_fx..." / "Missing texture references in model sl_isolasi_fx...".
+- [ ] Uji skill Flame Slash (yang memanggil Flame_Slash mob): visual frame 1-7 tampil (termasuk frame 4-7 yang sebelumnya mismatch).
+- [ ] Pastikan damage/sound skill tetap seperti sebelum patch (tidak boleh berubah).
+- [ ] Cek log klien: tidak ada missing texture/reference sl_isolasi_fx baru.
+- [ ] Cek log server: tidak ada error parsing MythicMobs items/flamos_items.yml.
+- [ ] Jika efek masih tidak tampil, cek: apakah overlay server benar-benar terpasang, apakah server masih mengirim PAPER, dan apakah pack ATLAS-TEST/CrazySurvival stack urutannya benar (lihat bagian "Jika masih gagal").
+
+JIKA MASIH GAGAL (yang perlu dicek, jangan ditebak)
+- Pastikan server STAGING benar-benar memakai file flamos_items.yml yang sudah diperbaiki (cek SHA-256).
+- Pastikan ItemsAdder/MythicMobs sudah reload/start ulang setelah file diganti.
+- Pastikan klien menerima ATLAS-TEST (amethyst_shard.json) di atas/bersamaan dengan CrazySurvival, bukan ditimpa.
+- Pastikan tidak ada pack server lain yang memuat paper.json/amethyst_shard.json dengan urutan yang meniadakan mapping.
+- Pastikan server tidak mengirim pack metadata yang gagal dimuat (error min_format/max_format seperti UUID 5c4a4aa9 di log lama).
+- ForcePack: jangan ubah spekulatif. Verifikasi konfigurasi ForcePack staging secara manual; konfirmasi apakah bisa menambah ATLAS-TEST sebagai pack tambahan prioritas lebih tinggi tanpa mengganti CrazySurvival.zip.

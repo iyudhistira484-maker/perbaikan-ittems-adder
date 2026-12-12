@@ -1,0 +1,20 @@
+# plugins/BedrockBundler/config.yml
+# Copy-tempel SELURUH berkas ini. Jangan sebagian.
+
+source: ITEMSADDER
+auto-convert: true
+pack-name: "PremiumSetup-Bedrock-v1"
+icon-size: 64
+
+fonts:
+  enabled: true
+  cell-size: 32
+  gui-offset-x: -16
+
+furniture:
+  enabled: true
+  yaw-offset: 0
+  y-offset: 0
+
+sync:
+  type: AUTO

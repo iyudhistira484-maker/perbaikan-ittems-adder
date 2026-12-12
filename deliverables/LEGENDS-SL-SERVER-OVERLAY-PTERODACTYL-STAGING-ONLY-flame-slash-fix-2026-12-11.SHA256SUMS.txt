@@ -1,0 +1,32 @@
+SHA-256 checksums for files in this staging overlay
+(sha256sum format, relative to this ZIP root)
+
+=== FILE YANG DIUBAH OLEH FIX INI ===
+ee3cea3616d489fd80095ec5d4bfcdd3c890c5b23a3dffd158b1729b946795fe  ./MythicMobs/items/flamos_items.yml
+
+Sebelum fix (overlay lama, broken): 079266e3fae6c9a06aca3d00cd282cd69ab088605302825ab54b4339594a461a
+Hash server-snapshot asli (sebelum material-isolation overlay): 8d203b72a64f66081b0230302631a30e4685d90e827889738bc4fc5d16943815
+
+=== SEMUA FILE DALAM OVERLAY INI ===
+d7454051b93f7885ec3eb284137b66c02038fa5cb89d42d13ee816976c6f00b6  ./ItemsAdder/contents/- ᴀɴɢᴇʟ [ sᴀᴄʀᴇᴅ ʟᴀɴᴄᴇ ]/configs/diligence/diligence.yml
+cb52eee6154648c5958ffd4c65d12c9e2804c9faa0c2d40cc37001c4fa714848  ./ItemsAdder/contents/- ᴀɴɢᴇʟ [ sᴘᴇᴀʀ ᴏғ ʟɪɢʜᴛ ]/configs/sympathy/sympathy.yml
+79c066f9dd214bc15d17f8efd41434cd12cdee7fc6d9f3a9acb35808bf34b1a9  ./ItemsAdder/contents/- ᴀɴɢᴇʟ [ ʙᴏᴡ ᴏғ ʟɪɢʜᴛ ]/configs/sanguinity/sanguinity.yml
+8fe900a6b6788aee2364a056720d0f49f984e040448736bc96e230d9f32f6b1e  ./ItemsAdder/contents/- ᴀɴɢᴇʟ [ ᴄᴀᴛᴀʟʏs ᴏғ ʟɪɢʜᴛ ]/configs/compassion/compassion.yml
+5ae503185fbcfce71ef61868d745049c37937a8f8c43bd02cd64a03a0c099f02  ./ItemsAdder/contents/- ᴀɴɢᴇʟ [ ᴄᴇʟᴇsᴛɪᴀʟ sᴄʏᴛʜᴇ ᴏꜰ ᴀɴᴛᴀʀᴇs ]/configs/honor/honor.yml
+d3bce3de196b7f3a1fcfe16a6b9f7170573561a9d53ba37fc053becee2dc1aab  ./ItemsAdder/contents/archmage/configs/archmage/archmage.yml
+693a3c46e546bb7ca9cf13719e39c9cfad7dd139b7fbfb240744eca17f1c34f5  ./ItemsAdder/contents/assassin/configs/assassin/assassin.yml
+f81aa97f92b82df5a0b2354bf317c490b954903dadc73b9290dcf158d337d921  ./ItemsAdder/contents/avarice/configs/reaper/reaper.yml
+51aba0746db10ba0ead70fdcad0f312f9cfebe370d8add8a763b72d525f077d1  ./ItemsAdder/contents/doombringer_axe/configs/doombringer_axe/doombringer_axe.yml
+20fba8c99deec835271736f0833d6251d69ee7b0afda7790f8f79b5219a51cd3  ./ItemsAdder/contents/lust/configs/cleric/cleric.yml
+fd31416a73d1803819a5f25ec210cdecba67bbb0b3040f55d2e799d690676eb8  ./ItemsAdder/contents/wrath/configs/wrath/wrath.yml
+702ea6750ab9011fbe36727bc22c2054924cb935d80449e80ac05df6606354a7  ./MythicLib/skill/archmage.yml
+8d0b36366f541443110a280bfac64d76ecd3ad37c5dd150704ae9e6818f2e44d  ./MythicLib/skill/error_skills.yml
+4fa552c2b7ed5d88bd1c541d374d9905fbff8ad0f5bdcb58ebdde25f3d4b6736  ./MythicMobs/items/archmage_items.yml
+078d5fe735ce9ede92304dd067f202607a72d2b2de6846c79b796a4e1163b692  ./MythicMobs/items/assassin_items.yml
+c528d6962dff663d7989c7d0675c14923c7c9eb3f253165a49a1c9a9ec7ae590  ./MythicMobs/items/cleric_items.yml
+c78caec27dd8329d3e694ddfdece23d9b68c354c29279d9a36a44cd38649348c  ./MythicMobs/items/flamos_evo_items.yml
+ee3cea3616d489fd80095ec5d4bfcdd3c890c5b23a3dffd158b1729b946795fe  ./MythicMobs/items/flamos_items.yml
+e5ab7a68c8abdaab66c638d0de1ef7070d9482b0fb39ad71b45a7643ceb65bd5  ./MythicMobs/items/ninja_samurai_items.yml
+5e658f103d0ec735b7740f50ebb1f4218759d3cb0898aa33ac6061b430e2834a  ./MythicMobs/items/reaper_items.yml
+3cfe80bcf8c646ff395d690324d12646639ce5059c01e67f59ecca844db5fdd0  ./MythicMobs/items/wrath_items.yml
+c1f58bfc0194af0911eff6c4867655d3407705b242b331205f0cfcd519bc8f66  ./README-PATCH.txt

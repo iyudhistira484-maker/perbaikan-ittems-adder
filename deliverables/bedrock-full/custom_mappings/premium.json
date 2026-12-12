@@ -1,0 +1,4169 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:bow": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:bow_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:bow_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:bow_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:bow_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:bow_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:bow_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:bow_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:bow_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:bow_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:bow_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:bow_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:bow_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:bow_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:bow_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:bow_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:bow_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_bow_bow_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:bow_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_bow_bow_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:crossbow": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:crossbow_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:crossbow_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:crossbow_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:crossbow_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:crossbow_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:crossbow_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:crossbow_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:crossbow_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:crossbow_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:crossbow_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:crossbow_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:crossbow_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:crossbow_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:crossbow_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:crossbow_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:crossbow_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:crossbow_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_crossbow_crossbow_pulling_0_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:diamond_axe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:diamond_axe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:diamond_axe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:diamond_axe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:diamond_axe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:diamond_axe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:diamond_axe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:diamond_axe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:diamond_axe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:diamond_axe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:diamond_axe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:diamond_axe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:diamond_axe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:diamond_axe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:diamond_axe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:diamond_axe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:diamond_axe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_axe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:diamond_hoe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:diamond_hoe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:diamond_hoe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:diamond_hoe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:diamond_hoe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:diamond_hoe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:diamond_hoe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:diamond_hoe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:diamond_hoe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:diamond_hoe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:diamond_hoe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:diamond_hoe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:diamond_hoe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:diamond_hoe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:diamond_hoe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:diamond_hoe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:diamond_hoe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_hoe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:diamond_pickaxe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_pickaxe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:diamond_shovel_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:diamond_shovel_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:diamond_shovel_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:diamond_shovel_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:diamond_shovel_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:diamond_shovel_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:diamond_shovel_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:diamond_shovel_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:diamond_shovel_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:diamond_shovel_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:diamond_shovel_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:diamond_shovel_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:diamond_shovel_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:diamond_shovel_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:diamond_shovel_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:diamond_shovel_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:diamond_shovel_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_shovel_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:diamond_sword_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:diamond_sword_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:diamond_sword_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:diamond_sword_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:diamond_sword_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:diamond_sword_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:diamond_sword_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:diamond_sword_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:diamond_sword_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:diamond_sword_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:diamond_sword_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:diamond_sword_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:diamond_sword_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:diamond_sword_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:diamond_sword_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:diamond_sword_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:diamond_sword_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_sword_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:fishing_rod": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:fishing_rod_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:fishing_rod_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:fishing_rod_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:fishing_rod_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:fishing_rod_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:fishing_rod_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:fishing_rod_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:fishing_rod_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:fishing_rod_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:fishing_rod_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:fishing_rod_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:fishing_rod_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:fishing_rod_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:fishing_rod_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:fishing_rod_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:fishing_rod_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:fishing_rod_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_fishing_rod_fishing_rod_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:netherite_axe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:netherite_axe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:netherite_axe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:netherite_axe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:netherite_axe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:netherite_axe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:netherite_axe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:netherite_axe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:netherite_axe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:netherite_axe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:netherite_axe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:netherite_axe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:netherite_axe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:netherite_axe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:netherite_axe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:netherite_axe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_axe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:netherite_axe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_axe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:netherite_hoe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:netherite_hoe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:netherite_hoe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:netherite_hoe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:netherite_hoe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:netherite_hoe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:netherite_hoe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:netherite_hoe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:netherite_hoe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:netherite_hoe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:netherite_hoe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:netherite_hoe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:netherite_hoe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:netherite_hoe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:netherite_hoe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:netherite_hoe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_hoe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:netherite_hoe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_hoe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_pickaxe_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:netherite_pickaxe_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_pickaxe_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:netherite_shovel_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:netherite_shovel_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:netherite_shovel_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:netherite_shovel_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:netherite_shovel_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:netherite_shovel_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:netherite_shovel_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:netherite_shovel_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:netherite_shovel_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:netherite_shovel_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:netherite_shovel_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:netherite_shovel_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:netherite_shovel_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:netherite_shovel_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:netherite_shovel_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:netherite_shovel_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_shovel_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:netherite_shovel_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_shovel_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 50001.0,
+        "bedrock_identifier": "premium:netherite_sword_50001",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_atlantis_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50002.0,
+        "bedrock_identifier": "premium:netherite_sword_50002",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_celestial_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50003.0,
+        "bedrock_identifier": "premium:netherite_sword_50003",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_crimson_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50004.0,
+        "bedrock_identifier": "premium:netherite_sword_50004",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_devil_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50005.0,
+        "bedrock_identifier": "premium:netherite_sword_50005",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_emerald_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50006.0,
+        "bedrock_identifier": "premium:netherite_sword_50006",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_halloween_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50007.0,
+        "bedrock_identifier": "premium:netherite_sword_50007",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_heaven_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50008.0,
+        "bedrock_identifier": "premium:netherite_sword_50008",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_monster_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50009.0,
+        "bedrock_identifier": "premium:netherite_sword_50009",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_moon_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50010.0,
+        "bedrock_identifier": "premium:netherite_sword_50010",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_mud_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50011.0,
+        "bedrock_identifier": "premium:netherite_sword_50011",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_nether_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50012.0,
+        "bedrock_identifier": "premium:netherite_sword_50012",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_panther_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50013.0,
+        "bedrock_identifier": "premium:netherite_sword_50013",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_pegasus_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50014.0,
+        "bedrock_identifier": "premium:netherite_sword_50014",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_radiant_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50015.0,
+        "bedrock_identifier": "premium:netherite_sword_50015",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_thunder_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50016.0,
+        "bedrock_identifier": "premium:netherite_sword_50016",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_twilight_sword_png",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 50017.0,
+        "bedrock_identifier": "premium:netherite_sword_50017",
+        "bedrock_options": {
+          "icon": "premium.item_toolskins_warrior_sword_png",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "legacy",
+        "custom_model_data": 2001.0,
+        "bedrock_identifier": "premium:paper_2001",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_auction_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2002.0,
+        "bedrock_identifier": "premium:paper_2002",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_coinshop_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2003.0,
+        "bedrock_identifier": "premium:paper_2003",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_cosmetics_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2004.0,
+        "bedrock_identifier": "premium:paper_2004",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_deliveries_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2005.0,
+        "bedrock_identifier": "premium:paper_2005",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_factories_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2006.0,
+        "bedrock_identifier": "premium:paper_2006",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_jobs_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2007.0,
+        "bedrock_identifier": "premium:paper_2007",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_kits_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2008.0,
+        "bedrock_identifier": "premium:paper_2008",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_leaderboards_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2009.0,
+        "bedrock_identifier": "premium:paper_2009",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_levels_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2010.0,
+        "bedrock_identifier": "premium:paper_2010",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_pw_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2011.0,
+        "bedrock_identifier": "premium:paper_2011",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_rewards_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2012.0,
+        "bedrock_identifier": "premium:paper_2012",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_rtp_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2013.0,
+        "bedrock_identifier": "premium:paper_2013",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_shop_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2014.0,
+        "bedrock_identifier": "premium:paper_2014",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_skills_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2015.0,
+        "bedrock_identifier": "premium:paper_2015",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_store_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2016.0,
+        "bedrock_identifier": "premium:paper_2016",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_tags_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2017.0,
+        "bedrock_identifier": "premium:paper_2017",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_teams_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2018.0,
+        "bedrock_identifier": "premium:paper_2018",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_warps_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2019.0,
+        "bedrock_identifier": "premium:paper_2019",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_weekendgrinder_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2020.0,
+        "bedrock_identifier": "premium:paper_2020",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_quests_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2021.0,
+        "bedrock_identifier": "premium:paper_2021",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_dailyquests_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 2022.0,
+        "bedrock_identifier": "premium:paper_2022",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_chat_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3001.0,
+        "bedrock_identifier": "premium:paper_3001",
+        "bedrock_options": {
+          "icon": "premium.item_keys_vote_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3002.0,
+        "bedrock_identifier": "premium:paper_3002",
+        "bedrock_options": {
+          "icon": "premium.item_keys_common_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3003.0,
+        "bedrock_identifier": "premium:paper_3003",
+        "bedrock_options": {
+          "icon": "premium.item_keys_rare_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3004.0,
+        "bedrock_identifier": "premium:paper_3004",
+        "bedrock_options": {
+          "icon": "premium.item_keys_epic_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3005.0,
+        "bedrock_identifier": "premium:paper_3005",
+        "bedrock_options": {
+          "icon": "premium.item_keys_superior_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3006.0,
+        "bedrock_identifier": "premium:paper_3006",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_coinshop_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3007.0,
+        "bedrock_identifier": "premium:paper_3007",
+        "bedrock_options": {
+          "icon": "premium.item_crates_factories_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3008.0,
+        "bedrock_identifier": "premium:paper_3008",
+        "bedrock_options": {
+          "icon": "premium.item_crates_money_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3009.0,
+        "bedrock_identifier": "premium:paper_3009",
+        "bedrock_options": {
+          "icon": "premium.item_keys_rankup_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3010.0,
+        "bedrock_identifier": "premium:paper_3010",
+        "bedrock_options": {
+          "icon": "premium.item_keys_white_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3167.0,
+        "bedrock_identifier": "premium:paper_3167",
+        "bedrock_options": {
+          "icon": "premium.item_discoverycodex_bookgreen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3168.0,
+        "bedrock_identifier": "premium:paper_3168",
+        "bedrock_options": {
+          "icon": "premium.item_discoverycodex_bookred_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3185.0,
+        "bedrock_identifier": "premium:paper_3185",
+        "bedrock_options": {
+          "icon": "premium.item_settings_settingson_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3186.0,
+        "bedrock_identifier": "premium:paper_3186",
+        "bedrock_options": {
+          "icon": "premium.item_settings_settingsoff_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3301.0,
+        "bedrock_identifier": "premium:paper_3301",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_chest_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3302.0,
+        "bedrock_identifier": "premium:paper_3302",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_chestopen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3303.0,
+        "bedrock_identifier": "premium:paper_3303",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_chestfull_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3304.0,
+        "bedrock_identifier": "premium:paper_3304",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_chestdark_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3305.0,
+        "bedrock_identifier": "premium:paper_3305",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_book_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3306.0,
+        "bedrock_identifier": "premium:paper_3306",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_bookdark_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3401.0,
+        "bedrock_identifier": "premium:paper_3401",
+        "bedrock_options": {
+          "icon": "premium.item_shop_plus_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3402.0,
+        "bedrock_identifier": "premium:paper_3402",
+        "bedrock_options": {
+          "icon": "premium.item_shop_minus_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3403.0,
+        "bedrock_identifier": "premium:paper_3403",
+        "bedrock_options": {
+          "icon": "premium.item_shop_set_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3404.0,
+        "bedrock_identifier": "premium:paper_3404",
+        "bedrock_options": {
+          "icon": "premium.item_shop_check_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3501.0,
+        "bedrock_identifier": "premium:paper_3501",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardclosedone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3502.0,
+        "bedrock_identifier": "premium:paper_3502",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardclosedthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3503.0,
+        "bedrock_identifier": "premium:paper_3503",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardclosedtwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3504.0,
+        "bedrock_identifier": "premium:paper_3504",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3505.0,
+        "bedrock_identifier": "premium:paper_3505",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3506.0,
+        "bedrock_identifier": "premium:paper_3506",
+        "bedrock_options": {
+          "icon": "premium.item_rewards_rewardtwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3655.0,
+        "bedrock_identifier": "premium:paper_3655",
+        "bedrock_options": {
+          "icon": "premium.item_kits_knight_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3656.0,
+        "bedrock_identifier": "premium:paper_3656",
+        "bedrock_options": {
+          "icon": "premium.item_kits_lord_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3657.0,
+        "bedrock_identifier": "premium:paper_3657",
+        "bedrock_options": {
+          "icon": "premium.item_kits_paladin_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3658.0,
+        "bedrock_identifier": "premium:paper_3658",
+        "bedrock_options": {
+          "icon": "premium.item_kits_duke_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 3659.0,
+        "bedrock_identifier": "premium:paper_3659",
+        "bedrock_options": {
+          "icon": "premium.item_kits_king_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4001.0,
+        "bedrock_identifier": "premium:paper_4001",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_green_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4002.0,
+        "bedrock_identifier": "premium:paper_4002",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_yellow_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4003.0,
+        "bedrock_identifier": "premium:paper_4003",
+        "bedrock_options": {
+          "icon": "premium.item_battlepass_red_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4101.0,
+        "bedrock_identifier": "premium:paper_4101",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconall_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4102.0,
+        "bedrock_identifier": "premium:paper_4102",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconanimals_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4103.0,
+        "bedrock_identifier": "premium:paper_4103",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_icongames_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4104.0,
+        "bedrock_identifier": "premium:paper_4104",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconicons_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4105.0,
+        "bedrock_identifier": "premium:paper_4105",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconmovies_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4106.0,
+        "bedrock_identifier": "premium:paper_4106",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconothers_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4107.0,
+        "bedrock_identifier": "premium:paper_4107",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_iconpizza_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4108.0,
+        "bedrock_identifier": "premium:paper_4108",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_northamerica_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4109.0,
+        "bedrock_identifier": "premium:paper_4109",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_southamerica_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4110.0,
+        "bedrock_identifier": "premium:paper_4110",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_europe_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4111.0,
+        "bedrock_identifier": "premium:paper_4111",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_africa_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4112.0,
+        "bedrock_identifier": "premium:paper_4112",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_asia_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4113.0,
+        "bedrock_identifier": "premium:paper_4113",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_australia_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 4114.0,
+        "bedrock_identifier": "premium:paper_4114",
+        "bedrock_options": {
+          "icon": "premium.item_tagsmenus_all_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5301.0,
+        "bedrock_identifier": "premium:paper_5301",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelgreen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5302.0,
+        "bedrock_identifier": "premium:paper_5302",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelyellow_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5303.0,
+        "bedrock_identifier": "premium:paper_5303",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelred_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5310.0,
+        "bedrock_identifier": "premium:paper_5310",
+        "bedrock_options": {
+          "icon": "premium.item_quests_questlocked_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5311.0,
+        "bedrock_identifier": "premium:paper_5311",
+        "bedrock_options": {
+          "icon": "premium.item_quests_questorange_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5312.0,
+        "bedrock_identifier": "premium:paper_5312",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelgreen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5711.0,
+        "bedrock_identifier": "premium:paper_5711",
+        "bedrock_options": {
+          "icon": "premium.item_shop_check_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5712.0,
+        "bedrock_identifier": "premium:paper_5712",
+        "bedrock_options": {
+          "icon": "premium.item_jobs_chest_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5713.0,
+        "bedrock_identifier": "premium:paper_5713",
+        "bedrock_options": {
+          "icon": "premium.item_jobs_chestopen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5714.0,
+        "bedrock_identifier": "premium:paper_5714",
+        "bedrock_options": {
+          "icon": "premium.item_jobs_chestfull_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5715.0,
+        "bedrock_identifier": "premium:paper_5715",
+        "bedrock_options": {
+          "icon": "premium.item_jobs_chestlocked_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5831.0,
+        "bedrock_identifier": "premium:paper_5831",
+        "bedrock_options": {
+          "icon": "premium.item_deliveries_standarddelivery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5832.0,
+        "bedrock_identifier": "premium:paper_5832",
+        "bedrock_options": {
+          "icon": "premium.item_deliveries_expressdelivery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5833.0,
+        "bedrock_identifier": "premium:paper_5833",
+        "bedrock_options": {
+          "icon": "premium.item_deliveries_lightningdelivery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5962.0,
+        "bedrock_identifier": "premium:paper_5962",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelgreen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5963.0,
+        "bedrock_identifier": "premium:paper_5963",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelred_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5964.0,
+        "bedrock_identifier": "premium:paper_5964",
+        "bedrock_options": {
+          "icon": "premium.item_playtimelevels_levelyellow_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5972.0,
+        "bedrock_identifier": "premium:paper_5972",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_backpacks_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5973.0,
+        "bedrock_identifier": "premium:paper_5973",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_emotes_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5974.0,
+        "bedrock_identifier": "premium:paper_5974",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_pets_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5975.0,
+        "bedrock_identifier": "premium:paper_5975",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_copperbackpack_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5976.0,
+        "bedrock_identifier": "premium:paper_5976",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_silverbackpack_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5977.0,
+        "bedrock_identifier": "premium:paper_5977",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_goldbackpack_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5978.0,
+        "bedrock_identifier": "premium:paper_5978",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_diamondbackpack_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5979.0,
+        "bedrock_identifier": "premium:paper_5979",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_netheritebackpack_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 5980.0,
+        "bedrock_identifier": "premium:paper_5980",
+        "bedrock_options": {
+          "icon": "premium.item_coinshop_furniture_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6001.0,
+        "bedrock_identifier": "premium:paper_6001",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_oil_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6002.0,
+        "bedrock_identifier": "premium:paper_6002",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_metals_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6003.0,
+        "bedrock_identifier": "premium:paper_6003",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_factory_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6004.0,
+        "bedrock_identifier": "premium:paper_6004",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_mechanics_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6005.0,
+        "bedrock_identifier": "premium:paper_6005",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_accounting_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6006.0,
+        "bedrock_identifier": "premium:paper_6006",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_accountingtwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6007.0,
+        "bedrock_identifier": "premium:paper_6007",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_mechanicstwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6008.0,
+        "bedrock_identifier": "premium:paper_6008",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_goldingot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6009.0,
+        "bedrock_identifier": "premium:paper_6009",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_gasoline_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6010.0,
+        "bedrock_identifier": "premium:paper_6010",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_uranium_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6011.0,
+        "bedrock_identifier": "premium:paper_6011",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_diamond_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6012.0,
+        "bedrock_identifier": "premium:paper_6012",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_netherite_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6013.0,
+        "bedrock_identifier": "premium:paper_6013",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_hydrogen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6014.0,
+        "bedrock_identifier": "premium:paper_6014",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_accountingthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6015.0,
+        "bedrock_identifier": "premium:paper_6015",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_mechanicsthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6016.0,
+        "bedrock_identifier": "premium:paper_6016",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_timerone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6017.0,
+        "bedrock_identifier": "premium:paper_6017",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_timertwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6018.0,
+        "bedrock_identifier": "premium:paper_6018",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_timerthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 6019.0,
+        "bedrock_identifier": "premium:paper_6019",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_timerfour_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8001.0,
+        "bedrock_identifier": "premium:paper_8001",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedwheat_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8002.0,
+        "bedrock_identifier": "premium:paper_8002",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedbook_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8003.0,
+        "bedrock_identifier": "premium:paper_8003",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedbrick_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8004.0,
+        "bedrock_identifier": "premium:paper_8004",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedcharcoal_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8005.0,
+        "bedrock_identifier": "premium:paper_8005",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedcopperingot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8006.0,
+        "bedrock_identifier": "premium:paper_8006",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockeddiamond_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8007.0,
+        "bedrock_identifier": "premium:paper_8007",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedfirework_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8008.0,
+        "bedrock_identifier": "premium:paper_8008",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedgasoline_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8009.0,
+        "bedrock_identifier": "premium:paper_8009",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedgoldingot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8010.0,
+        "bedrock_identifier": "premium:paper_8010",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedhydrogen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8011.0,
+        "bedrock_identifier": "premium:paper_8011",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedironingot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8012.0,
+        "bedrock_identifier": "premium:paper_8012",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockeditemframe_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8013.0,
+        "bedrock_identifier": "premium:paper_8013",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockednetherite_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8014.0,
+        "bedrock_identifier": "premium:paper_8014",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockednetherstar_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8015.0,
+        "bedrock_identifier": "premium:paper_8015",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedoil_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8016.0,
+        "bedrock_identifier": "premium:paper_8016",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedquartz_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8017.0,
+        "bedrock_identifier": "premium:paper_8017",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedstring_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8018.0,
+        "bedrock_identifier": "premium:paper_8018",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockeduranium_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 8019.0,
+        "bedrock_identifier": "premium:paper_8019",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockedfactories_lockedarrow_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11061.0,
+        "bedrock_identifier": "premium:paper_11061",
+        "bedrock_options": {
+          "icon": "premium.item_factories_processone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11062.0,
+        "bedrock_identifier": "premium:paper_11062",
+        "bedrock_options": {
+          "icon": "premium.item_factories_processtwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11063.0,
+        "bedrock_identifier": "premium:paper_11063",
+        "bedrock_options": {
+          "icon": "premium.item_factories_processthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11064.0,
+        "bedrock_identifier": "premium:paper_11064",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_deliveries_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11065.0,
+        "bedrock_identifier": "premium:paper_11065",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lock_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11066.0,
+        "bedrock_identifier": "premium:paper_11066",
+        "bedrock_options": {
+          "icon": "premium.item_factories_lockopen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11067.0,
+        "bedrock_identifier": "premium:paper_11067",
+        "bedrock_options": {
+          "icon": "premium.item_factories_oil_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11068.0,
+        "bedrock_identifier": "premium:paper_11068",
+        "bedrock_options": {
+          "icon": "premium.item_factories_gasoline_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11069.0,
+        "bedrock_identifier": "premium:paper_11069",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_hydrogen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 11070.0,
+        "bedrock_identifier": "premium:paper_11070",
+        "bedrock_options": {
+          "icon": "premium.item_factories_research_uranium_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12501.0,
+        "bedrock_identifier": "premium:paper_12501",
+        "bedrock_options": {
+          "icon": "premium.item_colors_red_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12502.0,
+        "bedrock_identifier": "premium:paper_12502",
+        "bedrock_options": {
+          "icon": "premium.item_colors_darkred_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12503.0,
+        "bedrock_identifier": "premium:paper_12503",
+        "bedrock_options": {
+          "icon": "premium.item_colors_gold_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12504.0,
+        "bedrock_identifier": "premium:paper_12504",
+        "bedrock_options": {
+          "icon": "premium.item_colors_yellow_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12505.0,
+        "bedrock_identifier": "premium:paper_12505",
+        "bedrock_options": {
+          "icon": "premium.item_colors_green_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12506.0,
+        "bedrock_identifier": "premium:paper_12506",
+        "bedrock_options": {
+          "icon": "premium.item_colors_darkgreen_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12507.0,
+        "bedrock_identifier": "premium:paper_12507",
+        "bedrock_options": {
+          "icon": "premium.item_colors_aqua_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12508.0,
+        "bedrock_identifier": "premium:paper_12508",
+        "bedrock_options": {
+          "icon": "premium.item_colors_darkaqua_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12509.0,
+        "bedrock_identifier": "premium:paper_12509",
+        "bedrock_options": {
+          "icon": "premium.item_colors_blue_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12510.0,
+        "bedrock_identifier": "premium:paper_12510",
+        "bedrock_options": {
+          "icon": "premium.item_colors_darkblue_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12511.0,
+        "bedrock_identifier": "premium:paper_12511",
+        "bedrock_options": {
+          "icon": "premium.item_colors_purple_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12512.0,
+        "bedrock_identifier": "premium:paper_12512",
+        "bedrock_options": {
+          "icon": "premium.item_colors_pink_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12513.0,
+        "bedrock_identifier": "premium:paper_12513",
+        "bedrock_options": {
+          "icon": "premium.item_colors_white_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12514.0,
+        "bedrock_identifier": "premium:paper_12514",
+        "bedrock_options": {
+          "icon": "premium.item_colors_gray_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12515.0,
+        "bedrock_identifier": "premium:paper_12515",
+        "bedrock_options": {
+          "icon": "premium.item_colors_darkgray_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12516.0,
+        "bedrock_identifier": "premium:paper_12516",
+        "bedrock_options": {
+          "icon": "premium.item_colors_black_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12600.0,
+        "bedrock_identifier": "premium:paper_12600",
+        "bedrock_options": {
+          "icon": "premium.item_icons_arrowright_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12601.0,
+        "bedrock_identifier": "premium:paper_12601",
+        "bedrock_options": {
+          "icon": "premium.item_icons_book_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12700.0,
+        "bedrock_identifier": "premium:paper_12700",
+        "bedrock_options": {
+          "icon": "premium.item_earth_mapmark_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 12701.0,
+        "bedrock_identifier": "premium:paper_12701",
+        "bedrock_options": {
+          "icon": "premium.item_earth_map_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13001.0,
+        "bedrock_identifier": "premium:paper_13001",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_hearts_heartone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13002.0,
+        "bedrock_identifier": "premium:paper_13002",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_hearts_hearttwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13003.0,
+        "bedrock_identifier": "premium:paper_13003",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_hearts_heartthree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13004.0,
+        "bedrock_identifier": "premium:paper_13004",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_sacrifhearts_boot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13005.0,
+        "bedrock_identifier": "premium:paper_13005",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_sacrifhearts_heart_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13006.0,
+        "bedrock_identifier": "premium:paper_13006",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_sacrifhearts_shield_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13007.0,
+        "bedrock_identifier": "premium:paper_13007",
+        "bedrock_options": {
+          "icon": "premium.item_lifesteal_sacrifhearts_sword_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 13107.0,
+        "bedrock_identifier": "premium:paper_13107",
+        "bedrock_options": {
+          "icon": "premium.item_creative_plot_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14101.0,
+        "bedrock_identifier": "premium:paper_14101",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigeone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14102.0,
+        "bedrock_identifier": "premium:paper_14102",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigetwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14103.0,
+        "bedrock_identifier": "premium:paper_14103",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigethree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14104.0,
+        "bedrock_identifier": "premium:paper_14104",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigefour_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14105.0,
+        "bedrock_identifier": "premium:paper_14105",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigefive_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14106.0,
+        "bedrock_identifier": "premium:paper_14106",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigesix_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14107.0,
+        "bedrock_identifier": "premium:paper_14107",
+        "bedrock_options": {
+          "icon": "premium.item_prison_prestigeseven_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14108.0,
+        "bedrock_identifier": "premium:paper_14108",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigeone_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14109.0,
+        "bedrock_identifier": "premium:paper_14109",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigetwo_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14110.0,
+        "bedrock_identifier": "premium:paper_14110",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigethree_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14111.0,
+        "bedrock_identifier": "premium:paper_14111",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigefour_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14112.0,
+        "bedrock_identifier": "premium:paper_14112",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigefive_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14113.0,
+        "bedrock_identifier": "premium:paper_14113",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigesix_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14114.0,
+        "bedrock_identifier": "premium:paper_14114",
+        "bedrock_options": {
+          "icon": "premium.item_prison_cprestigeseven_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14120.0,
+        "bedrock_identifier": "premium:paper_14120",
+        "bedrock_options": {
+          "icon": "premium.item_prison_tokens_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14121.0,
+        "bedrock_identifier": "premium:paper_14121",
+        "bedrock_options": {
+          "icon": "premium.item_prison_rank_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14122.0,
+        "bedrock_identifier": "premium:paper_14122",
+        "bedrock_options": {
+          "icon": "premium.item_prison_mines_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14201.0,
+        "bedrock_identifier": "premium:paper_14201",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_efficiency_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14202.0,
+        "bedrock_identifier": "premium:paper_14202",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_fortune_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14203.0,
+        "bedrock_identifier": "premium:paper_14203",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_luckymining_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14204.0,
+        "bedrock_identifier": "premium:paper_14204",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_speed_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14205.0,
+        "bedrock_identifier": "premium:paper_14205",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_autosmelt_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14206.0,
+        "bedrock_identifier": "premium:paper_14206",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_treasurehunter_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14207.0,
+        "bedrock_identifier": "premium:paper_14207",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_nightvision_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14208.0,
+        "bedrock_identifier": "premium:paper_14208",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_collector_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14209.0,
+        "bedrock_identifier": "premium:paper_14209",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_autoblock_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14210.0,
+        "bedrock_identifier": "premium:paper_14210",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_merchant_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14211.0,
+        "bedrock_identifier": "premium:paper_14211",
+        "bedrock_options": {
+          "icon": "premium.item_prison_enchants_dynamite_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14301.0,
+        "bedrock_identifier": "premium:paper_14301",
+        "bedrock_options": {
+          "icon": "premium.item_dungeons_souls_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 14302.0,
+        "bedrock_identifier": "premium:paper_14302",
+        "bedrock_options": {
+          "icon": "premium.item_dungeons_dungeons_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15101.0,
+        "bedrock_identifier": "premium:paper_15101",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_stats_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15102.0,
+        "bedrock_identifier": "premium:paper_15102",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_kits_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15103.0,
+        "bedrock_identifier": "premium:paper_15103",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_letter_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15104.0,
+        "bedrock_identifier": "premium:paper_15104",
+        "bedrock_options": {
+          "icon": "premium.item_helpmenu_deliveries_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15105.0,
+        "bedrock_identifier": "premium:paper_15105",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_classxp_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15106.0,
+        "bedrock_identifier": "premium:paper_15106",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_gemofatlantis_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15121.0,
+        "bedrock_identifier": "premium:paper_15121",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_bravery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15122.0,
+        "bedrock_identifier": "premium:paper_15122",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_warrior_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15123.0,
+        "bedrock_identifier": "premium:paper_15123",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_assassin_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15124.0,
+        "bedrock_identifier": "premium:paper_15124",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_wizard_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15125.0,
+        "bedrock_identifier": "premium:paper_15125",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_archer_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15126.0,
+        "bedrock_identifier": "premium:paper_15126",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_ninja_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15127.0,
+        "bedrock_identifier": "premium:paper_15127",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_barbarian_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15128.0,
+        "bedrock_identifier": "premium:paper_15128",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_cleric_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15129.0,
+        "bedrock_identifier": "premium:paper_15129",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_viking_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15130.0,
+        "bedrock_identifier": "premium:paper_15130",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_alchemist_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15131.0,
+        "bedrock_identifier": "premium:paper_15131",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_scout_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15132.0,
+        "bedrock_identifier": "premium:paper_15132",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_marine_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15133.0,
+        "bedrock_identifier": "premium:paper_15133",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_elixirs_valkyrie_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15201.0,
+        "bedrock_identifier": "premium:paper_15201",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_aquaticbreathing_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15202.0,
+        "bedrock_identifier": "premium:paper_15202",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_backstabbing_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15203.0,
+        "bedrock_identifier": "premium:paper_15203",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_crushingfury_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15204.0,
+        "bedrock_identifier": "premium:paper_15204",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_fatalarrows_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15205.0,
+        "bedrock_identifier": "premium:paper_15205",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_firespell_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15206.0,
+        "bedrock_identifier": "premium:paper_15206",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_healingaura_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15207.0,
+        "bedrock_identifier": "premium:paper_15207",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_invisibilitycloak_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15208.0,
+        "bedrock_identifier": "premium:paper_15208",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_lethalstrength_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15209.0,
+        "bedrock_identifier": "premium:paper_15209",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_lightningstrike_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15210.0,
+        "bedrock_identifier": "premium:paper_15210",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_nightvision_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15211.0,
+        "bedrock_identifier": "premium:paper_15211",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_rampage_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15212.0,
+        "bedrock_identifier": "premium:paper_15212",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_rapidspeed_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15251.0,
+        "bedrock_identifier": "premium:paper_15251",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8aquaticbreathing_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15252.0,
+        "bedrock_identifier": "premium:paper_15252",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8axemastery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15253.0,
+        "bedrock_identifier": "premium:paper_15253",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8battlestand_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15254.0,
+        "bedrock_identifier": "premium:paper_15254",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8crushingfury_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15255.0,
+        "bedrock_identifier": "premium:paper_15255",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8divinerecovery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15256.0,
+        "bedrock_identifier": "premium:paper_15256",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8fatalarrows_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15257.0,
+        "bedrock_identifier": "premium:paper_15257",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8firespell_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15258.0,
+        "bedrock_identifier": "premium:paper_15258",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8flyingescape_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15259.0,
+        "bedrock_identifier": "premium:paper_15259",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8healingaura_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15260.0,
+        "bedrock_identifier": "premium:paper_15260",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8invisibilitycloak_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15261.0,
+        "bedrock_identifier": "premium:paper_15261",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8ironfist_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15262.0,
+        "bedrock_identifier": "premium:paper_15262",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8lethalstrength_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15263.0,
+        "bedrock_identifier": "premium:paper_15263",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8lightningstrike_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15264.0,
+        "bedrock_identifier": "premium:paper_15264",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8marathonstamina_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15265.0,
+        "bedrock_identifier": "premium:paper_15265",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8nightvision_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15266.0,
+        "bedrock_identifier": "premium:paper_15266",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8olympicswimmer_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15267.0,
+        "bedrock_identifier": "premium:paper_15267",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8poisonblade_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15268.0,
+        "bedrock_identifier": "premium:paper_15268",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8rampage_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15269.0,
+        "bedrock_identifier": "premium:paper_15269",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8rapidspeed_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15270.0,
+        "bedrock_identifier": "premium:paper_15270",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8shadowkill_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15271.0,
+        "bedrock_identifier": "premium:paper_15271",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8steelframe_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15272.0,
+        "bedrock_identifier": "premium:paper_15272",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8swordmastery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15273.0,
+        "bedrock_identifier": "premium:paper_15273",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8tridentmastery_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15274.0,
+        "bedrock_identifier": "premium:paper_15274",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_abilities_8vitalescape_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15301.0,
+        "bedrock_identifier": "premium:paper_15301",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_levels_completed_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15302.0,
+        "bedrock_identifier": "premium:paper_15302",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_levels_unlocked_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15303.0,
+        "bedrock_identifier": "premium:paper_15303",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_levels_locked_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15401.0,
+        "bedrock_identifier": "premium:paper_15401",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_scroll_up_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 15402.0,
+        "bedrock_identifier": "premium:paper_15402",
+        "bedrock_options": {
+          "icon": "premium.item_rpg_scroll_down_png"
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 110007.0,
+        "bedrock_identifier": "premium:paper_110007",
+        "bedrock_options": {
+          "icon": "premium.item_blank_blank_png"
+        }
+      }
+    ],
+    "minecraft:wooden_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 101.0,
+        "bedrock_identifier": "premium:wooden_hoe_101",
+        "bedrock_options": {
+          "icon": "premium.item_farm_hoe_png",
+          "display_handheld": true
+        }
+      }
+    ]
+  }
+}

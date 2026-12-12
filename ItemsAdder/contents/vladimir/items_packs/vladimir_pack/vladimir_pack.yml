@@ -73,7 +73,9 @@ items:
       model_path: vladimir_pack/vladimir_chest
     behaviours:
       furniture:
+        entity: item_display
         solid: true
+        adjust_legacy_model: armor_stand
         small: false
         placeable_on:
           floor: true

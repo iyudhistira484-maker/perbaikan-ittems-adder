@@ -1,0 +1,227 @@
+════════════════════════════════════════════════════════════════
+  TES RESOURCE PACK BEDROCK — PremiumSetup
+  Dibuat 2026-12-12
+════════════════════════════════════════════════════════════════
+
+FILE YANG DIPAKAI
+─────────────────────────────────────────────────────────────────
+  ✅ r8 SUDAH TERVERIFIKASI DI KLIEN (2026-12-12):
+     r8: ikon sidebar duduk tepat di baseline (sebelumnya menembus 6 px).
+     r9: badge rank seragam 14px, sejajar (belum diuji).
+
+─────────────────────────────────────────────────────────────────
+  [A] PremiumSetup-Bedrock-GUI-r20-gui-lengkap.mcpack
+                                                  3,66 MB  ← PAKAI INI
+      deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r20-gui-lengkap.mcpack)
+      r20 = PAKET GUI LENGKAP. 401 panel (r18: 147), menambal DUA layar:
+           chest_screen (4-6 baris) dan data_driven_container_screen
+           (1-3 baris). Ekspresi visible kembali ke idiom tool asli
+           (judul - 'X') = judul. Format specifier %.9s dibuang.
+           Panel kini termasuk auction, skills, dailyquests, battlepass,
+           rpg. Prefix rank tetap seperti r15.
+      r10 = `height` Java = tinggi render px (bukan pengali), badge 7px.
+      r7 = ukuran sama r5 (512px) + NEAREST, tapi glyph masih turun.
+      r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
+      r3 GAGAL (LANCZOS). r4/r5 masih burem.
+
+  [B] premium.json                          124 KB   ← WAJIB, jangan lupa
+      deliverables/bedrock-full/custom_mappings/premium.json
+      (nama HARUS premium.json, jangan diubah)
+
+  JANGAN pakai yang 26.70.mcpack — itu versi lama (tanpa panel GUI).
+  JANGAN pakai dump r1 (id Drive 1GXOvChpq4oKh5SCwB-L-5jtAbp0UpZg) —
+  sudah dipindah ke trash, ada 14 path >80 char + 4 id duplikat.
+
+
+════════════════════════════════════════════════════════════════
+  Versi pack yang dipakai: r20  (path <= 79 char, 0 id duplikat,
+                                ikon item 16px, glyph 512px NEAREST,
+                                baseline glyph = benar)
+
+  LANGKAH 1 — PASANG DI SERVER (Geyser)
+════════════════════════════════════════════════════════════════
+
+  ⚠ KALAU SEBELUMNYA SUDAH PASANG r1: hapus dulu pack lama di
+     Settings > Storage > Resource Packs di Minecraft, karena nama
+     file di dalam pack berubah. Kalau tidak, pack lama bisa nyangkut.
+
+  [A] → plugins/Geyser-Spigot/packs/PremiumSetup-Bedrock-GUI.mcpack
+  [B] → plugins/Geyser-Spigot/custom_mappings/premium.json
+
+  Lalu RESTART Geyser (bukan reload).
+
+  ⚠ Mapping hanya dibaca saat startup. Reload tidak akan bekerja.
+
+  Cek log, harus ada baris:
+      Registered 490 custom item
+
+  ⚠ Angka yang benar 490, dan itu TIDAK akan berubah
+     antara r1 dan r2. Penjelasannya:
+
+       489  definisi di premium.json (setelah 4 duplikat dibuang)
+         1  item bawaan Geyser: geysermc:furnace_minecart
+       ---
+       490  yang dicetak Geyser
+
+     Di r1 angkanya juga 490, karena Geyser sudah membuang
+     4 duplikat itu sendiri dan mencetak 4 warning konflik.
+     Jadi 490 BUKAN tanda berhasil.
+
+     Tanda berhasil yang sebenarnya: TIDAK ADA warning
+     "conflicts with another custom item definition".
+
+
+════════════════════════════════════════════════════════════════
+  LANGKAH 2 — CEK LOG
+════════════════════════════════════════════════════════════════
+
+  Cari di log Geyser:
+
+  [ ] "Registered 490 custom item"        → mapping aktif
+                                             (490 = 489 mapping + 1 bawaan Geyser)
+  [ ] "Started Geyser"                     → Geyser nyala
+  [ ] Tidak ada kata "ERROR" / "Exception"
+  [ ] Tidak ada "Failed to" / "Invalid"
+  [ ] Tidak ada "conflicts with another custom item definition"
+  [ ] Tidak ada "meets or exceeds 80 characters"
+
+  Kalau ada error soal packs atau mappings, STOP dan kirim log-nya.
+
+
+════════════════════════════════════════════════════════════════
+  LANGKAH 3 — MASUK DARI BEDROCK
+════════════════════════════════════════════════════════════════
+
+  Connect ke server seperti biasa.
+  Saat masuk, Minecraft akan menawarkan download pack.
+  Terima. Kalau muncul peringatan, tunggu sampai selesai.
+
+  ⚠ Pack 2,74 MB — butuh beberapa detik di koneksi lambat.
+
+
+════════════════════════════════════════════════════════════════
+  LANGKAH 4 — TES 5 HAL (catat hasilnya)
+════════════════════════════════════════════════════════════════
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ TES 1 — GLYPH                                            │
+  ├──────────────────────────────────────────────────────────┤
+  │  Buka menu mana saja yang punya ikon (bendera, tag,      │
+  │  prefix, emote).                                          │
+  │                                                           │
+  │  [ ] Ikon muncul, bukan kotak kosong                     │
+  │  [ ] Warnanya benar, tidak hitam/putih                    │
+  │                                                           │
+  │  Kalau GAGAL → pack tidak aktif, lompat ke BAGIAN MASALAH│
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ TES 2 — IKON ITEM CMD                                    │
+  ├──────────────────────────────────────────────────────────┤
+  │  Lihat item di inventory. Cari yang punya tekstur        │
+  │  kustom (bukan vanilla). Contoh: paper di shop,          │
+  │  toolskin (pedang/pickaxe dengan gambar khusus).         │
+  │                                                           │
+  │  [ ] Ikon kustom muncul                                  │
+  │  [ ] Bukan tekstur vanilla biasa                         │
+  │                                                           │
+  │  Kalau GAGAL tapi TES 1 OK → mapping belum aktif.        │
+  │  Cek: apakah premium.json benar ada di custom_mappings/? │
+  │  Cek: Geyser sudah RESTART, bukan reload?                │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ TES 3 — PANEL MENU (yang paling penting)                 │
+  ├──────────────────────────────────────────────────────────┤
+  │  Buka menu TOKO (/shop atau /geyserbuyshop)              │
+  │                                                           │
+  │  [ ] Gambar panel muncul di belakang slot                 │
+  │  [ ] Tulisan di dalam panel (mis. "SHOP MENU") terbaca   │
+  │  [ ] Posisi sejajar dengan border chest                  │
+  │  [ ] TIDAK ada teks "七七七七" atau kotak di judul      │
+  │                                                           │
+  │  Kalau panel TIDAK muncul sama sekali → lihat BAGIAN     │
+  │  MASALAH poin 3.                                          │
+  │  Kalau panel muncul tapi posisi meleset → kirim screenshot│
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ TES 4 — JUDUL TIDAK ADA SAMPAH                           │
+  ├──────────────────────────────────────────────────────────┤
+  │  Perhatikan judul menu (bagian atas).                     │
+  │                                                           │
+  │  [ ] Tidak ada huruf "七" berjejer                      │
+  │  [ ] Tidak ada kotak-kotak kecil                         │
+  │                                                           │
+  │  Kalau ADA → kontrol visible tidak jalan, lapor          │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ TES 5 — TIDAK MERUSAK HAL VANILLA                        │
+  ├──────────────────────────────────────────────────────────┤
+  │  [ ] Hotbar normal                                       │
+  │  [ ] Hati / hunger normal                                │
+  │  [ ] Buka chest biasa → masih normal                     │
+  │  [ ] Armor stand biasa (kalau ada) masih kelihatan       │
+  │                                                           │
+  │  Kalau ada yang rusak → pack bermasalah, lapor segera    │
+  └──────────────────────────────────────────────────────────┘
+
+
+════════════════════════════════════════════════════════════════
+  KALAU ADA MASALAH
+════════════════════════════════════════════════════════════════
+
+  1. GLYPH TIDAK MUNCUL
+     → pack belum aktif. Cek Settings > Global Resources.
+     → coba hapus pack, impor ulang, restart Minecraft.
+
+  2. IKON ITEM TIDAK MUNCUL (tapi glyph OK)
+     → custom_mappings/premium.json belum ada atau salah tempat
+     → Geyser belum RESTART
+     → cek log: ada "Registered 490 custom item"?
+
+  3. PANEL MENU TIDAK MUNCUL
+     → Pastikan kamu LEWAT GEYSER (bukan singleplayer lokal).
+        Judul menu datang dari server Java. Di singleplayer,
+        panel memang tidak akan muncul.
+     → Coba menu 6 baris (size: 54). Menu 1-3 baris pakai chest
+        kecil, sudah ditangani juga.
+     → Cek Bedrock UI profile = CLASSIC (bukan Pocket UI)
+
+  4. PANEL MUNCUL TAPI POSISI MELESET
+     → ini yang paling mungkin. Kirim SCREENSHOT.
+     → perbaikan cuma ubah 2 angka, selesai dalam detik.
+
+  5. TEKS "七" MASIH KELIHATAN
+     → kontrol visible gagal. Kirim screenshot judul menunya.
+
+
+════════════════════════════════════════════════════════════════
+  YANG PALING SAYA BUTUHKAN
+════════════════════════════════════════════════════════════════
+
+  1. Hasil tes 1-5 (OK / GAGAL)
+  2. SCREENSHOT menu toko — ini paling penting
+  3. Log Geyser kalau ada error
+
+  Dengan screenshot saya bisa langsung hitung koreksi
+  PANEL_CENTRE / TOP_BASE tanpa menebak.
+
+
+════════════════════════════════════════════════════════════════
+  CATATAN TEKNIS (kalau perlu)
+════════════════════════════════════════════════════════════════
+
+  Pack versi   : 1.1.0 (UUID sama dengan 1.0.0 = update)
+  Isi          : 2.059 file
+                 - 958 tekstur item
+                 - 941 tekstur guis
+                 - 145 panel GUI (JSON UI)
+                 - 12 halaman glyph
+                 - 1 chest_screen.json
+  UUID         : f97ec456-7b64-4d3f-8329-3e7f478f068a
+  SHA-256      : c7be3c8aa7bf575910d40be3a6d222cfad0f44d09fab2bdaac4687acb7733240
+
+  Kalau SHA-256 tidak cocok → file rusak saat transfer, unduh ulang.
