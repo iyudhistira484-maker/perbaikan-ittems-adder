@@ -75,69 +75,63 @@ teralokasi / firewall VPS nutup. Perbaiki itu dulu.
 
 ---
 
-## ForcePack = pack UTAMA — diagnosis dari config asli
+## TERBUKTI: penyebabnya ItemsAdder, BUKAN ForcePack
 
-**Koreksi:** dua klaim saya sebelumnya salah. `hashes: ["118AFFFC…"]` tidak
-dipakai (`generate-hash: true` sudah hitung sendiri), dan `st=` itu security
-token, **bukan** token kedaluwarsa. Jangan kejar dua hal itu.
-
-**Yang benar-benar terjadi:**
-
-1. **`FAILED_DOWNLOAD.kick: true`** -> apa pun yang bikin pack gagal, kamu
-   langsung ditendang. Itu sebab tulisan "failed to download" kelihatan keras.
-2. **`hashes` diisi contoh dari dokumentasi** -> kalau generate-hash sekali
-   gagal, ForcePack pakai `118AFFFC…` (hash `BlankPack.zip`) -> mismatch ->
-   buang file -> kick. Ranjau.
-3. **`await-items-adder-host: true`** tapi ItemsAdder tidak hosting apa pun
-   (dia external-host ke Dropbox basi).
-4. **ItemsAdder `apply-on-join: true`** -> dua ACCEPTED di detik yang sama.
-   Dokumentasi ForcePack menyebut inkompatibilitas ItemsAdder eksplisit.
-5. **`debug: false`** -> konsol tidak memberi tahu pack mana yang gagal.
-
-### Tes 30 detik (paling menentukan)
-
-Buka di browser HP/PC:
-
-https://www.dropbox.com/scl/fi/x6cbksk4blgoa565qoq0v/PremiumSetupTexturepack-1.21.4.zip?rlkey=9seu20hr30xip2ovxkkm9crs0&st=lloqfei6&dl=1
-
-- ZIP 20 MB terunduh -> Dropbox sehat, sebabnya di client/hash/dua-pack
-- "Link temporarily disabled" -> kuota bandwidth Dropbox habis (20 GB/hari)
-- "expired" / minta login / 404 -> masalah link
-
-### Perbaikan permanen
+Log client-mu menyebut ini:
 
 ```
-1. Unduh zip-nya dari Dropbox lewat browser
-2. Upload ke plugins/ForcePack/PremiumSetupTexturepack-1.21.4.zip
-3. Panel -> Network -> Allocate Port -> 8080 -> Restart container
-4. plugins/ForcePack/config.yml:
+[Download-4/ERROR]: Failed to download http://0.0.0.0:25567/resourcepack
+Caused by: java.net.ConnectException: Connection refused
+```
 
-   web-server:
+**`0.0.0.0` bukan alamat tujuan yang sah.** Client mencoba connect ke alamat
+yang secara teknis tidak ada -> ditolak.
+
+Dan UUID-nya ketemu di bytecode ItemsAdder 4.0.18 (`itemsadder/m/ae.class`):
+
+```
+resource-pack.uuid
+d69238f2-b7ce-30b0-8262-17cd9490f29d
+```
+
+Persis nama folder cache di log-mu. Jadi yang gagal itu **pack ItemsAdder**,
+mode **`simple_self_host`** (path `/resourcepack`, port game 25567).
+
+Penulis ItemsAdder sendiri bilang begitu:
+> *"0.0.0.0 Is an invalid IP. This is a local IP, not the external IP."*
+
+Dan ini menjelaskan kenapa pack utamamu tidak muncul: `await-items-adder-host: true`
+membuat **ForcePack menunggu** ItemsAdder hosting - yang tidak pernah berhasil.
+ForcePack tidak pernah mengirim apa pun. Config ForcePack-mu **sudah benar**,
+jangan diubah.
+
+### Perbaikan
+
+```
+1. grep server-ip server.properties     -> harus KOSONG (bukan 0.0.0.0)
+2. /iainfo                              -> lihat mode + URL sebenarnya
+3. Panel -> Network -> Allocate Port -> 8163 -> Restart container
+4. plugins/ItemsAdder/config.yml:
+
+   simple_self_host:
+     enabled: false
+     server_address: auto
+   self-host:
      enabled: true
      server-ip: 140.245.99.8
-     port: 8080
+     pack-port: 8163
+   external-host:
+     enabled: false
 
-   Server:
-     packs:
-       all:
-         urls: ["forcepack://PremiumSetupTexturepack-1.21.4.zip"]
-         generate-hash: true
-         hashes: [""]
-
-   debug: true
-   load-last: true
-
-   Actions:
-     FAILED_DOWNLOAD:
-       kick: false
-
-5. STOP -> START
-6. Cek: http://140.245.99.8:8080/PremiumSetupTexturepack-1.21.4.zip
+5. /iazip
+6. Buka browser: http://140.245.99.8:8163/generated.zip   <- harus unduh
+7. plugins/ForcePack/config.yml: await-items-adder-host: false
+8. Join Java
 ```
 
-Isi pack **tidak berubah sama sekali**. Cuma host-nya.
+Langkah 6 yang menentukan. Browser bisa = client Minecraft pasti bisa.
 
-Detail + cara gabung jadi satu pack: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
+Detail lengkap: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
 
 ## Masih menunggu: restart KEDUA
 
