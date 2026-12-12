@@ -5,12 +5,14 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r6-tajam.mcpack    2,97 MB
-                                                ← PAKAI INI
+  [A] PremiumSetup-Bedrock-GUI-r7-ukuran-sama-lebih-tajam.mcpack
+                                                  2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r6-tajam.mcpack)
-      r6 = glyph di-scale NEAREST (tegas), ikon item 16px asli.
-      r3 GAGAL (pakai LANCZOS). r4/r5 masih burem.
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r7-ukuran-sama-lebih-tajam.mcpack)
+      r7 = UKURAN sama seperti r5 (halaman 512px), tapi NEAREST:
+           gradasi LANCZOS dibuang. Panel 362 -> 44 warna.
+      r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
+      r3 GAGAL (LANCZOS). r4/r5 masih burem.
 
   [B] premium.json                          124 KB   ← WAJIB, jangan lupa
       deliverables/bedrock-full/custom_mappings/premium.json
@@ -22,8 +24,8 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r6  (path <= 79 char, 0 id duplikat,
-                                ikon item 16px, glyph NEAREST 64/128)
+  Versi pack yang dipakai: r7  (path <= 79 char, 0 id duplikat,
+                                ikon item 16px, glyph 512px NEAREST)
 
   LANGKAH 1 — PASANG DI SERVER (Geyser)
 ════════════════════════════════════════════════════════════════
@@ -83,7 +85,7 @@ FILE YANG DIPAKAI
   Saat masuk, Minecraft akan menawarkan download pack.
   Terima. Kalau muncul peringatan, tunggu sampai selesai.
 
-  ⚠ Pack 2,97 MB — butuh beberapa detik di koneksi lambat.
+  ⚠ Pack 2,74 MB — butuh beberapa detik di koneksi lambat.
 
 
 ════════════════════════════════════════════════════════════════
