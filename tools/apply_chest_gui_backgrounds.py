@@ -79,6 +79,17 @@ TEXTURE_DIR = "textures/premiumsetup/gui/"
 SCREEN_PATH = "ui/chest_screen.json"
 TITLE_VAR = "$premiumsetup_title"
 
+# Layar kedua. Geyser membuka container 1-6 baris sebagai *data driven container*
+# (data_driven_container_screen.json), BUKAN chest_screen. Struktur JSON UI-nya
+# pintar: `desktop_panel` berisi 6 entri `requires: $container_rows_N` yang sudah
+# memilih tinggi panel sesuai jumlah baris, jadi satu `panel_top_half` berlaku
+# untuk 1..6 baris. Tanpa menambal layar ini, 160 menu DeluxeMenus berukuran
+# 1-3 baris tidak pernah mendapat latar.
+DDS_PATH = "ui/data_driven_container_screen.json"
+DDS_NS = "data_driven_container"
+DDS_TOP_HALF = "panel_top_half"
+DDS_LABEL = "container_label"
+
 PANEL_CENTRE = 88     # piksel GUI; panel Java lebarnya 176 -> titik tengah 88
 TOP_BASE = 6          # piksel GUI; dasar penempatan judul Java
 
@@ -206,7 +217,7 @@ def _cropped_override(panel: dict, large: bool) -> dict:
     }
 
 
-def build_screen(panels: list[dict]) -> dict:
+def build_screens(panels: list[dict]) -> tuple[dict, dict]:
     root: dict = {"namespace": NAMESPACE}
 
     plain = " and ".join(lacks(p["ch"]) for p in panels)
@@ -244,6 +255,31 @@ def build_screen(panels: list[dict]) -> dict:
             "visible": f"(not {lacks(p['ch'])})",
         }
 
+    # ---------------------------------------------------------------
+    # Layar kedua: data driven container (1-6 baris).
+    # Strukturnya sama: label judul + panel tempat panel latar ditempel.
+    # `grid` sungguhan ada di panel_top_half, jadi kontrol latar disisipkan ke
+    # sana dengan cara yang persis sama seperti chest.
+    # ---------------------------------------------------------------
+    dds: dict = {"namespace": DDS_NS}
+    dds["container_label"] = dict(root["chest_label"])
+    # Nama kontrol di layar ini tidak boleh bentrok dengan chest, dan referensi
+    # `alias@ns.nama` harus memakai namespace layar ini.
+    for p in panels:
+        base = f"premiumsetup_gui_{p['cp']:x}_base"
+        dds[base] = dict(root[base])
+    dds[DDS_TOP_HALF] = {
+        "modifications": [{
+            "array_name": "controls",
+            "operation": "insert_front",
+            "value": [
+                {f"premiumsetup_gui_{p['cp']:x}@{DDS_NS}.premiumsetup_gui_{p['cp']:x}_base":
+                 _cropped_override(p, False)}
+                for p in panels
+            ],
+        }]
+    }
+
     # Sisipkan referensi ke awal small/large_chest_panel_top_half.
     # Geyser membuka menu 1-3 baris sebagai chest kecil, 4-6 baris sebagai besar.
     for large in (False, True):
@@ -263,7 +299,7 @@ def build_screen(panels: list[dict]) -> dict:
             }]
         }
 
-    return root
+    return root, dds
 
 
 # ---------------------------------------------------------------------------
@@ -293,6 +329,11 @@ def main(argv=None) -> int:
     ap.add_argument("--configs", default=None,
                     help="folder config DeluxeMenus; kalau diberi, hanya panel yang "
                          "benar-benar dipakai `menu_title` yang disertakan")
+    ap.add_argument("--all-panels", action="store_true",
+                    help="sertakan SEMUA panel di font/default.json, bukan hanya yang "
+                         "dipakai config DeluxeMenus. Perlu untuk menu plugin lain "
+                         "(PlayerAuctions, skills, battlepass, rpg) yang judulnya "
+                         "dibuat oleh kode plugin, bukan oleh yml.")
     ap.add_argument("--report", default=None, help="tulis laporan JSON ke sini")
     args = ap.parse_args(argv)
 
@@ -342,7 +383,11 @@ def main(argv=None) -> int:
     # Saring ke panel yang benar-benar dipakai `menu_title`.
     # Tanpa ini, chest_screen.json memuat ratusan kondisi yang tidak akan pernah
     # cocok dan label judul jadi duplikat kontrol yang tidak perlu.
-    if args.configs:
+    #
+    # --all-panels melewati saringan ini: judul menu plugin (PlayerAuctions,
+    # skills, battlepass, rpg) dibuat oleh kode plugin, bukan oleh yml, jadi
+    # panelnya tidak akan pernah muncul di pemindaian `menu_title`.
+    if args.configs and not args.all_panels:
         cdir = Path(args.configs)
         if not cdir.is_dir():
             raise SystemExit(f"ERROR: tidak ada folder config {cdir}")
@@ -365,13 +410,15 @@ def main(argv=None) -> int:
     if not panels:
         raise SystemExit("ERROR: tidak ada panel yang cocok")
 
-    screen = build_screen(panels)
+    screen, dds_screen = build_screens(panels)
     (out_dir / "ui").mkdir(parents=True, exist_ok=True)
     (out_dir / TEXTURE_DIR).mkdir(parents=True, exist_ok=True)
 
-    # Tulis chest_screen.json
+    # Tulis kedua layar
     (out_dir / SCREEN_PATH).write_text(
         json.dumps(screen, indent=2, ensure_ascii=False), encoding="utf-8")
+    (out_dir / DDS_PATH).write_text(
+        json.dumps(dds_screen, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Salin tekstur panel, nama = codepoint hex (harus cocok dengan control)
     written = 0
@@ -432,6 +479,27 @@ def main(argv=None) -> int:
                         # membuat Bedrock diam-diam tidak menggambar apa pun.
                         if name not in screen:
                             problems.append(f"referensi menggantung: {ref}")
+            # layar kedua: pastikan tertulis dan referensinya utuh
+            if DDS_PATH not in names:
+                problems.append(f"{DDS_PATH} tidak ditulis")
+            else:
+                dds_screen = json.loads(z.read(DDS_PATH))
+                dimgs = {k: v for k, v in dds_screen.items()
+                         if isinstance(v, dict) and v.get("type") == "image"}
+                if len(dimgs) != len(panels):
+                    problems.append(f"dds control gambar {len(dimgs)} != panel {len(panels)}")
+                for k, v in dimgs.items():
+                    if v["texture"] + ".png" not in names:
+                        problems.append(f"dds tekstur hilang untuk {k}")
+                if DDS_TOP_HALF not in dds_screen:
+                    problems.append("dds panel_top_half tidak ada")
+                else:
+                    for item in dds_screen[DDS_TOP_HALF]["modifications"][0]["value"]:
+                        for ref in item:
+                            target = ref.partition("@")[2]
+                            nm = target.split(".", 1)[1] if "." in target else ""
+                            if nm not in dds_screen:
+                                problems.append(f"dds referensi menggantung: {ref}")
     if problems:
         for p in problems[:10]:
             print(f"VALIDASI GAGAL: {p}")
@@ -442,7 +510,7 @@ def main(argv=None) -> int:
         "bytes": final.stat().st_size,
         "panel": len(panels),
         "tekstur": written,
-        "layar": SCREEN_PATH,
+        "layar": [SCREEN_PATH, DDS_PATH],
         "panel_list": [
             {"cp": f"U+{p['cp']:04X}", "char": p["ch"], "src": p["rel"],
              "ukuran": [p["img_w"], p["height"]], "ascent": p["ascent"]}
@@ -455,7 +523,7 @@ def main(argv=None) -> int:
     print(f"OK  {final}  ({final.stat().st_size:,} byte)")
     print(f"    panel     : {len(panels)}")
     print(f"    tekstur   : {written} di {TEXTURE_DIR}")
-    print(f"    layar     : {SCREEN_PATH}")
+    print(f"    layar     : {SCREEN_PATH} + {DDS_PATH}")
     return 0
 
 
