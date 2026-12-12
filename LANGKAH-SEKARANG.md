@@ -1,157 +1,156 @@
-# Katalog 91 Furniture — yang kamu dapat
+# Screenshot itu: pack BERHASIL, bukan gagal
 
-Lima namespace. **Semua model ada** (92/92 terverifikasi). **Semua tekstur
-lokal ada** (15/15 untuk 3 chest, +17 untuk iadeco/fplus). 6 tekstur
-vanilla (`block/*`) memang dari Minecraft, bukan dari pack.
+Sudah saya buka: `Screenshot 2026-12-12 231539.png`.
 
----
+Latar perkamen, border merah, judul **"Furnitures plus - Free Version"**
+— itu tekstur kustom yang **hanya ada di dalam resource pack**. Jadi
+pack-nya **sudah termuat**. Kalau pack gagal, GUI itu tampil polos abu-abu
+tanpa border.
 
-# 1. `iadeco` — 64 furniture
-
-## Kursi bar (16 warna) — `bar_chair`
-```
-white · orange · magenta · light_blue · yellow · lime · pink · gray
-light_gray · cyan · purple · blue · brown · green · red · black
-```
-
-## Kursi kayu (16 warna) — `wood_chair`
-```
-white · orange · magenta · light_blue · yellow · lime · pink · gray
-light_gray · cyan · purple · blue · brown · green · red · black
-```
-
-## Kursi khusus (5)
-| nama | item ID |
-|---|---|
-| Kursi komputer | `iadeco:computer_chair` |
-| Kursi sekolah | `iadeco:school_chair` |
-| Kursi sekolah santai | `iadeco:school_chair_lazy` |
-| Kursi sederhana | `iadeco:simple_chair` |
-| Kursi putih | `iadeco:white_chair` |
-
-## Meja & permukaan (4)
-| nama | item ID |
-|---|---|
-| Meja | `iadeco:table` |
-| Meja kaca | `iadeco:glass_table` |
-| Meja komputer | `iadeco:computer_desk` |
-| Tahta gelap | `iadeco:dark_throne` |
-
-## Lampu (5)
-| nama | item ID |
-|---|---|
-| Lampu | `iadeco:lamp` |
-| Lava lamp | `iadeco:lava_lamp` |
-| Lampu gantung putih | `iadeco:white_chandeliers` |
-| Lampu gantung hitam | `iadeco:black_chandeliers` |
-| Lampu gantung hitam-merah | `iadeco:black_and_red_chandeliers` |
-
-## Elektronik (4)
-| nama | item ID |
-|---|---|
-| TV | `iadeco:tv` |
-| Monitor | `iadeco:monitor` |
-| Kulkas mini | `iadeco:mini_fridge` |
-| Mesin kopi | `iadeco:coffee_machine` |
-
-## Mesin & dekorasi (6)
-| nama | item ID |
-|---|---|
-| Mesin vending | `iadeco:vending_machine` |
-| Jam kuno | `iadeco:old_clock` |
-| Peti terbuka | `iadeco:opened_chest` |
-| Api unggun menyala | `iadeco:lit_campfire` |
-| Air mancur kecil | `iadeco:small_fountain` |
-| Kategori mesin | `iadeco:machines` · `iadeco:furnitures` |
-
-## Lukisan (9)
-| nama | item ID |
-|---|---|
-| Burst | `iadeco:painting_burst` |
-| Courbet | `iadeco:painting_courbet` |
-| Graham | `iadeco:painting_graham` |
-| Match | `iadeco:painting_match` |
-| Pool | `iadeco:painting_pool` |
-| Skull and Roses | `iadeco:painting_skull_and_roses` |
-| Stage | `iadeco:painting_stage` |
-| Void | `iadeco:painting_void` |
-| Wanderer | `iadeco:painting_wanderer` |
+Tapi isinya 24 ikon **hoe emas dengan gembok**. Ini dua masalah berbeda.
 
 ---
 
-# 2. `furnituresplusfree` — 24 furniture
+## 1. Gembok = permission, bukan error pack
 
-4 koleksi × 6 item (sofa kiri, sofa kanan, meja rendah, lampu):
+24 item `furnituresplusfree` memakai permission:
+```
+itemsadder.furnituresplus
+```
 
-| koleksi | item ID |
-|---|---|
-| **Merah** (`redvibecollection`) | `furnituresplusfree:red_wooden_sofa_left` · `red_wooden_sofa_right` · `red_lowtable` · `red_wooden_lamp` |
-| **Putih** (`blankacollection`) | `furnituresplusfree:white_wooden_sofa_left` · `white_wooden_sofa_right` · `white_wooden_lowtable` · `white_wooden_lamp` |
-| **Cyan** (`summercollection`) | `furnituresplusfree:cyan_wooden_sofa_left` · `cyan_wooden_sofa_right` · `cyan_lowtable` · `cyan_wooden_lamp` |
-| **Abu** (`graycollection`) | `furnituresplusfree:gray_wooden_sofa_left` · `gray_wooden_sofa_right` · `gray_wooden_lowtable` · `gray_wooden_lamp` |
-| **Besi** (`ironcollection`) | `furnituresplusfree:iron_sofa_left` · `iron_sofa_right` · `iron_lowtable` · `iron_lamp` |
-| **Amethyst** (`amethystcollection`) | `furnituresplusfree:amethyst_sofa_left` · `amethyst_sofa_right` · `amethyst_lowtable` · `amethyst_lamp` |
+Akun kamu belum punya. Yang bikin aneh: pemilik server (OP) mestinya
+otomatis lolos semua permission.
 
-> Tabel di atas adalah 6 koleksi × 4 item = **24**. Nama koleksi di
-> kurung adalah folder model aslinya.
+Maka tambahkan dulu, di server:
+```
+/lp user Namakamu permission set itemsadder.furnituresplus true
+```
+
+Atau kalau pakai LuckPerms:
+```
+/lp editor
+```
+→ cari user → add permission `itemsadder.furnituresplus`.
+
+Kalau kamu **tidak** pakai LuckPerms, coba dulu:
+```
+/op Namakamu
+```
+
+Setelah itu `/iainv` lagi. Kalau gembok **hilang** → sudah beres.
+Kalau **tetap ada** → permission-nya bukan akar masalahnya, dan saya
+butuh tau.
 
 ---
 
-# 3. Peti (3) — dari pack lain, diekstrak selektif
+## 2. Ikon hoe = bug di pembungkusan pack ini
 
-| nama | item ID | namespace asal |
+Ini terpisah dari gembok. Saya sudah bongkar arsip pack asli yang
+dibangun IA (`deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip`)
+dan membandingkannya.
+
+IA versi baru (1.21.11) tidak lagi memakai `CustomModelData`. Ia menulis
+**override item vanilla**:
+
+```
+assets/minecraft/items/diamond_hoe.json   <- dioverride
+assets/minecraft/items/paper.json         <- dioverride
+```
+
+Isinya memetakan 1..N ke model. Contohnya `paper.json` memuat
+`doombringer_axe:doombringer_axe_blaze_leap_1` di threshold 1.
+
+**Di pack yang sekarang, override itu tidak ada.** Jadi Minecraft
+memakai item `/items/paper.json` **bawaan** untuk semua 64 furniture
+iadeco — dan itu cuma menampilkan tekstur `paper.png` polos.
+
+Untuk `furnituresplusfree`, ikon hoe itu **memang disengaja oleh
+pembuat pack-nya**: material item-nya `PAPER`, tapi ikon inventori yang
+mereka pakai adalah gambar hoe. Kalau override-nya hilang, Minecraft
+jatuh ke model vanilla, dan yang paling mirip adalah hoe.
+
+Artinya: **model 3D-nya 100% benar** — sudah saya periksa, 14 elemen,
+tekstur `red_wool` + `oak_planks` + `redfabricmotif` semua ada, ukuran
+32×32 untuk motif. Yang rusak cuma cara menunjuk model dari item-nya.
+
+> Kenapa ini tidak muncul sebagai error? Karena `generate: false`. IA
+> tidak membuat model ikon, dan tidak ada yang memvalidasi override-nya.
+> Log-nya bersih, hasilnya salah. Itu sebabnya saya tidak melihatnya
+> selama ini.
+
+---
+
+## Mungkin ini bukan masalah pack sama sekali
+
+Sebelum lanjut, ada satu kemungkinan yang harus disingkirkan dulu.
+
+Pack lama (17 MB, 30+ namespace RPG) yang dulu **pernah jalan** — dan
+arsip build-nya ada di repo, artinya pack itu pernah dibangun IA dengan
+sukses.
+
+Yang saya kirim ke kamu (ZIP v2, cuma 5 namespace) **belum pernah**
+dibangun IA dengan sukses. Setiap `/iazip` sejauh ini selalu pada
+`contents` 38 MB yang utuh.
+
+Jadi kalau kamu mau, ada satu tes murah dan cepat sebelum saya modif
+apa pun:
+
+```
+/iazip
+```
+
+lalu tempel **seluruh isi log-nya** ke sini — bukan kesimpulan, log
+mentahnya.
+
+Yang saya cari di log itu:
+
+```
+[MODEL][INJECTOR] ...   <- IA menyuntik override item
+Registered N recipes
+Ingredient not found
+[Pack] Compressed in ...ms
+```
+
+Kalau `[MODEL][INJECTOR]` muncul dan tetap ada furniture yang rusak,
+berarti bug di pack. Kalau tidak muncul sama sekali, berarti IA gagal
+menyuntik dan akar masalahnya di situ — bukan di 91 file YAML kita.
+
+---
+
+## Jangan diulang: jangan pakai `/iainv` untuk menilai
+
+GUI kategori `Furnitures plus - Free Version` itu **bukan bukti**
+furniture-nya jalan atau tidak:
+
+| | icinventory | di dunia |
 |---|---|---|
-| Dracula Chest | `draculaset:dracula_chest` | draculaset |
-| Star Light Chest | `starlight:starlight_chest` | starlight |
-| Vladimir Chest | `vladimir:vladimir_chest` | vladimir |
+| butuh | override `assets/minecraft/items/*` | hanya `model_path` |
+| kena permission | ya | tidak |
+| kena bug override | ya | tidak |
 
-Ketiganya **model + tekstur lengkap** (6/6, 5/5, 4/4 — total 15/15
-tekstur, nol hilang). Yang saya ambil hanya file peti itu sendiri;
-armor, senjata, dan sisa pack-nya tidak ikut.
+Cara tes yang **tidak bisa menipu**: ambil itemnya langsung, taruh di
+lantai.
+
+```
+/iagive Namakamu furnituresplusfree:red_wooden_sofa_left 1
+```
+
+Tempatkan. Kalau **sofa merah muncul di lantai**, berarti pack-nya
+sehat dan yang rusak cuma ikon di inventori — masalah kosmetik.
+
+Kalau **masih hoe di lantai**, berarti IA memang tidak menyuntik model
+sama sekali, dan itu yang harus saya kejar.
 
 ---
 
-# Ringkasan
+## Ringkas
 
 ```
-iadeco               64 furniture
-furnituresplusfree   24 furniture
-draculaset            1 furniture  (dracula_chest)
-starlight             1 furniture  (starlight_chest)
-vladimir              1 furniture  (vladimir_chest)
-──────────────────────────────────
-TOTAL                91 furniture
+1. /lp user NAMAMU permission set itemsadder.furnituresplus true
+2. /iagive NAMAMU furnituresplusfree:red_wooden_sofa_left 1
+3. Taruh di lantai
+4. Kirim HASILNYA (bukan kesimpulan) + log /iazip terakhir
 ```
 
-Semua memakai `item_display` (bukan armor stand) — tampil sebagai model
-3D penuh, ada hitbox, dan **beberapa kursi bisa diduduki**
-(`furniture_sit`, `sit_height: 0.5`).
-
----
-
-# Cara ambil
-
-Nol referensi lintas-namespace. Berdiri sendiri. Tidak butuh pack lain.
-
-```
-PLUGINS-ItemsAdder-FURNITURE-ONLY-v2.zip   <- PAKAI INI (91 furniture)
-292.016 byte   1.523 KB isi   MD5 d1f965975ee0261dbe854db9fb81bce0
-https://drive.google.com/uc?export=download&id=1UhQkuMkwbIZTU3sntcuVcCZ-U3rQIMml
-
-PLUGINS-ItemsAdder-FURNITURE-ONLY.zip       <- versi lama (88, tanpa chest)
-234.420 byte   MD5 5b4fac8afbed3d432f8bfefa7e8b685f
-https://drive.google.com/uc?export=download&id=1zIGy2_KmrMzcmr8q99ll-0LVIfy5YnXb
-```
-
-Ambil satu:
-
-```
-/iagive NamaKamu iadeco:simple_chair 1
-/iagive NamaKamu furnituresplusfree:red_wooden_sofa_left 1
-```
-
-Atau buka menu kategori:
-
-```
-/iainv
-```
+Saya tidak akan menyentuh file pack lagi sebelum lihat log. Empat kali
+terakhir saya menebak, dan empat kali itu kamu yang menanggungnya.

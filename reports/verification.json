@@ -78,5 +78,14 @@
     "starlight:starlight_chest": "5/5 textures",
     "vladimir:vladimir_chest": "4/4 textures"
   },
-  "models_verified": "92/92 model_path found"
+  "models_verified": "92/92 model_path found",
+  "screenshot_analysis": {
+    "file": "Screenshot 2026-12-12 231539.png (Drive 1huDDf9HfySgOyZrqcJGrRv3PTK8r8IN2)",
+    "verdict": "pack LOADED - custom parchment+red border GUI texture only exists inside the pack",
+    "two_separate_problems": {
+      "lock_icons": "permission itemsadder.furnituresplus missing on 24 fplus items",
+      "hoe_icons": "assets/minecraft/items/<material>.json override missing in generated pack; IA-generated archive has 30 such files (e.g. paper.json, diamond_hoe.json) - ours has none"
+    },
+    "next_step": "user must send raw /iazip log before any further file changes"
+  }
 }
