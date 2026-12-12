@@ -10,15 +10,15 @@ FILE YANG DIPAKAI
      r9: badge rank seragam 14px, sejajar (belum diuji).
 
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r16-panel-GUI.mcpack
+  [A] PremiumSetup-Bedrock-GUI-r18-panel-layer-fix.mcpack
                                                   2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r16-panel-GUI.mcpack)
-      r16 = PANEL GUI DeluxeMenus akhirnya TAMPIL. 147 panel (r15: 145) dengan
-           syarat visible yang benar memakai '%.9s'/'%.0s' (operator '-'
-           dan string_length tidak ada di Bedrock). Judul rusak 'ttttttttt'
-           hilang. Tambah 2 panel yang belum dikonversi (U+09F3, U+0993).
-           Prefix rank tetap seperti r15 (10px, 4-8 warna, dasar y=19).
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r18-panel-layer-fix.mcpack)
+      r18 = PERBAIKAN r16. Panel GUI: layer 4 -> 6 (r16 ada DI BAWAH latar
+           chest layer 5, jadi tidak akan terlihat). enabled:false supaya
+           klik item tidak tertelan. Syarat visible pakai operator '-'
+           resmi Bedrock, bukan format specifier '%.9s' yang tidak dipakai
+           vanilla. 147 panel. Prefix rank tetap seperti r15.
       r10 = `height` Java = tinggi render px (bukan pengali), badge 7px.
       r7 = ukuran sama r5 (512px) + NEAREST, tapi glyph masih turun.
       r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
@@ -34,7 +34,7 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r16  (path <= 79 char, 0 id duplikat,
+  Versi pack yang dipakai: r18  (path <= 79 char, 0 id duplikat,
                                 ikon item 16px, glyph 512px NEAREST,
                                 baseline glyph = benar)
 
