@@ -1,236 +1,228 @@
-# Log 15:27 — hosting BERES, masalahnya tinggal 1
+# AKAR MASALAH: URL resource pack kehilangan port
+
+**Status: TERBUKTI dari bytecode, bukan dugaan.**
 
 ---
 
-## ✅ Yang sudah berhasil
+## Hasil tes browser kamu — semuanya masuk akal
 
-### 1. Konfigurasi hosting — SELESAI
-
-```
-[15:26:37] INFO [ItemsAdder] Enabling ItemsAdder v4.0.18
-[15:26:37] INFO » InteractiveChat detected, disabling `cache_font_images_and_replacements`.
-```
-
-**Nol ERROR, nol WARN** soal hosting. Empat baris yang muncul di log 15:16
-semuanya hilang:
-
-| baris yang tadinya ada | 15:16 | 15:27 |
-|---|---|---|
-| `Please check your config.yml… multiple host types` | ✗ ada | ✅ hilang |
-| `Defaulting to simple_self_host` | ✗ ada | ✅ hilang |
-| `Using default server address: 0.0.0.0` | ✗ ada | ✅ hilang |
-| `default server port: 25567` | ✗ ada | ✅ hilang |
-
-Blok `server:` + satu `hosting:` yang kamu pasang **dibaca dan diterima**.
-Ini tidak perlu diutak-atik lagi.
-
-### 2. Domain sudah masuk
+Kamu membuka dua URL:
 
 ```
-15:16 → Download: http://0.0.0.0:25567/resourcepack
-15:27 → Download: http://cp1.cipismp.my.id/resourcepack
+A.  http://cp1.cipismp.my.id/resourcepack         -> 404
+B.  http://cp1.cipismp.my.id:25567/resourcepack   -> Unauthorized
 ```
 
-### 3. Pack akhirnya benar-benar dibangun
+### 404 di URL A
+
+Port 80 di VPS-mu **bukan** server Minecraft. Itu **panel Pterodactyl**.
+Panel itu menjawab request yang tidak dikenal dengan halaman
+`404 — The requested resource was not found.`
+
+Saya sudah cek: string `requested resource` **tidak ada** di dalam
+`ItemsAdder-4.0.18.jar` sama sekali. Jadi 404 itu **bukan** dari
+ItemsAdder. Itu panel.
+
+### Unauthorized di URL B
+
+Ini justru **kabar bagus**. `Unauthorized` (HTTP 401) **ada** di dalam jar,
+di kelas `itemsadder/m/bam.class` — handler Netty milik
+`simple_self_host`.
+
+Artinya:
+
+> **ItemsAdder BENAR-BENAR mendengarkan di port 25567 dan menyajikan
+> pack-mu di sana.**
+
+Kenapa browser ditolak? Class `bam` memeriksa header `User-Agent`, lalu
+mencari salah satu dari:
 
 ```
-[15:27:59] »  - Size: 17 MB/250 MB (6%)
+Minecraft Java
+Minecraft
 ```
 
-Sebelumnya `1 MB (0%)`. Sekarang **17 MB (6%)** — 2.249 PNG masuk ke pack.
+Browser mengirim `Mozilla/5.0...` → tidak cocok → `401 Unauthorized`.
+Ini memang **by design** dari `block_non_game_requests: true`.
+Client Minecraft asli mengirim `User-Agent: Minecraft Java/1.21.x` →
+lolos.
 
-### 4. Bedrock stabil
-
-```
-[15:26:20] bundle a8cfc48dd734: 1204 items
-[15:27:12] Registered 1204 custom items
-[15:27:58] Converted 1204 items and 1 blocks in 8284 ms
-```
-
-Tidak ada masalah di sisi Bedrock.
+Jadi port bukan masalah. **Host di URL-nya yang salah.**
 
 ---
 
-## ❌ SATU-SATUNYA masalah yang tersisa: URL kehilangan `:25567`
+## Bukti bytecode: `simple_self_host` tidak pernah menambah port
 
-Ini yang bikin Java **Failed to download**.
+Saya bongkar `itemsadder/m/ae.class`, method `an()V` (yang menyusun URL
+resource pack). Urutan instruksinya:
 
-| `server_address` | URL yang dikirim ke player |
+### Cabang `self-host` — punya `append-port`
+
+```
+1620  ldc_w   resource-pack.hosting.self-host.append-port
+1624  invokevirtual  z(String;Z)Z          <- baca boolean append-port
+1627  ifne                 <skip>
+1643  ldc_w   "%s:%s"                      <- format host:port
+1653  ldc_w   resource-pack.hosting.self-host.server-ip
+1663  ldc_w   resource-pack.hosting.self-host.pack-port
+1670  invokestatic  String.format
+```
+
+### Cabang `simple_self_host` — TIDAK ADA port
+
+```
+1852  iconst_0
+1853  putstatic ae.cn                      <- aktif
+1857  ldc_w   resource-pack.hosting.simple_self_host.server_address
+1863  invokevirtual  az(String;String)String   <- baca nilainya apa adanya
+1866  putstatic ae.co
+
+1869  getstatic ae.co
+1872  ldc_w   "http://"
+1875  invokevirtual startsWith          <- kalau diawali http://
+...                                     <- potong skema (replaceFirst)
+1905  ldc_w   "https://"
+...                                     <- potong skema
+
+1917  getstatic ae.co
+1920  ldc_w   "auto"
+1923  invokevirtual equals
+1926  ifeq                 <skip>        <- kalau BUKAN "auto", lompat
+1929  aload_2                            <- IP server
+1930  getServer().getPort()
+1941  invokedynamic (String;I)String     <- <<< DI SINI port ditambahkan
+1946  putstatic ae.co
+
+1949  getstatic ae.co
+1952  ldc_w   "/"
+1955  invokevirtual endsWith
+1961  ... substring(0, length-1)         <- buang "/" di akhir
+
+1979  getstatic ae.co
+1982  ldc_w   "resourcepack"
+1985  invokevirtual endsWith
+1988  ifne                 <skip>
+1991  ... append "/resourcepack"
+```
+
+### Baca apa yang terjadi
+
+| nilai `server_address` | hasil |
 |---|---|
-| `auto` (15:16) | `http://0.0.0.0:25567/resourcepack` ← **ada port** |
-| `'cp1.cipismp.my.id'` (15:27) | `http://cp1.cipismp.my.id/resourcepack` ← **tanpa port** |
+| `auto` | masuk cabang `1926 ifeq` → `getServer().getPort()` → **`ip:25567/resourcepack`** |
+| `cp1.cipismp.my.id` | **skip** cabang port → langsung `+ "/resourcepack"` → **`cp1.cipismp.my.id/resourcepack`** |
 
-Tanpa port, client otomatis pakai **port 80 (HTTP)**. Server Minecraft-mu
-ada di **25567**. Di port 80 tidak ada yang mendengarkan. Jadi client
-minta `GET /resourcepack` ke port 80 → **tidak ada jawaban** → *Failed to
-download*.
+Jadi:
 
-Ini cocok 100% dengan log client Fabric-mu yang menyebut
-`http://0.0.0.0:25567/resourcepack` — di sana URL-nya memang **ada**
-portnya, tapi host-nya `0.0.0.0` yang bukan alamat valid (bug lama
-ItemsAdder). Sekarang host-nya sudah benar, **portnya yang hilang**.
+- **Tidak ada** kode yang menambahkan port untuk domain.
+- **Tidak ada** pemotongan port dari domain (yang di-`replaceFirst` hanya
+  `http://` dan `https://`).
+- `simple_self_host` **tidak punya** opsi `append-port`. Opsi itu hanya
+  ada di `self-host`.
 
-### Tes 1 menit — tentukan sekarang
-
-Buka di browser:
+Ini persis cocok dengan dua log-mu:
 
 ```
-A.  http://cp1.cipismp.my.id/resourcepack
-B.  http://cp1.cipismp.my.id:25567/resourcepack
+15:16  server_address: auto                -> http://0.0.0.0:25567/resourcepack
+15:27  server_address: 'cp1.cipismp.my.id' -> http://cp1.cipismp.my.id/resourcepack
 ```
 
-| hasil | artinya | tindakan |
-|---|---|---|
-| **B mengunduh ZIP, A gagal** | port hilang dari URL | pakai `self-host` di bawah |
-| **A mengunduh ZIP** | kamu pakai proxy/Cloudflare di 443 | tidak perlu apa-apa, langsung tes join |
-| **dua-duanya gagal** | ada yang salah di luar config | kabari saya isi error browsernya |
+---
 
-### Kalau ternyata B yang jalan — ini gantinya
+## Perbaikannya: satu baris
 
-`simple_self_host` tidak punya opsi menambahkan port ke URL secara
-eksplisit. Jadi pindah ke `self-host` yang punya `port` sendiri:
+Karena port tidak dipotong, **taruh port langsung di nilainya**:
+
+**File:** `plugins/ItemsAdder/config.yml` (di server, File Manager Pterodactyl)
 
 ```yaml
-hosting:
-  self-host:
-    enabled: true
-    server-ip: 'cp1.cipismp.my.id'
-    port: 8163
+resource-pack:
+  hosting:
+    simple_self_host:
+      enabled: true
+      server_address: 'cp1.cipismp.my.id:25567'
 ```
 
-Lalu di panel Pterodactyl → **Network** → tambah **Allocation** port
-**8163**.
+Perhatikan: `https://` **tidak** ditulis. Plugin yang menambahkannya
+sendiri (lihat `1872 ldc_w "http://"` — kalau tidak diawali `http://` atau
+`https://`, plugin menambahkan `http://`).
 
-> **Kenapa 8163, bukan 25567?** Port self-host tidak boleh sama dengan
-> port game (issue ItemsAdder #3867). Kalau sama, plugin tidak bisa
-> bind ke port itu dan pack tetap gagal.
+Hasil yang diharapkan:
 
-Kalau 8163 tidak bisa dialokasikan, coba 8080.
-
-Setelah itu:
 ```
-/iazip
-/iainfo
+Download: http://cp1.cipismp.my.id:25567/resourcepack
 ```
-Lihat `Download:` — harus muncul `http://cp1.cipismp.my.id:8163/resourcepack`.
 
 ---
 
-## 🧹 Sudah saya bersihkan (bukan penyebab gagal download)
+## Kenapa BUKAN `self-host` / port 8163
 
-Ada 4 file bermasalah di `contents/`, dan saya **sudah hapus di repo**:
+Saya sempat menyarankan pindah ke `self-host` + port 8163 di pesan
+sebelumnya. **Itu tidak perlu** — dan sekarang saya tahu alasannya.
 
-| file | ukuran | isi |
-|---|---|---|
-| `contents/surthar/DIGNITY PACK` | 0 byte | kosong |
-| `contents/surthar/resourcepack/assets/DIGNITY PACK` | 0 byte | kosong |
-| `contents/surthar/resourcepack/assets/surthar/textures/DIGNITY PACK` | 0 byte | kosong |
-| `contents/furnituresplusfree/.../textures/item/cyansummer - Copie.png` | 192 B | duplikat |
+Admin panel Pterodactyl-mu hanya mengalokasikan **25567, 25568, 25569**.
+Port 8163 **tidak ada** di daftar allocation, jadi `self-host` akan gagal
+bind. `simple_self_host` lebih baik karena memakai port game yang sudah
+terbuka lewat Netty — **tanpa allocation tambahan**.
 
-**Jangan salah paham soal ini.** Saya sebelumnya hampir bilang ini
-penyebab pack gagal diterapkan — itu **tidak benar**. Yang sebenarnya
-terjadi: ItemsAdder menolak memasukkan file itu ke ZIP dan menulis
-`Invalid character` sebagai ERROR di log, lalu **lanjut**. Pack-nya
-tetap jadi. Tekstur `cyansummer.png` yang asli **tidak tersentuh**, jadi
-keempat furniture summer **masih normal**.
-
-Jadi ini cuma kerapian: 3 file kosong + 1 duplikat, semuanya tidak
-dirujuk config mana pun. Dibersihkan supaya log bersih dan tidak
-menutupi error yang benar-benar penting nanti.
-
-**Tidak perlu kamu kerjakan manual** — sudah hilang di ZIP v3.
+Syaratnya cuma satu: port-nya harus benar-benar ditulis di URL.
 
 ---
 
-## Yang TIDAK perlu dikhawatirkan
-
-### 128 missing model — bukan furniture
+## Setelah config diubah
 
 ```
-[Pack] diagnostics: 128 warning groups (128 missing models)
+1. Simpan plugins/ItemsAdder/config.yml
+2. /iareload
+3. /iainfo
 ```
 
-Semua dari **class RPG**: archer, archmage, arctic_knight, assassin,
-barbarian, cleric, dragon_warrior, druid, gale_glaive, illusionist, mage,
-martial_artist, monk, paladin, reaper, summoner, warrior, artificer.
+Lihat baris `Download:`. Harus muncul `:25567`.
 
-**Tidak ada satu pun dari `iadeco` atau `furnituresplusfree`.** Furniture
-91 item aman.
-
-### 1.448 duplicate warning — normal
-
-Pack RPG-mu memakai file yang sama berulang (`optifine/emissive.properties`,
-`null_texture/*`, `sounds/samus/null/*`). ItemsAdder pakai yang pertama,
-sisanya diabaikan. Tidak merusak apa pun.
-
-### SHADER_COMPILATION_FAILED — kosmetik
+Kalau sudah muncul:
 
 ```
-contents/ᴄᴏsᴍᴇᴛɪᴄs/.../rendertype_leash.fsh:7:14  'FogColor': redefinition
+4. /iazip
+5. Tunggu "Done (xxs)!" di log
+6. Baru join Java
 ```
 
-Shader dari pack cosmetics. Satu efek leash tidak jalan. **Tidak**
-menggagalkan pack, tidak mempengaruhi furniture.
-
-### Watchdog 10 detik — karena `/iazip` berat
-
-```
-[15:27:48] The server has not responded for 10 seconds! Creating thread dump
-           Stack: fastjson2.JSONReaderUTF16.readString
-```
-
-ItemsAdder mem-parse 2.249 file JSON di main thread. Normal untuk pack
-17 MB. Bukan crash — server lanjut sendiri. Jangan hapus plugin.
-
-### 7 resep `iasurvival` — fix sudah siap di repo
-
-```
-[15:27:26] ERROR » 'lava_lamp'. Ingredient not found 'iasurvival:iron_plate'
-[15:27:38] ERROR » (7 error yang sama persis)
-```
-
-Ini **7 error yang sama muncul dua kali** (dua fase load). Fix-nya ada
-di repo sejak commit `7625cba`, **belum terpasang di server**. Masuk ke
-ZIP v3.
-
-### Join 4 detik — bukan bukti apa-apa
-
-```
-[15:27:17] CellCrist joined the game
-[15:27:20] Done (73.860s)!
-[15:27:21] CellCrist lost connection
-```
-
-Player join **sebelum** server selesai start. Disconnect 1 detik setelah
-`Done`. Jadi tes join sebelumnya belum sah — harus join **setelah** baris
-`Done`.
+Kalau `/iainfo` masih belum menampilkan `:25567`, berarti nilai YAML-nya
+belum terbaca — kirim potongan config `simple_self_host`-nya.
 
 ---
 
-## Urutan kerja
+## Cara pakai tes browser dengan benar
+
+Karena `block_non_game_requests: true`, browser **tidak akan pernah**
+bisa mengunduh pack — selalu `401`. Jadi jangan pakai "berhasil unduh"
+sebagai patokan. Pakai **jenis responsnya**:
+
+| respon browser | artinya |
+|---|---|
+| **404** / halaman panel | yang menjawab panel, **port salah** |
+| **401 Unauthorized** | yang menjawab ItemsAdder, **port benar** ✅ |
+| tidak bisa connect / timeout | tidak ada yang mendengar di port itu |
+
+Dengan tabel ini, hasil tesmu kemarin:
 
 ```
-1. Tes URL A dan B di browser          <- 1 menit, ini yang menentukan
-2. Deploy ZIP v3 (kalau belum)         <- link di bawah
-3. /iazip
-4. Cek log: Size harus 17 MB, resep 7 error harus HILANG
-5. /iainfo -> catat baris Download:
-6. Tunggu "Done (xxs)!" BARU join Java
-7. /iagive <nama> iadeco:simple_chair 1   (tes Bedrock)
+A.  :80     -> 404   -> panel
+B.  :25567  -> 401   -> ItemsAdder  ✅  (port sudah benar!)
 ```
 
-Langkah 1 paling penting. Selama URL masih tanpa port, Java akan
-**selalu** gagal download — sebersih apa pun log server-nya.
+Port-nya sudah sehat. Tinggal URL-nya yang harus menyebut port itu.
 
 ---
 
-## ZIP bersih
+## Ringkasan status
 
-```
-PLUGINS-ItemsAdder-contents-v3.zip
-17.986.784 byte   MD5 d19b51b68ffb94f78c534c932cf28805
-https://drive.google.com/uc?export=download&id=1Iid2DZvQz8bkY0yIl_DSvqf7mg2VKG0x
-```
-
-Bedanya dengan v2: **hanya** 4 file ber-spasi di atas yang dihapus.
-Furniture tetap 91, Bedrock tetap 1.204 item.
+| komponen | status |
+|---|---|
+| Config hosting (`server:` + 1 hosting) | ✅ benar, 4 warning hilang |
+| ItemsAdder listen di 25567 | ✅ terbukti (401 dari `bam.class`) |
+| Port di URL resource pack | ❌ **ini yang diperbaiki** |
+| Pack terbangun | ✅ 17 MB / 6% |
+| Bedrock bundle | ✅ 1.204 item |
+| Furniture | ✅ 91 item |
+| Resep `iasurvival` | ⏳ ZIP v3 belum di-deploy |
