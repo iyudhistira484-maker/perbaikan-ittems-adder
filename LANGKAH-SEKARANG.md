@@ -1,185 +1,147 @@
-# Sudah diubah — sekarang urutannya ini
-
-Config `server_address` sudah kamu isi `cp1.cipismp.my.id:25567`. Jangan
-langsung `/iareload`. Ada alasan teknisnya, dan ada 2 hal lain yang harus
-masuk juga sebelum tes.
+# Log 15:44 — DUA PERBAIKAN BERHASIL
 
 ---
 
-## Kenapa RESTART, bukan `/iareload`
-
-Saya bongkar bytecode `ItemsAdder-4.0.18.jar`:
+## ✅ 1. Port sudah masuk ke URL
 
 ```
-/iareload  ->  yp.b(...)  ->  Main.rY()  ->  ae.an()   (menyusun ulang URL)
-onEnable() ->  Main.rY()  ->  ae.an()                  (metode yang sama)
+[15:45:59] ItemsAdder »  - Download: http://cp1.cipismp.my.id:25567/resourcepack
 ```
 
-Jadi `/iareload` **memang** menyusun ulang URL-nya. Bagus.
+Bandingkan riwayatnya:
 
-**Tapi**: class config (`bbf`) punya method `reload()`, dan `/iareload`
-**tidak** memanggilnya. Yang memanggil `bbf.reload()` cuma jalur
-privacy-policy `/iazip`, bukan `/iareload`.
-
-Artinya ada risiko nyata `ae.an()` membaca **nilai config lama yang masih
-di memori**. Kalau itu terjadi, `/iainfo` tetap menampilkan URL tanpa
-port, dan kita buang waktu.
-
-**Restart penuh tidak punya risiko itu.** Pakai Restart.
-
----
-
-## Urutan (ikuti persis)
-
-### 1. Deploy ZIP v3 dulu — sebelum restart
-
-Kalau ini dilewati, 7 error resep `iasurvival` masih muncul dan furniture
-tidak berubah.
-
-Panel Pterodactyl → **File Manager** → buka `plugins/ItemsAdder` →
-**Upload** → pilih file ini:
-
-```
-PLUGINS-ItemsAdder-contents-v3.zip
-https://drive.google.com/uc?export=download&id=1Iid2DZvQz8bkY0yIl_DSvqf7mg2VKG0x
-```
-
-Setelah ter-upload, **klik kanan** file itu → **Unarchive** (atau
-**Extract**). ZIP-nya sudah berakar `ItemsAdder/`, jadi menimpa
-`plugins/ItemsAdder/contents` dengan benar.
-
-Kalau panel tanya "overwrite?", pilih **Yes / Overwrite all**.
-
-Setelah selesai, hapus file `.zip`-nya dari File Manager (tidak
-mengganggu, tapi bikin panel berantakan).
-
-### 2. Restart server
-
-Tombol **Restart** di panel. Bukan `/reload`, bukan `/iareload`.
-
-### 3. Tunggu sampai benar-benar selesai
-
-Di console, tunggu baris ini muncul:
-
-```
-[xx:xx:xx] [Server thread/INFO]: Done (73.860s)! For help, type "help"
-```
-
-**Jangan join sebelum baris `Done` muncul.** Join kemarin (`CellCrist`
-15:27:17) terjadi sebelum `Done` 15:27:20 — itu sebabnya hasilnya tidak
-sah.
-
-### 4. Cek URL-nya
-
-```
-/iainfo
-```
-
-Cari baris `Download:`. Yang harus muncul:
-
-```
-Download: http://cp1.cipismp.my.id:25567/resourcepack
-```
-
-| yang muncul | artinya | langkah |
+| log | `Download:` | hasil |
 |---|---|---|
-| ada `:25567` | ✅ berhasil | lanjut ke 5 |
-| `cp1.cipismp.my.id/resourcepack` (tanpa port) | config belum terbaca | kirim isi blok `simple_self_host`-mu |
-| `0.0.0.0:25567` | masih pakai `auto` | nilai `server_address` belum tersimpan |
+| 15:16 | `http://0.0.0.0:25567/resourcepack` | host invalid |
+| 15:27 | `http://cp1.cipismp.my.id/resourcepack` | port hilang |
+| **15:45** | `http://cp1.cipismp.my.id:25567/resourcepack` | ✅ **benar** |
 
-### 5. Build ulang pack
+Prediksi dari bytecode (`ae.an()`) terbukti: `:25567` **tidak dipotong**,
+plugins hanya membuang `http://` / `https://` lalu menempel
+`/resourcepack`.
 
-```
-/iazip
-```
-
-Tunggu. Ini makan waktu — di log terakhir 73 detik, dan ada watchdog
-10 detik. **Watchdog itu normal**, bukan crash. Jangan restart di tengah
-`/iazip`.
-
-Yang harus kamu lihat di log setelahnya:
+## ✅ 2. Tujuh resep sudah beres
 
 ```
-»  - Size: 17 MB/250 MB (6%)        <- atau lebih besar
+sebelum (15:27):  Registered 80 recipes   + 7 ERROR iasurvival
+sesudah (15:45):  Registering 87 recipes...
+                  Registered 87 recipes.
 ```
 
-Dan yang **harus hilang**:
+**80 + 7 = 87.** Tujuh resep yang tadinya gagal sekarang masuk. Tidak ada
+satu pun baris `Ingredient not found 'iasurvival:...'` di log ini.
+
+Ini membuktikan `PLUGINS-ItemsAdder-contents-v3.zip` **sudah masuk** ke
+server.
+
+## ✅ 3. Yang tetap sehat
+
+| komponen | status |
+|---|---|
+| Hosting config | ✅ 0 ERROR, 0 WARN hosting |
+| Bedrock bundle | ✅ 1204 items, 1 blocks |
+| Geyser | ✅ `Done (4.602s)`, STUN 140.245.99.8:25568 |
+| ForcePack | ✅ hash `581A7366...` sama persis |
+| Item | ✅ 1153 items, 9 categories |
+| Block | ✅ REAL 1/188, Font 59/6608 |
+| Server | ✅ `Done (72.750s)` |
+| Watchdog | ✅ tidak ada (kali ini tidak dump) |
+
+---
+
+## ⏳ Yang BELUM: pack-nya belum dibangun ulang
 
 ```
-ERROR » 'lava_lamp'. Ingredient not found 'iasurvival:iron_plate'
-ERROR » 'monitor'. Ingredient not found 'iasurvival:plastic_plate'
-ERROR » 'white_chandeliers'. Ingredient not found 'iasurvival:plastic'
-(7 total)
+[15:45:59] ItemsAdder »  - Path: /container/plugins/ItemsAdder/output/generated.zip
+[15:45:59] ItemsAdder »  - Size: 17 MB/250 MB (6%)
 ```
 
-Kalau 7 baris itu masih ada → ZIP v3 belum masuk, ulangi langkah 1.
+17 MB itu **ZIP lama** dari build 15:27. Isinya masih ada file bermasalah
+(`DIGNITY PACK`, `cyansummer - Copie.png`), karena ZIP v3 baru masuk ke
+`contents/`, **belum** diproses jadi `generated.zip`.
 
-Juga pastikan **tidak muncul lagi**:
+Sebabnya: `/iazip` memang belum dijalankan.
+
+Akibatnya kalau sekarang kamu join Java:
 
 ```
-ERROR » Invalid character in folders/name of file
+Download: http://cp1.cipismp.my.id:25567/resourcepack   <- URL sudah benar
 ```
 
-### 6. Tes Java
+URL-nya benar, tapi isi ZIP-nya masih yang punya `Invalid character`.
+Karena itu **jalankan `/iazip` dulu**, baru tes join.
 
-Tutup Minecraft sepenuhnya, buka lagi, join.
+---
 
-Yang seharusnya terjadi: layar resource pack muncul, lalu **persentase
-naik** (bukan langsung "Failed to download").
+## Langkah sekarang
 
-### 7. Tes Bedrock
+### 1. `/iazip`
 
-Setelah masuk, di chat:
+Tunggu. Yang harus berubah:
+
+```
+Size: 17 MB/250 MB (6%)     <- angka ini bisa sama atau sedikit lebih kecil
+```
+
+Sedikit **lebih kecil** itu wajar — 4 file ber-spasi dibuang. Yang penting
+**tidak** muncul lagi:
+
+```
+ERROR » Invalid character in folders/name of file: .../DIGNITY PACK
+ERROR » Invalid character in folders/name of file: .../cyansummer - Copie.png
+```
+
+### 2. Tes Java
+
+Tutup Minecraft penuh, buka lagi, join.
+
+| hasil | artinya |
+|---|---|
+| persentase naik lalu selesai | ✅ SELESAI |
+| `Failed to download` | kirim log **client** (bukan server) |
+| pack masuk tapi tekstur furniture kotak-kotak | `/iazip` belum selesai |
+
+### 3. Tes Bedrock
 
 ```
 /iagive NamaKamu iadeco:simple_chair 1
 ```
 
-Ganti `NamaKamu`. Kalau bisa ditaruh dan teksturnya benar → selesai.
+---
+
+## Catatan: warning 80 karakter itu di sisi BEDROCK
+
+```
+[15:45:46] WARN The resource pack BedrockBundler.mcpack has a file ... 
+           (textures/bedrockbundler/items/arctic_knight_frigid_lance_darkice_arctic_knight.png, 82 characters)
+```
+
+Ini **bukan** furniture. Isinya:
+
+```
+arctic_knight_frigid_lance_darkice_arctic_knight.png   82
+doombringer_axe_doombringer_axe_hellfire_slash_1..7    82-83
+doombringer_axe_doombringer_axe_inferno_wheel_1..10    81-82
+doombringer_axe_doombringer_axe_flame_slash_1..7       80
+```
+
+Semua senjata RPG dari paket premium. Muncul **hanya** di pack Bedrock
+karena BedrockBundler menaruh semuanya dalam satu folder
+`textures/bedrockbundler/`. Bedrock lama (mobile low-end) bisa gagal
+memuat tekstur itu.
+
+**Tidak mempengaruhi furniture.** Furniture terpanjang 78 karakter.
+Kalau nanti ada senjata yang teksturnya hitam di Bedrock, itu sebabnya —
+bukan karena setup furniture.
 
 ---
 
-## Kalau langkah 4 masih tanpa `:25567`
+## Sisa yang tidak perlu dikhawatirkan
 
-Kirim ke saya **isi persis** blok ini dari `plugins/ItemsAdder/config.yml`:
-
-```yaml
-resource-pack:
-  hosting:
-    simple_self_host:
-      enabled: ...
-      server_address: ...
-```
-
-Dan 10 baris di atasnya. Sering kejadian config-nya jadi seperti ini:
-
-```yaml
-resource-pack:
-  hosting:
-    simple_self_host:
-      enabled: true
-    server_address: 'cp1.cipismp.my.id:25567'   # <-- indentasi salah
-```
-
-`server_address` harus **6 spasi** di dalam `simple_self_host`, bukan
-4 spasi sejajar `hosting`.
-
----
-
-## Yang tidak perlu dilakukan lagi
-
-| hal | status |
+| baris | kenapa aman |
 |---|---|
-| Edit blok `server:` top-level | ✅ sudah, warning hilang di 15:26 |
-| Hapus hosting ganda | ✅ sudah |
-| Ganti ForcePack | ❌ jangan, pack itu stabil |
-| Pindah ke `self-host` 8163 | ❌ batal, tak ada allocation |
-| Ganti `cyansummer.png` | ❌ file asli tidak tersentuh |
-| Rename furniture | ❌ 91 furniture bukan sumber warning |
-
----
-
-## Ringkasan satu baris
-
-**Deploy ZIP v3 → Restart → tunggu `Done` → `/iainfo` cek `:25567` →
-`/iazip` → join Java → `/iagive` untuk Bedrock.**
+| `Legacy Material Support ... this is a bug!` | warning internal Paper, semua server ItemsAdder kena |
+| `ViaVersion detected` | info, bukan error |
+| `DeluxeMenus Could not setup NMS hook` | plugin lain, tidak ada hubungan |
+| `O'DailyQuests categories_rewards missing` | plugin lain |
+| `SERVER IS RUNNING IN OFFLINE/INSECURE MODE` | memang settingmu (Floodgate butuh ini) |

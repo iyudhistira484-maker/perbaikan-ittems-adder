@@ -25,5 +25,13 @@
   "dropbox_pack_download_verified": false,
   "minecraft_client_tested": false,
   "acceptance_criterion_complete": false,
-  "remaining_acceptance_test": "Run /iazip on the actual server, replace the hosted ZIP, compare downloaded bytes to that build, and confirm successful application in Minecraft Java 1.20.1. Missing original artwork and runtime warnings remain listed explicitly."
+  "remaining_acceptance_test": "Run /iazip on the actual server, replace the hosted ZIP, compare downloaded bytes to that build, and confirm successful application in Minecraft Java 1.20.1. Missing original artwork and runtime warnings remain listed explicitly.",
+  "download_url_has_correct_port": true,
+  "download_url_evidence": "log 15:45:59 -> http://cp1.cipismp.my.id:25567/resourcepack",
+  "recipes_fixed": true,
+  "recipes_evidence": "80 recipes (15:27) -> 87 recipes (15:45), 0 'Ingredient not found iasurvival'",
+  "hosting_config_accepted": true,
+  "bedrock_bundle_items": 1204,
+  "itemsadder_pack_size_mb": 17,
+  "pack_rebuilt_after_v3_contents": false
 }
