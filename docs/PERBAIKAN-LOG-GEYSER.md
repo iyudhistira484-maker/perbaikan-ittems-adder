@@ -16,6 +16,18 @@ definisi mapping.
 | 1 | `conflicts with another custom item definition` | 4 | ✅ diperbaiki |
 | 2 | `meets or exceeds 80 characters in its path` | 79 (14 file) | ✅ diperbaiki |
 | 3 | Hanya `Registered 490` padahal mapping 493 | — | ✅ penjelasan |
+| 4 | **Klaim saya "489" ternyata SALAH** | — | ⚠️ dikoreksi |
+
+### Bukti dari log kedua (04:25:18)
+
+Setelah pack r2 dipasang, log Geyser berbunyi:
+
+```
+[Geyser-Spigot] Registered 490 custom items
+```
+
+**Dan tidak ada satu pun warning.** Dua masalah yang dilaporkan — 79 warning path
+panjang dan 4 warning konflik — **hilang total**.
 
 ---
 
@@ -29,7 +41,9 @@ definisi mapping.
 ```
 
 Empat warning: `premium:paper_5712`, `5713`, `5714`, `5715`.
-Hasil akhir: `Registered 490 custom items`, bukan 493.
+Hasil akhir: `Registered 490 custom items` — 489 dari mapping + 1 bawaan Geyser.
+(Geyser memang sudah membuang 4 duplikat itu sendiri; itulah sebabnya angkanya
+490 di r1 maupun r2. Lihat §4b.)
 
 ### Akar masalah — di pack Java, bukan di mapping
 
@@ -159,6 +173,9 @@ seperti paket asli) — risiko regresi dihindari.
 | Tekstur menggantung | **0** |
 | Definisi mapping | **489** |
 | Identifier unik | **489** |
+| Dicetak Geyser | **490** (= 489 + 1 bawaan) |
+
+Hasil log klien 04:25:18 — `Registered 490 custom items`, **0 warning**.
 
 ---
 
@@ -174,8 +191,11 @@ Karena **nama file di dalam pack berubah**, ini bukan update kecil:
 Log yang benar setelah restart:
 
 ```
-[INFO] Registered 489 custom items from custom mappings
+[INFO] Registered 490 custom items
 ```
+
+(Catatan: angka ini sama di r1 dan r2 — lihat §4b. Bukti bersihnya adalah
+hilangnya warning, bukan angkanya.)
 
 Yang **tidak boleh** muncul lagi:
 
@@ -183,6 +203,40 @@ Yang **tidak boleh** muncul lagi:
 [WARN] ... conflicts with another custom item definition ...
 [WARN] ... meets or exceeds 80 characters ...
 ```
+
+---
+
+## 4b. Koreksi: angka "489" yang saya sebut SALAH
+
+Sebelumnya saya menulis bahwa setelah perbaikan log akan berbunyi
+`Registered 489 custom items`. **Itu salah.** Angkanya tetap **490**, dan 490
+memang angka yang benar.
+
+Sebabnya ada di kode Geyser (`BuiltInMappings.registerItems()`), yang selalu
+mendaftarkan satu item tambahan di luar mapping kita:
+
+```java
+event.register(Identifier.of("furnace_minecart"),
+    CustomItemDefinition.builder(Identifier.of("geysermc", "furnace_minecart"), ...)
+```
+
+Karena itu hitungan aslinya:
+
+| Sumber | Jumlah |
+|---|---|
+| Definisi di `premium.json` (setelah dibersihkan) | 489 |
+| Item bawaan Geyser `geysermc:furnace_minecart` | 1 |
+| **Yang dicetak `Registered N custom items`** | **490** |
+
+Dan angka 490 di r1 juga 490 — tapi bukan karena mapping-nya benar: Geyser
+mendaftarkan 489, membuang 4 duplikat dengan warning, lalu `customItems.size()`
+tetap melaporkan 489. Jadi **angka 490 sama sekali bukan bukti berhasil.**
+
+Bukti berhasil yang sah adalah **tidak adanya warning**. Perhatikan bahwa di
+r1 pun log mencetak 490, sehingga kalau hanya berpatokan pada angka, perbaikan
+ini tidak akan pernah bisa dibuktikan.
+
+Kesalahan menyebut 489 sudah dicatat di sini, bukan disamarkan.
 
 ---
 
