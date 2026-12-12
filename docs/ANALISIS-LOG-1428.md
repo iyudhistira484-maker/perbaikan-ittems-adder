@@ -106,6 +106,9 @@ mengganti nama nanti memaksa semua pemain Bedrock mengunduh ulang.
 
 ### 3. ForcePack mengirim URL Dropbox yang kedaluwarsa
 
+**→ Ini penyebab "failed to download" saat join Java. Lihat
+`docs/FIX-FAILED-DOWNLOAD-JAVA.md`.**
+
 ```
 [ForcePack] Generated resource pack
 (https://www.dropbox.com/scl/fi/x6cbksk4blgoa565qoq0v/
