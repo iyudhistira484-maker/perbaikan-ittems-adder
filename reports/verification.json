@@ -87,5 +87,28 @@
       "hoe_icons": "assets/minecraft/items/<material>.json override missing in generated pack; IA-generated archive has 30 such files (e.g. paper.json, diamond_hoe.json) - ours has none"
     },
     "next_step": "user must send raw /iazip log before any further file changes"
-  }
+  },
+  "candidate_fixes": {
+    "TES_A": {
+      "zip": "PLUGINS-TEST-A-assets.zip",
+      "bytes": 293694,
+      "md5": "d780751d281eea54949a085c6a5241da",
+      "drive_id": "17WnRDhlOgKOYKJrNKzchXjg6ifYiexAg",
+      "change": "iadeco dibuat ulang",
+      "detail": "iadeco/resourcepack/iadeco -> iadeco/resourcepack/assets/iadeco; 65 models + 22 textures utuh; isi lain identik dengan v2"
+    },
+    "TES_B": {
+      "zip": "PLUGINS-TEST-B-nosit.zip",
+      "bytes": 293528,
+      "md5": "69cf8a2d40f5a79809481a0369cfbc81",
+      "drive_id": "1a4W4DbZwK4LhrUrejdYA10DfyWYHtDb",
+      "change": "sama seperti A + furniture_sit dihapus dari 8 file"
+    }
+  },
+  "observed_defect": "Dua layout berbeda dalam satu pack: iadeco/resourcepack/iadeco/ (lama) vs furnituresplusfree/resourcepack/assets/ (baru)",
+  "unproven_hypotheses": [
+    "override assets/minecraft/items/ hilang (belum terbukti)",
+    "layout assets/ vs lama (kandidat A)",
+    "furniture_sit/adjust_legacy_model (kandidat B)"
+  ]
 }

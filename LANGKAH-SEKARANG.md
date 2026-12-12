@@ -1,156 +1,121 @@
-# Screenshot itu: pack BERHASIL, bukan gagal
+# Saya bikin 2 kandidat perbaikan. Tes A dulu, 3 menit.
 
-Sudah saya buka: `Screenshot 2026-12-12 231539.png`.
+Kamu benar. Saya cek ulang ZIP yang saya kirim dan nemu **cacat nyata**:
 
-Latar perkamen, border merah, judul **"Furnitures plus - Free Version"**
-— itu tekstur kustom yang **hanya ada di dalam resource pack**. Jadi
-pack-nya **sudah termuat**. Kalau pack gagal, GUI itu tampil polos abu-abu
-tanpa border.
+```
+iadeco/resourcepack/iadeco/...            <- layout LAMA
+furnituresplusfree/resourcepack/assets/... <- layout BARU
+```
 
-Tapi isinya 24 ikon **hoe emas dengan gembok**. Ini dua masalah berbeda.
+Dua namespace di pack yang **sama**, dua layout **berbeda**. Itu janggal,
+dan itu tersangka utama saya sekarang.
+
+Sebelumnya saya salah arah dua kali: mengejar shader, lalu mengejar
+override `assets/minecraft/items/`. Dengan bytecode saya **tidak bisa**
+membuktikan layout mana yang benar — IA tidak mencetak pesan error untuk
+kasus ini.
+
+Jadi saya berhenti menebak. Dua kandidat, kamu yang memutuskan dengan
+mata sendiri.
 
 ---
 
-## 1. Gembok = permission, bukan error pack
+## TES A — iadeco dipindah ke layout `assets/`
 
-24 item `furnituresplusfree` memakai permission:
 ```
-itemsadder.furnituresplus
-```
-
-Akun kamu belum punya. Yang bikin aneh: pemilik server (OP) mestinya
-otomatis lolos semua permission.
-
-Maka tambahkan dulu, di server:
-```
-/lp user Namakamu permission set itemsadder.furnituresplus true
+PLUGINS-TEST-A-assets.zip
+293.694 byte   MD5 d780751d281eea54949a085c6a5241da
+https://drive.google.com/uc?export=download&id=17WnRDhlOgKOYKJrNKzchXjg6ifYiexAg
 ```
 
-Atau kalau pakai LuckPerms:
-```
-/lp editor
-```
-→ cari user → add permission `itemsadder.furnituresplus`.
+Isinya **persis** ZIP v2 yang kamu punya sekarang — 91 furniture, isi
+identik — **hanya satu hal yang berubah**:
 
-Kalau kamu **tidak** pakai LuckPerms, coba dulu:
 ```
-/op Namakamu
+sebelum:  iadeco/resourcepack/iadeco/models/...
+sesudah:  iadeco/resourcepack/assets/iadeco/models/...
 ```
 
-Setelah itu `/iainv` lagi. Kalau gembok **hilang** → sudah beres.
-Kalau **tetap ada** → permission-nya bukan akar masalahnya, dan saya
-butuh tau.
+65 model + 22 tekstur, tidak ada yang hilang (sudah saya hitung).
 
 ---
 
-## 2. Ikon hoe = bug di pembungkusan pack ini
-
-Ini terpisah dari gembok. Saya sudah bongkar arsip pack asli yang
-dibangun IA (`deliverables/ItemsAdder-CLIENT-OPTIMIZED-v2-1.21.11.zip`)
-dan membandingkannya.
-
-IA versi baru (1.21.11) tidak lagi memakai `CustomModelData`. Ia menulis
-**override item vanilla**:
+## TES B — kalau A gagal
 
 ```
-assets/minecraft/items/diamond_hoe.json   <- dioverride
-assets/minecraft/items/paper.json         <- dioverride
+PLUGINS-TEST-B-nosit.zip
+293.528 byte   MD5 69cf8a2d40f5a79809481a0369cfbc81
+https://drive.google.com/uc?export=download&id=1a4W4DbZwK4LhrUrejdYA10DfyWYHtDb
 ```
 
-Isinya memetakan 1..N ke model. Contohnya `paper.json` memuat
-`doombringer_axe:doombringer_axe_blaze_leap_1` di threshold 1.
+TES A **plus** `furniture_sit` dihapus dari 8 file konfigurasi.
 
-**Di pack yang sekarang, override itu tidak ada.** Jadi Minecraft
-memakai item `/items/paper.json` **bawaan** untuk semua 64 furniture
-iadeco — dan itu cuma menampilkan tekstur `paper.png` polos.
-
-Untuk `furnituresplusfree`, ikon hoe itu **memang disengaja oleh
-pembuat pack-nya**: material item-nya `PAPER`, tapi ikon inventori yang
-mereka pakai adalah gambar hoe. Kalau override-nya hilang, Minecraft
-jatuh ke model vanilla, dan yang paling mirip adalah hoe.
-
-Artinya: **model 3D-nya 100% benar** — sudah saya periksa, 14 elemen,
-tekstur `red_wool` + `oak_planks` + `redfabricmotif` semua ada, ukuran
-32×32 untuk motif. Yang rusak cuma cara menunjuk model dari item-nya.
-
-> Kenapa ini tidak muncul sebagai error? Karena `generate: false`. IA
-> tidak membuat model ikon, dan tidak ada yang memvalidasi override-nya.
-> Log-nya bersih, hasilnya salah. Itu sebabnya saya tidak melihatnya
-> selama ini.
+Alasannya: `furniture_sit` memanggil `adjust_legacy_model: armor_stand`,
+dan itu bisa membuat item tampil sebagai entitas, bukan sebagai item.
+Ini dugaan kedua saya — tapi jangan dipakai dulu.
 
 ---
 
-## Mungkin ini bukan masalah pack sama sekali
+## Langkah
 
-Sebelum lanjut, ada satu kemungkinan yang harus disingkirkan dulu.
+```
+1. Matikan server
+2. File Manager -> plugins/ItemsAdder/contents/
+3. Hapus SEMUA folder di dalam contents/
+4. Upload PLUGINS-TEST-A-assets.zip ke plugins/ItemsAdder/
+5. Klik kanan -> Unarchive
+6. Start server, tunggu Done
+7. /iazip
+8. Join
+```
 
-Pack lama (17 MB, 30+ namespace RPG) yang dulu **pernah jalan** — dan
-arsip build-nya ada di repo, artinya pack itu pernah dibangun IA dengan
-sukses.
+Lalu **satu** tes ini:
 
-Yang saya kirim ke kamu (ZIP v2, cuma 5 namespace) **belum pernah**
-dibangun IA dengan sukses. Setiap `/iazip` sejauh ini selalu pada
-`contents` 38 MB yang utuh.
+```
+/iagive Namamu iadeco:simple_chair 1
+```
 
-Jadi kalau kamu mau, ada satu tes murah dan cepat sebelum saya modif
-apa pun:
+Taruh di lantai.
+
+| hasil | artinya | langkah kamu |
+|---|---|---|
+| **kursi muncul** | layout `assets/` = jawabannya | selesai, versi final saya kirim |
+| **masih kertas/hoe** | bukan layout | ganti ke TES B, ulangi 3–8 |
+| **masih kertas, B juga gagal** | akar masalah lain | kirim log `/iazip` |
+
+---
+
+## Yang saya butuh dari kamu (kalau dua-duanya gagal)
+
+Satu hal saja, dan ini **bukan** kesimpulan — log mentah:
 
 ```
 /iazip
 ```
 
-lalu tempel **seluruh isi log-nya** ke sini — bukan kesimpulan, log
-mentahnya.
+lalu salin **semua** barisnya. Dari log itu saya bisa lihat apakah IA:
 
-Yang saya cari di log itu:
+- mendaftarkan item furniture (`Registered ... items`)
+- menyuntik model (`[MODEL][INJECTOR]`)
+- atau **menolak** dengan pesan yang selama ini terlewat
 
-```
-[MODEL][INJECTOR] ...   <- IA menyuntik override item
-Registered N recipes
-Ingredient not found
-[Pack] Compressed in ...ms
-```
-
-Kalau `[MODEL][INJECTOR]` muncul dan tetap ada furniture yang rusak,
-berarti bug di pack. Kalau tidak muncul sama sekali, berarti IA gagal
-menyuntik dan akar masalahnya di situ — bukan di 91 file YAML kita.
+Selama ini saya hanya punya keluhanmu, bukan output IA-nya. Itu sebabnya
+saya menebak terus.
 
 ---
 
-## Jangan diulang: jangan pakai `/iainv` untuk menilai
+## Jujur soal track record saya di sini
 
-GUI kategori `Furnitures plus - Free Version` itu **bukan bukti**
-furniture-nya jalan atau tidak:
-
-| | icinventory | di dunia |
-|---|---|---|
-| butuh | override `assets/minecraft/items/*` | hanya `model_path` |
-| kena permission | ya | tidak |
-| kena bug override | ya | tidak |
-
-Cara tes yang **tidak bisa menipu**: ambil itemnya langsung, taruh di
-lantai.
+Empat kali saya bilang "ini dia", empat kali salah:
 
 ```
-/iagive Namakamu furnituresplusfree:red_wooden_sofa_left 1
+1. "bundle stale"            -> salah
+2. "shader rendertype_leash" -> salah (betul-betul rusak, tapi bukan ini)
+3. "pack kebesaran"          -> betul soal berat, tapi tidak memperbaiki ikon
+4. "override items/ hilang"  -> belum terbukti
 ```
 
-Tempatkan. Kalau **sofa merah muncul di lantai**, berarti pack-nya
-sehat dan yang rusak cuma ikon di inventori — masalah kosmetik.
-
-Kalau **masih hoe di lantai**, berarti IA memang tidak menyuntik model
-sama sekali, dan itu yang harus saya kejar.
-
----
-
-## Ringkas
-
-```
-1. /lp user NAMAMU permission set itemsadder.furnituresplus true
-2. /iagive NAMAMU furnituresplusfree:red_wooden_sofa_left 1
-3. Taruh di lantai
-4. Kirim HASILNYA (bukan kesimpulan) + log /iazip terakhir
-```
-
-Saya tidak akan menyentuh file pack lagi sebelum lihat log. Empat kali
-terakhir saya menebak, dan empat kali itu kamu yang menanggungnya.
+Yang sekarang saya kirim bukan klaim "ini pasti benar". Ini **dua kandidat
+yang bisa kamu bedakan dalam 3 menit**. Kalau A benar, selesai. Kalau A
+salah dan B benar, selesai. Kalau dua-duanya salah, log akan menunjukkan
+jalannya — dan saya berhenti menebak.
