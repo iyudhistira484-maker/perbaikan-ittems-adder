@@ -38,10 +38,36 @@ HANDHELD_BASES = {
 EQUIPMENT_BASES = {"player_head"}
 
 
+MAX_PATH = 79   # Geyser memperingatkan pada >= 80 karakter, dan Android/iOS lama
+                # gagal mengekstrak resource pack dengan path sepanjang itu.
+
+
 def slugify(s: str) -> str:
     s = s.replace("minecraft:", "").replace(":", "/")
     s = re.sub(r"[^a-zA-Z0-9/_.-]+", "_", s)
     return s.strip("_").lower()
+
+
+def short_stem(rel: str, namespace: str, digest: str) -> str:
+    """Nama file pendek & unik untuk satu ikon.
+
+    Versi lama memakai slug path penuh (`slugify(rel)` dengan '/' -> '_' dan
+    '.' -> '_'), sehingga menghasilkan nama seperti
+        item_toolskins_celestial_crossbow_crossbow_pulling_0_png
+    yang, setelah digabung `textures/items/premium/` + `.png`, menjadi 83
+    karakter. Geyser lalu memperingatkan "meets or exceeds 80 characters"
+    untuk 14 file, dan sebagian klien Bedrock (Android/iOS lama) gagal
+    mengekstrak resource pack seperti itu.
+
+    Sekarang: ekstensi dibuang dulu (sumber sufiks `_png` ganda), slug dipotong
+    agar seluruh path <= MAX_PATH, lalu 4 karakter hash ditambahkan supaya
+    tetap unik antar toolskin.
+    """
+    prefix = f"textures/items/{namespace}/"
+    budget = MAX_PATH - len(prefix) - len(".png") - len(digest) - 1   # -1 untuk '_'
+    stem = rel[:-4] if rel.lower().endswith(".png") else rel
+    stem = slugify(stem).replace("/", "_").replace(".", "_").strip("_") or "icon"
+    return f"{stem[:budget]}_{digest}"
 
 
 def find_root(base: Path) -> Path:
@@ -147,7 +173,8 @@ def main():
         mappings = {}
         texture_data = {}
         used_hash = {}       # sha256 -> icon shorthand  (dedupe)
-        stats = {"threshold": 0, "icon": 0, "dilewati": [], "item": {}}
+        stats = {"threshold": 0, "icon": 0, "dilewati": [], "item": {},
+                 "konflik": []}
 
         for f in sorted(items_dir.glob("*.json")):
             base_item = f.stem
@@ -165,6 +192,8 @@ def main():
                 continue
 
             defs = []
+            seen_thr = {}        # threshold -> (model, icon). Sumber bisa punya
+                                 # threshold ganda; lihat catatan di bawah.
             for e in entries:
                 thr = e.get("threshold")
                 mref = model_ref_from_definition(e.get("model"))
@@ -190,8 +219,8 @@ def main():
                 if h in used_hash:
                     icon = used_hash[h]
                 else:
-                    # pakai path penuh agar tidak bertabrakan antar toolskin
-                    stem = slugify(rel).replace("/", "_").replace(".", "_")
+                    # nama pendek + hash, supaya path tetap < 80 karakter
+                    stem = short_stem(rel, a.namespace, h[:4])
                     icon = f"{a.namespace}.{stem}"
                     dst = rp / "textures" / "items" / a.namespace / f"{stem}.png"
                     dst.parent.mkdir(parents=True, exist_ok=True)
@@ -208,6 +237,24 @@ def main():
                     stats["icon"] += 1
 
                 bid = f"{a.namespace}:{slugify(base_item).replace('/', '_')}_{int(thr)}"
+
+                # Threshold ganda untuk base item yang sama adalah BUG di pack sumber.
+                # Contoh nyata di PremiumSetup 1.21.4: assets/minecraft/items/paper.json
+                # mendefinisikan 5712..5715 dua kali (item/icons/jobs/* lalu
+                # item/icons/deliveries/*), jadi ikon deliveries menimpa ikon jobs.
+                # Geyser hanya memakai definisi pertama dan membuang sisanya dengan
+                # warning "conflicts with another custom item definition".
+                # Di sini entri pertama dipertahankan (sesuai perilaku Java: entri
+                # pertama yang menang), sisanya dicatat sebagai konflik.
+                if thr in seen_thr:
+                    prev_model, _prev_icon = seen_thr[thr]
+                    stats["konflik"].append(
+                        f"{base_item}:{int(thr)} -> {mref} "
+                        f"(dibuang, sudah dipakai {prev_model})"
+                    )
+                    continue
+                seen_thr[thr] = (mref, icon)
+
                 opts = {"icon": icon}
                 if base_item in HANDHELD_BASES:
                     opts["display_handheld"] = True
@@ -272,6 +319,8 @@ def main():
             "base_item": stats["item"],
             "dilewati": stats["dilewati"][:15],
             "dilewati_total": len(stats["dilewati"]),
+            "konflik_threshold": stats["konflik"][:15],
+            "konflik_threshold_total": len(stats["konflik"]),
         }, indent=2, ensure_ascii=False))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

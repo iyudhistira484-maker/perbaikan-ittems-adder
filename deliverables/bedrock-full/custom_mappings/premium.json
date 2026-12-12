@@ -2699,38 +2699,6 @@
       },
       {
         "type": "legacy",
-        "custom_model_data": 5712.0,
-        "bedrock_identifier": "premium:paper_5712",
-        "bedrock_options": {
-          "icon": "premium.item_jobs_chest_png"
-        }
-      },
-      {
-        "type": "legacy",
-        "custom_model_data": 5713.0,
-        "bedrock_identifier": "premium:paper_5713",
-        "bedrock_options": {
-          "icon": "premium.item_jobs_chestopen_png"
-        }
-      },
-      {
-        "type": "legacy",
-        "custom_model_data": 5714.0,
-        "bedrock_identifier": "premium:paper_5714",
-        "bedrock_options": {
-          "icon": "premium.item_jobs_chestfull_png"
-        }
-      },
-      {
-        "type": "legacy",
-        "custom_model_data": 5715.0,
-        "bedrock_identifier": "premium:paper_5715",
-        "bedrock_options": {
-          "icon": "premium.item_jobs_chestlocked_png"
-        }
-      },
-      {
-        "type": "legacy",
         "custom_model_data": 5831.0,
         "bedrock_identifier": "premium:paper_5831",
         "bedrock_options": {

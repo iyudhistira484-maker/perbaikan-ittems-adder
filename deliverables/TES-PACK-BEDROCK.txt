@@ -5,18 +5,28 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI.mcpack       3,58 MB  ← PAKAI INI
-      deliverables/bedrock-full/
+  [A] PremiumSetup-Bedrock-GUI-r2.mcpack    3,58 MB  ← PAKAI INI
+      deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r2.mcpack)
 
-  [B] custom_mappings/premium.json          125 KB   ← WAJIB, jangan lupa
-      deliverables/bedrock-full/custom_mappings/
+  [B] premium.json                          124 KB   ← WAJIB, jangan lupa
+      deliverables/bedrock-full/custom_mappings/premium.json
+      (nama HARUS premium.json, jangan diubah)
 
   JANGAN pakai yang 26.70.mcpack — itu versi lama (tanpa panel GUI).
+  JANGAN pakai dump r1 (id Drive 1GXOvChpq4oKh5SCwB-L-5jtAbp0UpZg) —
+  sudah dipindah ke trash, ada 14 path >80 char + 4 id duplikat.
 
 
 ════════════════════════════════════════════════════════════════
+  Versi pack yang dipakai: r2  (path <= 79 char, 0 id duplikat)
+
   LANGKAH 1 — PASANG DI SERVER (Geyser)
 ════════════════════════════════════════════════════════════════
+
+  ⚠ KALAU SEBELUMNYA SUDAH PASANG r1: hapus dulu pack lama di
+     Settings > Storage > Resource Packs di Minecraft, karena nama
+     file di dalam pack berubah. Kalau tidak, pack lama bisa nyangkut.
 
   [A] → plugins/Geyser-Spigot/packs/PremiumSetup-Bedrock-GUI.mcpack
   [B] → plugins/Geyser-Spigot/custom_mappings/premium.json
@@ -26,7 +36,18 @@ FILE YANG DIPAKAI
   ⚠ Mapping hanya dibaca saat startup. Reload tidak akan bekerja.
 
   Cek log, harus ada baris:
-      Registered 493 custom item
+      Registered 489 custom item
+
+  ⚠ Angka yang benar sekarang 489, bukan 493.
+     Sebelumnya mapping berisi 493 definisi tapi 4 di antaranya
+     duplikat (premium:paper_5712..5715), jadi Geyser cuma
+     mendaftar 490 dan mengeluarkan 4 warning konflik.
+     Duplikat itu sudah dibuang di versi r2.
+
+     Catatan jujur: 489 adalah JUMLAH DEFINISI YANG SAH, bukan
+     493. Kalau di log masih 490/493, berarti file di server
+     belum terganti. Kalau tulisannya 489 + masih ada
+     "conflicts", kirim log-nya lagi.
 
 
 ════════════════════════════════════════════════════════════════
@@ -35,10 +56,12 @@ FILE YANG DIPAKAI
 
   Cari di log Geyser:
 
-  [ ] "Registered 493 custom item"        → mapping aktif
+  [ ] "Registered 489 custom item"        → mapping aktif
   [ ] "Started Geyser"                     → Geyser nyala
   [ ] Tidak ada kata "ERROR" / "Exception"
   [ ] Tidak ada "Failed to" / "Invalid"
+  [ ] Tidak ada "conflicts with another custom item definition"
+  [ ] Tidak ada "meets or exceeds 80 characters"
 
   Kalau ada error soal packs atau mappings, STOP dan kirim log-nya.
 
@@ -134,7 +157,7 @@ FILE YANG DIPAKAI
   2. IKON ITEM TIDAK MUNCUL (tapi glyph OK)
      → custom_mappings/premium.json belum ada atau salah tempat
      → Geyser belum RESTART
-     → cek log: ada "Registered 493 custom item"?
+     → cek log: ada "Registered 489 custom item"?
 
   3. PANEL MENU TIDAK MUNCUL
      → Pastikan kamu LEWAT GEYSER (bukan singleplayer lokal).
