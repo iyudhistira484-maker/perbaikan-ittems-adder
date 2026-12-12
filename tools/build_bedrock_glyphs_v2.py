@@ -89,7 +89,7 @@ def load_java_glyphs(zip_path: Path):
     return per_page
 
 
-def place(glyphs, cell: int) -> Image.Image:
+def place(glyphs, cell: int, lift: float = 0.0) -> Image.Image:
     page = Image.new("RGBA", (cell * 16, cell * 16), (0, 0, 0, 0))
     baseline = cell - round(cell * 3 / 32)
 
@@ -141,6 +141,14 @@ def place(glyphs, cell: int) -> Image.Image:
         asc_scaled = g["ascent"] * (th / max(1, g["height"]))
         y = round(baseline - asc_scaled)
 
+        # Glyph bersumber PERSEGI (ikon/emoji) biasanya punya ruang kosong di
+        # dasar sel, sehingga visual center-nya terasa turun walau dasarnya
+        # sudah di baseline. Geser naik sesuai --lift.
+        # Glyph LEBAR (badge rank/banner) TIDAK digeser: mereka sudah
+        # sejajar dan menggeser akan membuatnya menonjol ke atas.
+        if sh > 0 and sw / sh <= 1.5 and lift:
+            y -= round(lift * cell)
+
         idx = g["cp"] & 0xFF
         sx = (idx & 0x0F) * cell
         sy = (idx >> 4) * cell
@@ -156,10 +164,14 @@ def main() -> int:
     ap.add_argument("--java", required=True, type=Path)
     ap.add_argument("--base", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--lift", type=float, default=0.0,
+                    help="geser glyph persegi (ikon/emoji) NAIK sebesar ini x cell. "
+                         "0 = duduk di baseline. 0.125 = naik 1/8 sel.")
     a = ap.parse_args()
 
     per_page = load_java_glyphs(a.java)
-    pages = {f"font/glyph_{pg:02X}.png": place(v, CELL) for pg, v in per_page.items()}
+    pages = {f"font/glyph_{pg:02X}.png": place(v, CELL, a.lift)
+             for pg, v in per_page.items()}
 
     base = zipfile.ZipFile(a.base)
     with zipfile.ZipFile(a.out, "w", zipfile.ZIP_DEFLATED) as zo:
