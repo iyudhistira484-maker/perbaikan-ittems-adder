@@ -1,5 +1,18 @@
 # Apa yang Hilang di Bedrock — dan Bisa Diperbaiki atau Tidak
 
+> ⚠️ **DOKUMEN INI SALAH — dikoreksi 2026-12-12.**
+>
+> Klaim di bawah bahwa Geyser *melewati* armor stand `Marker:1b` dan bahwa
+> "pack tidak bisa menolong" **terbantah oleh source Geyser sendiri**.
+> `ArmorStandEntity.setArmorStandFlags()` hanya memakai `isMarker` untuk
+> bounding box — entitas tetap dikirim — dan Geyser secara eksplisit
+> mengirim `ANGRY`/`ADMIRING`/`BABY` **supaya resource pack bisa mengontrol
+> tampilan armor stand**.
+>
+> Baca yang benar: **`docs/SOLUSI-FURNITURE-BEDROCK.md`**
+
+
+
 Dijawab 2026-12-12, sebelum pack dipasang.
 Semua angka diverifikasi ulang terhadap pack dan 317 config DeluxeMenus.
 
