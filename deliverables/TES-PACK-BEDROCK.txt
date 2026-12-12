@@ -5,6 +5,10 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
+  ✅ r8 SUDAH TERVERIFIKASI DI KLIEN (2026-12-12):
+     ikon sidebar duduk tepat di baseline (sebelumnya menembus 6 px).
+
+─────────────────────────────────────────────────────────────────
   [A] PremiumSetup-Bedrock-GUI-r8-posisi-benar.mcpack
                                                   2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
