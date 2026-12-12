@@ -10,12 +10,13 @@ FILE YANG DIPAKAI
      r9: badge rank seragam 14px, sejajar (belum diuji).
 
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r12-ikon-naik-12px.mcpack
+  [A] PremiumSetup-Bedrock-GUI-r13-semua-naik-11px.mcpack
                                                   2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r12-ikon-naik-12px.mcpack)
-      r12 = SEMUA ikon & emoji digeser naik 12px (0.375 sel), 3x dari r11.
-           Badge rank tidak disentuh (tetap sejajar). Ukuran sama.
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r13-semua-naik-11px.mcpack)
+      r13 = SEMUA glyph (ikon, emoji, badge rank/prefix) naik 11px.
+           Badge rank sekarang ikut naik dan sejajar persis dengan ikon.
+           Panel/banner setinggi sel tidak digeser. Ukuran sama.
       r10 = `height` Java = tinggi render px (bukan pengali), badge 7px.
       r7 = ukuran sama r5 (512px) + NEAREST, tapi glyph masih turun.
       r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
@@ -31,7 +32,7 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r12  (path <= 79 char, 0 id duplikat,
+  Versi pack yang dipakai: r13  (path <= 79 char, 0 id duplikat,
                                 ikon item 16px, glyph 512px NEAREST,
                                 baseline glyph = benar)
 

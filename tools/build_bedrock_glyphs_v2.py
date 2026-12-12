@@ -89,7 +89,7 @@ def load_java_glyphs(zip_path: Path):
     return per_page
 
 
-def place(glyphs, cell: int, lift: float = 0.0) -> Image.Image:
+def place(glyphs, cell: int, lift: float = 0.0, lift_all: bool = False) -> Image.Image:
     page = Image.new("RGBA", (cell * 16, cell * 16), (0, 0, 0, 0))
     baseline = cell - round(cell * 3 / 32)
 
@@ -141,12 +141,22 @@ def place(glyphs, cell: int, lift: float = 0.0) -> Image.Image:
         asc_scaled = g["ascent"] * (th / max(1, g["height"]))
         y = round(baseline - asc_scaled)
 
-        # Glyph bersumber PERSEGI (ikon/emoji) biasanya punya ruang kosong di
-        # dasar sel, sehingga visual center-nya terasa turun walau dasarnya
-        # sudah di baseline. Geser naik sesuai --lift.
-        # Glyph LEBAR (badge rank/banner) TIDAK digeser: mereka sudah
-        # sejajar dan menggeser akan membuatnya menonjol ke atas.
-        if sh > 0 and sw / sh <= 1.5 and lift:
+        # Semua glyph punya ruang kosong di dasar sel, sehingga visual
+        # center-nya terasa turun walau dasarnya sudah di baseline.
+        #
+        # r11/r12: lift dibatasi ke glyph persegi (sw/sh <= 1.5). Hasilnya
+        # badge rank tetap menempel baseline sementara ikon/emoji melayang
+        # di atasnya -> user melihat baris rank & baris ikon tidak sejajar.
+        #
+        # r13: lift berlaku ke SEMUA glyph (ikon, emoji, badge rank, prefix).
+        # `--lift-all` memaksa lift untuk glyph lebar juga.
+        #
+        # Keamanan: glyph yang lebih tinggi dari sel (panel/banner, th >= 17)
+        # TIDAK digeser. Glyph setinggi sel sudah menempati sel penuh, jadi
+        # menggeser hanya memindahkannya keluar sel dan akan dijepit balik
+        # (lihat clamp di bawah) — tidak ada efek, jadi dilewati.
+        kena_lift = bool(lift) and th < cell and (lift_all or sw / sh <= 1.5)
+        if kena_lift:
             y -= round(lift * cell)
 
         idx = g["cp"] & 0xFF
@@ -165,12 +175,15 @@ def main() -> int:
     ap.add_argument("--base", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--lift", type=float, default=0.0,
-                    help="geser glyph persegi (ikon/emoji) NAIK sebesar ini x cell. "
-                         "0 = duduk di baseline. 0.125 = naik 1/8 sel.")
+                    help="geser glyph NAIK sebesar ini x cell. 0 = duduk di baseline. "
+                         "0.125 = naik 1/8 sel.")
+    ap.add_argument("--lift-all", action="store_true",
+                    help="kenakan lift ke SEMUA glyph, termasuk badge rank/prefix "
+                         "lebar. Tanpa ini hanya glyph persegi (ikon/emoji) yang naik.")
     a = ap.parse_args()
 
     per_page = load_java_glyphs(a.java)
-    pages = {f"font/glyph_{pg:02X}.png": place(v, CELL, a.lift)
+    pages = {f"font/glyph_{pg:02X}.png": place(v, CELL, a.lift, a.lift_all)
              for pg, v in per_page.items()}
 
     base = zipfile.ZipFile(a.base)
