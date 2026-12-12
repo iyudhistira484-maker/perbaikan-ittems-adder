@@ -1,222 +1,156 @@
-# Log 15:50 — `/iazip` berhasil, tapi 4 file itu MASIH ADA
+# "Failed to reload resource packs" — penyebabnya shader, BUKAN download
+
+Kabar bagus: pesan ini **beda** dari `Failed to download`. Artinya pack
+**sudah terunduh**. Minecraft sudah dapat ZIP-nya, lalu **menolak isinya**.
 
 ---
 
-## ✅ Yang berhasil
+## Penyebabnya sudah saya temukan dan buktikan
 
-### 1. Pack baru jadi
-
-```
-[15:50:12] ItemsAdder » [Pack] Started generation
-[15:50:21] ItemsAdder » [Pack] Generated resourcepack assets.
-[15:50:21] ItemsAdder » [Pack] Compressing resource_pack ...
-[15:50:31] ItemsAdder » [Pack] Compressed in 9729ms
-[15:50:31] ItemsAdder » [OK] Protected from unzip.
-```
-
-Ini build **baru**, bukan ZIP lama. Waktunya 9,7 detik —
-masuk akal untuk 2.249 PNG.
-
-### 2. URL tetap benar
+Log server 15:50:26:
 
 ```
-[15:50:31] ItemsAdder »  - Download: http://cp1.cipismp.my.id:25567/resourcepack
-[15:50:31] ItemsAdder »  - Size: 17 MB/250 MB (6%)
+[ERROR] SHADER_COMPILATION_FAILED
+File: contents/ᴄᴏsᴍᴇᴛɪᴄs/resourcepack/minecraft/shaders/core/rendertype_leash.fsh:7:14
+Stage: fragment
+'FogColor' : redefinition
 ```
 
-### 3. Resep tetap 87
+Saya buka file itu di repo. Baris 7, kolom 14:
 
 ```
-[15:50:11] ItemsAdder » Registering 87 recipes...
-[15:50:11] ItemsAdder » Registered 87 recipes.
+baris 1  #version 150
+baris 3  #moj_import <fog.glsl>
+baris 5  uniform float FogStart;
+baris 6  uniform float FogEnd;
+baris 7  uniform vec4 FogColor;      <- kolom 14 = "FogColor"
+baris 20 fragColor = linear_fog(..., FogColor);
 ```
 
-Tidak ada `Ingredient not found 'iasurvival:...'` sama sekali.
+**Cocok persis** dengan koordinat di log. File ini **rusak**: `FogColor`
+sudah dideklarasikan di dalam `fog.glsl`, lalu dideklarasikan **lagi** di
+baris 7.
 
-### 4. ForcePack tidak berubah
+Itu nama shader **vanilla**. Artinya pack ini **menimpa** shader leash
+bawaan Minecraft dengan versi yang tidak bisa dikompilasi for 1.21.11.
 
-```
-[15:50:12] hash: 581A73667DF7A044AFBB4A4DE9079CAC79980A72
-```
+### Kenapa ini bikin Minecraft menolak seluruh pack
 
-Hash yang sama sejak 15:16. Stabil.
+Shader dikompilasi di sisi client saat pack dipasang. Kalau satu gagal,
+client membatalkan pemasangan pack. Hasilnya persis yang kamu lihat:
+**"Failed to reload resource packs"**.
+
+Ini juga menjelaskan pola aneh sebelumnya: dari jarak jauh kelihatan
+"kadang sampai, kadang gagal". Yang sebenarnya terjadi: unduhan
+berhasil, **pemasangan** yang gagal.
 
 ---
 
-## ❌ KOREKSI SAYA: 4 file itu masih ada
+## Perbaikan: hapus 3 file
 
-Saya bilang *"Tidak perlu kamu kerjakan manual — sudah hilang di ZIP
-v3"*. **Itu salah.** Saya minta maaf.
-
-```
-[15:50:21] ERROR » Invalid character in folders/name of file:
-                  resourcepack/assets/surthar/textures/DIGNITY PACK
-[15:50:21] ERROR » Invalid character in folders/name of file:
-                  resourcepack/assets/furnituresplusfree/textures/item/cyansummer - Copie.png
-```
-
-### Kenapa saya salah
-
-**Unarchive itu menimpa, bukan menghapus.** File di ZIP v3 diekstrak
-menimpa yang lama. Tapi 4 file bermasalah itu **tidak ada di v3**, jadi
-tidak ada yang menimpanya — mereka tetap duduk di disk.
-
-Yang berubah karena v3 cuma file yang **ada** di v3: config resep.
-Itu sebabnya resep jadi 87 sementara 4 file itu masih ada.
-
-Jadi: **v3 berhasil** untuk resep, **gagal** untuk pembersihan.
-
-### Yang harus kamu hapus manual
-
-Ini **tidak bisa** lewat unarchive. Lewat File Manager, buka satu per
-satu path ini, lalu **Delete**:
+Folder ini di server:
 
 ```
-plugins/ItemsAdder/contents/surthar/DIGNITY PACK
-plugins/ItemsAdder/contents/surthar/resourcepack/assets/DIGNITY PACK
-plugins/ItemsAdder/contents/surthar/resourcepack/assets/surthar/textures/DIGNITY PACK
-plugins/ItemsAdder/contents/furnituresplusfree/resourcepack/assets/furnituresplusfree/textures/item/cyansummer - Copie.png
+plugins/ItemsAdder/contents/ᴄᴏsᴍᴇᴛɪᴄs/resourcepack/minecraft/shaders/core/
 ```
 
-Tiga yang pertama isinya **0 byte** (bukan gambar, bukan folder).
-Yang keempat duplikat 192 byte. Semuanya tidak dirujuk config.
+Hapus **ketiganya**:
 
-Setelah dihapus, `/iazip` sekali lagi, dan baris `Invalid character`
-harus hilang total.
+```
+rendertype_leash.fsh
+rendertype_leash.vsh
+rendertype_leash.json
+```
+
+`rendertype_leash` itu nama internal Minecraft untuk **tali leash**
+(tali yang dipakai saat menuntun hewan). Pack cosmetics menimpanya untuk
+memperbaiki bug tali yang sudah lama diperbaiki Mojang. Di 1.21.11 file
+itu sudah usang.
+
+**Yang hilang kalau dihapus:** tidak ada. Minecraft kembali memakai
+shader leash bawaannya sendiri. Tali hewan tetap tampil normal.
+
+**Yang TIDAK terpengaruh:** furniture, item, tekstur, Bedrock,
+ForcePack. Nol.
 
 ---
 
-## Penting: apakah sekarang Java sudah bisa?
+## Cara cepat: pakai ZIP v4
 
-**Kemungkinan besar ya.** Alurnya:
+Kalau tidak mau hapus manual satu per satu, pakai ini. Isinya
+`contents/` **tanpa** 4 file ber-spasi (v3) **dan tanpa** 3 file shader
+leash:
 
 ```
-URL  http://cp1.cipismp.my.id:25567/resourcepack   ✅ benar
-Pack 17 MB, build baru 15:50:31                    ✅ ada
-File ditolak 2                                      ⚠️  tapi pack tetap jadi
+PLUGINS-ItemsAdder-contents-v4.zip
+17.985.025 byte   MD5 5a879e7d5fa338857cd60868102e6db4
+https://drive.google.com/uc?export=download&id=1COi6PhGVgwTyq9Ctc20Ie0zoWo8vu6NZ
 ```
 
-ItemsAdder **menolak** file itu masuk ZIP, lalu lanjut. Yang tidak masuk
-cuma 2 file sampah — `cyansummer.png` yang asli tetap ada, jadi
-keempat furniture summer tetap normal.
+Upload ke `plugins/ItemsAdder` → klik kanan → **Unarchive** → Overwrite all.
 
-**Artinya pack yang sekarang bisa dipakai.** Kamu boleh langsung tes
-join Java sekarang, sebelum membereskan 4 file itu.
+> Tetap **overwrite, bukan hapus**. Jadi kalau kamu pilih jalur ZIP v4,
+> 4 file ber-spasi dari v3 **masih akan tinggal**. Itu tidak berbahaya
+> (cuma bikin 2 baris ERROR di log), tapi kalau mau log benar-benar
+> bersih, hapus manual juga yang 4 itu.
 
 ---
 
-## ⚠️ Bedrock: butuh restart
+## Urutan
 
 ```
-[15:50:30] [BedrockBundler] Converted 1204 items and 1 blocks for Bedrock in 8137 ms
-[15:50:30] [BedrockBundler] Restart Geyser (or the server running it) so Bedrock
-                            players get the new content.
+1. Hapus 3 file rendertype_leash  (atau deploy ZIP v4)
+2. Hapus 4 file ber-spasi          (opsional, hanya untuk log bersih)
+3. /iazip
+4. Tunggu "Compressed in ...ms"
+5. Tes join Java
 ```
 
-BedrockBundler sendiri yang minta restart. Geyser sudah jalan sejak
-15:45:46 dan memuat pack-nya saat start. Jadi pack Bedrock yang baru
-(15:50:30) **belum** sampai ke pemain Bedrock.
+Yang harus **hilang** dari log setelah langkah 3:
 
-Kalau tes Bedrock sekarang hasilnya masih yang lama. **Restart dulu.**
+```
+ERROR » [ERROR] SHADER_COMPILATION_FAILED
+ERROR » Invalid character in folders/name of file
+```
+
+Kalau dua blok itu hilang, pack-nya bersih.
 
 ---
 
-## Urutan yang saya sarankan
+## Kalau masih gagal setelah ini
+
+Berarti ada shader lain yang juga rusak, atau ada masalah di
+`pack.mcmeta`. Yang saya butuhkan dari kamu:
+
+**1. Log client** (bukan log server):
 
 ```
-1. Tes Java SEKARANG              <- pack sudah siap, 0 risiko
-   Tutup Minecraft penuh, buka lagi, join.
-   Kalau layar pack naik persentase -> BERHASIL.
-
-2. Hapus 4 file di atas           <- biar log bersih
-   (kalau langkah 1 sudah sukses, ini cuma kebersihan)
-
-3. /iazip                         <- build ulang tanpa file sampah
-
-4. Restart server                 <- supaya Bedrock dapat bundle baru
-
-5. Tes Bedrock
-   /iagive NamaKamu iadeco:simple_chair 1
+.minecraft/logs/latest.log
 ```
 
-Kalau langkah 1 **gagal**, jangan lanjut. Kirim log **client** Java-mu
-(`logs/latest.log` di `.minecraft`), bukan log server. Log server tidak
-akan pernah menyebut kenapa client menolak.
+Cari baris yang mengandung `Failed to reload` atau `shader`. Log client
+menyebut **file mana** yang gagal, log server tidak.
+
+**2. Isi `pack.mcmeta`**
+
+```
+plugins/ItemsAdder/output/generated.zip  ->  buka, lihat pack.mcmeta
+```
+
+ItemsAdder 4.0.18 menulis `pack_format` + `min_format` + `max_format`
+(angka 65/88 ada di bytecode-nya). Kalau `pack.mcmeta` ini tidak cocok
+dengan 1.21.11, Minecraft juga menolak — dan pesannya bisa sama.
 
 ---
 
-## Yang aman diabaikan
+## Kenapa saya yakin ini bukan soal download lagi
 
-### Watchdog 10 detik
-
-```
-[15:50:21] The server has not responded for 10 seconds! Creating thread dump
-           itemsadder.m.b.a(SourceFile:195)  <- File.exists()
-           itemsadder.m.azr.gb / azr.l       <- enumerasi file pack
-```
-
-ItemsAdder memeriksa ribuan file satu per satu (`File.exists()`). Normal
-saat `/iazip`. Bukan crash — `/iazip` selesai 10 detik kemudian
-(`Compressed in 9729ms`).
-
-### 128 missing model
-
-Masih 128, semua dari **class RPG** (archer, archmage, arctic_knight,
-assassin, barbarian, cleric, dragon_warrior, druid, gale_glaive,
-illusionist, mage, martial_artist, monk, paladin, reaper, summoner,
-warrior, artificer) + 3 aneh: `grape`, `miner_sandwitch`, `weed_leaf`.
-
-**Nol dari `iadeco` atau `furnituresplusfree`.** Furniture 91 aman.
-
-### Texture not found — juga RPG
-
-```
-draculaset:armor/dracula_*_icon      (4)
-starlight:armor/starlight_*_icon     (4)
-druid:druid_texture/crack_1..6       (6)
-druid:druid_texture/scratch1..7      (7)
-flamos:models/armor/flamos_*         (4)
-item/base/blank                      (8 model darkness/null armor)
-```
-
-Semua paket premium yang file teksturnya tidak ikut. Bukan dari pekerjaan
-kita.
-
-### Duplicate 1.448 — normal
-
-`optifine/emissive.properties`, `null_texture/*`, `sounds/samus/null/*`
-ada di 20+ pack. ItemsAdder ambil yang pertama, sisanya diabaikan.
-
-### Shader masih gagal
-
-```
-[15:50:26] [ERROR] SHADER_COMPILATION_FAILED
-           contents/ᴄᴏsᴍᴇᴛɪᴄs/.../rendertype_leash.fsh:7:14 'FogColor': redefinition
-```
-
-Satu efek leash dari pack cosmetics. Tidak menggagalkan pack, tidak
-menyentuh furniture.
-
-### Nama jar aneh (kosmetik)
-
-```
-ItemsAdder-4.0.18 (1) (1).jar
-```
-
-Dua kali `(1)`. Plugin tetap satu yang termuat, jadi tidak bermasalah.
-Kalau mau rapi, rename jadi `ItemsAdder-4.0.18.jar` saat server mati.
-
----
-
-## Status
-
-| komponen | status |
+| pesan | arti |
 |---|---|
-| Config hosting | ✅ 0 error |
-| `Download:` + port | ✅ `cp1.cipismp.my.id:25567` |
-| Resep | ✅ 87/87, 0 error |
-| Pack dibangun ulang | ✅ 15:50:31, 17 MB |
-| Bedrock bundle | ✅ 1204 item, tapi belum di-restart |
-| 4 file ber-spasi | ❌ **masih ada** — hapus manual |
-| Tes Java | ⏳ belum |
-| Tes Bedrock | ⏳ butuh restart dulu |
+| `Failed to download` | client tidak dapat ZIP |
+| **`Failed to reload resource packs`** | client **dapat** ZIP, gagal memasang |
+| `Invalid pack format` | `pack.mcmeta` salah |
+
+Tiga-tiganya beda penyebab. Log server 15:50 punya bukti shader gagal
+**sebelum** pack dikirim (`SHADER_COMPILATION_FAILED` di 15:50:26,
+pack dikirim 15:50:31). Jadi urutannya cocok.

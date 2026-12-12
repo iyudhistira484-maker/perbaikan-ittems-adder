@@ -38,5 +38,14 @@
   "invalid_character_files_still_present": true,
   "invalid_character_evidence": "log 15:50:21 still logs DIGNITY PACK + cyansummer - Copie.png; unarchive overwrites, does not delete",
   "bedrock_needs_restart": true,
-  "bedrock_restart_evidence": "log 15:50:30 BedrockBundler: Restart Geyser (or the server running it)"
+  "bedrock_restart_evidence": "log 15:50:30 BedrockBundler: Restart Geyser (or the server running it)",
+  "shader_cause_identified": true,
+  "shader_cause_evidence": "rendertype_leash.fsh line 7 col 14 = 'uniform vec4 FogColor;' matches log EXACT; FogColor already declared in fog.glsl -> redefinition -> MC aborts pack install",
+  "shader_files_removed_from_repo": true,
+  "deliverable_v4": {
+    "name": "PLUGINS-ItemsAdder-contents-v4.zip",
+    "bytes": 17985025,
+    "md5": "5a879e7d5fa338857cd60868102e6db4",
+    "drive_id": "1COi6PhGVgwTyq9Ctc20Ie0zoWo8vu6NZ"
+  }
 }
