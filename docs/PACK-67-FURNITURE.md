@@ -128,3 +128,28 @@ mount bones` masih berlaku — dan **mount bones** itu persis yang dipakai
 
 iadeco satu-satunya yang lolos semua syarat: gratis, banyak, resmi,
 format ItemsAdder v4, dan bisa dikonversi ke `item_display`.
+
+---
+
+## PREVIEW (gambar)
+
+### 64 furniture iadeco — semua terlihat
+```
+https://drive.google.com/file/d/1E0b1l8svp5wFIYpvIrZpoaLrym3f-f1u/view
+```
+Langsung buka gambarnya:
+```
+https://drive.google.com/uc?export=download&id=1E0b1l8svp5wFIYpvIrZpoaLrym3f-f1u
+```
+
+### 3 chest RPG
+```
+https://drive.google.com/file/d/1-wtXlUqe8UJj9-ZRSIJqw0387lmWwhol/view
+```
+```
+https://drive.google.com/uc?export=download&id=1-wtXlUqe8UJj9-ZRSIJqw0387lmWwhol
+```
+
+File lokal:
+- `deliverables/iadeco-ALL-64.png` (1.189 KB, 1968×2420)
+- `deliverables/chest-3-preview.png` (204 KB, 1320×654)
