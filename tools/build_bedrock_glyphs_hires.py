@@ -1,60 +1,38 @@
 #!/usr/bin/env python3
 """
-Naikkan resolusi glyph Bedrock agar setara Java.
+Naikkan resolusi glyph Bedrock dengan NEAREST (bukan LANCZOS).
 
-MASALAH
--------
-Di Java, satu glyph boleh selebar 176px (lebar GUI) dan setinggi 133px.
-Di Bedrock, SATU glyph hanya mendapat SATU sel pada halaman 16x16. Jadi
-sel harus sekurang-kurangnya sebesar glyph tertinggi di halaman itu.
+KENAPA
+------
+Di klien Bedrock, glyph dirender jauh lebih besar daripada ukuran sumbernya.
+Emoji sumber 16x16 px tampil ~110 px di layar (GUI scale otomatis).
+Artinya gambar di-scale ~7x.
 
-Pack sebelumnya memakai cell=32 untuk semua halaman, sehingga:
+Dengan sel 32 px, satu blok sumber (1 px) menjadi 2 px di atlas, lalu
+diperbesar 7x oleh klien -> tepi jadi bergerigi dan (kalau klien memakai
+interpolasi) burem.
 
-    panel 176x133  ->  dirender 32x32 px   (turun 4x lebarnya, 4x tingginya)
+Dengan sel yang lebih besar, ada lebih banyak detail di atlas, sehingga
+saat klien menskalakan 7x, hasilnya lebih mulus.
 
-Itulah "burik" yang terlihat. Panel menu, ikon crou, dan badge rank semuanya
-ikut mengecil.
+KESALAHAN r3 (2026-12-12) -- JANGAN DIULANG
+-------------------------------------------
+r3 memakai `Image.LANCZOS` untuk memperbesar. Pada pixel art, LANCZOS
+menghasilkan tepi kabur/halo -> pack MALAH LEBIH BURIK di klien.
+r3 gagal bukan karena sel besar, tapi karena filter-nya salah.
 
-YANG DILAKUKAN SKRIP INI
-------------------------
-Halaman tidak lagi dipaksa seragam. Tiap halaman mendapat cell sendiri,
-sebesar glyph tertinggi di halaman itu (minimal 32, maksimal 256):
+SEKARANG
+--------
+Semua penskalaan memakai `Image.NEAREST`. Blok pixel art tetap tegas:
+1 px sumber -> 4 px tegas (sel 64) atau 8 px tegas (sel 128).
 
-    halaman F4 (ada NPC skin 256px)  -> cell 256  -> sheet 4096x4096
-    halaman F8 (panel 116px)         -> cell 128  -> sheet 2048x2048
-    halaman E3 (ikon kecil 16px)     -> cell 32   -> sheet 512x512
-
-Ukuran glyph tetap mengikuti `height`/`ascent` dari default.json, jadi
-proporsi di layar TIDAK berubah -- hanya ketajamannya yang naik.
-
-JANGAN DIPAKAI -- TERBUKTI MEMBUAT LEBIH BURUK
-----------------------------------------------
-Skrip ini mencoba menaikkan resolusi dengan memperbesar sel. Hasil di klien
-(2026-12-12): MALAH MAKIN BURIK.
-
-Sebabnya: hampir semua glyph sumber adalah pixel art berukuran kecil,
-
-    emoji     16x16 px   -> dirender 16 px di r2  = 1:1, TAJAM
-                         -> skrip ini 32 px       = upscale 2x, BUBUR
-    prefix     7x7  px
-    ikon gui   ~16x16 px
-
-Resize LANCZOS merusak pixel art. Blok yang seharusnya tegas jadi tepi kabur.
-Yang benar untuk pixel art adalah NEAREST, dan yang lebih benar lagi:
-JANGAN diperbesar sama sekali.
-
-Skrip build_bedrock_glyph_pack.py (cell=32) sudah 1:1 untuk mayoritas glyph.
-Panel besar memang turun jadi ~32px, tapi itu batas Bedrock: satu glyph =
-satu sel. Menukar seluruh emoji/ikon jadi bubur demi sedikit ketajaman panel
-adalah kerugian besar.
-
-Kalau dijalankan, skrip ini sekarang MENOLAK kecuali --force diberikan.
+Cell per halaman tetap mengikuti glyph tertinggi di halaman itu.
 
 Pakai:
     python3 tools/build_bedrock_glyphs_hires.py \
         --pack deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack \
         --java "google_drive/PremiumSetupTexturepack-1.21.4+ (1).zip" \
-        -o /tmp/gui_r3.mcpack
+        -o /tmp/r6.mcpack
 """
 from __future__ import annotations
 
@@ -157,7 +135,7 @@ def build_page(glyphs, cell: int):
         tw = max(1, min(cell, round(w_em * cell)))
         th = max(1, min(cell, round(h_em * cell)))
 
-        scaled = g["img"].resize((tw, th), Image.LANCZOS)
+        scaled = g["img"].resize((tw, th), Image.NEAREST)
 
         descent = max(0, g["height"] - g["ascent"])
         bottom = round(descent / BASE_EM * cell)
@@ -175,19 +153,7 @@ def main(argv=None) -> int:
     ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--max-cell", type=int, default=MAX_CELL,
                     help=f"batas atas cell (default {MAX_CELL})")
-    ap.add_argument("--force", action="store_true",
-                    help="tetap jalankan walau sudah diketahui merusak pixel art")
     args = ap.parse_args(argv)
-
-    if not args.force:
-        raise SystemExit(
-            "DITOLAK: skrip ini terbukti membuat pack LEBIH BURIK.\n"
-            "Hampir semua glyph sumber adalah pixel art 16x16 yang di r2 sudah\n"
-            "1:1 (tajam). Memperbesar sel membuatnya di-upscale -> bubur.\n"
-            "\n"
-            "Gunakan tools/build_bedrock_glyph_pack.py (cell=32) seperti semula.\n"
-            "Pakai --force hanya kalau benar-benar tahu risikonya."
-        )
 
     pack_path = Path(args.pack)
     java_path = Path(args.java)
