@@ -224,11 +224,16 @@ def main():
                     icon = f"{a.namespace}.{stem}"
                     dst = rp / "textures" / "items" / a.namespace / f"{stem}.png"
                     dst.parent.mkdir(parents=True, exist_ok=True)
+                    # JANGAN di-upscale. Ikon Bedrock vanilla 16x16, dan 414 dari
+                    # 442 ikon sumber di pack ini adalah pixel art 16x16.
+                    # Versi lama memaksa semuanya minimal 32px dengan LANCZOS
+                    # ("if im.width < a.cell: resize(..., Image.LANCZOS)"), sehingga
+                    # blok tegas berubah jadi tepi kabur -- inilah "burik" pada ikon
+                    # item yang dilaporkan user (dibuktikan 2026-12-12).
+                    # Kalau suatu saat ada ikon yang memang lebih kecil, cukup
+                    # disimpan apa adanya; jangan diperbesar.
                     with Image.open(src) as im:
                         im = im.convert("RGBA")
-                        if im.width < a.cell or im.height < a.cell:
-                            im = im.resize((max(a.cell, im.width), max(a.cell, im.height)),
-                                           Image.LANCZOS)
                         im.save(dst)
                     texture_data[icon] = {
                         "textures": f"textures/items/{a.namespace}/{dst.name}"

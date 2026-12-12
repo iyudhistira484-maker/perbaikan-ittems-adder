@@ -5,12 +5,12 @@
 
 FILE YANG DIPAKAI
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r4-balik-ke-pixelart.mcpack   3,58 MB
+  [A] PremiumSetup-Bedrock-GUI-r5-ikon-tajam.mcpack    2,99 MB
                                                       ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r4-balik-ke-pixelart.mcpack)
-      r4 = glyph cell 32, pixel art 1:1 (isinya sama dengan r2).
-      r3 (glyph diperbesar) DIBATALKAN - terbukti lebih burik.
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r5-ikon-tajam.mcpack)
+      r5 = 414 ikon item memakai byte asli 16px (tidak di-upscale lagi).
+      r3 (glyph diperbesar) DIBATALKAN. r4 = r2, masih burik.
 
   [B] premium.json                          124 KB   ← WAJIB, jangan lupa
       deliverables/bedrock-full/custom_mappings/premium.json
@@ -22,8 +22,8 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r4  (path <= 79 char, 0 id duplikat,
-                                glyph cell 32 - pixel art 1:1)
+  Versi pack yang dipakai: r5  (path <= 79 char, 0 id duplikat,
+                                ikon item 16px asli, glyph cell 32)
 
   LANGKAH 1 — PASANG DI SERVER (Geyser)
 ════════════════════════════════════════════════════════════════
@@ -83,7 +83,7 @@ FILE YANG DIPAKAI
   Saat masuk, Minecraft akan menawarkan download pack.
   Terima. Kalau muncul peringatan, tunggu sampai selesai.
 
-  ⚠ Pack 3,58 MB — butuh beberapa detik di koneksi lambat.
+  ⚠ Pack 2,99 MB — butuh beberapa detik di koneksi lambat.
 
 
 ════════════════════════════════════════════════════════════════
