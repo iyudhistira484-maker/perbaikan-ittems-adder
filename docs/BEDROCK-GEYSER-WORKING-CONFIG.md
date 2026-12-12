@@ -1,6 +1,11 @@
 # Geyser + Floodgate — Konfigurasi Terbukti Jalan
 
-Status: **VERIFIED**. Pemain Bedrock berhasil masuk ke server (dikonfirmasi 2026-12-11).
+Status: **VERIFIED — Bedrock bisa masuk.** Terkonfirmasi 2026-12-11 setelah perbaikan:
+
+1. `transport: nethernet` + port **25568** + Oracle Security List TCP/UDP 25568
+2. **ViaVersion 5.13.0** (>= 5.12.0) supaya server menerima client Java 26.3 dari Geyser
+
+Keduanya wajib. Tanpa salah satu, pemain Bedrock tidak bisa masuk.
 
 Runtime yang dipakai:
 
