@@ -27,12 +27,28 @@ sebesar glyph tertinggi di halaman itu (minimal 32, maksimal 256):
 Ukuran glyph tetap mengikuti `height`/`ascent` dari default.json, jadi
 proporsi di layar TIDAK berubah -- hanya ketajamannya yang naik.
 
-CATATAN PENTING (batas teknis Bedrock)
---------------------------------------
-Karena satu glyph = satu sel, sebuah panel 176x133 px TIDAK akan pernah
-1:1 di Bedrock. Yang naik adalah ketajaman, bukan ukuran. Kalau ingin
-panel 176px utuh di Bedrock, jalurnya JSON UI (sudah dipakai untuk
-`ui/chest_screen.json`), bukan glyph.
+JANGAN DIPAKAI -- TERBUKTI MEMBUAT LEBIH BURUK
+----------------------------------------------
+Skrip ini mencoba menaikkan resolusi dengan memperbesar sel. Hasil di klien
+(2026-12-12): MALAH MAKIN BURIK.
+
+Sebabnya: hampir semua glyph sumber adalah pixel art berukuran kecil,
+
+    emoji     16x16 px   -> dirender 16 px di r2  = 1:1, TAJAM
+                         -> skrip ini 32 px       = upscale 2x, BUBUR
+    prefix     7x7  px
+    ikon gui   ~16x16 px
+
+Resize LANCZOS merusak pixel art. Blok yang seharusnya tegas jadi tepi kabur.
+Yang benar untuk pixel art adalah NEAREST, dan yang lebih benar lagi:
+JANGAN diperbesar sama sekali.
+
+Skrip build_bedrock_glyph_pack.py (cell=32) sudah 1:1 untuk mayoritas glyph.
+Panel besar memang turun jadi ~32px, tapi itu batas Bedrock: satu glyph =
+satu sel. Menukar seluruh emoji/ikon jadi bubur demi sedikit ketajaman panel
+adalah kerugian besar.
+
+Kalau dijalankan, skrip ini sekarang MENOLAK kecuali --force diberikan.
 
 Pakai:
     python3 tools/build_bedrock_glyphs_hires.py \
@@ -159,7 +175,19 @@ def main(argv=None) -> int:
     ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--max-cell", type=int, default=MAX_CELL,
                     help=f"batas atas cell (default {MAX_CELL})")
+    ap.add_argument("--force", action="store_true",
+                    help="tetap jalankan walau sudah diketahui merusak pixel art")
     args = ap.parse_args(argv)
+
+    if not args.force:
+        raise SystemExit(
+            "DITOLAK: skrip ini terbukti membuat pack LEBIH BURIK.\n"
+            "Hampir semua glyph sumber adalah pixel art 16x16 yang di r2 sudah\n"
+            "1:1 (tajam). Memperbesar sel membuatnya di-upscale -> bubur.\n"
+            "\n"
+            "Gunakan tools/build_bedrock_glyph_pack.py (cell=32) seperti semula.\n"
+            "Pakai --force hanya kalau benar-benar tahu risikonya."
+        )
 
     pack_path = Path(args.pack)
     java_path = Path(args.java)

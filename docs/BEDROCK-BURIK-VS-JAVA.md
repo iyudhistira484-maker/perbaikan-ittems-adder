@@ -3,6 +3,34 @@
 Tanggal: 2026-12-12
 Laporan: "burik banget anjir resolusi icon dan emoji dan ranknya" (screenshot Bedrock)
 
+> ## ⚠️ PERBAIKAN r3 DI DOKUMEN INI SALAH — SUDAH DIBATALKAN
+>
+> Bagian di bawah ini menjelaskan r3 (glyph diperbesar 4x). **r3 terbukti
+> membuat pack MALAH LEBIH BURIK di klien** (screenshot 2026-12-12 12:05).
+>
+> Sebabnya: hampir semua glyph sumber adalah **pixel art kecil** —
+> emoji 16×16, prefix 7×7, ikon ~16×16. Di r2 semua itu dirender **1:1 =
+> tajam**. Dengan sel 64/128, semuanya di-**upscale** lalu di-resize
+> LANCZOS, sehingga blok tegas berubah jadi tepi kabur.
+>
+> Bukti terukur:
+>
+> | Glyph | Sumber | r2 (cell 32) | r3 (cell 64) |
+> |---|---|---|---|
+> | emoji | 16×16 | 16 px → **1:1 TAJAM** | 32 px → **upscale 2× BUBUR** |
+> | prefix | 7×7 | 8 px → 1:1 | 16 px → upscale |
+> | panel menu | 176×133 | 32 px → turun 5× | 64 px → **masih blur, tapi lebih besar** |
+>
+> Jadi trade-off-nya: sedikit tambahan ketajaman panel dibayar dengan
+> **seluruh emoji/ikon jadi bubur**. Itu kerugian besar.
+>
+> `tools/build_bedrock_glyphs_hires.py` sekarang **menolak berjalan**
+> kecuali diberi `--force`.
+>
+> **r4 = kembali ke pengaturan r2** (cell 32, pixel art 1:1).
+>
+> Baca bagian di bawah sebagai catatan sejarah, bukan sebagai rekomendasi.
+
 ---
 
 ## Ringkas
