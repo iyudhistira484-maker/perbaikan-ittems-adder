@@ -75,23 +75,42 @@ teralokasi / firewall VPS nutup. Perbaiki itu dulu.
 
 ---
 
-## ForcePack — uji 2 menit, jangan diubah buta
+## ForcePack = pack UTAMA — beresin, jangan dibuang
+
+Semua tekstur GUI/prison/RPG bergantung di pack ini. Kalau dia gagal,
+pemain kehilangan semua tekstur. Dua pack (ForcePack + ItemsAdder) itu
+**sah** di 1.20.3+, bukan penyebabnya. Host-nya yang salah.
+
+**Sebab utama:** Dropbox mengubah isi ZIP saat diunggah, jadi hash
+`581A7366…` tidak akan pernah cocok dengan file yang dilayani Dropbox.
+Ditambah `st=` yang kedaluwarsa.
+
+**Perbaikan (isi pack tidak berubah sama sekali):**
 
 ```
-1. Stop server
-2. Pindahkan plugins/ForcePack.jar keluar
-3. Start
-4. Join Java
+1. Upload ke plugins/ForcePack/PremiumSetupTexturepack-1.21.4.zip
+2. Panel -> Network -> Allocate Port -> 8080 -> Restart container
+3. plugins/ForcePack/config.yml:
+
+   web-server:
+     enabled: true
+     server-ip: 140.245.99.8
+     port: 8080
+
+   packs:
+     all:
+       urls: ["forcepack://PremiumSetupTexturepack-1.21.4.zip"]
+       generate-hash: true
+       hashes: [""]
+
+4. STOP -> START
+5. Cek browser: http://140.245.99.8:8080/PremiumSetupTexturepack-1.21.4.zip
 ```
 
-- **Normal, tidak ada tulisan failed** → ForcePack penyebabnya.
-- **Masih failed** → ItemsAdder/Dropbox. Kerjakan self-host di atas.
+`generate-hash: true` = hash dihitung dari file yang benar-benar dikirim.
+Tidak akan mismatch lagi, tidak perlu update manual.
 
-Kalau ForcePack memang mau dipakai, pindahkan pack-nya ke web-server
-ForcePack sendiri (port 8080) + `generate-hash: true` — jangan Dropbox.
-Detail di `docs/FIX-FAILED-DOWNLOAD-JAVA.md`.
-
----
+Detail lengkap + cara gabung jadi satu pack: `docs/FIX-FAILED-DOWNLOAD-JAVA.md`
 
 ## Masih menunggu: restart KEDUA
 

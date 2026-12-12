@@ -1,164 +1,75 @@
-# "Failed to download" saat join Java — sebab dan perbaikan
+# ForcePack = pack utama. Jangan dibuang. Ini cara beresin.
 
-**Gejala.** Join pakai Java, muncul tulisan *failed to download*.
-
-Saat join Java, server mengirim **dua** resource pack sekaligus:
-
-| # | dikirim oleh | isi | host |
-|---|---|---|---|
-| 1 | ItemsAdder (`apply-on-join: true`) | `generated.zip` — packmu | Dropbox (`rlkey=mu2b…`) |
-| 2 | ForcePack (`version all`) | `PremiumSetupTexturepack-1.21.4.zip` | Dropbox (`rlkey=…&st=…`) |
-
-Keduanya lewat Dropbox. Kalau salah satu gagal, client menulis
-*"Failed to download resource pack"*.
+Koreksi saya: di dokumen sebelumnya saya menaruh ForcePack sebagai
+"pindahkan dulu". Itu salah. **ForcePack pack utama** — semua tekstur
+prison/GUI/RPG/toolskin bergantung padanya. Kalau dia gagal diunduh,
+pemain kehilangan **semua** tekstur, bukan cuma furniture. Jadi
+"failed to download" ini justru masalah besar.
 
 ---
 
-## Kenapa gagal — 3 sebab nyata, urut dari paling mungkin
-
-### A. Dropbox `st=` itu tanda tangan SEMENTARA
-
-URL ForcePack di log:
+## Dua pack, dua-duanya perlu
 
 ```
-PremiumSetupTexturepack-1.21.4.zip?rlkey=x6cbksk4blgoa565qoq0v&st=xxxxxxxx&dl=1#581a…
-                                     ^^^^^^ kunci        ^^^ token berbatas waktu
+Join Java
+├── ForcePack       -> PremiumSetupTexturepack  (pack UTAMA)
+└── ItemsAdder      -> generated.zip            (pack furniture)
 ```
 
-`st=` adalah token bertanda tangan yang **kedaluwarsa**. Begitu lewat masa
-berlakunya, Dropbox membalas 403 dan Minecraft melaporkan
-*failed to download*. Ini paling cocok dengan gejala "tadi bisa, sekarang
-tidak".
-
-URL ItemsAdder (`rlkey=mu2b…` tanpa `st=`) belum tentu kena — tapi lihat B.
-
-### B. Hash tidak cocok
-
-ForcePack mengirim SHA-1 `581A7366…` bersama URL. Client mengunduh, menghitung
-hash, lalu **membuang file dan melapor gagal** kalau tidak sama. Hash ini
-basi setiap kali file di Dropbox diganti. ForcePack sendiri menyarankan
-`generate-hash: true` supaya tidak pernah basi.
-
-### C. Pack ItemsAdder di Dropbox itu STALE
-
-Ini yang paling penting: setelah 88 furniture ditambahkan, ItemsAdder
-membuat `generated.zip` **baru** (1 MB, di `plugins/ItemsAdder/output/`).
-ItemsAdder **tidak bisa** mengunggah sendiri ke Dropbox — kamu harus upload
-manual. Kalau belum, yang ada di Dropbox masih pack lama:
-
-> tekstur furniture di Java **tidak akan muncul** walau tidak ada tulisan
-> failed to download.
-
-Jadi masalah host ini harus diselesaikan, bukan cuma diakali.
+Minecraft **1.20.3 ke atas** mendukung banyak pack bertumpuk. Jadi dua
+pack itu **sah** dan bukan penyebabnya. Yang salah cuma satu: **host-nya**.
 
 ---
 
-## Perbaikan: berhenti pakai Dropbox, pakai self-host ItemsAdder
+## Sebab paling mungkin: Dropbox mengubah ZIP-nya
 
-ItemsAdder bisa menyalakan web server sendiri dan menyajikan pack-nya
-**otomatis, selalu versi terbaru**, tanpa upload ulang, tanpa token kedaluwarsa.
+Ini dari dokumentasi ForcePack sendiri:
 
-### 1. Buka port di Pterodactyl (wajib, sekali saja)
+> *"Dropbox changes something in the file (likely metadata) when it's
+> uploaded to Dropbox. You will want to download your resource pack off
+> Dropbox if you uploaded it there and use that to check the hash."*
 
-Panel → server → **Network** → **Allocate Port** → isi **8163**.
+Artinya:
 
-Lalu **Restart** container dari panel supaya port-nya terbuka.
-(Harus TCP. Port ini **tidak** bentrok dengan 25567/25568/25569.)
+1. Kamu hitung SHA-1 dari file **lokal** → `581A7366…`
+2. File diunggah ke Dropbox → Dropbox **mengubah isi ZIP**
+3. Client unduh dari Dropbox, hitung hash → **beda**
+4. Client **membuang file** dan melapor *failed to download*
 
-### 2. Ubah `plugins/ItemsAdder/config.yml`
+Jadi hash-nya tidak "basi" — hash-nya memang **tidak pernah cocok** dengan
+file yang dilayani Dropbox. Ini bukan salahmu waktu menghitung; memang
+begitu perilaku Dropbox.
 
-Cari blok ini:
+Sebab kedua yang menumpuk di atasnya: `&st=` di URL itu token bertanda
+tangan yang kedaluwarsa.
 
-```yaml
-resource-pack:
-  hosting:
-    no-host:
-      enabled: false
-    lobfile:
-      enabled: false
-    self-host:
-      enabled: false
-      server-ip: 127.0.0.1
-      pack-port: 8163
-    external-host:
-      enabled: true
-      url: https://dl.dropboxusercontent.com/scl/fi/i755…
-```
-
-Ubah jadi:
-
-```yaml
-    self-host:
-      enabled: true          # <- false jadi true
-      server-ip: 140.245.99.8   # IP server kamu
-      pack-port: 8163
-    external-host:
-      enabled: false         # <- true jadi false
-```
-
-Itu saja. Empat baris.
-
-### 3. Pastikan `server.properties` tidak ikut mengirim pack
-
-```properties
-resource-pack=
-resource-pack-sha1=
-require-resource-pack=false
-```
-
-Kalau `resource-pack=` terisi, server vanilla **juga** mengirim pack →
-client dapat dua prompt dan salah satunya gagal. Kosongkan.
-
-### 4. Terapkan
-
-```
-/iazip
-```
-
-ItemsAdder sekarang menyajikan pack-nya sendiri dari
-`http://140.245.99.8:8163/`. Cukup `/iazip` tiap kali furniture berubah —
-**tidak ada upload manual lagi**.
-
-### 5. Verifikasi sebelum tes join
-
-Buka di browser HP/PC (bukan dari dalam server):
-
-```
-http://140.245.99.8:8163/
-```
-
-- Muncul unduhan / daftar file → **port terbuka, beres**
-- `ERR_CONNECTION_REFUSED` / timeout → port 8163 belum teralokasi atau
-  firewall VPS menutupnya. Perbaiki itu dulu.
-
-Di dalam game, `/iainfo` menampilkan URL pack yang sedang dipakai —
-pastikan isinya `http://140.245.99.8:8163/...`.
+**Dua-duanya hilang** kalau pack-nya dilayani sendiri oleh ForcePack.
 
 ---
 
-## ForcePack: uji dulu, jangan diubah buta
+## Perbaikan: ForcePack jadi host sendiri
 
-Kamu sudah pernah kena bug ForcePack + Geyser (`Packet ID 67`). Sekarang
-kecurigaan kedua: pack Dropbox-nya basi/kedaluwarsa.
+Tidak ada yang berubah dari sisi *isi* pack. Yang berubah cuma cara
+mengantarnya. **Isi PremiumSetupTexturepack tetap 100% sama.**
 
-**Uji yang menentukan (2 menit):**
+### 1. Taruh pack di folder ForcePack
 
 ```
-1. Stop server
-2. Pindahkan plugins/ForcePack.jar  ->  keluar dari plugins/
-3. Start server
-4. Join pakai Java
+plugins/ForcePack/PremiumSetupTexturepack-1.21.4.zip
 ```
 
-- **Masuk normal, tidak ada tulisan failed** → benar, ForcePack penyebabnya.
-  Lanjut ke bagian "sesudah terbukti".
-- **Masih muncul tulisan failed** → penyebabnya ItemsAdder/Dropbox. Selesaikan
-  self-host di atas, ulangi. ForcePack kembalikan.
+Upload lewat File Manager. Jangan di subfolder lain — simpan persis di situ.
 
-### Sesudah terbukti ForcePack yang gagal
+### 2. Buka port di panel
 
-ForcePack punya web server sendiri, dan bisa menyajikan file lokal tanpa
-Dropbox:
+Panel → server → **Network** → **Allocate Port** → isi **8080**
+Lalu **Restart** container dari panel.
+
+(`forcepack://` butuh web server; web server butuh port.)
+
+### 3. `plugins/ForcePack/config.yml`
+
+Bagian atas:
 
 ```yaml
 web-server:
@@ -167,49 +78,140 @@ web-server:
   port: 8080
 ```
 
-Lalu di bagian pack:
+Bagian pack — cari yang sekarang isinya URL Dropbox:
 
 ```yaml
 packs:
   all:
-    urls: ["forcepack://PremiumSetupTexturepack.zip"]
-    generate-hash: true      # <- biar hash tidak pernah basi
+    urls: ["forcepack://PremiumSetupTexturepack-1.21.4.zip"]
+    generate-hash: true
+    hashes: [""]
 ```
 
-Taruh `PremiumSetupTexturepack-1.21.4.zip` langsung di `plugins/ForcePack/`.
-Butuh satu port lagi (8080) di panel, sama caranya dengan 8163.
+**`generate-hash: true` itu kuncinya.** ForcePack menghitung hash dari file
+yang benar-benar dikirim, bukan dari angka yang kamu tempel. Jadi tidak
+akan pernah mismatch lagi, dan tidak perlu update manual tiap ganti pack.
 
-> **Catatan jujur:** saya tidak bisa menguji dropdown/URL Dropbox dari sini
-> (domain Dropbox diblokir di lingkungan kerja saya). Yang bisa saya
-> pastikan: konfigurasi Dropbox dengan `st=` memang berbatas waktu, dan
-> ItemsAdder menyimpan pack baru di `output/` yang tidak pernah terunggah
-> otomatis. Dua fakta itu cukup menjelaskan gejalanya.
+### 4. Restart server
+
+```
+STOP  ->  START
+```
 
 ---
 
-## Kalau mau cepat dan cuma mau lihat furniture
+## Verifikasi sebelum percaya
 
-Matikan dulu sumber gagalnya, jangan dua-duanya sekaligus:
-
+**a) URL-nya hidup?** dari browser:
 ```
-plugins/ForcePack.jar  ->  pindahkan sementara
-/iazip
-join Java
+http://140.245.99.8:8080/PremiumSetupTexturepack-1.21.4.zip
 ```
+Harus langsung mengunduh file ZIP.
 
-Furniture tetap tampil karena ItemsAdder mengirim pack-nya sendiri
-(`apply-on-join: true`).
+**b) ForcePack-nya sehat?** aktifkan debug dulu:
+```yaml
+debug: true
+```
+Saat join, konsol menampilkan status pack. Yang harus muncul: `ACCEPTED`
+lalu sukses. Kalau muncul `FAILED_DOWNLOAD`, log sekarang menyebut sebabnya.
+
+**c) Log client** (bukan log server) — ini yang paling menentukan:
+```
+Windows : %appdata%\.minecraft\logs\latest.log
+Linux   : ~/.minecraft/logs/latest.log
+```
+Cari `Failed to download`. Baris itu menyebut **URL persis** yang gagal.
+Kalau URL-nya masih `dropbox.com`, berarti config belum kepakai.
 
 ---
 
-## Ringkasan tindakan
+## Soal ItemsAdder — supaya tidak dua kali kirim
 
-| # | tindakan | wajib? |
+ForcePack sekarang pack utama. ItemsAdder tetap perlu mengirim pack-nya
+sendiri untuk furniture. Tapi host Dropbox-nya juga bermasalah (sama
+seperti sebelumnya, plus pack-nya belum tentu sudah berisi 88 furniture).
+
+Ringkasnya di `plugins/ItemsAdder/config.yml`:
+
+```yaml
+    self-host:
+      enabled: true
+      server-ip: 140.245.99.8
+      pack-port: 8163
+    external-host:
+      enabled: false
+```
+
+Plus alokasi port **8163** dan `/iazip`. Setelah itu ItemsAdder menyajikan
+pack terbarunya sendiri — tidak pernah basi.
+
+Lalu cek URL yang benar-benar dipakai dengan:
+```
+/iainfo
+```
+
+---
+
+## Kalau mau satu pack saja (opsional, lebih rapi)
+
+Minecraft 1.20.3+ bisa menerima **beberapa** URL dari ForcePack sekaligus,
+dan ukuran `urls` harus sama dengan `hashes`:
+
+```yaml
+packs:
+  all:
+    urls:
+      - "forcepack://PremiumSetupTexturepack-1.21.4.zip"
+      - "http://140.245.99.8:8163/generated.zip"
+    generate-hash: true
+    hashes: ["", ""]
+```
+
+Supaya tidak dobel, matikan pengiriman pack dari ItemsAdder:
+
+```yaml
+  apply-on-join: false
+```
+
+> Syarat: pemain **1.20.3+**. Di bawah itu hanya URL pertama yang dipakai.
+> Pakai `/iainfo` untuk memastikan path `/generated.zip` benar sebelum
+> dimasukkan ke config.
+
+---
+
+## Risiko dua pack yang harus kamu tahu
+
+Dua pack bertumpuk **aman** untuk tekstur item, tapi **bisa bertabrakan**
+di file font/glyph — karena keduanya bisa menulis `assets/minecraft/font/default.json`.
+Yang terakhir dimuat menang, punya yang lain bisa hilang.
+
+Kalau setelah ini glyph atau teks GUI ada yang jadi kotak, berarti
+tabrakan font — bukan bug baru. Itu tanda perlu digabung jadi satu pack
+(jalur opsional di atas).
+
+---
+
+## Yang TIDAK perlu dilakukan
+
+- ❌ jangan hapus `ForcePack.jar` — itu pack utama
+- ❌ jangan ganti nama `PremiumSetupTexturepack-1.21.4.zip` tanpa ikut
+  mengubah `urls`
+- ❌ jangan tempel hash manual kalau `generate-hash: true` sudah mati-nya
+  `true` — percuma, akan ditimpa
+
+---
+
+## Ringkasan
+
+| # | tindakan | efek |
 |---|---|---|
-| 1 | alokasi port 8163 di panel + restart container | ✅ |
-| 2 | `self-host.enabled: true`, `server-ip: 140.245.99.8`, `external-host.enabled: false` | ✅ |
-| 3 | `resource-pack=` kosong di `server.properties` | ✅ |
-| 4 | `/iazip` | ✅ |
-| 5 | cek `http://140.245.99.8:8163/` di browser | ✅ |
-| 6 | uji join Java tanpa ForcePack | untuk memastikan |
-| 7 | pindahkan premium pack ForcePack ke web-server lokal 8080 | opsional |
+| 1 | upload zip ke `plugins/ForcePack/` | pack lokal, tidak lewat Dropbox |
+| 2 | alokasi port 8080 + restart container | web server bisa jalan |
+| 3 | `web-server.enabled: true`, `server-ip`, `port: 8080` | URL `forcepack://` aktif |
+| 4 | `urls: ["forcepack://…"]`, `generate-hash: true` | hash selalu cocok |
+| 5 | restart | berlaku |
+| 6 | cek `http://140.245.99.8:8080/…zip` di browser | terbukti hidup |
+| 7 | ItemsAdder self-host 8163 + `/iazip` | pack furniture permanen |
+
+Setelah ini **tidak ada lagi** Dropbox, token `st=`, atau hash manual di
+jalur Java.
