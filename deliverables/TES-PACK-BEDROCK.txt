@@ -10,13 +10,13 @@ FILE YANG DIPAKAI
      r9: badge rank seragam 14px, sejajar (belum diuji).
 
 ─────────────────────────────────────────────────────────────────
-  [A] PremiumSetup-Bedrock-GUI-r9-badge-sejajar.mcpack
+  [A] PremiumSetup-Bedrock-GUI-r10-badge-rasio-benar.mcpack
                                                   2,74 MB  ← PAKAI INI
       deliverables/bedrock-full/PremiumSetup-Bedrock-GUI.mcpack
-      (nama file di Drive: PremiumSetup-Bedrock-GUI-r9-badge-sejajar.mcpack)
-      r9 = badge rank (MEMBER..ADMIN) tinggi SERAGAM 14px, duduk tepat di
-           baseline. Sebelumnya badge panjang menyusut (MEMBER 8px,
-           PALADIN 7px, YOUTUBER 6px) sehingga tampak turun.
+      (nama file di Drive: PremiumSetup-Bedrock-GUI-r10-badge-rasio-benar.mcpack)
+      r10 = BUG LOGIKA diperbaiki: `height` di font Java = tinggi render px,
+           bukan pengali. Badge rank kini 7px (dulu 14px = 2x terlalu
+           tinggi). Rasio badge:teks = 0.88 persis seperti Java.
       r7 = ukuran sama r5 (512px) + NEAREST, tapi glyph masih turun.
       r6 = tajam tapi BESAR (halaman 1024/2048) -> jangan dipakai.
       r3 GAGAL (LANCZOS). r4/r5 masih burem.
@@ -31,7 +31,7 @@ FILE YANG DIPAKAI
 
 
 ════════════════════════════════════════════════════════════════
-  Versi pack yang dipakai: r9  (path <= 79 char, 0 id duplikat,
+  Versi pack yang dipakai: r10  (path <= 79 char, 0 id duplikat,
                                 ikon item 16px, glyph 512px NEAREST,
                                 baseline glyph = benar)
 

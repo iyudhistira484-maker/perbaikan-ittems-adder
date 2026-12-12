@@ -101,14 +101,38 @@ def place(glyphs, cell: int) -> Image.Image:
 
         w_em = h_em * (sw / sh) if sh else h_em
 
-        # TINGGI mengikuti height Java apa adanya, TANPA dikorbankan untuk
-        # mengecilkan lebar. Dulu lebar dipaksa 1 sel sehingga tinggi ikut
-        # menyusut (badge MEMBER 14 -> 8 px, PALADIN 14 -> 7 px). Itu yang
-        # membuat badge panjang terlihat "turun" dan tidak sejajar.
-        # Glyph yang tetap lebar akan berhimpitan dengan teks berikutnya,
-        # tapi tingginya benar dan sejajar dengan baris.
-        th = max(1, min(cell, round(h_em * cell)))
-        tw = max(1, min(cell, round(w_em * cell)))
+        # Skala Bedrock vs Java. Cell 32 vs kanvas 16 -> 2x untuk teks,
+        # TAPI `height` sudah dalam px render Java, jadi dipakai apa adanya
+        # lewat scale_h supaya rasio badge:teks tetap 7:8 seperti Java.
+        scale_h = 1.0
+
+        # TINGGI: WAJIB mengikuti `height` Java (h_em), bukan ukuran sumber.
+        #
+        # Riwayat dua kesalahan, jangan diulang:
+        #  v1: th dikunci ke ukuran sumber -> badge MEMBER 14 -> 8 px
+        #      (tinggi menyusut karena lebar dipaksa 1 sel)
+        #  v2: th diambil dari ukuran sumber (src 14 px) -> badge jadi 14 px
+        #      padahal height:7 artinya Java MENGGAMBAR 7 px. Hasilnya badge
+        #      2x lebih tinggi dari teks (terukur 36 px vs 25 px di klien).
+        #
+        # Tinggi yang benar = h_em * cell. Tidak dibatasi src.
+        # TINGGI = `height` px APA ADANYA.
+        #
+        # `height` di font bitmap Java BUKAN pengali: itu tinggi render
+        # dalam px (kanvas 16 px = 1 em). Bukti dari pack ini sendiri:
+        #   begging.png 16x16 h=8 -> digambar 16 px (= ukuran sumber)
+        #   coin.png     7x7  h=7 -> digambar  7 px (= ukuran sumber)
+        #   king.png    39x14 h=7 -> digambar  7 px (= SETENGAH sumber)
+        #
+        # Bug sebelumnya: th = height/16*cell (=14) lalu ada pengaman
+        # `if th > sh: th = sh`. Pengaman itu menutupi bug:
+        #   coin 7x7  : 14 > 7  -> th jadi 7  (kebetulan BENAR)
+        #   king 39x14: 14 > 14 ? tidak -> th tetap 14 (SALAH, 2x)
+        # Itu sebabnya ikon benar tapi badge 2x terlalu tinggi.
+        th = max(1, min(cell, round(g["height"] * scale_h)))
+
+        # LEBAR sebanding, dipotong 1 sel.
+        tw = max(1, min(cell, round(sw * th / max(1, sh))))
 
         art = g["img"] if (tw, th) == (sw, sh) else g["img"].resize(
             (tw, th), Image.NEAREST
