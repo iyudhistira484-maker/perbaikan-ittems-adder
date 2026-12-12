@@ -1,228 +1,185 @@
-# AKAR MASALAH: URL resource pack kehilangan port
+# Sudah diubah — sekarang urutannya ini
 
-**Status: TERBUKTI dari bytecode, bukan dugaan.**
-
----
-
-## Hasil tes browser kamu — semuanya masuk akal
-
-Kamu membuka dua URL:
-
-```
-A.  http://cp1.cipismp.my.id/resourcepack         -> 404
-B.  http://cp1.cipismp.my.id:25567/resourcepack   -> Unauthorized
-```
-
-### 404 di URL A
-
-Port 80 di VPS-mu **bukan** server Minecraft. Itu **panel Pterodactyl**.
-Panel itu menjawab request yang tidak dikenal dengan halaman
-`404 — The requested resource was not found.`
-
-Saya sudah cek: string `requested resource` **tidak ada** di dalam
-`ItemsAdder-4.0.18.jar` sama sekali. Jadi 404 itu **bukan** dari
-ItemsAdder. Itu panel.
-
-### Unauthorized di URL B
-
-Ini justru **kabar bagus**. `Unauthorized` (HTTP 401) **ada** di dalam jar,
-di kelas `itemsadder/m/bam.class` — handler Netty milik
-`simple_self_host`.
-
-Artinya:
-
-> **ItemsAdder BENAR-BENAR mendengarkan di port 25567 dan menyajikan
-> pack-mu di sana.**
-
-Kenapa browser ditolak? Class `bam` memeriksa header `User-Agent`, lalu
-mencari salah satu dari:
-
-```
-Minecraft Java
-Minecraft
-```
-
-Browser mengirim `Mozilla/5.0...` → tidak cocok → `401 Unauthorized`.
-Ini memang **by design** dari `block_non_game_requests: true`.
-Client Minecraft asli mengirim `User-Agent: Minecraft Java/1.21.x` →
-lolos.
-
-Jadi port bukan masalah. **Host di URL-nya yang salah.**
+Config `server_address` sudah kamu isi `cp1.cipismp.my.id:25567`. Jangan
+langsung `/iareload`. Ada alasan teknisnya, dan ada 2 hal lain yang harus
+masuk juga sebelum tes.
 
 ---
 
-## Bukti bytecode: `simple_self_host` tidak pernah menambah port
+## Kenapa RESTART, bukan `/iareload`
 
-Saya bongkar `itemsadder/m/ae.class`, method `an()V` (yang menyusun URL
-resource pack). Urutan instruksinya:
-
-### Cabang `self-host` — punya `append-port`
+Saya bongkar bytecode `ItemsAdder-4.0.18.jar`:
 
 ```
-1620  ldc_w   resource-pack.hosting.self-host.append-port
-1624  invokevirtual  z(String;Z)Z          <- baca boolean append-port
-1627  ifne                 <skip>
-1643  ldc_w   "%s:%s"                      <- format host:port
-1653  ldc_w   resource-pack.hosting.self-host.server-ip
-1663  ldc_w   resource-pack.hosting.self-host.pack-port
-1670  invokestatic  String.format
+/iareload  ->  yp.b(...)  ->  Main.rY()  ->  ae.an()   (menyusun ulang URL)
+onEnable() ->  Main.rY()  ->  ae.an()                  (metode yang sama)
 ```
 
-### Cabang `simple_self_host` — TIDAK ADA port
+Jadi `/iareload` **memang** menyusun ulang URL-nya. Bagus.
 
-```
-1852  iconst_0
-1853  putstatic ae.cn                      <- aktif
-1857  ldc_w   resource-pack.hosting.simple_self_host.server_address
-1863  invokevirtual  az(String;String)String   <- baca nilainya apa adanya
-1866  putstatic ae.co
+**Tapi**: class config (`bbf`) punya method `reload()`, dan `/iareload`
+**tidak** memanggilnya. Yang memanggil `bbf.reload()` cuma jalur
+privacy-policy `/iazip`, bukan `/iareload`.
 
-1869  getstatic ae.co
-1872  ldc_w   "http://"
-1875  invokevirtual startsWith          <- kalau diawali http://
-...                                     <- potong skema (replaceFirst)
-1905  ldc_w   "https://"
-...                                     <- potong skema
+Artinya ada risiko nyata `ae.an()` membaca **nilai config lama yang masih
+di memori**. Kalau itu terjadi, `/iainfo` tetap menampilkan URL tanpa
+port, dan kita buang waktu.
 
-1917  getstatic ae.co
-1920  ldc_w   "auto"
-1923  invokevirtual equals
-1926  ifeq                 <skip>        <- kalau BUKAN "auto", lompat
-1929  aload_2                            <- IP server
-1930  getServer().getPort()
-1941  invokedynamic (String;I)String     <- <<< DI SINI port ditambahkan
-1946  putstatic ae.co
-
-1949  getstatic ae.co
-1952  ldc_w   "/"
-1955  invokevirtual endsWith
-1961  ... substring(0, length-1)         <- buang "/" di akhir
-
-1979  getstatic ae.co
-1982  ldc_w   "resourcepack"
-1985  invokevirtual endsWith
-1988  ifne                 <skip>
-1991  ... append "/resourcepack"
-```
-
-### Baca apa yang terjadi
-
-| nilai `server_address` | hasil |
-|---|---|
-| `auto` | masuk cabang `1926 ifeq` → `getServer().getPort()` → **`ip:25567/resourcepack`** |
-| `cp1.cipismp.my.id` | **skip** cabang port → langsung `+ "/resourcepack"` → **`cp1.cipismp.my.id/resourcepack`** |
-
-Jadi:
-
-- **Tidak ada** kode yang menambahkan port untuk domain.
-- **Tidak ada** pemotongan port dari domain (yang di-`replaceFirst` hanya
-  `http://` dan `https://`).
-- `simple_self_host` **tidak punya** opsi `append-port`. Opsi itu hanya
-  ada di `self-host`.
-
-Ini persis cocok dengan dua log-mu:
-
-```
-15:16  server_address: auto                -> http://0.0.0.0:25567/resourcepack
-15:27  server_address: 'cp1.cipismp.my.id' -> http://cp1.cipismp.my.id/resourcepack
-```
+**Restart penuh tidak punya risiko itu.** Pakai Restart.
 
 ---
 
-## Perbaikannya: satu baris
+## Urutan (ikuti persis)
 
-Karena port tidak dipotong, **taruh port langsung di nilainya**:
+### 1. Deploy ZIP v3 dulu — sebelum restart
 
-**File:** `plugins/ItemsAdder/config.yml` (di server, File Manager Pterodactyl)
+Kalau ini dilewati, 7 error resep `iasurvival` masih muncul dan furniture
+tidak berubah.
+
+Panel Pterodactyl → **File Manager** → buka `plugins/ItemsAdder` →
+**Upload** → pilih file ini:
+
+```
+PLUGINS-ItemsAdder-contents-v3.zip
+https://drive.google.com/uc?export=download&id=1Iid2DZvQz8bkY0yIl_DSvqf7mg2VKG0x
+```
+
+Setelah ter-upload, **klik kanan** file itu → **Unarchive** (atau
+**Extract**). ZIP-nya sudah berakar `ItemsAdder/`, jadi menimpa
+`plugins/ItemsAdder/contents` dengan benar.
+
+Kalau panel tanya "overwrite?", pilih **Yes / Overwrite all**.
+
+Setelah selesai, hapus file `.zip`-nya dari File Manager (tidak
+mengganggu, tapi bikin panel berantakan).
+
+### 2. Restart server
+
+Tombol **Restart** di panel. Bukan `/reload`, bukan `/iareload`.
+
+### 3. Tunggu sampai benar-benar selesai
+
+Di console, tunggu baris ini muncul:
+
+```
+[xx:xx:xx] [Server thread/INFO]: Done (73.860s)! For help, type "help"
+```
+
+**Jangan join sebelum baris `Done` muncul.** Join kemarin (`CellCrist`
+15:27:17) terjadi sebelum `Done` 15:27:20 — itu sebabnya hasilnya tidak
+sah.
+
+### 4. Cek URL-nya
+
+```
+/iainfo
+```
+
+Cari baris `Download:`. Yang harus muncul:
+
+```
+Download: http://cp1.cipismp.my.id:25567/resourcepack
+```
+
+| yang muncul | artinya | langkah |
+|---|---|---|
+| ada `:25567` | ✅ berhasil | lanjut ke 5 |
+| `cp1.cipismp.my.id/resourcepack` (tanpa port) | config belum terbaca | kirim isi blok `simple_self_host`-mu |
+| `0.0.0.0:25567` | masih pakai `auto` | nilai `server_address` belum tersimpan |
+
+### 5. Build ulang pack
+
+```
+/iazip
+```
+
+Tunggu. Ini makan waktu — di log terakhir 73 detik, dan ada watchdog
+10 detik. **Watchdog itu normal**, bukan crash. Jangan restart di tengah
+`/iazip`.
+
+Yang harus kamu lihat di log setelahnya:
+
+```
+»  - Size: 17 MB/250 MB (6%)        <- atau lebih besar
+```
+
+Dan yang **harus hilang**:
+
+```
+ERROR » 'lava_lamp'. Ingredient not found 'iasurvival:iron_plate'
+ERROR » 'monitor'. Ingredient not found 'iasurvival:plastic_plate'
+ERROR » 'white_chandeliers'. Ingredient not found 'iasurvival:plastic'
+(7 total)
+```
+
+Kalau 7 baris itu masih ada → ZIP v3 belum masuk, ulangi langkah 1.
+
+Juga pastikan **tidak muncul lagi**:
+
+```
+ERROR » Invalid character in folders/name of file
+```
+
+### 6. Tes Java
+
+Tutup Minecraft sepenuhnya, buka lagi, join.
+
+Yang seharusnya terjadi: layar resource pack muncul, lalu **persentase
+naik** (bukan langsung "Failed to download").
+
+### 7. Tes Bedrock
+
+Setelah masuk, di chat:
+
+```
+/iagive NamaKamu iadeco:simple_chair 1
+```
+
+Ganti `NamaKamu`. Kalau bisa ditaruh dan teksturnya benar → selesai.
+
+---
+
+## Kalau langkah 4 masih tanpa `:25567`
+
+Kirim ke saya **isi persis** blok ini dari `plugins/ItemsAdder/config.yml`:
+
+```yaml
+resource-pack:
+  hosting:
+    simple_self_host:
+      enabled: ...
+      server_address: ...
+```
+
+Dan 10 baris di atasnya. Sering kejadian config-nya jadi seperti ini:
 
 ```yaml
 resource-pack:
   hosting:
     simple_self_host:
       enabled: true
-      server_address: 'cp1.cipismp.my.id:25567'
+    server_address: 'cp1.cipismp.my.id:25567'   # <-- indentasi salah
 ```
 
-Perhatikan: `https://` **tidak** ditulis. Plugin yang menambahkannya
-sendiri (lihat `1872 ldc_w "http://"` — kalau tidak diawali `http://` atau
-`https://`, plugin menambahkan `http://`).
-
-Hasil yang diharapkan:
-
-```
-Download: http://cp1.cipismp.my.id:25567/resourcepack
-```
+`server_address` harus **6 spasi** di dalam `simple_self_host`, bukan
+4 spasi sejajar `hosting`.
 
 ---
 
-## Kenapa BUKAN `self-host` / port 8163
+## Yang tidak perlu dilakukan lagi
 
-Saya sempat menyarankan pindah ke `self-host` + port 8163 di pesan
-sebelumnya. **Itu tidak perlu** — dan sekarang saya tahu alasannya.
-
-Admin panel Pterodactyl-mu hanya mengalokasikan **25567, 25568, 25569**.
-Port 8163 **tidak ada** di daftar allocation, jadi `self-host` akan gagal
-bind. `simple_self_host` lebih baik karena memakai port game yang sudah
-terbuka lewat Netty — **tanpa allocation tambahan**.
-
-Syaratnya cuma satu: port-nya harus benar-benar ditulis di URL.
-
----
-
-## Setelah config diubah
-
-```
-1. Simpan plugins/ItemsAdder/config.yml
-2. /iareload
-3. /iainfo
-```
-
-Lihat baris `Download:`. Harus muncul `:25567`.
-
-Kalau sudah muncul:
-
-```
-4. /iazip
-5. Tunggu "Done (xxs)!" di log
-6. Baru join Java
-```
-
-Kalau `/iainfo` masih belum menampilkan `:25567`, berarti nilai YAML-nya
-belum terbaca — kirim potongan config `simple_self_host`-nya.
-
----
-
-## Cara pakai tes browser dengan benar
-
-Karena `block_non_game_requests: true`, browser **tidak akan pernah**
-bisa mengunduh pack — selalu `401`. Jadi jangan pakai "berhasil unduh"
-sebagai patokan. Pakai **jenis responsnya**:
-
-| respon browser | artinya |
+| hal | status |
 |---|---|
-| **404** / halaman panel | yang menjawab panel, **port salah** |
-| **401 Unauthorized** | yang menjawab ItemsAdder, **port benar** ✅ |
-| tidak bisa connect / timeout | tidak ada yang mendengar di port itu |
-
-Dengan tabel ini, hasil tesmu kemarin:
-
-```
-A.  :80     -> 404   -> panel
-B.  :25567  -> 401   -> ItemsAdder  ✅  (port sudah benar!)
-```
-
-Port-nya sudah sehat. Tinggal URL-nya yang harus menyebut port itu.
+| Edit blok `server:` top-level | ✅ sudah, warning hilang di 15:26 |
+| Hapus hosting ganda | ✅ sudah |
+| Ganti ForcePack | ❌ jangan, pack itu stabil |
+| Pindah ke `self-host` 8163 | ❌ batal, tak ada allocation |
+| Ganti `cyansummer.png` | ❌ file asli tidak tersentuh |
+| Rename furniture | ❌ 91 furniture bukan sumber warning |
 
 ---
 
-## Ringkasan status
+## Ringkasan satu baris
 
-| komponen | status |
-|---|---|
-| Config hosting (`server:` + 1 hosting) | ✅ benar, 4 warning hilang |
-| ItemsAdder listen di 25567 | ✅ terbukti (401 dari `bam.class`) |
-| Port di URL resource pack | ❌ **ini yang diperbaiki** |
-| Pack terbangun | ✅ 17 MB / 6% |
-| Bedrock bundle | ✅ 1.204 item |
-| Furniture | ✅ 91 item |
-| Resep `iasurvival` | ⏳ ZIP v3 belum di-deploy |
+**Deploy ZIP v3 → Restart → tunggu `Done` → `/iainfo` cek `:25567` →
+`/iazip` → join Java → `/iagive` untuk Bedrock.**
