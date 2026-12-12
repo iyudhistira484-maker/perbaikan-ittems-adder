@@ -192,6 +192,62 @@ Dua-duanya muncul = server siap, sisa masalah pasti di jaringan luar VPS.
 
 ---
 
+## Jebakan #1: ViaVersion harus ≥ 5.12.0 (bug 2026-12-11)
+
+**Gejala.** Pemain Bedrock menerima layar:
+
+```
+Disconnected from cipismp
+This server does not support Java Edition 26.3, which is required for Geyser to connect.
+The server needs to update or have the ViaVersion plugin installed.
+Original disconnect message: Outdated server! I'm still on 1.21.11
+```
+
+**Penyebab.** Geyser 2.12.x mengaku sebagai **client Java 26.3** (protocol **777**).
+Paper 1.21.11 berbicara protocol **774**. Tanpa penerjemah, Java menolak login
+sebelum dunia dikirim. Yang menerjemahkan adalah **ViaVersion**.
+
+Server ini punya ViaVersion **5.7.0**, dirilis sebelum 26.3 ada. Log-nya sendiri
+mengakui batas kemampuannya:
+
+```
+[ViaVersion] ViaVersion detected server version: 1.21.11 (774)
+[ViaVersion] ViaVersion does not have any compatible versions for this server version!
+```
+
+Baris kedua itu adalah gejala persisnya: 5.7.0 tidak punya versi client di atas 774,
+jadi ia tidak bisa menerima client 777 dari Geyser.
+
+**Perbaikan.** ViaVersion **5.12.0** (18 Sep 2026) adalah rilis pertama yang mengenal
+protocol 777 / 26.3. Pakai **5.13.0** (11 Des 2026, terbaru saat ditulis) yang juga
+menambah dukungan client 26.4:
+
+```
+https://github.com/ViaVersion/ViaVersion/releases/download/5.13.0/ViaVersion-5.13.0.jar
+```
+
+Syarat: **≥ 5.12.0**. Jangan pakai < 5.12.0 — pasti gagal dengan pesan di atas.
+
+**Cara pasang.** Hapus/timpa `plugins/ViaVersion-5.7.0.jar` dengan jar baru, lalu
+restart. Tidak ada konfigurasi yang perlu diubah.
+
+**Verifikasi setelah restart.** Console harus berhenti mengeluh:
+
+```
+[ViaVersion] ViaVersion detected server version: 1.21.11 (774)
+```
+
+dan **tidak** lagi muncul `does not have any compatible versions`.
+Warning Geyser `You are using an outdated version of ViaVersion` juga hilang.
+
+**Kenapa jangan upgrade Paper ke 26.3 saja?** Itu jalan lain (tanpa ViaVersion),
+tapi jauh lebih berisiko: 26.3 menaikkan data-pack format ke 121, mengubah loot
+table/predicate/field worldgen, dan **mengaktifkan whitelist secara default**.
+Dengan 60+ plugin, sebagian besar belum tentu punya build 26.3. Naik ViaVersion
+jauh lebih murah dan tidak menyentuh dunia sama sekali.
+
+---
+
 ## Catatan startup time
 
 Geyser mengunduh JAR Minecraft 1.21.11 saat pertama kali untuk ekstraksi aset
