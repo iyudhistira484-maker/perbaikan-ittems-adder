@@ -88,7 +88,7 @@ def build(zip_path, out_dir):
                 nsmap[folder] = m.group(1)
 
     kamus = parse_dictionary(z, names)
-    tinggi_model = {}
+    geometri = {}
     os.makedirs(os.path.join(out_dir, 'configuration', 'items'), exist_ok=True)
     os.makedirs(os.path.join(out_dir, 'resourcepack', 'assets'), exist_ok=True)
 
@@ -132,22 +132,22 @@ def build(zip_path, out_dir):
 
             nama_model = rel.replace('/', '_')
 
-            # CraftEngine memakai display_transform sendiri, BUKAN display.ground
-            # vanilla. Transform vanilla malah mengacaukan posisi -> buang.
-            data.pop('display', None)
+            # Ikon GUI: pastikan transform "gui" ada, kalau tidak client
+            # memakai default yang bisa membuat ikon melar/terlalu besar.
+            disp = data.setdefault('display', {})
+            if 'gui' not in disp:
+                disp['gui'] = {"rotation": [30, 225, 0],
+                               "translation": [0, 0, 0],
+                               "scale": [0.625, 0.625, 0.625]}
+            # Model ber-elemen 3D lebih enak dilihat dengan gui_light front.
+            data.setdefault('gui_light', 'front')
 
-            # Geser model supaya kakinya duduk di Y=0 (lantai blok yang
-            # ditempati). Tanpa ini, model dengan Y<0 tenggelam ke tanah.
-            el0 = data.get('elements') or []
-            if el0:
-                ymin = min(e['from'][1] for e in el0)
-                if abs(ymin) > 0.01:
-                    for e in el0:
-                        e['from'][1] -= ymin
-                        e['to'][1] -= ymin
-                        rot = e.get('rotation')
-                        if isinstance(rot, dict) and 'origin' in rot:
-                            rot['origin'][1] -= ymin
+            # JANGAN ubah geometri model dan JANGAN buang blok "display".
+            # - Di GUI inventory, client memakai display.gui -> itu yang
+            #   menggambar ikon. Dibuang = ikon rusak.
+            # - Geometri digeser = ikon bergeser dari desain aslinya.
+            # Posisi di dunia dikoreksi lewat "translation" per item
+            # (lihat perhitungan di bawah), bukan dengan menggeser model.
 
             with open(os.path.join(dst_models, nama_model + '.json'), 'w') as f:
                 json.dump(data, f, indent=2)
@@ -165,7 +165,10 @@ def build(zip_path, out_dir):
                         f.write(z.read(cand))
 
             el2 = data.get('elements') or []
-            tinggi_model[(ns, nama_model)] = (max(e['to'][1] for e in el2) / 16) if el2 else None
+            if el2:
+                ymin_m = min(e['from'][1] for e in el2)
+                ymax_m = max(e['to'][1] for e in el2)
+                geometri[(ns, nama_model)] = (ymin_m / 16, ymax_m / 16)
             laporan.append((ns, rel, nama_model))
 
         # tulis yml per namespace
@@ -183,20 +186,29 @@ def build(zip_path, out_dir):
                 continue
             mat = (d.get('material') or 'PAPER').lower()
 
+            # Posisi vertical di dunia = 0.5 + ymin model.
+            # Item model digambar TERPUSAT di titik entity (-0.5..+0.5), jadi
+            # model yang kakinya di Y=0 perlu digeser +0.5 agar menapak di
+            # lantai. Model dengan geometri negatif (dark_throne Ymin -0.56)
+            # butuh geser lebih besar.
+            ymin_m, h_model = geometri.get((ns, nama_model), (0.0, None))
+            geser = round(0.5 - ymin_m, 3)
+
             # sit_height IA = tinggi permukaan dudukan dari lantai blok.
             # Kalibrasi: contoh resmi CraftEngine (wooden_chair.yml) memakai
             # seat 0 untuk kursi standar. Kursi kayu IA = 0.45.
             # Jadi offset = 0.45. Ketinggian lain digeser sebesar selisihnya,
             # supaya pemain duduk PAS di permukaan dudukannya.
-            h_model = tinggi_model.get((ns, nama_model))
             try:
                 mentah = float(d.get('sit_height', 0.45))
             except ValueError:
                 mentah = 0.45
             tinggi = round(mentah - 0.45, 2)
             # jangan sampai duduknya di atas sandaran
-            if h_model and tinggi > h_model - 0.5:
-                tinggi = round(max(-0.1, h_model - 0.5), 2)
+            if h_model and ymin_m is not None:
+                total_h = h_model - ymin_m
+                if tinggi > total_h - 0.5:
+                    tinggi = round(max(-0.1, total_h - 0.5), 2)
             tinggi = max(-0.1, tinggi)
             hitbox = [
                 "              - position: 0,0,0",
@@ -218,7 +230,6 @@ def build(zip_path, out_dir):
                 if nama_tampil.startswith('display-name-'):
                     nama_tampil = nama_tampil[len('display-name-'):].replace('_', ' ').title()
                 break
-
             baris = [
                 f"  {ns}:{item_id}:",
                 f"    material: {mat}",
@@ -242,10 +253,7 @@ def build(zip_path, out_dir):
                 f"                item: {ns}:{item_id}",
                 "                display_transform: NONE",
                 "                billboard: FIXED",
-                # Item model digambar TERPUSAT di titik entity (-0.5..+0.5).
-                # Naikkan 0.5 blok supaya kaki model menapak di lantai blok.
-                # Ini konvensi resmi CraftEngine (wooden_chair.yml, bench.yml).
-                "                translation: 0,0.5,0",
+                f"                translation: 0,{geser},0",
                 "            hitboxes:",
             ] + hitbox
             satuan.append('\n'.join(baris))

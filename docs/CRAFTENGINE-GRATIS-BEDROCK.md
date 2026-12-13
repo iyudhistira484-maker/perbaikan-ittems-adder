@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1M-5AoDlTFAth5wUX6tLeVC4HJngsK4fj/view
+**Download:** https://drive.google.com/file/d/1N8pvQaXc1xeoFOl4mSTNlyojPPsc4SrB/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -274,3 +274,51 @@ permukaan duduknya sekitar 2 blok. Nilai 2.06 sudah benar untuk model itu.
 | Nama item benar | **71 / 71** |
 
 ZIP: 197.966 B, md5 `b2ee183354450407650602ac2e696615`
+
+---
+
+## Perbaikan v6 — ikon inventory rusak
+
+**Penyebab.** Di v5 saya membuang blok `display` dari setiap model supaya
+posisi di dunia benar. Itu salah: di dalam GUI inventory, client memakai
+`display.gui` untuk menggambar ikon. Dibuang = ikon jadi melar/terpotong
+seperti terlihat di screenshot.
+
+Selain itu, menggeser geometri model juga menggeser ikonnya dari desain
+aslinya.
+
+**Perbaikan.**
+
+1. Blok `display` (termasuk `display.gui`) dikembalikan utuh dari pack
+   ItemsAdder — 84/84 model.
+2. `gui_light: front` ditambahkan ke semua model 3D — 84/84.
+3. Geometri model **tidak disentuh lagi**. Posisi di dunia dikoreksi lewat
+   `translation` per item:
+
+```
+translation_y = 0.5 − ymin_model
+```
+
+| Model | ymin (blok) | translation |
+|---|---|---|
+| kursi biasa (kaki di 0) | 0.00 | 0.500 |
+| dark_throne | −0.56 | 1.064 |
+| lamp / old_clock | −1.00 | 1.500 |
+
+Dengan cara ini ikon tetap persis desain ItemsAdder, sementara di dunia
+modelnya tetap menapak di lantai.
+
+### Hasil v6
+
+| | |
+|---|---|
+| Item | 71 |
+| Model | 84 |
+| Tekstur | 115 / 115 |
+| Kursi bisa diduduki | 44 |
+| `display.gui` | **84 / 84** |
+| `gui_light` | **84 / 84** |
+| Geometri diubah | **tidak** |
+| Nama item benar | 71 / 71 |
+
+ZIP: 212.494 B, md5 `c1c63a3fafab1743d6442c4a27418e8c`
