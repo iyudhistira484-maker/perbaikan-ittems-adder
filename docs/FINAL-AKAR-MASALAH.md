@@ -1,8 +1,8 @@
 # Akar Masalah GUI Berisi "Anak Panah" — TERPECAHKAN
 
 **Tanggal:** 2026-12-12
-**Deliverable:** `deliverables/PLUGINS-FURNITURE-91-FINAL.zip` (290.634 B)
-**Drive:** https://drive.google.com/file/d/1ed5R2faBjLEdm05DyB0bdst9ur0rT4J7/view
+**Deliverable:** `deliverables/PLUGINS-FURNITURE-91-FINAL.zip` (290.633 B)
+**Drive:** https://drive.google.com/file/d/1AXJSMAe5E6TvOXTpHUKvjaZ3PP-H4X4r/view
 
 ---
 
@@ -86,3 +86,57 @@ Lebih ringan 55% → tidak bikin client freeze.
 - `dist/ItemsAdder/` — **sumber tunggal**, isi persis sama dengan ZIP. Jangan pakai `ItemsAdder/contents/` (itu isi server asli, masih ada 46 pack senjata).
 - `reports/verification.json` — angka verifikasi mentah.
 - `LANGKAH-SEKARANG.md` — langkah pasang.
+
+---
+
+## TAMBAHAN: Screenshot "masih arrow anjer" (battle axe + gembok)
+
+Zoom maksimal screenshot terbaru menunjukkan **dua hal yang bukan panah**:
+
+1. **Battle axe** — bukan panah. Ini model `item/handheld` dari material
+   `IRON_SWORD`/`IRON_AXE` **tanpa model_path**.
+2. **Gembok emas** di kanan-bawah setiap kotak — ini overlay lock dari ItemsAdder.
+
+**Gembok hanya muncul pada item yang punya `permission:`.**
+
+Pack final di ZIP ini punya **0 permission**. Jadi secara logika tidak mungkin
+gembok itu berasal dari pack ini.
+
+### Bukti dari repo (bukan tebakan)
+
+Sumber aslinya ada di repo, di pack senjata yang **belum** dibuang:
+
+```
+ItemsAdder/contents/starlight/configs/starlight.yml
+  starlight_axe:
+    display_name: Star Light Axe
+    permission: starlight.axe
+    material: IRON_AXE
+    model_path: axe
+  starlight_battle_axe:
+    display_name: Star Light Battle Axe      <-- persis tooltip di screenshot
+    permission: starlight.battle_axe
+    material: IRON_SWORD
+    model_path: battle_axe
+```
+
+16 item di file itu, **semuanya** ber-permission → semuanya bergembok.
+
+### Angka pembeda
+
+| | Pack final | Server asli |
+|---|---|---|
+| Jumlah item | **88** | **1.126** |
+| Folder/namespace | **5** | **51** |
+| `permission:` | **0** | **193+** |
+| Material axe/sword | **0** | **22+** |
+
+Kalau GUI masih menampilkan gembok dan battle axe, artinya yang termuat
+masih pack 1.126 item itu — **bukan** ZIP 88 item ini.
+
+### Yang harus dikerjakan
+
+`plugins/ItemsAdder/contents/` harus **kosong** dulu. Bukan ditimpa.
+Kalau hanya diekstrak di atasnya, 46 folder lama tetap ada dan tetap terbaca.
+
+Cara cek berhasil: `/iainfo` → hanya boleh **5 namespace**.

@@ -1,10 +1,10 @@
 {
   "generated": "2026-12-12",
   "deliverable": "deliverables/PLUGINS-FURNITURE-91-FINAL.zip",
-  "drive_file_id": "1ed5R2faBjLEdm05DyB0bdst9ur0rT4J7",
+  "drive_file_id": "1AXJSMAe5E6TvOXTpHUKvjaZ3PP-H4X4r",
   "drive_name": "PLUGINS-FURNITURE-93-FINAL.zip",
-  "size_bytes": 290634,
-  "md5": "fa17abd0d3de52d1c829cac5d30ec424",
+  "size_bytes": 290633,
+  "md5": "f69f3b9965cd675a0e86bbd3e0441081",
   "sha256_prefix": "543bb4ecaed3c685",
   "entries": 323,
   "namespaces": {
@@ -53,5 +53,26 @@
       "iadeco:alchemy_candles",
       "iadeco:mysterious_stone"
     ]
+  },
+  "items_total": 88,
+  "materials_used": {
+    "PAPER": 83,
+    "STICK": 9,
+    "TORCH": 6,
+    "SEA_LANTERN": 3,
+    "LOOM": 1
+  },
+  "weapon_materials": 0,
+  "lock_overlay_possible": false,
+  "server_original": {
+    "folders": 51,
+    "items_total": 1126,
+    "note": "repo masih menyimpan pack asli server; deliverable hanya 88 item"
+  },
+  "screenshot_analysis": {
+    "asset_seen": "IRON_SWORD tanpa model -> battle axe vanilla + gembok emas",
+    "gembok_berarti": "item punya permission: dan player tidak punya izinnya",
+    "pack_kita_permission": 0,
+    "conclusion": "yang tampil BUKAN dari pack ini; pack lama/sumber lain masih ter-load"
   }
 }

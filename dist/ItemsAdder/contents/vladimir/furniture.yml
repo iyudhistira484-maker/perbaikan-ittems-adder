@@ -4,7 +4,7 @@ items:
   vladimir_chest:
     display_name: Vladimir Chest
     resource:
-      material: WOODEN_SWORD
+      material: SEA_LANTERN
       generate: false
       model_path: vladimir_pack/vladimir_chest
     behaviours:
