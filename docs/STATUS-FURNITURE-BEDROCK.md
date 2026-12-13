@@ -1,6 +1,29 @@
 # Status Furniture di Bedrock
 
+> ## ⚠️ KOREKSI 2026-12-13 — dokumen ini sudah TIDAK BERLAKU
+>
+> Seluruh analisis di bawah ini membahas **FurnitureLib**, yang membangun
+> furniture dari `armor_stand`. Itu memang tidak bisa di Bedrock.
+>
+> Kita **sudah pindah ke CraftEngine**, yang memakai `item_display`.
+> CraftEngine punya ekstensi Geyser resmi yang mendaftarkan entitas kustom
+> Bedrock (`CustomEntityDefinition`) dan menangani seat.
+>
+> Bukti dari data kita: **80/80 furniture pakai `item_display`, 0 pakai
+> `armor_stand`.**
+>
+> Jadi argumen `Invisible` / `SCALE` / "armor stand tak berbadan" di bawah
+> **tidak berlaku lagi**.
+>
+> **Yang berlaku sekarang:** `docs/FURNITURE-BEDROCK-LANGKAH.md`
+>
+> Dokumen ini disimpan hanya sebagai catatan sejarah — kenapa jalur
+> FurnitureLib gagal.
+
+---
+
 Dijawab 2026-12-12 untuk pertanyaan **"untuk furniture udah? untuk bedrock"**.
+ untuk pertanyaan **"untuk furniture udah? untuk bedrock"**.
 
 ---
 
