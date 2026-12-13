@@ -1,44 +1,80 @@
 PANEL SHOP FURNITURE — LATAR BERGAMBAR
 =======================================
 
-ISI
-  char/panel.png        panel 176x82 (3 baris / 27 slot)
-                        dan 176x136 (6 baris / 54 slot), digabung vertikal
-  font/default.json     pendaftaran glyph U+E0F0 dan U+E0F1
+## ⚠️ BACA DULU — versi lama RUSAK
+
+Paket lama berisi:
+    char/panel.png          (file asli)
+    font/default.json       (merujuk "char/panel_v.png")
+
+Namanya BEDA. Provider menunjuk file yang tidak ada. Di Minecraft,
+bitmap provider dengan tekstur hilang = ERROR: seluruh file font
+dibuang. Kalau itu font "minecraft:default", maka SEMUA glyph di
+font default ikut hilang — ikon scoreboard, NPC, emoji.
+
+KALAU SUDAH TERLANJUR PASANG VERSI LAMA:
+  Buka assets/minecraft/font/default.json, HAPUS dua provider yang
+  menunjuk "minecraft:char/panel_v.png" (atau "minecraft:char/panel.png").
+  Simpan, kirim ulang pack. Ikon akan kembali.
+  Baru kemudian pasang versi ini.
+
+## ISI (versi benar)
+
+  char/panel_82.png     panel 3 baris / 27 slot  -> glyph U+E0F0
+  char/panel_136.png    panel 6 baris / 54 slot  -> glyph U+E0F1
+  font/default.json     pendaftaran kedua glyph
   CONTOH-judul.txt      karakter yang harus jadi huruf pertama judul
 
-KENAPA 176 PIXEL
-  Chest GUI Java selebar 176 px (9 slot x 18 px + 2 x 7 px tepi).
-  Lebih lebar = melebar keluar layar.
+DUA FILE TERPISAH, BUKAN SATU.
+Bitmap font membagi PNG jadi grid sesuai larik "chars". Dua provider
+TIDAK bisa berbagi satu PNG dengan tinggi sel berbeda — kalau dipaksa,
+keduanya memakai sel seukuran PNG penuh dan glyph-nya gepeng.
 
-KENAPA DIGAMBAR SENDIRI
-  Panel bawaan server (shop/decoration.png) punya kotak slot di x=26,44,...
-  sementara grid chest di x=25,43,... Jadi hanya 7 kolom yang tertutup;
-  2 kolom pinggir tetap latar vanilla. Panel ini 9 kolom penuh.
+Di sini tiap glyph punya file sendiri, sel = 176 x tingginya, grid 1x1,
+skala 1:1 tanpa gepeng.
 
-CARA PASANG — RESOURCE PACK JAVA
+## CARA PASANG — RESOURCE PACK JAVA
+
   1. Buka resource pack server yang dipakai pemain.
-  2. Salin  char/panel.png  ->  assets/minecraft/char/panel.png
-  3. Buka  assets/minecraft/font/default.json  , GABUNGKAN isi
-     font/default.json dari paket ini ke dalam array "providers".
-     JANGAN DITIMPA — pack kamu sudah punya provider lain.
-  4. Kirim ulang pack ke pemain.
+  2. Salin char/panel_82.png dan char/panel_136.png
+       ->  assets/minecraft/char/
+  3. Buka assets/minecraft/font/default.json.
+     Tambahkan KEDUA provider dari font/default.json paket ini ke dalam
+     array "providers". JANGAN DITIMPA — pack kamu sudah punya provider
+     lain (emoji, ikon scoreboard, NPC).
+  4. Pastikan setiap "file" yang kamu tambahkan benar-benar ada.
+     Kalau ragu, JANGAN tambahkan dulu — dua baris itu opsional,
+     furniture tetap jalan tanpa panel.
+  5. Kirim ulang pack ke pemain.
 
-  Kalau pakai beberapa pack, taruh pack ini yang dimuat TERAKHIR
-  supaya provider-nya ikut tergabung.
+## CEK CEPAT SEBELUM KIRIM
 
-PENTING — KARAKTER PERTAMA
-  menu_title HARUS diawali karakter panel:
+Untuk setiap entri di providers, file yang dirujuk harus ada:
+
+    "file": "minecraft:char/panel_82.png"
+      -> cek ada assets/minecraft/char/panel_82.png
+
+Kalau ada satu saja yang menunjuk file hilang, SELURUH font bisa mati.
+
+## KARAKTER PERTAMA
+
+menu_title HARUS diawali karakter panel:
     U+E0F1  ->  panel 54 slot (176x136)
     U+E0F0  ->  panel 27 slot (176x82)
-  Kalau karakternya bukan di awal, panel tidak tampil.
 
-  Sudah otomatis dipasang di 9 menu pada folder menus/.
+Kalau karakternya bukan di awal, panel tidak tampil.
+Sudah otomatis dipasang di 9 menu pada folder menus/.
 
-BEDROCK
-  Bedrock tidak memakai glyph ini. Di sana panel digambar lewat JSON UI
-  (tools/apply_chest_gui_backgrounds.py) yang mendeteksi karakter di judul.
-  Jadi karakter U+E0F1 tetap harus ada di judul — sama seperti sekarang.
+## BEDROCK
 
-MEMBUAT ULANG
+Bedrock tidak memakai glyph ini. Panel Bedrock digambar lewat JSON UI
+(tools/apply_chest_gui_backgrounds.py) yang mendeteksi karakter di judul.
+Jadi karakter U+E0F0/U+E0F1 tetap harus ada di judul — sama seperti
+sekarang.
+
+Catatan: glyph bitmap Java TIDAK ikut ke Bedrock. Kalau di Bedrock ikon
+scoreboard/NPC hilang, itu masalah terpisah — bukan karena paket ini.
+
+## MEMBUAT ULANG
+
   python3 tools/buat-panel-shop.py --out panel-shop

@@ -1,7 +1,7 @@
 {
   "providers": [
     {
-      "file": "minecraft:char/panel_v.png",
+      "file": "minecraft:char/panel_82.png",
       "chars": [
         [
           "\ue0f0"
@@ -12,7 +12,7 @@
       "type": "bitmap"
     },
     {
-      "file": "minecraft:char/panel_v.png",
+      "file": "minecraft:char/panel_136.png",
       "chars": [
         [
           "\ue0f1"

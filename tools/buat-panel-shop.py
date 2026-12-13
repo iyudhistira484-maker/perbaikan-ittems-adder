@@ -97,7 +97,7 @@ def gambar_panel(baris, judul_kosong=True):
                             or yy == y0 or yy == y0 + 17)
                     setp(xx, yy, WARNA_KOTAK_TEPI if tepi else WARNA_KOTAK)
 
-    return _png(W, h, px), h
+    return _png(W, h, px), h, px
 
 
 # ------------------------------------------------------------------ font json
@@ -133,64 +133,47 @@ def main():
 
     os.makedirs(os.path.join(args.out, 'char'), exist_ok=True)
     os.makedirs(os.path.join(args.out, 'font'), exist_ok=True)
-    laporan = []
 
-    for baris in (3, 6):
-        png, h = gambar_panel(baris)
-        path = os.path.join(args.out, 'char', f'panel_{baris}.png')
-        with open(path, 'wb') as f:
-            f.write(png)
-        laporan.append((baris, h, path))
-
-    # font default.json: dua provider, codepoint berurutan
+    # DUA file PNG terpisah, satu per tinggi panel.
+    #
+    # Bitmap font membagi PNG jadi grid sesuai larik "chars". Dua provider
+    # TIDAK bisa berbagi satu PNG dengan tinggi sel berbeda -- kalau dipaksa,
+    # keduanya memakai sel seukuran PNG penuh dan hasilnya gepeng.
+    # Jadi tiap glyph punya file sendiri, sel = 176 x tingginya, scale 1:1.
+    #
+    # Yang WAJIB: setiap provider menunjuk file yang benar-benar ada.
+    # Kalau tidak, Minecraft membuang SELURUH font default dan semua glyph
+    # hilang -- ikon scoreboard, NPC, emoji, semuanya.
     provs = []
-    for i, (baris, h, _) in enumerate(laporan):
+    for i, baris in enumerate((3, 6)):
         cp = args.codepoint + i
+        png, h, _px = gambar_panel(baris)
+        nama = f'panel_{h}.png'          # panel_82.png / panel_136.png
+        with open(os.path.join(args.out, 'char', nama), 'wb') as f:
+            f.write(png)
         provs.append({
-            'file': 'minecraft:char/panel_v.png',
+            'file': f'minecraft:char/{nama}',
             'chars': [[chr(cp)]],
             'height': h,
             'ascent': 0,
             'type': 'bitmap',
         })
 
-    # gabung semua panel jadi satu lembar vertikal (lebar 176)
-    total_h = sum(h for _, h, _ in laporan)
-    px = [bytearray(W * 3) for _ in range(total_h)]
-    y_off = 0
-    for baris, h, path in laporan:
-        import zlib as _z
-        # baca balik: kita tahu isinya, gambar ulang
-        png, _ = gambar_panel(baris)
-        # decode ringkas (hanya data mentah dari PNG buatan sendiri)
-        i = png.index(b'IDAT')
-        ln = struct.unpack('>I', png[i - 4:i])[0]
-        raw = _z.decompress(png[i + 4:i + 4 + ln])
-        stride = W * 3 + 1
-        for y in range(h):
-            baris_px = raw[y * stride + 1:(y + 1) * stride]
-            px[y_off + y][:] = baris_px
-        y_off += h
-
-    with open(os.path.join(args.out, 'char', 'panel.png'), 'wb') as f:
-        f.write(_png(W, total_h, px))
-
     with open(os.path.join(args.out, 'font', 'default.json'), 'w') as f:
         json.dump({'providers': provs}, f, indent=2)
 
-    for i, (baris, h, _) in enumerate(laporan):
-        cp = args.codepoint + i
-        print(f'  {baris} baris ({baris * 9} slot): panel {W}x{h}  '
-              f'glyph U+{cp:04X}')
+    for pr in provs:
+        print(f"  {pr['file']:32s} glyph U+{ord(pr['chars'][0][0]):04X}  "
+              f"cell 176x{pr['height']}")
 
-    # contoh judul
-    contoh = (chr(args.codepoint) * 8) + chr(args.codepoint)
     with open(os.path.join(args.out, 'CONTOH-judul.txt'), 'w',
               encoding='utf-8') as f:
-        f.write('Tempel ke menu_title (harus karakter pertama):\n')
-        f.write(repr(contoh) + '\n')
-        f.write(contoh + '\n')
-    print(f'\n[OK] {args.out}/char/panel.png + {args.out}/font/default.json')
+        f.write('Karakter PERTAMA menu_title harus glyph panel.\n\n')
+        for pr in provs:
+            f.write(f"{pr['height']}px: {pr['chars'][0][0]}\n")
+
+    print(f'\n[OK] {args.out}/char/ + {args.out}/font/default.json')
+
 
 
 if __name__ == '__main__':
