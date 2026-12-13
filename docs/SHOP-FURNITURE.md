@@ -3,7 +3,7 @@
 Menu shop khusus furniture. 80 item, 7 kategori, harga pakai uang
 economy (Vault).
 
-**Unduh:** https://drive.google.com/file/d/1SbeluyRmsmTg12X3Fi5f_Pl-Z8R0aInF/view
+**Unduh (lengkap, dengan panel):** https://drive.google.com/file/d/1_-63OcUYUDE2w6UKWwTgr9OUhhX4vUJI/view
 
 ---
 
@@ -210,3 +210,94 @@ python3 tools/buat-menu-shop.py <folder-ce-pack> deliverables/menus
 
 `<folder-ce-pack>` = folder yang punya `configuration/items/`.
 Kalau katalog furniture bertambah, cukup jalankan ulang.
+
+---
+
+## Panel bergambar (latar menu)
+
+Menu ini **pakai panel bergambar**, bukan chest GUI polos.
+
+Server sudah punya sistem panel: panel digambar lewat glyph di `menu_title`
+lalu ditangkap menjadi latar container. Panel itu **bukan** dibuat tangan —
+`tools/buat-panel-shop.py` menggambarnya.
+
+### Kenapa digambar sendiri
+
+Panel milik server (`shop/decoration.png`, 176×133) saya ukur piksel demi
+piksel. Hasilnya:
+
+| | Posisi kotak slot |
+|---|---|
+| Panel bawaan | x = **26**, 44, 62, 80, 98, 116, 134 |
+| Grid chest Java | x = **25**, 43, 61, 79, 97, 115, 133 |
+
+Selisih 1 px, dan **hanya 7 kolom** — panelnya memang cuma 7 kolom.
+Dua kolom pinggir (slot 0, 8, 9, 17, ...) tetap berlatar vanilla.
+
+Panel baru yang saya gambar: **9 kolom penuh**, kotak persis di
+x = 7 + 18k.
+
+### Ukuran
+
+| Baris | Panel | Slot |
+|---|---|---|
+| 3 | 176 × 82 | 27 |
+| 6 | 176 × 136 | 54 |
+
+Lebar 176 px tetap — chest Java memang 176 px
+(9 × 18 px + 2 × 7 px tepi). Lebih lebar akan melebar keluar layar.
+
+### Cara pasang
+
+ZIP paket berisi `panel-shop/`:
+
+```
+panel-shop/char/panel.png        dua panel digabung vertikal
+panel-shop/font/default.json     glyph U+E0F0 (3 baris), U+E0F1 (6 baris)
+panel-shop/CARA-PASANG.txt
+```
+
+1. `char/panel.png` → `assets/minecraft/char/panel.png`
+2. **Gabungkan** `providers` dari `font/default.json` ke
+   `assets/minecraft/font/default.json` — jangan ditimpa.
+3. Kirim ulang resource pack.
+
+### Karakter pertama judul WAJIB
+
+```yaml
+menu_title: '\ue0f1&8&l▸ &6&lSHOP FURNITURE'
+             ^^^^^^ panel 54 slot
+```
+
+Sudah otomatis dipasang di 9 menu. Kalau karakternya bukan di awal,
+panel tidak tampil.
+
+- `U+E0F1` → panel 54 slot (menu utama + semua kategori)
+- `U+E0F0` → panel 27 slot
+
+### Bedrock
+
+Bedrock tidak memakai glyph ini. Di sana panel digambar lewat JSON UI
+(`tools/apply_chest_gui_backgrounds.py`) yang **mendeteksi karakter di
+judul**. Jadi karakter `U+E0F1` tetap harus ada — dan sudah ada.
+
+Panel Bedrock yang cocok untuk shop furniture:
+`textures/guis/menus/coinshop/coinshopfurniture.png` (176×95, "COINSHOP:
+FURNITURE") sudah ada di pack Bedrock. Tapi 176×95 = 3 baris.
+
+---
+
+## Yang masih perlu kamu lakukan
+
+Panel ini **saya gambar dan daftarkan, tapi belum bisa saya uji di klien**.
+Saya tidak bisa menjalankan Minecraft di sini.
+
+Yang perlu dicek saat uji:
+
+1. Panel muncul menutup seluruh chest (bukan cuma sebagian)
+2. Kotak slot sejajar dengan item (tidak bergeser)
+3. Judul menu tetap terbaca di bar atas panel
+4. Di Bedrock, panel JSON UI tetap mendeteksi judul
+
+Kalau kotak slot bergeser, kirim screenshot — saya punya angka
+pikselnya, jadi bisa saya geser presisi.

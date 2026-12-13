@@ -1,5 +1,5 @@
 # dibuat otomatis oleh tools/buat-menu-shop.py
-menu_title: '&8&l▸ &6&lSHOP FURNITURE'
+menu_title: &8&l▸ &6&lSHOP FURNITURE
 open_command:
 - furnitureshop
 - fshop

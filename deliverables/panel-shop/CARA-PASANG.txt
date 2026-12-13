@@ -1,0 +1,44 @@
+PANEL SHOP FURNITURE — LATAR BERGAMBAR
+=======================================
+
+ISI
+  char/panel.png        panel 176x82 (3 baris / 27 slot)
+                        dan 176x136 (6 baris / 54 slot), digabung vertikal
+  font/default.json     pendaftaran glyph U+E0F0 dan U+E0F1
+  CONTOH-judul.txt      karakter yang harus jadi huruf pertama judul
+
+KENAPA 176 PIXEL
+  Chest GUI Java selebar 176 px (9 slot x 18 px + 2 x 7 px tepi).
+  Lebih lebar = melebar keluar layar.
+
+KENAPA DIGAMBAR SENDIRI
+  Panel bawaan server (shop/decoration.png) punya kotak slot di x=26,44,...
+  sementara grid chest di x=25,43,... Jadi hanya 7 kolom yang tertutup;
+  2 kolom pinggir tetap latar vanilla. Panel ini 9 kolom penuh.
+
+CARA PASANG — RESOURCE PACK JAVA
+  1. Buka resource pack server yang dipakai pemain.
+  2. Salin  char/panel.png  ->  assets/minecraft/char/panel.png
+  3. Buka  assets/minecraft/font/default.json  , GABUNGKAN isi
+     font/default.json dari paket ini ke dalam array "providers".
+     JANGAN DITIMPA — pack kamu sudah punya provider lain.
+  4. Kirim ulang pack ke pemain.
+
+  Kalau pakai beberapa pack, taruh pack ini yang dimuat TERAKHIR
+  supaya provider-nya ikut tergabung.
+
+PENTING — KARAKTER PERTAMA
+  menu_title HARUS diawali karakter panel:
+    U+E0F1  ->  panel 54 slot (176x136)
+    U+E0F0  ->  panel 27 slot (176x82)
+  Kalau karakternya bukan di awal, panel tidak tampil.
+
+  Sudah otomatis dipasang di 9 menu pada folder menus/.
+
+BEDROCK
+  Bedrock tidak memakai glyph ini. Di sana panel digambar lewat JSON UI
+  (tools/apply_chest_gui_backgrounds.py) yang mendeteksi karakter di judul.
+  Jadi karakter U+E0F1 tetap harus ada di judul — sama seperti sekarang.
+
+MEMBUAT ULANG
+  python3 tools/buat-panel-shop.py --out panel-shop

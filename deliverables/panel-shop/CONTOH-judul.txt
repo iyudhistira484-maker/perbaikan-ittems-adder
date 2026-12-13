@@ -1,0 +1,3 @@
+Tempel ke menu_title (harus karakter pertama):
+'\ue0f0\ue0f0\ue0f0\ue0f0\ue0f0\ue0f0\ue0f0\ue0f0\ue0f0'
+

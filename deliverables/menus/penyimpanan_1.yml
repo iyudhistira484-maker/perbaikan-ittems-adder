@@ -1,5 +1,5 @@
 # dibuat otomatis oleh tools/buat-menu-shop.py
-menu_title: '&8&l▸ &6&lSHOP FURNITURE &8| &fPenyimpanan'
+menu_title: &8&l▸ &6&lSHOP FURNITURE &8| &fPenyimpanan
 open_command: []
 size: 54
 update_interval: 20

@@ -1,0 +1,26 @@
+{
+  "providers": [
+    {
+      "file": "minecraft:char/panel_v.png",
+      "chars": [
+        [
+          "\ue0f0"
+        ]
+      ],
+      "height": 82,
+      "ascent": 0,
+      "type": "bitmap"
+    },
+    {
+      "file": "minecraft:char/panel_v.png",
+      "chars": [
+        [
+          "\ue0f1"
+        ]
+      ],
+      "height": 136,
+      "ascent": 0,
+      "type": "bitmap"
+    }
+  ]
+}

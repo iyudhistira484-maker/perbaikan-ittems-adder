@@ -55,6 +55,11 @@ KATEGORI = [
 PER_HALAMAN = 28          # 4 baris x 7 kolom (slot 10..43)
 SLOT_MULAI = 10
 
+# Glyph panel (didaftarkan tools/buat-panel-shop.py). Huruf pertama judul
+# menentukan panel mana yang tampil. WAJIB karakter pertama.
+PANEL_6 = '\ue0f1'        # panel 176x136 (54 slot) - menu utama
+PANEL_3 = '\ue0f0'        # panel 176x82  (27 slot) - menu kategori
+
 
 def klasifikasi(iid, entri):
     """Tentukan kategori satu item."""
@@ -180,7 +185,7 @@ def buat_halaman(daftar, kategori, judul, ikon, halaman_ke, total_halaman,
         judul_hal += f' &8({halaman_ke + 1}/{total_halaman})'
 
     return {
-        'menu_title': f'&8&l▸ &6&lSHOP FURNITURE &8| &f{judul_hal}',
+        'menu_title': PANEL_6 + f'&8&l▸ &6&lSHOP FURNITURE &8| &f{judul_hal}',
         'open_command': [],
         'size': 54,
         'update_interval': 20,
@@ -238,7 +243,7 @@ def buat_menu_utama(kategori_ada):
         ],
     }
     return {
-        'menu_title': '&8&l▸ &6&lSHOP FURNITURE',
+        'menu_title': PANEL_6 + '&8&l▸ &6&lSHOP FURNITURE',
         'open_command': ['furnitureshop', 'fshop', 'shopfurniture'],
         'open_commands': [
             '[sound] BLOCK_CHEST_OPEN;0.6;1.2',
