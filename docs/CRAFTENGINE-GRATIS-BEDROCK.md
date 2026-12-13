@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1E4t2mRimdZlc_74fYImZbelq3V7yuTrg/view
+**Download:** https://drive.google.com/file/d/1YIu4xuxEUbyD8pF6JBJpbL3KpDynCUdr/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -53,8 +53,16 @@ plugins/CraftEngine/resources/furniture/
   └── assets/*/{models,textures}/
 ```
 
-Ekstrak ZIP, rename folder `ce-pack` jadi `furniture`, taruh di
-`plugins/CraftEngine/resources/`.
+Ekstrak ZIP. Isinya **langsung** `pack.yml` + `assets/` + `configuration/`
+(tidak ada folder di dalamnya). Taruh ketiganya di:
+
+```
+plugins/CraftEngine/resources/furniture/
+```
+
+**Jangan** ekstrak ZIP-nya langsung di server sampai jadi
+`furniture/ce-pack/assets/` — itu penyebab error
+`missing model file` di log.
 
 ### 3. Muat
 
