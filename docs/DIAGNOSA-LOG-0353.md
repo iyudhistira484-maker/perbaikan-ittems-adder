@@ -179,3 +179,39 @@ Loaded pack: glyph-ce           <- HARUS muncul
 
 Kalau `622` muncul tapi ikon masih kotak, berarti tabrakan pack (no. 3).
 Kalau `55` masih muncul, pack masih di tempat salah (no. 1).
+
+---
+
+# STATUS AKHIR (04:0x) — FURNITURE DIBATALKAN
+
+User: **"gajadi, ga ku kasih furniture"**
+
+Artinya seluruh pipeline furniture + glyph di bawah ini **tidak dipakai**:
+
+| Item | Status |
+|---|---|
+| `craftengine-furniture.zip` (v11, 80 item) | ❌ tidak dipakai |
+| `glyph-ce-untuk-craftengine.zip` (567 ikon) | ❌ tidak dipakai |
+| `config-craftengine-BEDROCK.yml` | ❌ tidak dipakai |
+| 7 codepoint offset dipindah ke `U+F900..F906` | ❌ tidak perlu |
+| Kategori / browser `/ce` | ❌ tidak perlu |
+
+## Yang tetap berlaku
+
+Ikon scoreboard & NPC **sudah normal** karena user menghapus pack
+Geyser. Penyebabnya memang tabrakan resource pack, bukan glyph
+CraftEngine.
+
+Jadi **tidak ada yang perlu dipasang**. Server sudah kembali normal
+tanpa perubahan config CraftEngine sama sekali.
+
+## Pelajaran yang disimpan
+
+1. Pack CraftEngine WAJIB di `plugins/CraftEngine/resources/<nama>/`.
+   Salah tempat = tidak error, tidak dimuat.
+2. Tabrakan `font/default.json` antar resource pack adalah penyebab
+   ikon jadi kotak — bukan kerusakan plugin.
+3. `enable: false` pada `image.offset-characters` **crash** (NPE di
+   `NetworkTagDataSerializer.writeOffsetFont`). Jangan diulang.
+4. `BedrockBundler` hanya mendukung Nexo/ItemsAdder — tidak berguna
+   untuk CraftEngine.
