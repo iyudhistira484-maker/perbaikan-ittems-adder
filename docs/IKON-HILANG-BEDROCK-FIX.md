@@ -433,3 +433,71 @@ Lalu:
 /stop
 ```
 lalu start. Join Bedrock.
+
+---
+
+## ⛔ JANGAN `enable: false` — ITU CRASH
+
+Percobaan 03:31:
+
+```
+Failed to reload
+java.lang.NullPointerException:
+  Cannot read field "font" because "offsetFont" is null
+
+at NetworkTagDataSerializer.writeOffsetFont(NetworkTagDataSerializer.java:15)
+at ProxyboundNetworkTagDataPacket.serializeTagData(...:43)
+at AbstractProxyMessageManager.delayedLoad(...:35)
+```
+
+`enable: false` membuat `offsetFont` **null**, tapi jalur proxy packet tetap
+memanggil `NetworkTagDataSerializer.writeOffsetFont()` **tanpa cek null**.
+Hasilnya NPE dan reload gagal.
+
+Jadi mematikan `offset-characters` **bukan pilihan**. Itu bug di
+CraftEngine 26.11, bukan salah konfigurasimu.
+
+## ✅ Yang benar: PINDAHKAN, jangan matikan
+
+`offset-characters` tetap `enable: true`, tapi 7 codepoint yang bentrok
+dipindah ke area yang tidak dipakai siapa pun:
+
+| Lebar | Codepoint lama (bentrok) | Codepoint baru |
+|---|---|---|
+| +5 px | `U+F834` | `U+F900` |
+| +10 px | `U+F839` | `U+F901` |
+| +32 px | `U+F840` | `U+F902` |
+| +48 px | `U+F841` | `U+F903` |
+| +64 px | `U+F842` | `U+F904` |
+| +128 px | `U+F843` | `U+F905` |
+| +256 px | `U+F844` | `U+F906` |
+
+Diambil dari 143 codepoint yang **tidak terisi di atlas lama** dan **tidak
+dipakai CraftEngine**. `U+F900..U+F906` termasuk di antaranya.
+
+### Kenapa ini aman
+
+- CraftEngine tetap punya `offsetFont` -> **tidak NPE**
+- Ketujuh codepoint lama **bebas** -> 7 ikon F8 masuk
+- Offset negatif (`U+F800..U+F814`) **tidak disentuh** sama sekali
+- Tidak ada codepoint atlas yang tertimpa (dipilih dari yang kosong)
+
+### Unduh v2
+
+**https://drive.google.com/file/d/13gmowTijOpAOvSptc2l5ngp-6U2DS2lp/view**
+
+Isi: config kamu + 4 perubahan
+1. step `generate_bedrock_pack` aktif
+2. `bedrock.font.exclude: [ 'minecraft:default' ]`
+3. 7 codepoint offset dipindah ke `U+F900..F906`
+4. `offset-characters.enable` **tetap `true`**
+
+Divalidasi: `steps` = 6, `enable: true`, **0** codepoint bentrok sisa.
+
+### Hasil yang diharapkan
+
+```
+Loaded images in ... (622)      <- 55 + 567, tanpa tabrakan
+```
+
+Lalu `/stop` + start.

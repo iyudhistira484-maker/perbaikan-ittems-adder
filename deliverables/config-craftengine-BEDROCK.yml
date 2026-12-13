@@ -157,7 +157,7 @@ resource-pack:
     # .json / .mcmeta
     json:
       enable: true
-      exclude: []
+      exclude: [ 'minecraft:default' ]
 
   # [Premium Exclusive]
   # Protect your resource pack from being cracked by others
@@ -516,7 +516,7 @@ image:
   # - Must match the font defined in resource packs
   # - Warning: Do not modify these values unless you fully understand the underlying text rendering mechanics.
   offset-characters:
-    enable: false
+    enable: true
     font: minecraft:default
     -1: '\uf800'
     -2: '\uf801'
@@ -543,23 +543,23 @@ image:
     2: '\uf831'
     3: '\uf832'
     4: '\uf833'
-    5: '\uf834'
+    5: '\uf900'
     6: '\uf835'
     7: '\uf836'
     8: '\uf837'
     9: '\uf838'
-    10: '\uf839'
+    10: '\uf901'
     11: '\uf83a'
     12: '\uf83b'
     13: '\uf83c'
     14: '\uf83d'
     15: '\uf83e'
     16: '\uf83f'
-    32: '\uf840'
-    48: '\uf841'
-    64: '\uf842'
-    128: '\uf843'
-    256: '\uf844'
+    32: '\uf902'
+    48: '\uf903'
+    64: '\uf904'
+    128: '\uf905'
+    256: '\uf906'
 
 network:
   # Disables the chat reporting.
