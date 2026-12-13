@@ -619,3 +619,92 @@ Dicek **547 display** di **101 model**:
 
 Setelah ini, **satu-satunya WARN yang tersisa** adalah `Skipped block
 default:*` — itu pack bawaan CraftEngine, bukan furniture kita. Abaikan.
+
+---
+
+## ✅ v11 BERSIH — 2026-12-13 02:24
+
+```
+Generating Bedrock resource pack…
+Generated the Bedrock resource pack and extension data
+  in .../craftengine.cedata in 1700 ms.
+```
+
+**Tidak ada satu pun baris `Skipped Bedrock item variant`.**
+Kedelapan puluh furniture ikut masuk ke pack Bedrock.
+
+### Rekap perjalanan
+
+| Waktu | Versi | Furniture di-skip |
+|---|---|---|
+| 02:09 | v8 | 3 — dark_throne, starlight_chest, vladimir_chest |
+| 02:13 | v9 | 1 — vladimir_chest |
+| 02:21 | v10 | 1 — starlight_chest (dilaporkan 4.000E+0) |
+| **02:24** | **v11** | **0** ✅ |
+
+### Sisa WARN — semua dari pack bawaan CraftEngine
+
+Yang masih muncul semuanya berawalan `default:` atau `minecraft:`:
+
+| WARN | Asal |
+|---|---|
+| `Skipped block default:fairy_flower/flame_cane/pebble/reed/magma_plant` | `default:` |
+| `Skipped block default:sofa`, `default:table_lamp`, `default:togglable_light_block` | `default:` |
+| `Scaled the Bedrock model for block default:palm_pressure_plate` | `default:` |
+| `Skipped Bedrock override for vanilla item minecraft:arrow` | `minecraft:` |
+
+**Tidak ada satu pun** yang berawalan `iadeco:`, `starlight:`,
+`vladimir_pack:`, atau namespace furniture kita. Abaikan semuanya.
+
+### ⚠️ LANGKAH YANG MENENTUKAN — jangan dilewat
+
+`.cedata` **sudah digenerate**, tapi **belum dibaca Geyser.**
+
+Buktinya: CraftEngine bilang "Generated ... in 1700 ms", bukan
+"loaded". File `.cedata` dibaca di `onDefineResourcePacks`, yang jalan
+**saat Geyser mulai** — bukan saat `/ce reload all`.
+
+```
+/stop
+```
+
+lalu start ulang server.
+
+Kalau cuma `/ce reload all`, Bedrock akan tetap memakai `.cedata` lama
+(dari v8) dan 3 furniture itu **masih hilang**.
+
+### Cek setelah restart
+
+```bash
+ls -lh plugins/Geyser-Spigot/extensions/craftengine/data/craftengine.cedata
+```
+
+Tanggal modifikasinya harus **02:24** (bukan 02:09).
+
+### Uji di Bedrock
+
+```
+/ce item get iadeco:dark_throne
+/ce item get starlight:starlight_chest
+/ce item get vladimir_pack:vladimir_chest
+```
+
+Ketiganya dulu yang hilang. Sekarang harus muncul.
+
+Lalu uji furniture biasa:
+```
+/ce item get iadeco:white_bar_chair
+```
+Taruh di lantai → harus ikut duduk (44 kursi punya seat).
+
+### Kalau masih hilang
+
+Kirim output ini:
+```bash
+/ce version
+ls -l plugins/Geyser-Spigot/extensions/
+```
+
+Yang dicek: versi ekstensi **harus sama** dengan versi core.
+Core 26.11 → `craft-engine-geyser-extension-26.11-*.jar`.
+Kalau beda, `.cedata` ditolak saat dimuat.
