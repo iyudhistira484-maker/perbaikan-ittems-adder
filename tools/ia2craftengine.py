@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""
+Konversi pack furniture ItemsAdder -> CraftEngine (gratis, support Bedrock
+lewat ekstensi Geyser resmi).
+
+Input : ZIP pack ItemsAdder (struktur contents/<ns>/resourcepack/assets/<ns>/)
+Output: folder siap taruh di plugins/CraftEngine/resources/
+
+Cara pakai:
+    python3 tools/ia2craftengine.py 1-KLIK-furniture.zip -o ce-pack/
+
+Hasil:
+    ce-pack/
+      pack.yml
+      assets/<ns>/models/item/*.json     <- model dipindah ke namespace biasa
+      assets/<ns>/textures/item/*.png
+      configuration/items/*.yml          <- definisi item + behaviour furniture
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import zipfile
+
+
+def parse_items(yml_text, ns):
+    """Ambil item + model_path + material + display_name dari yml ItemsAdder."""
+    hasil = []
+    cur = None
+    buf = {}
+    in_items = False
+    for line in yml_text.splitlines():
+        if re.match(r'^items:\s*$', line):
+            in_items = True
+            continue
+        if not in_items:
+            continue
+        if line and not line.startswith(' '):
+            break
+        m = re.match(r'^  ([A-Za-z0-9_]+):\s*$', line)
+        if m:
+            if cur:
+                hasil.append((cur, buf))
+            cur, buf = m.group(1), {}
+            continue
+        if cur:
+            mm = re.match(r'^\s+(model_path|material|display_name):\s*(.+?)\s*$', line)
+            if mm:
+                buf[mm.group(1)] = mm.group(2).strip('"\'')
+    if cur:
+        hasil.append((cur, buf))
+    return [(i, d) for i, d in hasil if d.get('model_path')]
+
+
+def build(zip_path, out_dir):
+    z = zipfile.ZipFile(zip_path)
+    names = z.namelist()
+
+    # namespace tiap folder
+    nsmap = {}
+    for p in names:
+        if p.endswith(('.yml', '.yaml')) and p.startswith('contents/'):
+            folder = p.split('/')[1]
+            t = z.read(p).decode('utf8', 'replace')
+            m = re.search(r'namespace:\s*["\']?([\w.\-]+)', t)
+            if m:
+                nsmap[folder] = m.group(1)
+
+    os.makedirs(os.path.join(out_dir, 'configuration', 'items'), exist_ok=True)
+    os.makedirs(os.path.join(out_dir, 'assets'), exist_ok=True)
+
+    total = 0
+    laporan = []
+
+    for folder, ns in sorted(nsmap.items()):
+        root = None
+        for cand in (f'contents/{folder}/resourcepack/assets/{ns}/',
+                     f'contents/{folder}/resource_pack/assets/{ns}/'):
+            if any(x.startswith(cand) for x in names):
+                root = cand
+                break
+        if not root:
+            continue
+
+        dst_models = os.path.join(out_dir, 'assets', ns, 'models', 'item')
+        dst_tex = os.path.join(out_dir, 'assets', ns, 'textures', 'item')
+        os.makedirs(dst_models, exist_ok=True)
+        os.makedirs(dst_tex, exist_ok=True)
+
+        # salin model + tekstur, dan tulis ulang referensi tekstur
+        model_files = {p: p[len(root) + len('models/'):-5]
+                       for p in names
+                       if p.startswith(root + 'models/') and p.endswith('.json')}
+
+        for src, rel in model_files.items():
+            data = json.loads(z.read(src))
+            if not data.get('elements'):
+                continue  # model flat (painting / fabric) dilewati
+
+            # pindahkan referensi namespace sendiri -> assets/<ns>/textures/item/
+            texmap = {}
+            for key, val in list((data.get('textures') or {}).items()):
+                if not isinstance(val, str) or val.startswith('#'):
+                    continue
+                if val.startswith(ns + ':'):
+                    texmap[key] = f'{ns}:item/' + val.split(':', 1)[1]
+                # vanila (tanpa ':') dibiarkan apa adanya
+            data['textures'] = {k: texmap.get(k, v) for k, v in (data.get('textures') or {}).items()}
+
+            nama_model = rel.replace('/', '_')
+            with open(os.path.join(dst_models, nama_model + '.json'), 'w') as f:
+                json.dump(data, f, indent=2)
+
+            # salin tekstur yang dirujuk
+            for key, val in (data.get('textures') or {}).items():
+                if not isinstance(val, str) or not val.startswith(ns + ':item/'):
+                    continue
+                asli = val[len(ns + ':item/'):]
+                cand = f'{root}textures/{asli}.png'
+                if cand in names:
+                    tujuan = os.path.join(dst_tex, asli + '.png')
+                    os.makedirs(os.path.dirname(tujuan), exist_ok=True)
+                    with open(tujuan, 'wb') as f:
+                        f.write(z.read(cand))
+
+            laporan.append((ns, rel, nama_model))
+
+        # tulis yml per namespace
+        items_all = []
+        for p in names:
+            if not p.startswith(f'contents/{folder}/') or not p.endswith(('.yml', '.yaml')):
+                continue
+            items_all += parse_items(z.read(p).decode('utf8', 'replace'), ns)
+
+        satuan = []
+        for item_id, d in items_all:
+            mp = d['model_path']
+            nama_model = mp.replace('/', '_')
+            if not any(l[1] == mp for l in laporan if l[0] == ns):
+                continue
+            mat = (d.get('material') or 'PAPER').lower()
+            baris = [
+                f"  {ns}:{item_id}:",
+                f"    material: {mat}",
+                f"    model: {ns}:item/{nama_model}",
+                "    behavior:",
+                "      type: furniture_item",
+                "      rules:",
+                "        ground:",
+                "          rotation: four",
+                "          alignment: center",
+                "      furniture:",
+                "        variants:",
+                "          ground:",
+                "            elements:",
+                f"              - item: {ns}:{item_id}",
+                "            hitboxes:",
+                "              - position: 0,0,0",
+                "                type: shulker",
+            ]
+            if d.get('display_name'):
+                baris.insert(1, f"    display_name: \"{d['display_name']}\"")
+            satuan.append('\n'.join(baris))
+            total += 1
+
+        if satuan:
+            with open(os.path.join(out_dir, 'configuration', 'items', f'{ns}.yml'), 'w') as f:
+                f.write("items:\n")
+                f.write('\n'.join(satuan))
+                f.write('\n')
+
+    with open(os.path.join(out_dir, 'pack.yml'), 'w') as f:
+        f.write('pack:\n')
+        f.write('  namespace: furniture\n')
+        f.write('  description: "Furniture dari ItemsAdder, dikonversi ke CraftEngine"\n')
+
+    print(f"[OK] {total} item furniture -> {out_dir}")
+    print(f"     model dikonversi: {len(laporan)}")
+    return total
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('zip')
+    ap.add_argument('-o', '--out', default='ce-pack')
+    a = ap.parse_args()
+    if os.path.isdir(a.out):
+        shutil.rmtree(a.out)
+    build(a.zip, a.out)

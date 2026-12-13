@@ -1,0 +1,158 @@
+# CraftEngine — Gratis, Support Bedrock
+
+Ini jawaban untuk syarat kamu: **gratis** + **Bedrock**.
+
+---
+
+## Kenapa CraftEngine
+
+| Syarat | CraftEngine |
+|---|---|
+| Gratis | ✅ Community Edition, GPLv3, rilis di GitHub |
+| Bedrock | ✅ ekstensi Geyser **resmi dari developer** |
+| Paper 1.21.11 | ✅ 1.20 → 26.3 |
+| Furniture | ✅ display-entity, pixel-precise |
+| Migrasi ItemsAdder | ⚠️ tidak resmi — saya buatkan konverternya |
+
+Bukan Nexo (berbayar). Bukan Oraxen (README-nya: *"Oraxen is a paid plugin"*).
+Bukan MyFurniture (Java only, tidak ada Bedrock).
+
+---
+
+## Download CraftEngine
+
+Halaman rilis: https://github.com/Xiao-MoMi/craft-engine/releases
+
+Ambil **`CraftEngine-<versi>.jar`** (file plugin utamanya, bukan yang
+`geyser-extension`). Lihat daftar Assets di rilis `26.11`.
+
+Untuk Bedrock, ambil juga:
+**`craft-engine-geyser-extension-26.11-1130.jar`**
+
+---
+
+## Langkah pasang
+
+### 1. Java dulu (biar yakin jalan)
+
+```
+Stop server
+Upload CraftEngine-26.11.jar ke plugins/
+Start server
+```
+Tunggu sampai muncul pesan sukses di console.
+
+### 2. Pack furniture dari saya
+
+**Download:** https://drive.google.com/file/d/1E4t2mRimdZlc_74fYImZbelq3V7yuTrg/view
+
+```
+plugins/CraftEngine/resources/furniture/
+  ├── pack.yml
+  ├── configuration/items/*.yml
+  └── assets/*/{models,textures}/
+```
+
+Ekstrak ZIP, rename folder `ce-pack` jadi `furniture`, taruh di
+`plugins/CraftEngine/resources/`.
+
+### 3. Muat
+
+```
+/ce reload all
+```
+
+### 4. Tes Java
+
+```
+/ce item get iadeco:white_bar_chair
+```
+Klik kanan di tanah → kursi muncul.
+
+### 5. Bedrock (Geyser)
+
+Taruh `craft-engine-geyser-extension-26.11-1130.jar` di:
+```
+plugins/Geyser-Spigot/extensions/
+```
+
+Lalu buka `plugins/CraftEngine/config.yml`, cari
+`resource-pack.workflows.default.steps`, tambahkan di akhir (sejajar `zip`):
+
+```yaml
+- type: generate_bedrock_pack
+  input: ./generated/resource_pack.zip
+  output: ../Geyser-Spigot/extensions/craftengine/data/craftengine.cedata
+  protection: false
+```
+
+```
+/ce reload all
+```
+
+Restart server. Player Bedrock join → terima resource pack.
+
+---
+
+## Isi paket furniture saya
+
+```
+71 item furniture
+84 model 3D
+115 tekstur (semua ada, 0 hilang)
+```
+
+Dari 93 furniture kamu, **22 painting tidak ikut** — modelnya datar
+(parent `furniture_painting`), dan CraftEngine butuh model 3D asli.
+Kalau painting mau dipindah juga, pakai mekanisme `painting` CraftEngine,
+bukan `furniture`.
+
+Per item yang dikonversi:
+
+| Namespace | Item |
+|---|---|
+| iadeco | 53 |
+| furnituresplusfree | 17 |
+| draculaset | 1 |
+| starlight | 1 |
+| vladimir_pack | 1 |
+
+---
+
+## Cara kerja konverternya
+
+`tools/ia2craftengine.py`
+
+1. Baca ZIP ItemsAdder, ambil semua item yang punya `model_path`
+2. Ambil model JSON-nya, **pertahankan `elements` 3D apa adanya**
+3. Tulis ulang referensi tekstur: `iadeco:furniture/x` → `iadeco:item/furniture/x`
+4. Salin tekstur ke `assets/<ns>/textures/item/` dengan struktur asli
+5. Hasilkan `configuration/items/<ns>.yml` dengan `behavior: furniture_item`
+
+Jalankan ulang kapan pun:
+```bash
+python3 tools/ia2craftengine.py pack.zip -o ce-pack
+```
+
+---
+
+## Yang hilang saat pindah
+
+- **Recipe** — resep crafting ItemsAdder tidak dikonversi. Harus tulis ulang
+  di `configuration/recipes/` pakai format CraftEngine.
+- **Kategori GUI** — CraftEngine punya browser sendiri (`/ce`), bukan
+  GUI kategori seperti ItemsAdder.
+- **Furniture yang sudah terpasang di dunia** — akan jadi entity mati.
+  Jangan hapus `plugins/ItemsAdder/` sampai kamu yakin.
+- **Bedrock resource pack** — harus di-generate ulang lewat workflow di atas.
+  Butuh server **1.21.4+** (punya kamu 1.21.11, aman).
+
+---
+
+## Kalau gagal di tengah jalan
+
+Kembalikan ItemsAdder: folder `plugins/ItemsAdder/` **jangan** dihapus.
+Cukup taruh JAR ItemsAdder balik ke `plugins/`, hapus CraftEngine, start.
+
+Dunia kamu tidak tersentuh — furniture yang sudah dipasang tetap ada
+sebagai entity, cuma tidak tampil selama pluginnya tidak ada.
