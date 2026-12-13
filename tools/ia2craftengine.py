@@ -46,7 +46,7 @@ def parse_items(yml_text, ns):
             cur, buf = m.group(1), {}
             continue
         if cur:
-            mm = re.match(r'^\s+(model_path|material|display_name):\s*(.+?)\s*$', line)
+            mm = re.match(r'^\s+(model_path|material|display_name|item_name):\s*(.+?)\s*$', line)
             if mm:
                 buf[mm.group(1)] = mm.group(2).strip('"\'')
             if re.match(r'^\s+furniture_sit:\s*$', line):
@@ -57,6 +57,20 @@ def parse_items(yml_text, ns):
     if cur:
         hasil.append((cur, buf))
     return [(i, d) for i, d in hasil if d.get('model_path')]
+
+
+def parse_dictionary(zip_file, names):
+    """display-name-x: "White Bar Chair" -> {name-nya -> teks}."""
+    kamus = {}
+    for p in names:
+        if '/dictionaries/' not in p or not p.endswith(('.yml', '.yaml')):
+            continue
+        for line in zip_file.read(p).decode('utf8', 'replace').splitlines():
+            m = re.match(r'^\s{2}([\w.\-]+):\s*(.+?)\s*$', line)
+            if m:
+                kunci, teks = m.group(1), m.group(2).strip('"\'')
+                kamus.setdefault(kunci, teks)
+    return kamus
 
 
 def build(zip_path, out_dir):
@@ -73,6 +87,8 @@ def build(zip_path, out_dir):
             if m:
                 nsmap[folder] = m.group(1)
 
+    kamus = parse_dictionary(z, names)
+    tinggi_model = {}
     os.makedirs(os.path.join(out_dir, 'configuration', 'items'), exist_ok=True)
     os.makedirs(os.path.join(out_dir, 'resourcepack', 'assets'), exist_ok=True)
 
@@ -115,6 +131,24 @@ def build(zip_path, out_dir):
             data['textures'] = {k: texmap.get(k, v) for k, v in (data.get('textures') or {}).items()}
 
             nama_model = rel.replace('/', '_')
+
+            # CraftEngine memakai display_transform sendiri, BUKAN display.ground
+            # vanilla. Transform vanilla malah mengacaukan posisi -> buang.
+            data.pop('display', None)
+
+            # Geser model supaya kakinya duduk di Y=0 (lantai blok yang
+            # ditempati). Tanpa ini, model dengan Y<0 tenggelam ke tanah.
+            el0 = data.get('elements') or []
+            if el0:
+                ymin = min(e['from'][1] for e in el0)
+                if abs(ymin) > 0.01:
+                    for e in el0:
+                        e['from'][1] -= ymin
+                        e['to'][1] -= ymin
+                        rot = e.get('rotation')
+                        if isinstance(rot, dict) and 'origin' in rot:
+                            rot['origin'][1] -= ymin
+
             with open(os.path.join(dst_models, nama_model + '.json'), 'w') as f:
                 json.dump(data, f, indent=2)
 
@@ -130,6 +164,8 @@ def build(zip_path, out_dir):
                     with open(tujuan, 'wb') as f:
                         f.write(z.read(cand))
 
+            el2 = data.get('elements') or []
+            tinggi_model[(ns, nama_model)] = (max(e['to'][1] for e in el2) / 16) if el2 else None
             laporan.append((ns, rel, nama_model))
 
         # tulis yml per namespace
@@ -146,7 +182,22 @@ def build(zip_path, out_dir):
             if not any(l[1] == mp for l in laporan if l[0] == ns):
                 continue
             mat = (d.get('material') or 'PAPER').lower()
-            tinggi = d.get('sit_height', '0.5')
+
+            # sit_height IA = tinggi permukaan dudukan dari lantai blok.
+            # Kalibrasi: contoh resmi CraftEngine (wooden_chair.yml) memakai
+            # seat 0 untuk kursi standar. Kursi kayu IA = 0.45.
+            # Jadi offset = 0.45. Ketinggian lain digeser sebesar selisihnya,
+            # supaya pemain duduk PAS di permukaan dudukannya.
+            h_model = tinggi_model.get((ns, nama_model))
+            try:
+                mentah = float(d.get('sit_height', 0.45))
+            except ValueError:
+                mentah = 0.45
+            tinggi = round(mentah - 0.45, 2)
+            # jangan sampai duduknya di atas sandaran
+            if h_model and tinggi > h_model - 0.5:
+                tinggi = round(max(-0.1, h_model - 0.5), 2)
+            tinggi = max(-0.1, tinggi)
             hitbox = [
                 "              - position: 0,0,0",
                 "                type: shulker",
@@ -157,9 +208,25 @@ def build(zip_path, out_dir):
             if d.get('_sit'):
                 hitbox.append(f"                seats:")
                 hitbox.append(f"                  - 0,{tinggi},0")
+            # nama tampilan: resolve lewat dictionary ItemsAdder
+            nama_tampil = None
+            for kunci in ('display_name', 'item_name'):
+                mentah = d.get(kunci)
+                if not mentah:
+                    continue
+                nama_tampil = kamus.get(mentah, mentah)
+                if nama_tampil.startswith('display-name-'):
+                    nama_tampil = nama_tampil[len('display-name-'):].replace('_', ' ').title()
+                break
+
             baris = [
                 f"  {ns}:{item_id}:",
                 f"    material: {mat}",
+            ]
+            if nama_tampil:
+                baris.append(f'    data:')
+                baris.append(f'      item_name: "<!i>{nama_tampil}"')
+            baris += [
                 f"    model: {ns}:item/{nama_model}",
                 "    behavior:",
                 "      type: furniture_item",
@@ -171,11 +238,16 @@ def build(zip_path, out_dir):
                 "        variants:",
                 "          ground:",
                 "            elements:",
-                f"              - item: {ns}:{item_id}",
+                "              - type: item_display",
+                f"                item: {ns}:{item_id}",
+                "                display_transform: NONE",
+                "                billboard: FIXED",
+                # Item model digambar TERPUSAT di titik entity (-0.5..+0.5).
+                # Naikkan 0.5 blok supaya kaki model menapak di lantai blok.
+                # Ini konvensi resmi CraftEngine (wooden_chair.yml, bench.yml).
+                "                translation: 0,0.5,0",
                 "            hitboxes:",
             ] + hitbox
-            if d.get('display_name'):
-                baris.insert(1, f"    display_name: \"{d['display_name']}\"")
             satuan.append('\n'.join(baris))
             total += 1
 

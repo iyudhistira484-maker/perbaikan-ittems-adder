@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1Ynhe5zUVmekxWze3OXm0SHSfrUK-RqtI/view
+**Download:** https://drive.google.com/file/d/1M-5AoDlTFAth5wUX6tLeVC4HJngsK4fj/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -203,3 +203,74 @@ tidak bisa dibuka seperti chest.
 
 Kalau mau peti yang bisa dibuka, CraftEngine punya
 `simple_storage_furniture` — tapi itu fitur baru, bukan konversi.
+
+---
+
+## Perbaikan v5 — model tenggelam, nama material, duduk melayang
+
+Tiga bug yang dilaporkan setelah uji in-game, semuanya karena **format yml
+yang salah** — bukan karena modelnya.
+
+### 1. Model tenggelam / tidak penuh di atas
+
+**Penyebab.** Elemen furniture tidak punya `translation`. Model item di
+Minecraft digambar **terpusat** di titik entity (−0.5…+0.5), sedangkan
+CraftEngine menempatkan entity-nya di dasar blok. Akibatnya model 0–16
+turun setengah blok ke dalam tanah.
+
+Sebagian model juga punya geometri dengan Y negatif.
+
+**Perbaikan.** Ikut konvensi resmi CraftEngine (`wooden_chair.yml`,
+`bench.yml`): `translation: 0,0.5,0`, plus normalisasi model supaya
+kakinya tepat di Y=0.
+
+### 2. Nama item masih nama material vanilla (paper, dll.)
+
+**Penyebab.** `display_name:` adalah kunci **usang**. CraftEngine sekarang
+membaca nama dari `data.item_name`. Selain itu nilainya masih berupa kunci
+dictionary mentah (`display-name-white_bar_chair`), bukan teks aslinya.
+
+**Perbaikan.** Konverter membaca `configs/dictionaries/en.yml` dari pack
+ItemsAdder dan menulis:
+
+```yaml
+    data:
+      item_name: "<!i>White Bar Chair"
+```
+
+### 3. Duduk melayang
+
+**Penyebab.** `sit_height` ItemsAdder adalah tinggi **permukaan dudukan**
+dari lantai blok — bukan tinggi duduk pemain. Nilai itu dipakai apa adanya
+sebagai offset seat, jadi pemain terdorong naik.
+
+**Perbaikan.** Dikalibrasi ke contoh resmi CraftEngine: kursi standar
+memakai seat `0`, dan kursi kayu ItemsAdder bernilai `0.45`.
+
+```
+seat = sit_height − 0.45
+```
+
+| Item sumber | sit_height | seat |
+|---|---|---|
+| kursi kayu / standar | 0.45 | 0.00 |
+| bar chair | 0.90 | 0.38 |
+| sofa (fpp) | 0.80 | 0.35 |
+| dark_throne (kursi raksasa) | 3.20 | 2.06 |
+
+`dark_throne` memang kursi raksasa — sandarannya setinggi 2,56 blok dan
+permukaan duduknya sekitar 2 blok. Nilai 2.06 sudah benar untuk model itu.
+
+### Hasil v5
+
+| | |
+|---|---|
+| Item | 71 |
+| Model 3D | 84 |
+| Tekstur | 115 / 115 (0 hilang) |
+| Kursi bisa diduduki | 44 |
+| Model dengan Y negatif | **0** |
+| Sisa `display` vanilla | **0** |
+| Nama item benar | **71 / 71** |
+
+ZIP: 197.966 B, md5 `b2ee183354450407650602ac2e696615`
