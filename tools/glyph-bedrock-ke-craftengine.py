@@ -173,32 +173,39 @@ def main():
         print('(--kering: tidak menulis)')
         return
 
-    os.makedirs(os.path.join(args.ke, 'assets', 'glyph', 'textures', 'glyph'), exist_ok=True)
+    # Struktur pack CE: config di configuration/, aset di resourcepack/assets/
+    ns = 'glyph'
+    dir_yml = os.path.join(args.ke, 'configuration')
+    dir_tex = os.path.join(args.ke, 'resourcepack', 'assets', ns, 'textures', 'glyph')
+    os.makedirs(dir_yml, exist_ok=True)
+    os.makedirs(dir_tex, exist_ok=True)
+
     for cp, base, w, h, px in entries:
-        tulis_png(os.path.join(args.ke, base), w, h, px)
+        tulis_png(os.path.join(dir_tex, f'glyph{cp:04x}.png'), w, h, px)
 
     yml = ['# Ikon dari pack Bedrock lama, dipecah per glyph.',
            '# Dibuat oleh tools/glyph-bedrock-ke-craftengine.py',
            'images:']
     for cp, base, w, h, px in entries:
-        ch = f'\\u{cp:04x}'
-        yml.append(f'  glyph_{cp:04x}:')
-        yml.append(f'    file: glyph/glyph{cp:04x}.png')
-        yml.append(f'    font: {args.font}')
+        # Kunci WAJIB punya namespace: <ns>:<id>
+        yml.append(f'  {ns}:glyph_{cp:04x}:')
+        yml.append(f'    file: {ns}:glyph/glyph{cp:04x}.png')
+        yml.append(f'    font: minecraft:default')
         yml.append(f'    height: {h}')
         yml.append('    ascent: 0')
         yml.append('    chars:')
-        yml.append(f"      - '{ch}'")
+        yml.append(f"      - '\\u{cp:04x}'")
 
-    os.makedirs(args.ke, exist_ok=True)
     pack_yml = os.path.join(args.ke, 'pack.yml')
     if not os.path.isfile(pack_yml):
         with open(pack_yml, 'w') as f:
-            f.write('enable: true\n')
-    out = os.path.join(args.ke, 'glyph.yml')
+            f.write(f'namespace: {ns}\n')
+    out = os.path.join(dir_yml, 'glyph.yml')
     with open(out, 'w', encoding='utf-8') as f:
         f.write('\n'.join(yml) + '\n')
-    print(f'\n[OK] {total} PNG + {out}')
+    print(f'\n[OK] {total} PNG di {dir_tex}')
+    print(f'[OK] {out}')
+    print(f'[OK] {pack_yml} (namespace: {ns})')
 
 
 if __name__ == '__main__':

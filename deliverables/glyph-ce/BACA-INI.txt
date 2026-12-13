@@ -1,53 +1,44 @@
-IKON UNTUK CRAFTENGINE (JALUR RESMI)
-=====================================
+IKON UNTUK CRAFTENGINE — BEDROCK
+================================
 
-MASALAH
-  Ikon scoreboard & NPC jadi kotak abu-abu di BEDROCK.
+PERUBAHAN DARI VERSI SEBELUMNYA
+  Versi lama: glyph.yml ada di ROOT folder. CraftEngine mengabaikannya
+  -> log tetap "Loaded images in 1.94ms (55)".
 
-SEBAB
-  Sebelum generate_bedrock_pack aktif, ikon dikirim lewat pack
-  PremiumSetup-Bedrock-GUI.mcpack (berisi font/glyph_E1..F8.png).
+  Versi ini: config ada di configuration/, aset di resourcepack/.
+  Dua folder itu WAJIB — sama seperti pack furniture yang berhasil.
 
-  Setelah bedrock.enable: true, CraftEngine mengirim pack Bedrock-nya
-  SENDIRI. Satu client cuma bisa pakai satu pack Bedrock utama, jadi
-  pack lama TERGANTIKAN. CraftEngine tidak menyalin font/ ke pack-nya.
-
-  -> glyph hilang, tapi huruf & angka tetap normal.
-
-INI BUKAN
-  - bukan furniture (pack furniture 0 file font)
-  - bukan panel shop (tidak pernah dipasang)
-  - bukan ItemsAdder / shader
-
-ISI
-  pack.yml
-  glyph.yml                           567 ikon, config images:
-  assets/glyph/textures/glyph/*.png   567 PNG 32x32
-
-KENAPA 567 FILE, BUKAN 12
-  Pack lama menyimpan ikon sebagai 12 halaman atlas 512x512.
-  CraftEngine TIDAK menyalin folder font/. Yang dia kenal adalah
-  config `images:`. Jadi tiap sel 32x32 dipecah jadi satu file,
-  lalu didaftarkan lewat images: dengan codepoint-nya.
-
-  BedrockFontGenerator lalu menerjemahkan images: itu kembali jadi
-  halaman glyph Bedrock. Ini jalur resmi CraftEngine.
+STRUKTUR
+  pack.yml                                namespace: glyph
+  configuration/glyph.yml                 567 entri images:
+  resourcepack/assets/glyph/textures/glyph/*.png   567 PNG 32x32
 
 CARA PASANG
-  1. Salin SELURUH isi folder ini ke:
-       plugins/CraftEngine/resources/glyph-pribadi/
+  HAPUS dulu folder lama (glyph-ce / glyph-pribadi) dari
+  plugins/CraftEngine/resources/ — yang versi root tadi.
 
-  2. /ce reload all
+  Lalu salin SELURUH isi folder ini ke:
+      plugins/CraftEngine/resources/glyph-ce/
 
-  3. Cek log:
-       Loaded images in ... (567)      <- harus 567
-       Loaded pack: glyph-pribadi
+  /ce reload all
 
-  4. WAJIB: /stop lalu start
-     Pack Bedrock hanya dibaca ulang saat Geyser mulai.
+CEK LOG — INI YANG MENENTUKAN
+  Sebelumnya:  Loaded images in 1.94ms (55)
+  Sekarang:    Loaded images in ... (622)     <- 55 + 567
 
-  5. Join Bedrock, cek scoreboard & NPC.
+  Kalau angkanya masih 55, berarti config belum terbaca.
+  Jangan lanjut, kirim log-nya.
 
-KALAU GAGAL
-  Kirim baris log yang mengandung: image, glyph, font, bedrock.
-  Jangan kirim seluruh log.
+  Setelah angka 622 muncul:
+      /stop  lalu start        (WAJIB - Bedrock cuma baca ulang saat mulai)
+
+  Baru join Bedrock dan cek scoreboard/NPC.
+
+CATATAN TEKNIS
+  - chars ditulis '\ue100' (satu backslash).
+    CraftEngine memakai decodeUnicodeToChars() yang menuntut panjang
+    6 karakter, lalu substring(2,6) sebagai hex -> U+E100.
+    Kalau ditulis escape ganda jadi 7 karakter -> error.
+  - file: glyph:glyph/glyphe100.png
+    -> resourcepack/assets/glyph/textures/glyph/glyphe100.png
+  - Kunci katalog WAJIB ber-namespace: glyph:glyph_e100

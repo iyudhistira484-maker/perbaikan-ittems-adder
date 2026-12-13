@@ -154,3 +154,72 @@ Berarti config tidak terbaca. Kirim **hanya** baris log yang mengandung
  kehilangan ikon, penyebabnya terpisah: font ItemsAdder
  (`assets/minecraft/font/default.json`, 84 provider) harus ikut terkirim
  di pack Java.
+
+---
+
+## Percobaan 1 GAGAL — 2026-12-13 03:19
+
+Log kamu:
+
+```
+Loaded pack: glyph-ce. Default namespace: glyph-ce      <- pack TERBACA
+Loaded images in 1.94ms (55)                            <- TAPI 0 gambar
+```
+
+`55` itu jumlah gambar bawaan CraftEngine. Milik kita **567**, jadi
+seharusnya `622`. Angka 55 membuktikan: **file yml-nya tidak pernah dibaca.**
+
+### Kesalahan saya
+
+Saya taruh `glyph.yml` di **root** folder pack. CraftEngine tidak mencari
+di sana.
+
+Buktinya ada di pack furniture yang sudah berhasil:
+
+```
+furniture/
+    configuration/items/*.yml      <- config di SINI
+    resourcepack/assets/...        <- aset di SINI
+    pack.yml                       <- namespace
+```
+
+Dua folder terpisah. `glyph.yml` saya di root = diabaikan tanpa pesan
+error apa pun.
+
+### Perbaikan v2
+
+```
+glyph-ce/
+    pack.yml                                   namespace: glyph
+    configuration/glyph.yml                    567 entri images:
+    resourcepack/assets/glyph/textures/glyph/  567 PNG 32x32
+```
+
+Kunci katalog juga wajib ber-namespace: `glyph:glyph_e100`.
+
+### Verifikasi format `chars`
+
+Sempat ragu karena PyYAML membaca `'\ue100'` sebagai **6 karakter**,
+bukan 1. Ternyata itu justru yang benar. Dari sumber:
+
+```java
+// CharacterUtils.decodeUnicodeToChars
+if (unicodeString.length() % 6 != 0) throw ...   // WAJIB 6
+String hex = unicodeString.substring(i + 2, i + 6);
+chars[j] = (char) Integer.parseInt(hex, 16);
+```
+
+`"\ue100"` = tepat 6 karakter, `substring(2,6)` = `e100` -> U+E100.
+Kalau ditulis escape ganda jadi 7 karakter -> **error**.
+
+### Unduh v2
+
+**https://drive.google.com/file/d/1G_0Gfno3j5e9Glacj2xoaAaDgFqNRTmP/view**
+
+### Cek yang menentukan
+
+```
+Loaded images in ... (622)      <- 55 + 567
+```
+
+Kalau masih `55`, jangan lanjut — kirim log-nya.
