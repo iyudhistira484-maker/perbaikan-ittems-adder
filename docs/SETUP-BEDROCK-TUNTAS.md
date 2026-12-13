@@ -275,3 +275,88 @@ punya angka geometri tiap model dan bisa sesuaikan.
 | `docs/BEDROCK-CARA-PASANG-CONFIG.md` | indentasi config |
 | `docs/FURNITURE-BEDROCK-LANGKAH.md` | kenapa FurnitureLib gagal, CE tidak |
 | `docs/CRAFTENGINE-GRATIS-BEDROCK.md` | pasang paket furniture Java |
+
+---
+
+## Config kamu — sudah saya periksa & perbaiki
+
+Config yang kamu kirim **versi 148**, isinya sudah benar dan lengkap:
+
+| Bagian | Nilai | Status |
+|---|---|---|
+| `bedrock.enable` | `true` | ✅ |
+| `bedrock.item.creative-inventory-packet.enable` | `true` | ✅ |
+| `bedrock.container.pocket-layout` | `classic` | ✅ |
+| `bedrock.display-entity.dye-max-layers` | `6` | ✅ |
+| `resource-pack.validation.*` | semua `true` | ✅ |
+| `resource-pack.optimization` | aktif | ✅ |
+| `delivery.kick-if-declined` | `true` | ✅ |
+
+Satu-satunya yang kurang: **step `generate_bedrock_pack`, masih dikomentari.**
+
+### ⚠️ Jangan cuma hapus `#` — indentasinya jadi salah
+
+Baris aslinya 6 spasi + `# ` (2 karakter) = konten di kolom 8. Kalau `#`
+saja yang dihapus, kontennya jadi kolom **7** — kurang 1 spasi.
+
+```
+SALAH:  7 spasi -> '       - type: generate_bedrock_pack'
+BENAR:  8 spasi -> '        - type: generate_bedrock_pack'
+```
+
+YAML lalu menganggap `input`/`output` bukan milik step itu.
+
+### Cara aman: ganti dengan 2 spasi
+
+| Baris | Jadi |
+|---|---|
+| `      # - type: ...` | `        - type: generate_bedrock_pack` |
+| `      #   input: ...` | `          input: "..."` |
+| `      #   output: ...` | `          output: "..."` |
+| `      #   protection: false` | `          protection: false` |
+
+`# ` (2 karakter) → **2 spasi**.
+
+### Atau pakai file yang sudah saya siapkan
+
+**https://drive.google.com/file/d/1BmvW07cYKN6JW8p8U9kAq8osXAfuVT_j/view**
+
+Isi: `config-craftengine-BEDROCK.yml` — config kamu, dengan step Bedrock
+sudah aktif di baris 38–41.
+
+Cara pakai:
+
+```bash
+# backup dulu
+cp plugins/CraftEngine/config.yml plugins/CraftEngine/config.yml.bak
+
+# timpa
+cp config-craftengine-BEDROCK.yml plugins/CraftEngine/config.yml
+```
+
+Sudah divalidasi: `steps` = 6 (`generate`, `validate`, `zip`, `upload`,
+`send_pack`, `generate_bedrock_pack`).
+
+### Catatan: `protection: true` di step `zip`
+
+Hasil parse YAML menunjukkan step `zip` punya `protection: true`
+(bukan false). Itu karena di config bawaan CraftEngine, baris
+
+```yaml
+      #   protection: true  # requires premium version
+```
+
+posisinya **sejajar dengan `path`**, bukan di dalam komentar blok. Jadi
+kalau `#` di baris itu juga dihapus, nilainya jadi `true`.
+
+**Aman** — di kode:
+
+```java
+this.protection = protection && VersionHelper.PREMIUM;
+```
+
+Kalau bukan Premium, CraftEngine otomatis mematikannya. Tidak error.
+Tapi kalau kamu Premium, ini akan mengaktifkan proteksi pack — mungkin
+bukan yang kamu mau.
+
+Di file yang saya siapkan, baris itu **tetap dikomentari**, jadi aman.
