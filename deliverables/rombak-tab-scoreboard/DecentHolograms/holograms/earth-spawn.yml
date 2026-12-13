@@ -1,0 +1,38 @@
+location: world,0.500,65.000,0.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+  - lines:
+      - content: "&b&l&m          &r &f&lEARTH SURVIVAL &b&l&m          "
+        height: 0.30
+      - content: "&7Selamat datang, &f%player%&7!"
+        height: 0.28
+      - content: ""
+        height: 0.24
+      - content: "&e&l» &f&nINFO SERVER"
+        height: 0.26
+      - content: "&8• &7Online &8» &a%server_online%&7/&a%server_max_players%"
+        height: 0.25
+      - content: "&8• &7Waktu &8» &f%time% &8| &7%date%"
+        height: 0.25
+      - content: "&8• &7Versi &8» &f1.21.11 &7+ &fBedrock"
+        height: 0.25
+      - content: ""
+        height: 0.24
+      - content: "&d&l» &f&nKAMU"
+        height: 0.26
+      - content: "&8• &7Rank &8» &b%luckperms_prefix%"
+        height: 0.25
+      - content: "&8• &7Power &8» &b%auraskills_power%"
+        height: 0.25
+      - content: "&8• &7Coins &8» &6%coinsengine_balance_coins%"
+        height: 0.25
+      - content: ""
+        height: 0.20
+      - content: "&7play.&fearth&7.example"
+        height: 0.22
+    actions: {}

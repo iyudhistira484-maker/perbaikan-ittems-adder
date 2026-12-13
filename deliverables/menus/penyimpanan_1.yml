@@ -1,0 +1,175 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: &8&l▸ &6&lSHOP FURNITURE &8| &fPenyimpanan
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  item_0:
+    material: craftengine-draculaset:dracula_chest
+    slot: 10
+    display_name: '&fDracula Chest'
+    lore:
+    - ''
+    - '&7Harga : &a9.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 9000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e9.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 9000'
+    - '[console] ce item get draculaset:dracula_chest 1 %player_name%'
+    - '[message] &aBerhasil membeli &fDracula Chest&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_1:
+    material: craftengine-iadeco:mini_fridge
+    slot: 11
+    display_name: '&fMini fridge'
+    lore:
+    - ''
+    - '&7Harga : &a9.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 9000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e9.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 9000'
+    - '[console] ce item get iadeco:mini_fridge 1 %player_name%'
+    - '[message] &aBerhasil membeli &fMini fridge&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_2:
+    material: craftengine-iadeco:opened_chest
+    slot: 12
+    display_name: '&fOpened chest'
+    lore:
+    - ''
+    - '&7Harga : &a9.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 9000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e9.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 9000'
+    - '[console] ce item get iadeco:opened_chest 1 %player_name%'
+    - '[message] &aBerhasil membeli &fOpened chest&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_3:
+    material: craftengine-iadeco:small_fountain
+    slot: 13
+    display_name: '&fSmall Fountain'
+    lore:
+    - ''
+    - '&7Harga : &a30.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 30000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e30.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 30000'
+    - '[console] ce item get iadeco:small_fountain 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSmall Fountain&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_4:
+    material: craftengine-iadeco:vending_machine
+    slot: 14
+    display_name: '&fVending Machine'
+    lore:
+    - ''
+    - '&7Harga : &a25.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 25000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e25.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 25000'
+    - '[console] ce item get iadeco:vending_machine 1 %player_name%'
+    - '[message] &aBerhasil membeli &fVending Machine&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_5:
+    material: craftengine-starlight:starlight_chest
+    slot: 15
+    display_name: '&fStar Light Chest'
+    lore:
+    - ''
+    - '&7Harga : &a9.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 9000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e9.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 9000'
+    - '[console] ce item get starlight:starlight_chest 1 %player_name%'
+    - '[message] &aBerhasil membeli &fStar Light Chest&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_6:
+    material: craftengine-vladimir_pack:vladimir_chest
+    slot: 16
+    display_name: '&fVladimir Chest'
+    lore:
+    - ''
+    - '&7Harga : &a9.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 9000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e9.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 9000'
+    - '[console] ce item get vladimir_pack:vladimir_chest 1 %player_name%'
+    - '[message] &aBerhasil membeli &fVladimir Chest&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'

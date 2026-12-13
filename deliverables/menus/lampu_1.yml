@@ -1,0 +1,219 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: &8&l▸ &6&lSHOP FURNITURE &8| &fLampu
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  item_0:
+    material: craftengine-furnituresplusfree:cyan_wooden_lamp
+    slot: 10
+    display_name: '&fJungle cyan lamp'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get furnituresplusfree:cyan_wooden_lamp 1 %player_name%'
+    - '[message] &aBerhasil membeli &fJungle cyan lamp&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_1:
+    material: craftengine-furnituresplusfree:red_wooden_lamp
+    slot: 11
+    display_name: '&fRed oak lamp'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get furnituresplusfree:red_wooden_lamp 1 %player_name%'
+    - '[message] &aBerhasil membeli &fRed oak lamp&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_2:
+    material: craftengine-furnituresplusfree:white_wooden_lamp
+    slot: 12
+    display_name: '&fSpruce lamp'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get furnituresplusfree:white_wooden_lamp 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSpruce lamp&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_3:
+    material: craftengine-iadeco:black_and_red_chandeliers
+    slot: 13
+    display_name: '&fBlack And Red Chandeliers'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:black_and_red_chandeliers 1 %player_name%'
+    - '[message] &aBerhasil membeli &fBlack And Red Chandeliers&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_4:
+    material: craftengine-iadeco:black_chandeliers
+    slot: 14
+    display_name: '&fBlack Chandeliers'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:black_chandeliers 1 %player_name%'
+    - '[message] &aBerhasil membeli &fBlack Chandeliers&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_5:
+    material: craftengine-iadeco:lamp
+    slot: 15
+    display_name: '&fLamp'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:lamp 1 %player_name%'
+    - '[message] &aBerhasil membeli &fLamp&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_6:
+    material: craftengine-iadeco:lava_lamp
+    slot: 16
+    display_name: '&fLava lamp'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:lava_lamp 1 %player_name%'
+    - '[message] &aBerhasil membeli &fLava lamp&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_7:
+    material: craftengine-iadeco:lit_campfire
+    slot: 19
+    display_name: '&fLit Campfire'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:lit_campfire 1 %player_name%'
+    - '[message] &aBerhasil membeli &fLit Campfire&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_8:
+    material: craftengine-iadeco:white_chandeliers
+    slot: 20
+    display_name: '&fWhite Chandeliers'
+    lore:
+    - ''
+    - '&7Harga : &a4.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 4500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e4.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 4500'
+    - '[console] ce item get iadeco:white_chandeliers 1 %player_name%'
+    - '[message] &aBerhasil membeli &fWhite Chandeliers&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'

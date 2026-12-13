@@ -1,0 +1,33 @@
+PACK GUI - CARA PASANG
+======================
+
+FILE UTAMA:
+  PremiumSetup-Bedrock-GUI.mcpack   (3,58 MB)
+
+PASANG DI CLIENT BEDROCK:
+  1. Impor PremiumSetup-Bedrock-GUI.mcpack (buka dua kali / Share to Minecraft)
+  2. Settings > Global Resources > aktifkan "PremiumSetup Bedrock 26.70"
+     (versi 1.1.0; pack lama 1.0.0 otomatis digantikan, UUID sama)
+  3. TIDAK perlu restart server. Ini pack sisi client.
+
+PASANG DI SERVER (Geyser):
+  Ganti plugins/Geyser-Spigot/packs/PremiumSetup-Bedrock-26.70.mcpack
+  dengan PremiumSetup-Bedrock-GUI.mcpack, lalu RESTART Geyser.
+
+PENTING:
+  Panel hanya muncul kalau lewat GEYSER, karena judul menu datang dari
+  server Java. Di singleplayer Bedrock langsung, panel tidak akan muncul.
+
+YANG HARUS DIPERIKSA:
+  [ ] Panel muncul di belakang slot menu
+  [ ] Posisi panel sejajar dengan border chest
+  [ ] Judul "七" / kotak glyph tidak terlihat
+
+KALAU POSISI MELESET:
+  Edit tools/apply_chest_gui_backgrounds.py
+    PANEL_CENTRE = 88   (kecilkan kalau panel terlalu ke kanan)
+    TOP_BASE = 6        (kecilkan kalau panel terlalu ke bawah)
+  lalu jalankan ulang builder (lihat docs/GUI-BACKGROUNDS.md).
+
+UJI CEPAT (18 panel toko saja):
+  uji/GUI-UJI-Shop.mcpack

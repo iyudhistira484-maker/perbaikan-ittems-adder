@@ -1,29 +1,78 @@
 {
-  "target": "Paper 1.20.1 / ItemsAdder 3.5.1",
-  "input_archive": "archive-2026-12-03T153809Z.tar.gz",
-  "input_archive_sha256": "ea87dc117fc53c74d0bf740ceadff96a86012936bd9298857cc61223e31fe5bb",
-  "input_archive_unchanged_from_git": true,
-  "tests": {
-    "command": ".venv/bin/python -m unittest discover -s tests -v",
-    "run": 41,
-    "failures": 0,
-    "errors": 0
+  "generated": "2026-12-12",
+  "deliverable": "deliverables/PLUGINS-FURNITURE-91-FINAL.zip",
+  "drive_file_id": "1AXJSMAe5E6TvOXTpHUKvjaZ3PP-H4X4r",
+  "drive_name": "PLUGINS-FURNITURE-93-FINAL.zip",
+  "size_bytes": 290633,
+  "md5": "f69f3b9965cd675a0e86bbd3e0441081",
+  "sha256_prefix": "543bb4ecaed3c685",
+  "entries": 323,
+  "namespaces": {
+    "iadeco": "iadeco",
+    "furnituresplusfree": "furnituresplusfree",
+    "draculaset": "draculaset",
+    "starlight": "starlight",
+    "vladimir": "vladimir_pack"
   },
-  "source_audit": {
-    "command": ".venv/bin/python tools/check_itemsadder.py source ItemsAdder --report reports/source-validation.json",
-    "errors": 0,
-    "warnings": 181,
-    "unique_items": 1055,
-    "json_files_checked": 1228,
-    "png_files_checked": 2102,
-    "detail": "source-validation.json"
+  "furniture_total": 93,
+  "furniture_3d_model_present": 93,
+  "furniture_problems": 0,
+  "texture_refs_own_namespace": 142,
+  "texture_refs_missing": 0,
+  "permission_keys_remaining": 0,
+  "legacy_iadeco_layout_remaining": 0,
+  "weapons_removed": {
+    "draculaset": 26,
+    "starlight": 24,
+    "vladimir": 10,
+    "reason": "pack RPG senjata/armor; 22 di antaranya IRON_SWORD tanpa model_path -> render item/handheld (anak panah) di GUI"
   },
-  "model_id_migrations": 44,
-  "existing_nonconflicting_explicit_ids_preserved": true,
-  "generated_zip_available_in_input": false,
-  "plugin_iazip_executed": false,
-  "dropbox_pack_download_verified": false,
-  "minecraft_client_tested": false,
-  "acceptance_criterion_complete": false,
-  "remaining_acceptance_test": "Run /iazip on the actual server, replace the hosted ZIP, compare downloaded bytes to that build, and confirm successful application in Minecraft Java 1.20.1. Missing original artwork and runtime warnings remain listed explicitly."
+  "kept_furniture_from_weapon_packs": [
+    "dracula_chest",
+    "starlight_chest",
+    "vladimir_chest"
+  ],
+  "per_namespace_furniture": {
+    "iadeco": 56,
+    "furnituresplusfree": 25,
+    "draculaset": 1,
+    "starlight": 1,
+    "vladimir_pack": 1,
+    "fabrics_nonfurniture": 8
+  },
+  "root_cause": "57 item senjata dari pack draculaset/starlight/vladimir tampil sebagai anak panah; bukan karena permission",
+  "notes": [
+    "9 painting parent minecraft:item/base/furniture_painting* (bawaan ItemsAdder) - sah, bukan 0-elements error",
+    "190 referensi tekstur 'block/...' = vanilla Minecraft, tidak perlu di-pack",
+    "fabrics.yml 8 item generate:true = bahan kain, sah"
+  ],
+  "categories": {
+    "references": 64,
+    "dangling": 0,
+    "removed_phantom_items": [
+      "iadeco:alchemy_candles",
+      "iadeco:mysterious_stone"
+    ]
+  },
+  "items_total": 88,
+  "materials_used": {
+    "PAPER": 83,
+    "STICK": 9,
+    "TORCH": 6,
+    "SEA_LANTERN": 3,
+    "LOOM": 1
+  },
+  "weapon_materials": 0,
+  "lock_overlay_possible": false,
+  "server_original": {
+    "folders": 51,
+    "items_total": 1126,
+    "note": "repo masih menyimpan pack asli server; deliverable hanya 88 item"
+  },
+  "screenshot_analysis": {
+    "asset_seen": "IRON_SWORD tanpa model -> battle axe vanilla + gembok emas",
+    "gembok_berarti": "item punya permission: dan player tidak punya izinnya",
+    "pack_kita_permission": 0,
+    "conclusion": "yang tampil BUKAN dari pack ini; pack lama/sumber lain masih ter-load"
+  }
 }

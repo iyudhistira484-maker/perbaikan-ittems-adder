@@ -1,0 +1,175 @@
+════════════════════════════════════════════════════════════════
+  ROMBAKAN SCOREBOARD + HOLOGRAM — EARTH SURVIVAL
+════════════════════════════════════════════════════════════════
+
+SEMUA GRATIS. Pakai plugin yang SUDAH kamu punya:
+  • TAB 6.2.1              -> scoreboard
+  • DecentHolograms 2.9.9  -> hologram
+Tidak ada plugin baru. Tidak ada tambahan beban client.
+
+────────────────────────────────────────────────────────────────
+BAGIAN 1 — SCOREBOARD (TAB)
+────────────────────────────────────────────────────────────────
+
+FILE: scoreboard-TAB.yml
+
+LANGKAH:
+ 1. Backup dulu:
+      plugins/TAB/config.yml  ->  config.yml.bak
+
+ 2. Buka plugins/TAB/config.yml
+
+ 3. Cari baris "scoreboard:" (sekitar baris 82)
+
+ 4. HAPUS seluruh blok scoreboard lama
+    (dari "scoreboard:" sampai sebelum key berikutnya)
+
+ 5. Tempel SELURUH isi scoreboard-TAB.yml di situ
+
+ 6. Jalankan:  /tab reload
+    (kalau /tab tidak dikenal, restart server)
+
+YANG BERUBAH:
+  • Earth Survival jadi judul gradient biru
+  • Ada tanggal + jam di atas
+  • Section PROFIL / EKONOMI / SERVER
+  • Membedakan BEDROCK dan JAVA otomatis
+    -> Bedrock dapat versi ringkas (layar HP sempit)
+    -> Java dapat versi lengkap + Top Coins
+  • /sb untuk toggle (wajib permission tab.scoreboard.toggle)
+
+PENTING:
+  • Indentasi 2 spasi. JANGAN pakai tab.
+  • Kalau scoreboard tidak muncul sama sekali, cek:
+      /papi parse me %bedrock%
+    kalau kosong -> expansion bedrock tidak ada,
+    ganti display-condition jadi "true" untuk sementara.
+
+────────────────────────────────────────────────────────────────
+BAGIAN 2 — HOLOGRAM (DecentHolograms)
+────────────────────────────────────────────────────────────────
+
+FILE: DecentHolograms/holograms/*.yml  (4 file)
+
+  earth-spawn.yml       -> info server + profil pemain
+  earth-top.yml         -> Top 5 Coins
+  earth-top-power.yml   -> Top 5 Power AuraSkills
+  earth-info.yml        -> panduan / cara main
+
+LANGKAH:
+ 1. Backup folder hologram lama:
+      plugins/DecentHolograms/holograms/  ->  holograms.bak/
+
+ 2. Copy keempat file .yml ke:
+      plugins/DecentHolograms/holograms/
+
+ 3. Jalankan:  /dh reload
+
+ 4. Teleport ke lokasi lalu geser sesuai keinginan:
+      /dh teleport earth-spawn
+      /dh move earth-spawn here
+
+LOKASI DEFAULT (semua di world, dekat 0,65,0):
+  earth-spawn       x=0.5    y=65     z=0.5
+  earth-top         x=0.5    y=66.5   z=0.5
+  earth-top-power   x=2.5    y=66.5   z=0.5
+  earth-info        x=4.5    y=66     z=0.5
+
+  Kalau kamu punya world "spawn" (Multiverse):
+  ganti "world," jadi "spawn," di baris location.
+
+CARA GANTI NAMA WORLD:
+  location: spawn,0.500,65.000,0.500
+
+────────────────────────────────────────────────────────────────
+BAGIAN 3 — PLACEHOLDER YANG HARUS DICEK
+────────────────────────────────────────────────────────────────
+
+Saya sudah verifikasi nama placeholder ini dari source code
+masing-masing plugin. Tapi nama world/rank/board bisa beda
+di server kamu. Cek satu-satu dengan:
+
+      /papi parse me <placeholder>
+
+Tabel cek cepat (tempel satu per satu):
+
+  %bedrock%                                 -> true / false
+  %luckperms_prefix%                        -> [VIP] dst
+  %vault_eco_balance_formatted%             -> 1,000
+  %coinsengine_balance_coins%               -> 0
+  %auraskills_power%                        -> 71
+  %auraskills_average_1%                    -> 5.9
+  %auraskills_rank%                         -> 12
+  %auraskills_lb_power_1_name%              -> nama player
+  %server_online%                           -> 1
+  %server_max_players%                      -> 100
+  %player_world%                            -> world
+  %player_ping%                             -> 20
+  %ajlb_lb_coins_1_alltime_name%            -> nama player
+  %ajlb_lb_coins_1_alltime_rawvalue%        -> 1000
+  %jobs_job_1_name%                         -> Digger
+  %jobs_job_1_level%                        -> 5
+  %griefprevention_claim_blocks_remaining%  -> 10000
+
+KALAU ADA YANG KOSONG:
+  Placeholder kosong = baris itu HILANG otomatis di TAB
+  (memang begitu desain TAB). Jadi tidak akan jadi "none".
+
+  Yang paling sering beda:
+   • %coinsengine_balance_coins%
+     -> kalau currency-mu bukan "coins", ganti nama di akhir
+        Contoh: %coinsengine_balance_money%
+
+   • %ajlb_lb_coins_1_alltime_name%
+     -> board CoinsEngine harus terdaftar di ajLeaderboards dulu.
+        /ajlb add coins
+        /ajlb reload
+     -> kalau board-nya bukan "coins", ganti "coins" jadi nama board.
+
+   • %jobs_job_1_name%
+     -> slot job bisa beda. Cek /jobs browse.
+     -> kalau kosong, pakai %jobs_job_2_name% dst, atau hapus barisnya.
+
+   • %auraskills_lb_power_1_name%
+     -> butuh leaderboard AuraSkills aktif.
+        Cek /skills top
+
+────────────────────────────────────────────────────────────────
+BAGIAN 4 — TENTANG BEDROCK (PENTING)
+────────────────────────────────────────────────────────────────
+
+TAB punya bug lama di Bedrock: scoreboard kadang tidak muncul
+sama sekali (Geyser issue #5304 & #5353). Ini bukan salah config.
+
+Kalau scoreboard TIDAK muncul di Bedrock tapi MUNCUL di Java:
+
+  PILIHAN A (paling aman): matikan scoreboard TAB untuk Bedrock,
+  pakai hologram saja (hologram jalan 100% di Bedrock).
+
+  Caranya: hapus blok "earth-bedrock" dan "earth-java",
+  ganti jadi satu:
+      earth-semua:
+        title: "&b&lEarth Survival"
+        lines: [ ...isi... ]
+
+  Lalu untuk Bedrock, info ditampilkan lewat hologram saja.
+
+  PILIHAN B: pakai sidebar bawaan CraftEngine
+  (bedrock.scoreboard.profiles di config CraftEngine).
+  Ini render langsung sebagai Bedrock sidebar, bukan
+  terjemahan dari Java. Lebih stabil untuk Bedrock.
+
+Saya sudah siapkan cara B kalau kamu mau — bilang saja.
+
+────────────────────────────────────────────────────────────────
+BAGIAN 5 — ROLLBACK
+────────────────────────────────────────────────────────────────
+
+TAB:
+  copy config.yml.bak  ->  config.yml  lalu /tab reload
+
+Hologram:
+  hapus 4 file earth-*.yml di plugins/DecentHolograms/holograms/
+  copy balik isi holograms.bak/  lalu /dh reload
+
+════════════════════════════════════════════════════════════════

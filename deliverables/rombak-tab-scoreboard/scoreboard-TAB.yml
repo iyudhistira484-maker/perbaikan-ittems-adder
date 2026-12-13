@@ -1,0 +1,83 @@
+# =====================================================================
+#  TAB — SCOREBOARD "EARTH SURVIVAL"
+#  Rombakan total. Plug & play.
+#
+#  CARA PASANG:
+#   1. Backup: plugins/TAB/config.yml  ->  config.yml.bak
+#   2. Buka plugins/TAB/config.yml
+#   3. Cari bagian "scoreboard:" (sekitar baris 82)
+#   4. HAPUS seluruh bagian scoreboard itu (sampai sebelum key berikutnya)
+#   5. Tempel SELURUH isi file ini di tempat itu
+#   6. /tab reload      (atau restart kalau command tidak ada)
+#
+#  CATATAN PENTING:
+#   - Indentasi HARUS 2 spasi. Jangan pakai TAB.
+#   - Baris "scoreboard:" di file ini SUDAH termasuk, jadi ganti blok lama.
+# =====================================================================
+
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: true
+  hidden-by-default: false
+  delay-on-join-milliseconds: 400
+  scoreboards:
+
+    # -----------------------------------------------------------------
+    #  BEDROCK  (paling penting — kamu main di Bedrock)
+    #  Lebar baris sengaja dibatasi karena layar HP lebih sempit.
+    # -----------------------------------------------------------------
+    earth-bedrock:
+      display-condition: "%bedrock%=true"
+      title: "&b&lEarth Survival"
+      lines:
+        - "&7%date% &8| &7%time%"
+        - ""
+        - "&b&l%player%"
+        - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+        - "&e&lPROFIL"
+        - "&fRank &8» &b%luckperms_prefix%"
+        - "&fPower &8» &b%auraskills_power%"
+        - "&fRata² &8» &b%auraskills_average_1%"
+        - ""
+        - "&e&lEKONOMI"
+        - "&fCoins &8» &6%coinsengine_balance_coins%"
+        - "&fMoney &8» &a%vault_eco_balance_formatted%"
+        - ""
+        - "&e&lSERVER"
+        - "&fOnline &8» &a%server_online%&7/&a%server_max_players%"
+        - "&fWorld &8» &d%player_world%"
+        - "&fPing &8» &a%player_ping%&7ms"
+        - ""
+        - "&8play.earth.example"
+
+    # -----------------------------------------------------------------
+    #  JAVA  — boleh lebih lebar, ada baris Top
+    # -----------------------------------------------------------------
+    earth-java:
+      display-condition: "%bedrock%=false"
+      title: "&b&lEarth Survival &7— &fSeason 1"
+      lines:
+        - "&7%date% &8│ &7%time%"
+        - ""
+        - "&b&l&n%player%&r"
+        - "&8▪ &fRank &8» &b%luckperms_prefix%"
+        - "&8▪ &fPower &8» &b%auraskills_power% &7(&f%auraskills_rank%&7)"
+        - "&8▪ &fJob &8» &b%jobs_job_1_name% &7Lv&f%jobs_job_1_level%"
+        - ""
+        - "&6&l» &e&l&nEKONOMI&r"
+        - "&8▪ &fCoins &8» &6%coinsengine_balance_coins%"
+        - "&8▪ &fMoney &8» &a%vault_eco_balance_formatted%"
+        - "&8▪ &fClaim &8» &e%griefprevention_claim_blocks_remaining%"
+        - ""
+        - "&d&l» &e&l&nSERVER&r"
+        - "&8▪ &fOnline &8» &a%server_online%&7/&a%server_max_players%"
+        - "&8▪ &fWorld &8» &d%player_world%"
+        - "&8▪ &fPing &8» &a%player_ping%&7ms"
+        - ""
+        - "&6&l» &e&l&nTOP COINS&r"
+        - "&8 1. &f%ajlb_lb_coins_1_alltime_name% &8- &6%ajlb_lb_coins_1_alltime_rawvalue%"
+        - "&8 2. &f%ajlb_lb_coins_2_alltime_name% &8- &6%ajlb_lb_coins_2_alltime_rawvalue%"
+        - "&8 3. &f%ajlb_lb_coins_3_alltime_name% &8- &6%ajlb_lb_coins_3_alltime_rawvalue%"
+        - ""
+        - "&8play.earth.example"

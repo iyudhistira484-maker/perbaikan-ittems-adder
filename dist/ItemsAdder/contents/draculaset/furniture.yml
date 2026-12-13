@@ -1,0 +1,26 @@
+info:
+  namespace: draculaset
+items:
+  dracula_chest:
+    behaviours:
+      furniture:
+        entity: item_display
+        fixed_rotation: true
+        adjust_legacy_model: armor_stand
+        hitbox:
+          height: 1
+          height_offset: 0
+          length: 1
+          length_offset: 0
+          width: 1
+          width_offset: 0
+        placeable_on:
+          ceiling: false
+          floor: true
+          walls: false
+        solid: true
+    display_name: Dracula Chest
+    resource:
+      generate: false
+      material: SEA_LANTERN
+      model_path: chest

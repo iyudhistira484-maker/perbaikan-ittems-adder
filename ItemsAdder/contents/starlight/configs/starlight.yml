@@ -38,7 +38,7 @@ items:
       model_path: chest
     behaviours:
       furniture:
-        entity: item_frame
+        entity: item_display
         fixed_rotation: true
         hitbox:
           height: 1
@@ -52,6 +52,7 @@ items:
           floor: true
           walls: false
         solid: true
+        adjust_legacy_model: item_frame
   starlight_dagger:
     display_name: Star Light Dagger
     permission: starlight.dagger

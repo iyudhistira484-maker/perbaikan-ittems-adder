@@ -1,0 +1,28 @@
+location: world,0.500,66.500,0.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 100
+facing: 0.0
+down-origin: false
+pages:
+  - lines:
+      - content: "&6&l&m        &r &e&l&nTOP COINS&r &6&l&m        "
+        height: 0.32
+      - content: ""
+        height: 0.20
+      - content: "&e&l1. &f%ajlb_lb_coins_1_alltime_name% &8— &6%ajlb_lb_coins_1_alltime_rawvalue%"
+        height: 0.28
+      - content: "&7&l2. &f%ajlb_lb_coins_2_alltime_name% &8— &7%ajlb_lb_coins_2_alltime_rawvalue%"
+        height: 0.26
+      - content: "&c&l3. &f%ajlb_lb_coins_3_alltime_name% &8— &c%ajlb_lb_coins_3_alltime_rawvalue%"
+        height: 0.26
+      - content: "&8 4. &7%ajlb_lb_coins_4_alltime_name% &8— &8%ajlb_lb_coins_4_alltime_rawvalue%"
+        height: 0.24
+      - content: "&8 5. &7%ajlb_lb_coins_5_alltime_name% &8— &8%ajlb_lb_coins_5_alltime_rawvalue%"
+        height: 0.24
+      - content: ""
+        height: 0.16
+      - content: "&8diperbarui tiap 5 detik"
+        height: 0.20
+    actions: {}

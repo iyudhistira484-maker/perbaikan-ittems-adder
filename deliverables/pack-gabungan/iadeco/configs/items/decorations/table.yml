@@ -1,0 +1,19 @@
+info:
+  namespace: iadeco
+items:
+  table:
+    enabled: true
+    display_name: display-name-table
+    permission: iadeco.decorations.table
+    lore:
+      - lore-decorative-item
+    resource:
+      material: PAPER
+      generate: false
+      model_path: table
+    behaviours:
+      furniture:
+        entity: item_display
+        small: true
+        adjust_legacy_model: armor_stand
+        solid: true

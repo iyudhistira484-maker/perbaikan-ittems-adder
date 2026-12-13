@@ -32,7 +32,9 @@ items:
   dracula_chest:
     behaviours:
       furniture:
+        entity: item_display
         fixed_rotation: true
+        adjust_legacy_model: armor_stand
         hitbox:
           height: 1
           height_offset: 0

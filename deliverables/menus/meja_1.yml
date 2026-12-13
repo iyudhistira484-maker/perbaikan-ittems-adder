@@ -1,0 +1,153 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: &8&l▸ &6&lSHOP FURNITURE &8| &fMeja
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  item_0:
+    material: craftengine-furnituresplusfree:cyan_lowtable
+    slot: 10
+    display_name: '&fJungle coffee table'
+    lore:
+    - ''
+    - '&7Harga : &a6.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 6000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e6.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 6000'
+    - '[console] ce item get furnituresplusfree:cyan_lowtable 1 %player_name%'
+    - '[message] &aBerhasil membeli &fJungle coffee table&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_1:
+    material: craftengine-furnituresplusfree:red_lowtable
+    slot: 11
+    display_name: '&fRed Oak coffee table'
+    lore:
+    - ''
+    - '&7Harga : &a6.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 6000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e6.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 6000'
+    - '[console] ce item get furnituresplusfree:red_lowtable 1 %player_name%'
+    - '[message] &aBerhasil membeli &fRed Oak coffee table&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_2:
+    material: craftengine-furnituresplusfree:white_wooden_lowtable
+    slot: 12
+    display_name: '&fSpruce coffee table'
+    lore:
+    - ''
+    - '&7Harga : &a6.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 6000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e6.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 6000'
+    - '[console] ce item get furnituresplusfree:white_wooden_lowtable 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSpruce coffee table&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_3:
+    material: craftengine-iadeco:computer_desk
+    slot: 13
+    display_name: '&fDesk with computer'
+    lore:
+    - ''
+    - '&7Harga : &a18.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 18000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e18.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 18000'
+    - '[console] ce item get iadeco:computer_desk 1 %player_name%'
+    - '[message] &aBerhasil membeli &fDesk with computer&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_4:
+    material: craftengine-iadeco:glass_table
+    slot: 14
+    display_name: '&fGlass table'
+    lore:
+    - ''
+    - '&7Harga : &a6.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 6000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e6.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 6000'
+    - '[console] ce item get iadeco:glass_table 1 %player_name%'
+    - '[message] &aBerhasil membeli &fGlass table&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_5:
+    material: craftengine-iadeco:table
+    slot: 15
+    display_name: '&fTable'
+    lore:
+    - ''
+    - '&7Harga : &a6.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 6000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e6.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 6000'
+    - '[console] ce item get iadeco:table 1 %player_name%'
+    - '[message] &aBerhasil membeli &fTable&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'

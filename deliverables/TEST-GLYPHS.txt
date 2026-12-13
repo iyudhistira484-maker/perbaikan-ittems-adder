@@ -1,0 +1,30 @@
+# Karakter Uji Glyph — copy-paste ke chat Bedrock
+
+Tempel **satu per satu** ke chat (atau ke papan nama / buku).
+
+- Muncul **gambar** → berhasil ✅
+- Muncul **kotak kosong** → pack belum aktif, atau pemain menyalakan
+  **Force Unicode Font** di Options → Language (harus MATI)
+- Muncul **huruf aneh/tofu** → halaman glyph tidak termuat
+
+| Yang seharusnya muncul | Karakter (copy) | Codepoint | File |
+|---|---|---|---|
+| emote begging | `` | U+E100 | glyph_E1.png |
+| emote heart | `` | U+E107 | glyph_E1.png |
+| emote skull | `` | U+E10E | glyph_E1.png |
+| emote thumbup | `` | U+E113 | glyph_E1.png |
+| ikon auction | `` | U+E200 | glyph_E2.png |
+| ikon castle | `` | U+E202 | glyph_E2.png |
+| ikon coin | `` | U+E205 | glyph_E2.png |
+| bendera Indonesia | `` | U+E33C | glyph_E3.png |
+| bendera Malaysia | `` | U+E354 | glyph_E3.png |
+| prefix knight | `` | U+E401 | glyph_E4.png |
+| prefix king | `` | U+E405 | glyph_E4.png |
+| tag warrior | `` | U+F40A | glyph_F4.png |
+
+## Kalau semua kotak kosong
+
+Pack tidak termuat. Cek di Bedrock: **Settings → Global Resources**
+(atau Storage → Resource Packs) — pack `PremiumSetup Bedrock 26.70`
+harus ada dan **aktif**. Kalau tidak ada di daftar, pack tidak sampai
+ke client: cek `plugins/Geyser-Spigot/packs/` dan restart Geyser.

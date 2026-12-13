@@ -1,0 +1,44 @@
+location: world,4.500,66.000,0.500
+enabled: true
+display-range: 32
+update-range: 32
+update-interval: 40
+facing: 0.0
+down-origin: false
+pages:
+  - lines:
+      - content: "&a&l&m      &r &f&l&nPANDUAN&r &a&l&m      "
+        height: 0.30
+      - content: ""
+        height: 0.16
+      - content: "&e&l» &f&nMULAI"
+        height: 0.26
+      - content: "&8• &7Ketik &f/ce &7untuk buka katalog item"
+        height: 0.25
+      - content: "&8• &7Ketik &f/sb &7untuk sembunyikan scoreboard"
+        height: 0.25
+      - content: "&8• &7Ketik &f/menu &7untuk menu utama"
+        height: 0.25
+      - content: ""
+        height: 0.16
+      - content: "&b&l» &f&nBEDROCK"
+        height: 0.26
+      - content: "&8• &7Port Bedrock &8» &f25568"
+        height: 0.25
+      - content: "&8• &7Semua fitur jalan di HP maupun PC"
+        height: 0.25
+      - content: ""
+        height: 0.16
+      - content: "&6&l» &f&nEKONOMI"
+        height: 0.26
+      - content: "&8• &7Kumpulkan &6Coins &7dari job &f/jobs"
+        height: 0.25
+      - content: "&8• &7Jual barang di &f/auction"
+        height: 0.25
+      - content: "&8• &7Klaim tanah di &f/claim"
+        height: 0.25
+      - content: ""
+        height: 0.16
+      - content: "&7play.&fearth&7.example"
+        height: 0.20
+    actions: {}

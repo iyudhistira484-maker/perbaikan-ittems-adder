@@ -1,0 +1,4 @@
+Karakter PERTAMA menu_title harus glyph panel.
+
+82px: 
+136px: 

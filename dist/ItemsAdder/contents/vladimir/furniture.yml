@@ -1,0 +1,26 @@
+info:
+  namespace: vladimir_pack
+items:
+  vladimir_chest:
+    display_name: Vladimir Chest
+    resource:
+      material: SEA_LANTERN
+      generate: false
+      model_path: vladimir_pack/vladimir_chest
+    behaviours:
+      furniture:
+        entity: item_display
+        solid: true
+        adjust_legacy_model: armor_stand
+        small: false
+        placeable_on:
+          floor: true
+          ceiling: false
+          walls: false
+        hitbox:
+          height: 1
+          length: 1
+          width: 1
+
+
+# hlywOY3iRWzqxGRyzcwkGUtYeVjvddTwyfz0dpVNLKIESHRsDvmgtZWp19KGKcfT/XejO78JIpCyVumS7LbuzaOsW/uX/fCC+UoTuOkAAjE=
