@@ -1,0 +1,285 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: '&8&l▸ &6&lSHOP FURNITURE &8| &fHiburan'
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  item_0:
+    material: craftengine-iadeco:monitor
+    slot: 10
+    display_name: '&fMonitor'
+    lore:
+    - ''
+    - '&7Harga : &a12.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 12000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e12.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 12000'
+    - '[console] ce item get iadeco:monitor 1 %player_name%'
+    - '[message] &aBerhasil membeli &fMonitor&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_1:
+    material: craftengine-iadeco:old_clock
+    slot: 11
+    display_name: '&fOld clock'
+    lore:
+    - ''
+    - '&7Harga : &a14.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 14000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e14.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 14000'
+    - '[console] ce item get iadeco:old_clock 1 %player_name%'
+    - '[message] &aBerhasil membeli &fOld clock&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_2:
+    material: craftengine-iadeco:painting_burst
+    slot: 12
+    display_name: '&fPainting - Burst'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_burst 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Burst&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_3:
+    material: craftengine-iadeco:painting_courbet
+    slot: 13
+    display_name: '&fPainting - Courbet'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_courbet 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Courbet&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_4:
+    material: craftengine-iadeco:painting_graham
+    slot: 14
+    display_name: '&fPainting - Graham'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_graham 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Graham&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_5:
+    material: craftengine-iadeco:painting_match
+    slot: 15
+    display_name: '&fPainting - Match'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_match 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Match&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_6:
+    material: craftengine-iadeco:painting_pool
+    slot: 16
+    display_name: '&fPainting - Pool'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_pool 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Pool&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_7:
+    material: craftengine-iadeco:painting_skull_and_roses
+    slot: 19
+    display_name: '&fPainting - Skull and roses'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_skull_and_roses 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Skull and roses&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_8:
+    material: craftengine-iadeco:painting_stage
+    slot: 20
+    display_name: '&fPainting - Stage'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_stage 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Stage&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_9:
+    material: craftengine-iadeco:painting_void
+    slot: 21
+    display_name: '&fPainting - Void'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_void 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Void&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_10:
+    material: craftengine-iadeco:painting_wanderer
+    slot: 22
+    display_name: '&fPainting - Wanderer'
+    lore:
+    - ''
+    - '&7Harga : &a8.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 8000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e8.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 8000'
+    - '[console] ce item get iadeco:painting_wanderer 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPainting - Wanderer&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_11:
+    material: craftengine-iadeco:tv
+    slot: 23
+    display_name: '&fTV'
+    lore:
+    - ''
+    - '&7Harga : &a15.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 15000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e15.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 15000'
+    - '[console] ce item get iadeco:tv 1 %player_name%'
+    - '[message] &aBerhasil membeli &fTV&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'

@@ -1,0 +1,379 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: '&8&l▸ &6&lSHOP FURNITURE &8| &fKursi & Sofa &8(2/2)'
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  sebelumnya:
+    material: SPECTRAL_ARROW
+    slot: 48
+    display_name: '&e&l« Halaman sebelumnya'
+    left_click_commands:
+    - '[openmenu] kursi_1'
+  item_0:
+    material: craftengine-iadeco:orange_bar_chair
+    slot: 10
+    display_name: '&fOrange Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:orange_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fOrange Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_1:
+    material: craftengine-iadeco:orange_wood_chair
+    slot: 11
+    display_name: '&fOrange Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:orange_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fOrange Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_2:
+    material: craftengine-iadeco:pink_bar_chair
+    slot: 12
+    display_name: '&fPink Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:pink_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPink Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_3:
+    material: craftengine-iadeco:pink_wood_chair
+    slot: 13
+    display_name: '&fPink Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:pink_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPink Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_4:
+    material: craftengine-iadeco:purple_bar_chair
+    slot: 14
+    display_name: '&fPurple Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:purple_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPurple Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_5:
+    material: craftengine-iadeco:purple_wood_chair
+    slot: 15
+    display_name: '&fPurple Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:purple_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fPurple Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_6:
+    material: craftengine-iadeco:red_bar_chair
+    slot: 16
+    display_name: '&fRed Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:red_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fRed Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_7:
+    material: craftengine-iadeco:red_wood_chair
+    slot: 19
+    display_name: '&fRed Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:red_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fRed Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_8:
+    material: craftengine-iadeco:school_chair
+    slot: 20
+    display_name: '&fSchool Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:school_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSchool Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_9:
+    material: craftengine-iadeco:school_chair_lazy
+    slot: 21
+    display_name: '&fSchool Chair Lazy'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:school_chair_lazy 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSchool Chair Lazy&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_10:
+    material: craftengine-iadeco:simple_chair
+    slot: 22
+    display_name: '&fSimple Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:simple_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fSimple Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_11:
+    material: craftengine-iadeco:white_bar_chair
+    slot: 23
+    display_name: '&fWhite Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:white_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fWhite Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_12:
+    material: craftengine-iadeco:white_chair
+    slot: 24
+    display_name: '&fWhite chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:white_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fWhite chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_13:
+    material: craftengine-iadeco:white_wood_chair
+    slot: 25
+    display_name: '&fWhite Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:white_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fWhite Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_14:
+    material: craftengine-iadeco:yellow_bar_chair
+    slot: 28
+    display_name: '&fYellow Bar Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:yellow_bar_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fYellow Bar Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
+  item_15:
+    material: craftengine-iadeco:yellow_wood_chair
+    slot: 29
+    display_name: '&fYellow Wood Chair'
+    lore:
+    - ''
+    - '&7Harga : &a2.500 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 2500
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e2.500 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 2500'
+    - '[console] ce item get iadeco:yellow_wood_chair 1 %player_name%'
+    - '[message] &aBerhasil membeli &fYellow Wood Chair&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'

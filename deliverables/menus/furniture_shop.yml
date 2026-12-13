@@ -1,0 +1,111 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: '&8&l▸ &6&lSHOP FURNITURE'
+open_command:
+- furnitureshop
+- fshop
+- shopfurniture
+open_commands:
+- '[sound] BLOCK_CHEST_OPEN;0.6;1.2'
+size: 54
+update_interval: 20
+items:
+  kat_kursi:
+    material: OAK_STAIRS
+    slot: 20
+    display_name: '&6&lKursi & Sofa'
+    lore:
+    - ''
+    - '&7Tersedia &f44 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] kursi_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_meja:
+    material: OAK_FENCE
+    slot: 21
+    display_name: '&6&lMeja'
+    lore:
+    - ''
+    - '&7Tersedia &f6 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] meja_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_lampu:
+    material: LANTERN
+    slot: 22
+    display_name: '&6&lLampu'
+    lore:
+    - ''
+    - '&7Tersedia &f9 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] lampu_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_penyimpanan:
+    material: CHEST
+    slot: 23
+    display_name: '&6&lPenyimpanan'
+    lore:
+    - ''
+    - '&7Tersedia &f7 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] penyimpanan_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_dapur:
+    material: CAULDRON
+    slot: 24
+    display_name: '&6&lDapur'
+    lore:
+    - ''
+    - '&7Tersedia &f1 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] dapur_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_hiburan:
+    material: JUKEBOX
+    slot: 29
+    display_name: '&6&lHiburan'
+    lore:
+    - ''
+    - '&7Tersedia &f12 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] hiburan_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  kat_dekorasi:
+    material: PAINTING
+    slot: 30
+    display_name: '&6&lDekorasi'
+    lore:
+    - ''
+    - '&7Tersedia &f1 &7item'
+    - ''
+    - '&eKlik kiri &7untuk membuka'
+    left_click_commands:
+    - '[openmenu] dekorasi_1'
+    - '[sound] UI_BUTTON_CLICK;1;1'
+  tutup:
+    material: BARRIER
+    slot: 49
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  info:
+    material: BOOK
+    slot: 4
+    display_name: '&e&lInfo'
+    lore:
+    - ''
+    - '&7Beli furniture di sini.'
+    - '&7Item langsung masuk inventory.'
+    - ''
+    - '&7Harga dalam &acoin &7(economy Vault).'

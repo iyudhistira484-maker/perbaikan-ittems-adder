@@ -1,0 +1,43 @@
+# dibuat otomatis oleh tools/buat-menu-shop.py
+menu_title: '&8&l▸ &6&lSHOP FURNITURE &8| &fDapur'
+open_command: []
+size: 54
+update_interval: 20
+items:
+  kembali:
+    material: ARROW
+    slot: 49
+    display_name: '&e&lKembali'
+    lore:
+    - '&7Ke daftar kategori'
+    left_click_commands:
+    - '[openmenu] furniture_shop'
+    - '[sound] BLOCK_NOTE_BLOCK_BIT;1;1.2'
+  tutup:
+    material: BARRIER
+    slot: 45
+    display_name: '&c&lTutup'
+    left_click_commands:
+    - '[close]'
+  item_0:
+    material: craftengine-iadeco:coffee_machine
+    slot: 10
+    display_name: '&fCoffee Machine'
+    lore:
+    - ''
+    - '&7Harga : &a12.000 &2coins'
+    - ''
+    - '&eKlik kiri &7untuk membeli'
+    left_click_requirement:
+      requirements:
+        punya_uang:
+          type: has money
+          amount: 12000
+      deny_commands:
+      - '[message] &cUangmu tidak cukup. Butuh &e12.000 &ccoins.'
+      - '[sound] ENTITY_VILLAGER_NO;1;1'
+    left_click_commands:
+    - '[takemoney] 12000'
+    - '[console] ce item get iadeco:coffee_machine 1 %player_name%'
+    - '[message] &aBerhasil membeli &fCoffee Machine&a!'
+    - '[sound] ENTITY_PLAYER_LEVELUP;0.6;1.6'
