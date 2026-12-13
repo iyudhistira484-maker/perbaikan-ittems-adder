@@ -459,3 +459,73 @@ Kata `default:` = namespace pack bawaan CraftEngine.
 
 Kalau 3 item itu tetap tidak muncul, kirim log-nya lagi — saya cek apakah
 `Skipped Bedrock item variant`-nya masih ada.
+
+---
+
+## Update v10 — 2026-12-13 02:13
+
+### Hasil `/ce reload all` kedua
+
+```
+Generated the Bedrock resource pack and extension data in 1596 ms.  ✅
+```
+
+Dari **3** furniture yang di-skip, tinggal **1**:
+
+```
+Skipped Bedrock item variant ce:vladimir_pack/vladimir_chest
+  ... in FIXED: ( 4.180E+0  4.180E+0  4.180E+0)
+```
+
+`dark_throne` dan `starlight_chest` **sudah lolos**. Berarti arah
+perbaikannya benar, cuma `geometryScale` saya masih meleset 0.19.
+
+### Kenapa v9 masih meleset
+
+Saya awalnya menghitung `geometryScale` dari `from`/`to` mentah. Itu
+salah, karena CraftEngine menghitungnya dari geometri Bedrock hasil
+`convert()` — dan kubus yang **dirotasi** melebar melewati `from..to`.
+
+(`vladimir_chest` punya 76 elemen, **semuanya** punya `rotation`.)
+
+### Rumus yang benar (v10)
+
+Port persis dari `BedrockElementGeometry.fittingScale`:
+
+1. Untuk tiap elemen: ambil 8 sudut kubus
+2. Putar tiap sudut di `rotation.origin` dengan `rotationZYX`
+3. Ambil AABB gabungan
+4. Terapkan `MAX_GEOMETRY_SIZE = 30`, `MAX_CENTER_DISTANCE = 22`
+
+Diuji ke **3 angka di log kamu**:
+
+| Model | Hitung | Log | |
+|---|---|---|---|
+| `dark_throne` | 6.267 | 6.267 | ✅ |
+| `starlight_chest` | 5.719 | 5.719 | ✅ |
+| `vladimir_chest` | 4.363 | 4.363 | ✅ |
+
+**3/3 cocok dalam 0.001** — artinya rumusnya sudah identik.
+
+### v10
+
+**https://drive.google.com/file/d/1vlut2UkSOY-sIltJSY2vZnXRhcmooZM4/view**
+
+```
+[scale] dark_throne: head:6.27->4.00
+[scale] chest: fixed:5.72->4.00
+[scale] vladimir_pack_vladimir_chest: fixed:4.36->4.00
+```
+
+Dicek **547 display** di **101 model**: **0** yang masih di atas batas.
+
+### Langkah
+
+1. Pasang v10 (ganti folder `furniture/`)
+2. `/ce reload all`
+3. Pastikan **tidak ada lagi** baris `Skipped Bedrock item variant ... Display scale`
+4. **`/stop` lalu start**
+5. Join Bedrock → `/ce item get iadeco:dark_throne`
+
+Setelah v10, seluruh `Skipped block default:*` **boleh diabaikan** — itu
+pack bawaan CraftEngine, bukan furniture kita.

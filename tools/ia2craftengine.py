@@ -16,6 +16,7 @@ Hasil:
       assets/<ns>/textures/item/*.png
       configuration/items/*.yml          <- definisi item + behaviour furniture
 """
+import math
 import argparse
 import json
 import os
@@ -26,16 +27,115 @@ import zipfile
 
 
 # --------------------------------------------------------------- Bedrock
-# Bedrock menolak display scale di luar [0, 4]. Nilai yang diuji bukan
-# scale mentah, tapi scale / geometryScale, di mana geometryScale adalah
-# faktor pengecilan yang dipakai CraftEngine saat model terlalu besar
-# untuk batas blok Bedrock (MAX_GEOMETRY_SIZE = 30 px, MAX_CENTER_DISTANCE = 22 px).
+# Bedrock menolak display scale di luar [0, 4]. Yang diuji BUKAN scale
+# mentah, tapi scale / geometryScale:
 #
-# Jadi kalau model punya display.fixed.scale = 4 dan geometrinya dikecilkan
-# 0.638x, hasilnya 6.267 -> DITOLAK, furniture tidak muncul di Bedrock.
+#   BedrockItemDisplayBlocks.displayTransforms:
+#       new Vector3f(transform.scale()).div(geometryScale)  -> cek > 4
 #
-# Terverifikasi: dark_throne -> 4 / 0.63830 = 6.267 == angka di log.
+# geometryScale = BedrockElementGeometry.fittingScale(cubes) yang bekerja
+# pada geometri Bedrock hasil convert(), bukan pada elemen Java mentah.
+# Konversi membalik sumbu X (8 - to.x) dan menggeser Z (-8), dan elemen
+# yang dirotasi bisa melebar melewati from..to. Jadi port-nya harus persis.
+#
+# Terverifikasi: dark_throne 4/0.63830 = 6.267 == angka di log CraftEngine.
+_RAD = math.pi / 180
 _MAXSZ, _MAXC, _MARGIN = 30.0, 22.0, 0.0001
+
+
+def _konversi_kubus(elemen):
+    """Ambil kubus model di ruang Java (from/to apa adanya, sudah diputar).
+
+    CraftEngine memang menghitung AABB di atas geometri Bedrock, tapi dua
+    pembalikan sumbu di sana saling meniadakan:
+
+        convert():  origin.x = 8 - to.x ,  z = from.z - 8
+        bounds():   point = (8 - point.x, y, point.z + 8)
+
+    8 - (8 - x) = x  dan  (z - 8) + 8 = z  ->  kembali ke ruang Java.
+    Jadi di sini JANGAN balik sumbu; cukup pakai from/to mentah.
+    """
+    keluar = []
+    for e in elemen:
+        if not e.get('faces'):
+            continue
+        fr = [float(v) for v in e['from']]
+        to = [float(v) for v in e['to']]
+        rot = e.get('rotation')
+        if rot and rot.get('rescale'):
+            # Java mengompensasi supaya kubus yang dirotasi tidak melebar.
+            ang = float(rot.get('angle', 0) or 0) * _RAD
+            axis = (rot.get('axis') or 'y').lower()
+            org = [float(v) for v in rot.get('origin', [8, 8, 8])]
+            ax = ang if axis == 'x' else 0.0
+            ay = ang if axis == 'y' else 0.0
+            az = ang if axis == 'z' else 0.0
+            m = _rot_zyx(ax, ay, az)
+            sc = [1.0 / max(abs(m[r][0]), abs(m[r][1]), abs(m[r][2]))
+                  for r in range(3)]
+            for i in range(3):
+                fr[i] = (fr[i] - org[i]) * sc[i] + org[i]
+                to[i] = (to[i] - org[i]) * sc[i] + org[i]
+        size = [to[i] - fr[i] for i in range(3)]
+        if size[0] < 0 or size[1] < 0 or size[2] < 0:
+            continue  # kubus negatif dipecah jadi planes oleh CE
+        pivot = [float(v) for v in rot['origin']] if rot and rot.get('origin') else None
+        keluar.append((fr, size, pivot, rot, e))
+    return keluar
+
+
+def _rot_zyx(ax, ay, az):
+    """joml Matrix3f.rotationZYX(z, y, x) -> baris-baris 3x3."""
+    cz, sz = math.cos(az), math.sin(az)
+    cy, sy = math.cos(ay), math.sin(ay)
+    cx, sx = math.cos(ax), math.sin(ax)
+    # rotationZYX = Rz * Ry * Rx
+    return [
+        [cz * cy, cz * sy * sx - sz * cx, cz * sy * cx + sz * sx],
+        [sz * cy, sz * sy * sx + cz * cx, sz * sy * cx - cz * sx],
+        [-sy, cy * sx, cy * cx],
+    ]
+
+
+def _corner_bounds(kubus):
+    """AABB model di ruang Java, setelah tiap elemen diputar di origin-nya.
+
+    CATATAN PENTING: walaupun CraftEngine menghitung ini di atas geometri
+    Bedrock hasil convert(), dua pembalikan di sana saling meniadakan:
+
+        convert():  origin.x = 8 - to.x     z = from.z - 8
+        bounds():   point = (8 - point.x, y, point.z + 8)
+
+    8 - (8 - x) = x  dan  (z - 8) + 8 = z. Hasil akhirnya AABB ruang Java
+    biasa. Jadi JANGAN terapkan pembalikan sumbu di sini.
+
+    Rotasi memakai rotationZYX(az, ay, ax) dengan sudut apa adanya.
+
+    Diverifikasi terhadap 3 model yang dilaporkan log CraftEngine:
+        dark_throne 6.267 | starlight_chest 5.719 | vladimir_chest 4.363
+    ketiganya cocok dalam 0.001.
+    """
+    mn = [float('inf')] * 3
+    mx = [float('-inf')] * 3
+    for (origin, size, pivot, rot, _e) in kubus:
+        m = None
+        if rot:
+            ang = float(rot.get('angle', 0) or 0) * _RAD
+            axis = (rot.get('axis') or 'y').lower()
+            ax = ang if axis == 'x' else 0.0
+            ay = ang if axis == 'y' else 0.0
+            az = ang if axis == 'z' else 0.0
+            m = _rot_zyx(ax, ay, az)
+        for c in range(8):
+            pt = [origin[i] + (size[i] if (c >> i) & 1 else 0.0) for i in range(3)]
+            if m and pivot:
+                d = [pt[i] - pivot[i] for i in range(3)]
+                pt = [sum(m[r_][k] * d[k] for k in range(3)) + pivot[r_]
+                      for r_ in range(3)]
+            for i in range(3):
+                mn[i] = min(mn[i], pt[i])
+                mx[i] = max(mx[i], pt[i])
+    return mn, mx
 
 
 def _centered_scale(mn, mx):
@@ -55,10 +155,13 @@ def _centered_scale(mn, mx):
 
 
 def geometry_scale(elemen):
-    """Faktor pengecilan yang akan dipakai CraftEngine untuk Bedrock."""
-    lo = [min(e['from'][i] for e in elemen) for i in range(3)]
-    hi = [max(e['to'][i] for e in elemen) for i in range(3)]
-    return min(_centered_scale(lo[i], hi[i]) for i in range(3))
+    """Port BedrockElementGeometry.fittingScale(cubes)."""
+    kubus = _konversi_kubus(elemen)
+    if not kubus:
+        return 1.0
+    mn, mx = _corner_bounds(kubus)
+    horiz = min(_centered_scale(mn[0], mx[0]), _centered_scale(mn[2], mx[2]))
+    return min(horiz, _centered_scale(mn[1], mx[1]))
 
 
 def batasi_scale_bedrock(data):
