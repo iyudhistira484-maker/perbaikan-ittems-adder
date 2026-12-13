@@ -68,7 +68,7 @@ def build(zip_path, out_dir):
                 nsmap[folder] = m.group(1)
 
     os.makedirs(os.path.join(out_dir, 'configuration', 'items'), exist_ok=True)
-    os.makedirs(os.path.join(out_dir, 'assets'), exist_ok=True)
+    os.makedirs(os.path.join(out_dir, 'resourcepack', 'assets'), exist_ok=True)
 
     total = 0
     laporan = []
@@ -83,8 +83,8 @@ def build(zip_path, out_dir):
         if not root:
             continue
 
-        dst_models = os.path.join(out_dir, 'assets', ns, 'models', 'item')
-        dst_tex = os.path.join(out_dir, 'assets', ns, 'textures', 'item')
+        dst_models = os.path.join(out_dir, 'resourcepack', 'assets', ns, 'models', 'item')
+        dst_tex = os.path.join(out_dir, 'resourcepack', 'assets', ns, 'textures', 'item')
         os.makedirs(dst_models, exist_ok=True)
         os.makedirs(dst_tex, exist_ok=True)
 
@@ -171,9 +171,10 @@ def build(zip_path, out_dir):
                 f.write('\n')
 
     with open(os.path.join(out_dir, 'pack.yml'), 'w') as f:
-        f.write('pack:\n')
-        f.write('  namespace: furniture\n')
-        f.write('  description: "Furniture dari ItemsAdder, dikonversi ke CraftEngine"\n')
+        f.write('author: itemsadder-converter\n')
+        f.write('version: 1.0\n')
+        f.write('description: Furniture hasil konversi dari ItemsAdder\n')
+        f.write('namespace: furniture\n')
 
     print(f"[OK] {total} item furniture -> {out_dir}")
     print(f"     model dikonversi: {len(laporan)}")
