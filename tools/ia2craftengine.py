@@ -25,7 +25,7 @@ import zipfile
 
 
 def parse_items(yml_text, ns):
-    """Ambil item + model_path + material + display_name dari yml ItemsAdder."""
+    """Ambil item + model_path + material + display_name + furniture_sit."""
     hasil = []
     cur = None
     buf = {}
@@ -37,7 +37,8 @@ def parse_items(yml_text, ns):
         if not in_items:
             continue
         if line and not line.startswith(' '):
-            break
+            in_items = False
+            continue
         m = re.match(r'^  ([A-Za-z0-9_]+):\s*$', line)
         if m:
             if cur:
@@ -48,6 +49,11 @@ def parse_items(yml_text, ns):
             mm = re.match(r'^\s+(model_path|material|display_name):\s*(.+?)\s*$', line)
             if mm:
                 buf[mm.group(1)] = mm.group(2).strip('"\'')
+            if re.match(r'^\s+furniture_sit:\s*$', line):
+                buf['_sit'] = True
+            sh = re.match(r'^\s+sit_height:\s*([\d.]+)', line)
+            if sh:
+                buf['sit_height'] = sh.group(1)
     if cur:
         hasil.append((cur, buf))
     return [(i, d) for i, d in hasil if d.get('model_path')]
@@ -140,6 +146,17 @@ def build(zip_path, out_dir):
             if not any(l[1] == mp for l in laporan if l[0] == ns):
                 continue
             mat = (d.get('material') or 'PAPER').lower()
+            tinggi = d.get('sit_height', '0.5')
+            hitbox = [
+                "              - position: 0,0,0",
+                "                type: shulker",
+                "                blocks_building: true",
+                "                interactive: true",
+                "                interaction_entity: true",
+            ]
+            if d.get('_sit'):
+                hitbox.append(f"                seats:")
+                hitbox.append(f"                  - 0,{tinggi},0")
             baris = [
                 f"  {ns}:{item_id}:",
                 f"    material: {mat}",
@@ -156,9 +173,7 @@ def build(zip_path, out_dir):
                 "            elements:",
                 f"              - item: {ns}:{item_id}",
                 "            hitboxes:",
-                "              - position: 0,0,0",
-                "                type: shulker",
-            ]
+            ] + hitbox
             if d.get('display_name'):
                 baris.insert(1, f"    display_name: \"{d['display_name']}\"")
             satuan.append('\n'.join(baris))

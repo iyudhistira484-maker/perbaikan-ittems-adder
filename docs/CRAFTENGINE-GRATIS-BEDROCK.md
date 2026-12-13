@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1qrgp2aSV7ioKpZUgs6hVUZxy_LEw1iFl/view
+**Download:** https://drive.google.com/file/d/1Ynhe5zUVmekxWze3OXm0SHSfrUK-RqtI/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -167,3 +167,39 @@ Cukup taruh JAR ItemsAdder balik ke `plugins/`, hapus CraftEngine, start.
 
 Dunia kamu tidak tersentuh — furniture yang sudah dipasang tetap ada
 sebagai entity, cuma tidak tampil selama pluginnya tidak ada.
+
+---
+
+## Duduk di kursi (v4)
+
+**44 dari 71 item bisa diduduki.** Datanya diambil dari `furniture_sit:
+sit_height` di config ItemsAdder asli — bukan dikira-kira.
+
+| Namespace | Kursi bisa diduduki |
+|---|---|
+| iadeco | 38 (semua bar_chair, wood_chair, simple/white/computer/school chair, dark_throne) |
+| furnituresplusfree | 6 (sofa) |
+
+Cara pakai: klik kanan tanah untuk memasang, lalu **klik kanan kursinya** → duduk.
+
+Bentuk YAML-nya:
+```yaml
+            hitboxes:
+              - position: 0,0,0
+                type: shulker
+                blocks_building: true
+                interactive: true
+                interaction_entity: true
+                seats:
+                  - 0,0.5,0        # x,tinggi,z
+```
+
+## Yang TIDAK bisa dilakukan furniture ini
+
+Pack kamu **tidak punya storage** — tidak ada satu item pun dengan
+`storage`/`storage_content` di config ItemsAdder. Jadi peti
+(`dracula_chest`, `starlight_chest`, `vladimir_chest`) hanya dekorasi,
+tidak bisa dibuka seperti chest.
+
+Kalau mau peti yang bisa dibuka, CraftEngine punya
+`simple_storage_furniture` — tapi itu fitur baru, bukan konversi.
