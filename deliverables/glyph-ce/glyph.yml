@@ -1,0 +1,3972 @@
+# Ikon dari pack Bedrock lama, dipecah per glyph.
+# Dibuat oleh tools/glyph-bedrock-ke-craftengine.py
+images:
+  glyph_e100:
+    file: glyph/glyphe100.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue100'
+  glyph_e101:
+    file: glyph/glyphe101.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue101'
+  glyph_e102:
+    file: glyph/glyphe102.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue102'
+  glyph_e103:
+    file: glyph/glyphe103.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue103'
+  glyph_e104:
+    file: glyph/glyphe104.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue104'
+  glyph_e105:
+    file: glyph/glyphe105.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue105'
+  glyph_e106:
+    file: glyph/glyphe106.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue106'
+  glyph_e107:
+    file: glyph/glyphe107.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue107'
+  glyph_e108:
+    file: glyph/glyphe108.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue108'
+  glyph_e109:
+    file: glyph/glyphe109.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue109'
+  glyph_e10a:
+    file: glyph/glyphe10a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10a'
+  glyph_e10b:
+    file: glyph/glyphe10b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10b'
+  glyph_e10c:
+    file: glyph/glyphe10c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10c'
+  glyph_e10d:
+    file: glyph/glyphe10d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10d'
+  glyph_e10e:
+    file: glyph/glyphe10e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10e'
+  glyph_e10f:
+    file: glyph/glyphe10f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue10f'
+  glyph_e110:
+    file: glyph/glyphe110.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue110'
+  glyph_e111:
+    file: glyph/glyphe111.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue111'
+  glyph_e112:
+    file: glyph/glyphe112.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue112'
+  glyph_e113:
+    file: glyph/glyphe113.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue113'
+  glyph_e114:
+    file: glyph/glyphe114.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue114'
+  glyph_e115:
+    file: glyph/glyphe115.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue115'
+  glyph_e116:
+    file: glyph/glyphe116.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue116'
+  glyph_e200:
+    file: glyph/glyphe200.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue200'
+  glyph_e201:
+    file: glyph/glyphe201.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue201'
+  glyph_e202:
+    file: glyph/glyphe202.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue202'
+  glyph_e203:
+    file: glyph/glyphe203.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue203'
+  glyph_e204:
+    file: glyph/glyphe204.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue204'
+  glyph_e205:
+    file: glyph/glyphe205.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue205'
+  glyph_e206:
+    file: glyph/glyphe206.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue206'
+  glyph_e207:
+    file: glyph/glyphe207.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue207'
+  glyph_e208:
+    file: glyph/glyphe208.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue208'
+  glyph_e209:
+    file: glyph/glyphe209.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue209'
+  glyph_e20a:
+    file: glyph/glyphe20a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20a'
+  glyph_e20b:
+    file: glyph/glyphe20b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20b'
+  glyph_e20c:
+    file: glyph/glyphe20c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20c'
+  glyph_e20d:
+    file: glyph/glyphe20d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20d'
+  glyph_e20e:
+    file: glyph/glyphe20e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20e'
+  glyph_e20f:
+    file: glyph/glyphe20f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue20f'
+  glyph_e210:
+    file: glyph/glyphe210.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue210'
+  glyph_e211:
+    file: glyph/glyphe211.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue211'
+  glyph_e212:
+    file: glyph/glyphe212.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue212'
+  glyph_e213:
+    file: glyph/glyphe213.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue213'
+  glyph_e214:
+    file: glyph/glyphe214.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue214'
+  glyph_e215:
+    file: glyph/glyphe215.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue215'
+  glyph_e216:
+    file: glyph/glyphe216.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue216'
+  glyph_e217:
+    file: glyph/glyphe217.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue217'
+  glyph_e218:
+    file: glyph/glyphe218.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue218'
+  glyph_e219:
+    file: glyph/glyphe219.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue219'
+  glyph_e21a:
+    file: glyph/glyphe21a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21a'
+  glyph_e21b:
+    file: glyph/glyphe21b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21b'
+  glyph_e21c:
+    file: glyph/glyphe21c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21c'
+  glyph_e21d:
+    file: glyph/glyphe21d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21d'
+  glyph_e21e:
+    file: glyph/glyphe21e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21e'
+  glyph_e21f:
+    file: glyph/glyphe21f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue21f'
+  glyph_e220:
+    file: glyph/glyphe220.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue220'
+  glyph_e221:
+    file: glyph/glyphe221.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue221'
+  glyph_e222:
+    file: glyph/glyphe222.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue222'
+  glyph_e223:
+    file: glyph/glyphe223.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue223'
+  glyph_e224:
+    file: glyph/glyphe224.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue224'
+  glyph_e225:
+    file: glyph/glyphe225.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue225'
+  glyph_e226:
+    file: glyph/glyphe226.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue226'
+  glyph_e227:
+    file: glyph/glyphe227.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue227'
+  glyph_e228:
+    file: glyph/glyphe228.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue228'
+  glyph_e229:
+    file: glyph/glyphe229.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue229'
+  glyph_e22a:
+    file: glyph/glyphe22a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue22a'
+  glyph_e22b:
+    file: glyph/glyphe22b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue22b'
+  glyph_e22c:
+    file: glyph/glyphe22c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue22c'
+  glyph_e22e:
+    file: glyph/glyphe22e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue22e'
+  glyph_e22f:
+    file: glyph/glyphe22f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue22f'
+  glyph_e230:
+    file: glyph/glyphe230.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue230'
+  glyph_e231:
+    file: glyph/glyphe231.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue231'
+  glyph_e232:
+    file: glyph/glyphe232.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue232'
+  glyph_e300:
+    file: glyph/glyphe300.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue300'
+  glyph_e301:
+    file: glyph/glyphe301.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue301'
+  glyph_e302:
+    file: glyph/glyphe302.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue302'
+  glyph_e303:
+    file: glyph/glyphe303.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue303'
+  glyph_e304:
+    file: glyph/glyphe304.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue304'
+  glyph_e305:
+    file: glyph/glyphe305.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue305'
+  glyph_e306:
+    file: glyph/glyphe306.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue306'
+  glyph_e307:
+    file: glyph/glyphe307.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue307'
+  glyph_e308:
+    file: glyph/glyphe308.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue308'
+  glyph_e309:
+    file: glyph/glyphe309.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue309'
+  glyph_e30a:
+    file: glyph/glyphe30a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30a'
+  glyph_e30b:
+    file: glyph/glyphe30b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30b'
+  glyph_e30c:
+    file: glyph/glyphe30c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30c'
+  glyph_e30d:
+    file: glyph/glyphe30d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30d'
+  glyph_e30e:
+    file: glyph/glyphe30e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30e'
+  glyph_e30f:
+    file: glyph/glyphe30f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue30f'
+  glyph_e310:
+    file: glyph/glyphe310.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue310'
+  glyph_e311:
+    file: glyph/glyphe311.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue311'
+  glyph_e312:
+    file: glyph/glyphe312.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue312'
+  glyph_e313:
+    file: glyph/glyphe313.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue313'
+  glyph_e314:
+    file: glyph/glyphe314.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue314'
+  glyph_e315:
+    file: glyph/glyphe315.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue315'
+  glyph_e316:
+    file: glyph/glyphe316.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue316'
+  glyph_e317:
+    file: glyph/glyphe317.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue317'
+  glyph_e318:
+    file: glyph/glyphe318.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue318'
+  glyph_e319:
+    file: glyph/glyphe319.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue319'
+  glyph_e31a:
+    file: glyph/glyphe31a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31a'
+  glyph_e31b:
+    file: glyph/glyphe31b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31b'
+  glyph_e31c:
+    file: glyph/glyphe31c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31c'
+  glyph_e31d:
+    file: glyph/glyphe31d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31d'
+  glyph_e31e:
+    file: glyph/glyphe31e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31e'
+  glyph_e31f:
+    file: glyph/glyphe31f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue31f'
+  glyph_e320:
+    file: glyph/glyphe320.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue320'
+  glyph_e321:
+    file: glyph/glyphe321.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue321'
+  glyph_e322:
+    file: glyph/glyphe322.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue322'
+  glyph_e323:
+    file: glyph/glyphe323.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue323'
+  glyph_e324:
+    file: glyph/glyphe324.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue324'
+  glyph_e325:
+    file: glyph/glyphe325.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue325'
+  glyph_e326:
+    file: glyph/glyphe326.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue326'
+  glyph_e327:
+    file: glyph/glyphe327.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue327'
+  glyph_e328:
+    file: glyph/glyphe328.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue328'
+  glyph_e329:
+    file: glyph/glyphe329.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue329'
+  glyph_e32a:
+    file: glyph/glyphe32a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32a'
+  glyph_e32b:
+    file: glyph/glyphe32b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32b'
+  glyph_e32c:
+    file: glyph/glyphe32c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32c'
+  glyph_e32d:
+    file: glyph/glyphe32d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32d'
+  glyph_e32e:
+    file: glyph/glyphe32e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32e'
+  glyph_e32f:
+    file: glyph/glyphe32f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue32f'
+  glyph_e330:
+    file: glyph/glyphe330.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue330'
+  glyph_e331:
+    file: glyph/glyphe331.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue331'
+  glyph_e332:
+    file: glyph/glyphe332.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue332'
+  glyph_e333:
+    file: glyph/glyphe333.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue333'
+  glyph_e334:
+    file: glyph/glyphe334.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue334'
+  glyph_e335:
+    file: glyph/glyphe335.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue335'
+  glyph_e336:
+    file: glyph/glyphe336.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue336'
+  glyph_e337:
+    file: glyph/glyphe337.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue337'
+  glyph_e338:
+    file: glyph/glyphe338.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue338'
+  glyph_e339:
+    file: glyph/glyphe339.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue339'
+  glyph_e33a:
+    file: glyph/glyphe33a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33a'
+  glyph_e33b:
+    file: glyph/glyphe33b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33b'
+  glyph_e33c:
+    file: glyph/glyphe33c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33c'
+  glyph_e33d:
+    file: glyph/glyphe33d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33d'
+  glyph_e33e:
+    file: glyph/glyphe33e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33e'
+  glyph_e33f:
+    file: glyph/glyphe33f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue33f'
+  glyph_e340:
+    file: glyph/glyphe340.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue340'
+  glyph_e341:
+    file: glyph/glyphe341.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue341'
+  glyph_e342:
+    file: glyph/glyphe342.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue342'
+  glyph_e343:
+    file: glyph/glyphe343.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue343'
+  glyph_e344:
+    file: glyph/glyphe344.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue344'
+  glyph_e345:
+    file: glyph/glyphe345.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue345'
+  glyph_e346:
+    file: glyph/glyphe346.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue346'
+  glyph_e347:
+    file: glyph/glyphe347.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue347'
+  glyph_e348:
+    file: glyph/glyphe348.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue348'
+  glyph_e349:
+    file: glyph/glyphe349.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue349'
+  glyph_e34a:
+    file: glyph/glyphe34a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34a'
+  glyph_e34b:
+    file: glyph/glyphe34b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34b'
+  glyph_e34c:
+    file: glyph/glyphe34c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34c'
+  glyph_e34d:
+    file: glyph/glyphe34d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34d'
+  glyph_e34e:
+    file: glyph/glyphe34e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34e'
+  glyph_e34f:
+    file: glyph/glyphe34f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue34f'
+  glyph_e350:
+    file: glyph/glyphe350.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue350'
+  glyph_e351:
+    file: glyph/glyphe351.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue351'
+  glyph_e352:
+    file: glyph/glyphe352.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue352'
+  glyph_e353:
+    file: glyph/glyphe353.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue353'
+  glyph_e354:
+    file: glyph/glyphe354.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue354'
+  glyph_e355:
+    file: glyph/glyphe355.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue355'
+  glyph_e356:
+    file: glyph/glyphe356.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue356'
+  glyph_e357:
+    file: glyph/glyphe357.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue357'
+  glyph_e358:
+    file: glyph/glyphe358.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue358'
+  glyph_e359:
+    file: glyph/glyphe359.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue359'
+  glyph_e35a:
+    file: glyph/glyphe35a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35a'
+  glyph_e35b:
+    file: glyph/glyphe35b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35b'
+  glyph_e35c:
+    file: glyph/glyphe35c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35c'
+  glyph_e35d:
+    file: glyph/glyphe35d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35d'
+  glyph_e35e:
+    file: glyph/glyphe35e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35e'
+  glyph_e35f:
+    file: glyph/glyphe35f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue35f'
+  glyph_e360:
+    file: glyph/glyphe360.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue360'
+  glyph_e361:
+    file: glyph/glyphe361.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue361'
+  glyph_e362:
+    file: glyph/glyphe362.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue362'
+  glyph_e363:
+    file: glyph/glyphe363.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue363'
+  glyph_e364:
+    file: glyph/glyphe364.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue364'
+  glyph_e365:
+    file: glyph/glyphe365.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue365'
+  glyph_e366:
+    file: glyph/glyphe366.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue366'
+  glyph_e367:
+    file: glyph/glyphe367.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue367'
+  glyph_e368:
+    file: glyph/glyphe368.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue368'
+  glyph_e369:
+    file: glyph/glyphe369.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue369'
+  glyph_e36a:
+    file: glyph/glyphe36a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36a'
+  glyph_e36b:
+    file: glyph/glyphe36b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36b'
+  glyph_e36c:
+    file: glyph/glyphe36c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36c'
+  glyph_e36d:
+    file: glyph/glyphe36d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36d'
+  glyph_e36e:
+    file: glyph/glyphe36e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36e'
+  glyph_e36f:
+    file: glyph/glyphe36f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue36f'
+  glyph_e370:
+    file: glyph/glyphe370.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue370'
+  glyph_e371:
+    file: glyph/glyphe371.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue371'
+  glyph_e372:
+    file: glyph/glyphe372.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue372'
+  glyph_e373:
+    file: glyph/glyphe373.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue373'
+  glyph_e374:
+    file: glyph/glyphe374.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue374'
+  glyph_e375:
+    file: glyph/glyphe375.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue375'
+  glyph_e376:
+    file: glyph/glyphe376.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue376'
+  glyph_e377:
+    file: glyph/glyphe377.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue377'
+  glyph_e378:
+    file: glyph/glyphe378.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue378'
+  glyph_e379:
+    file: glyph/glyphe379.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue379'
+  glyph_e37a:
+    file: glyph/glyphe37a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37a'
+  glyph_e37b:
+    file: glyph/glyphe37b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37b'
+  glyph_e37c:
+    file: glyph/glyphe37c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37c'
+  glyph_e37d:
+    file: glyph/glyphe37d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37d'
+  glyph_e37e:
+    file: glyph/glyphe37e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37e'
+  glyph_e37f:
+    file: glyph/glyphe37f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue37f'
+  glyph_e380:
+    file: glyph/glyphe380.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue380'
+  glyph_e381:
+    file: glyph/glyphe381.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue381'
+  glyph_e382:
+    file: glyph/glyphe382.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue382'
+  glyph_e383:
+    file: glyph/glyphe383.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue383'
+  glyph_e384:
+    file: glyph/glyphe384.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue384'
+  glyph_e385:
+    file: glyph/glyphe385.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue385'
+  glyph_e386:
+    file: glyph/glyphe386.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue386'
+  glyph_e387:
+    file: glyph/glyphe387.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue387'
+  glyph_e388:
+    file: glyph/glyphe388.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue388'
+  glyph_e389:
+    file: glyph/glyphe389.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue389'
+  glyph_e38a:
+    file: glyph/glyphe38a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38a'
+  glyph_e38b:
+    file: glyph/glyphe38b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38b'
+  glyph_e38c:
+    file: glyph/glyphe38c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38c'
+  glyph_e38d:
+    file: glyph/glyphe38d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38d'
+  glyph_e38e:
+    file: glyph/glyphe38e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38e'
+  glyph_e38f:
+    file: glyph/glyphe38f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue38f'
+  glyph_e390:
+    file: glyph/glyphe390.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue390'
+  glyph_e391:
+    file: glyph/glyphe391.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue391'
+  glyph_e392:
+    file: glyph/glyphe392.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue392'
+  glyph_e393:
+    file: glyph/glyphe393.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue393'
+  glyph_e394:
+    file: glyph/glyphe394.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue394'
+  glyph_e395:
+    file: glyph/glyphe395.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue395'
+  glyph_e396:
+    file: glyph/glyphe396.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue396'
+  glyph_e400:
+    file: glyph/glyphe400.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue400'
+  glyph_e401:
+    file: glyph/glyphe401.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue401'
+  glyph_e402:
+    file: glyph/glyphe402.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue402'
+  glyph_e403:
+    file: glyph/glyphe403.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue403'
+  glyph_e404:
+    file: glyph/glyphe404.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue404'
+  glyph_e405:
+    file: glyph/glyphe405.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue405'
+  glyph_e406:
+    file: glyph/glyphe406.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue406'
+  glyph_e407:
+    file: glyph/glyphe407.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue407'
+  glyph_e408:
+    file: glyph/glyphe408.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue408'
+  glyph_e409:
+    file: glyph/glyphe409.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue409'
+  glyph_e40a:
+    file: glyph/glyphe40a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40a'
+  glyph_e40b:
+    file: glyph/glyphe40b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40b'
+  glyph_e40c:
+    file: glyph/glyphe40c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40c'
+  glyph_e40d:
+    file: glyph/glyphe40d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40d'
+  glyph_e40e:
+    file: glyph/glyphe40e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40e'
+  glyph_e40f:
+    file: glyph/glyphe40f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue40f'
+  glyph_e410:
+    file: glyph/glyphe410.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue410'
+  glyph_e411:
+    file: glyph/glyphe411.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue411'
+  glyph_e412:
+    file: glyph/glyphe412.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue412'
+  glyph_e413:
+    file: glyph/glyphe413.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue413'
+  glyph_e414:
+    file: glyph/glyphe414.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue414'
+  glyph_e415:
+    file: glyph/glyphe415.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue415'
+  glyph_e416:
+    file: glyph/glyphe416.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue416'
+  glyph_e417:
+    file: glyph/glyphe417.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue417'
+  glyph_e418:
+    file: glyph/glyphe418.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue418'
+  glyph_e419:
+    file: glyph/glyphe419.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue419'
+  glyph_e41a:
+    file: glyph/glyphe41a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41a'
+  glyph_e41b:
+    file: glyph/glyphe41b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41b'
+  glyph_e41c:
+    file: glyph/glyphe41c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41c'
+  glyph_e41d:
+    file: glyph/glyphe41d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41d'
+  glyph_e41e:
+    file: glyph/glyphe41e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41e'
+  glyph_e41f:
+    file: glyph/glyphe41f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue41f'
+  glyph_e420:
+    file: glyph/glyphe420.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue420'
+  glyph_e421:
+    file: glyph/glyphe421.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue421'
+  glyph_e422:
+    file: glyph/glyphe422.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue422'
+  glyph_e423:
+    file: glyph/glyphe423.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue423'
+  glyph_e424:
+    file: glyph/glyphe424.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue424'
+  glyph_e425:
+    file: glyph/glyphe425.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue425'
+  glyph_e426:
+    file: glyph/glyphe426.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue426'
+  glyph_e427:
+    file: glyph/glyphe427.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue427'
+  glyph_e500:
+    file: glyph/glyphe500.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue500'
+  glyph_e501:
+    file: glyph/glyphe501.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue501'
+  glyph_e502:
+    file: glyph/glyphe502.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue502'
+  glyph_e503:
+    file: glyph/glyphe503.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue503'
+  glyph_e504:
+    file: glyph/glyphe504.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue504'
+  glyph_e505:
+    file: glyph/glyphe505.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue505'
+  glyph_e506:
+    file: glyph/glyphe506.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue506'
+  glyph_e507:
+    file: glyph/glyphe507.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue507'
+  glyph_e508:
+    file: glyph/glyphe508.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue508'
+  glyph_e509:
+    file: glyph/glyphe509.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue509'
+  glyph_e50a:
+    file: glyph/glyphe50a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50a'
+  glyph_e50b:
+    file: glyph/glyphe50b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50b'
+  glyph_e50c:
+    file: glyph/glyphe50c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50c'
+  glyph_e50d:
+    file: glyph/glyphe50d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50d'
+  glyph_e50e:
+    file: glyph/glyphe50e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50e'
+  glyph_e50f:
+    file: glyph/glyphe50f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue50f'
+  glyph_e510:
+    file: glyph/glyphe510.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue510'
+  glyph_e511:
+    file: glyph/glyphe511.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue511'
+  glyph_e512:
+    file: glyph/glyphe512.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue512'
+  glyph_e513:
+    file: glyph/glyphe513.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue513'
+  glyph_e514:
+    file: glyph/glyphe514.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue514'
+  glyph_e515:
+    file: glyph/glyphe515.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue515'
+  glyph_e516:
+    file: glyph/glyphe516.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue516'
+  glyph_e517:
+    file: glyph/glyphe517.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue517'
+  glyph_e518:
+    file: glyph/glyphe518.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue518'
+  glyph_e519:
+    file: glyph/glyphe519.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue519'
+  glyph_e51a:
+    file: glyph/glyphe51a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51a'
+  glyph_e51b:
+    file: glyph/glyphe51b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51b'
+  glyph_e51c:
+    file: glyph/glyphe51c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51c'
+  glyph_e51d:
+    file: glyph/glyphe51d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51d'
+  glyph_e51e:
+    file: glyph/glyphe51e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51e'
+  glyph_e51f:
+    file: glyph/glyphe51f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue51f'
+  glyph_e520:
+    file: glyph/glyphe520.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue520'
+  glyph_e521:
+    file: glyph/glyphe521.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue521'
+  glyph_e522:
+    file: glyph/glyphe522.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue522'
+  glyph_e523:
+    file: glyph/glyphe523.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue523'
+  glyph_e524:
+    file: glyph/glyphe524.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue524'
+  glyph_e525:
+    file: glyph/glyphe525.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue525'
+  glyph_e526:
+    file: glyph/glyphe526.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue526'
+  glyph_e527:
+    file: glyph/glyphe527.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue527'
+  glyph_e528:
+    file: glyph/glyphe528.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue528'
+  glyph_e529:
+    file: glyph/glyphe529.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue529'
+  glyph_e52a:
+    file: glyph/glyphe52a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52a'
+  glyph_e52b:
+    file: glyph/glyphe52b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52b'
+  glyph_e52c:
+    file: glyph/glyphe52c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52c'
+  glyph_e52d:
+    file: glyph/glyphe52d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52d'
+  glyph_e52e:
+    file: glyph/glyphe52e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52e'
+  glyph_e52f:
+    file: glyph/glyphe52f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue52f'
+  glyph_e530:
+    file: glyph/glyphe530.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue530'
+  glyph_e531:
+    file: glyph/glyphe531.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue531'
+  glyph_e532:
+    file: glyph/glyphe532.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue532'
+  glyph_e533:
+    file: glyph/glyphe533.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue533'
+  glyph_e534:
+    file: glyph/glyphe534.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue534'
+  glyph_e535:
+    file: glyph/glyphe535.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue535'
+  glyph_e536:
+    file: glyph/glyphe536.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue536'
+  glyph_e537:
+    file: glyph/glyphe537.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue537'
+  glyph_e538:
+    file: glyph/glyphe538.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue538'
+  glyph_e539:
+    file: glyph/glyphe539.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue539'
+  glyph_e53a:
+    file: glyph/glyphe53a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53a'
+  glyph_e53b:
+    file: glyph/glyphe53b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53b'
+  glyph_e53c:
+    file: glyph/glyphe53c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53c'
+  glyph_e53d:
+    file: glyph/glyphe53d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53d'
+  glyph_e53e:
+    file: glyph/glyphe53e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53e'
+  glyph_e53f:
+    file: glyph/glyphe53f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue53f'
+  glyph_e540:
+    file: glyph/glyphe540.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue540'
+  glyph_e541:
+    file: glyph/glyphe541.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue541'
+  glyph_e542:
+    file: glyph/glyphe542.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue542'
+  glyph_e543:
+    file: glyph/glyphe543.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue543'
+  glyph_e544:
+    file: glyph/glyphe544.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue544'
+  glyph_e545:
+    file: glyph/glyphe545.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue545'
+  glyph_e546:
+    file: glyph/glyphe546.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue546'
+  glyph_e547:
+    file: glyph/glyphe547.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue547'
+  glyph_e548:
+    file: glyph/glyphe548.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue548'
+  glyph_e549:
+    file: glyph/glyphe549.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue549'
+  glyph_e54a:
+    file: glyph/glyphe54a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54a'
+  glyph_e54b:
+    file: glyph/glyphe54b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54b'
+  glyph_e54c:
+    file: glyph/glyphe54c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54c'
+  glyph_e54d:
+    file: glyph/glyphe54d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54d'
+  glyph_e54e:
+    file: glyph/glyphe54e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54e'
+  glyph_e54f:
+    file: glyph/glyphe54f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue54f'
+  glyph_e550:
+    file: glyph/glyphe550.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue550'
+  glyph_e551:
+    file: glyph/glyphe551.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue551'
+  glyph_e552:
+    file: glyph/glyphe552.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue552'
+  glyph_e553:
+    file: glyph/glyphe553.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue553'
+  glyph_e554:
+    file: glyph/glyphe554.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue554'
+  glyph_e555:
+    file: glyph/glyphe555.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue555'
+  glyph_e556:
+    file: glyph/glyphe556.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue556'
+  glyph_e557:
+    file: glyph/glyphe557.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue557'
+  glyph_e558:
+    file: glyph/glyphe558.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue558'
+  glyph_e559:
+    file: glyph/glyphe559.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue559'
+  glyph_e55a:
+    file: glyph/glyphe55a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55a'
+  glyph_e55b:
+    file: glyph/glyphe55b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55b'
+  glyph_e55c:
+    file: glyph/glyphe55c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55c'
+  glyph_e55d:
+    file: glyph/glyphe55d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55d'
+  glyph_e55e:
+    file: glyph/glyphe55e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55e'
+  glyph_e55f:
+    file: glyph/glyphe55f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue55f'
+  glyph_e560:
+    file: glyph/glyphe560.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue560'
+  glyph_e561:
+    file: glyph/glyphe561.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue561'
+  glyph_e562:
+    file: glyph/glyphe562.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue562'
+  glyph_e563:
+    file: glyph/glyphe563.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue563'
+  glyph_e564:
+    file: glyph/glyphe564.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue564'
+  glyph_e600:
+    file: glyph/glyphe600.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue600'
+  glyph_e601:
+    file: glyph/glyphe601.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue601'
+  glyph_e602:
+    file: glyph/glyphe602.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue602'
+  glyph_e603:
+    file: glyph/glyphe603.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue603'
+  glyph_e604:
+    file: glyph/glyphe604.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue604'
+  glyph_e605:
+    file: glyph/glyphe605.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue605'
+  glyph_e606:
+    file: glyph/glyphe606.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue606'
+  glyph_e607:
+    file: glyph/glyphe607.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue607'
+  glyph_e608:
+    file: glyph/glyphe608.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue608'
+  glyph_e609:
+    file: glyph/glyphe609.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue609'
+  glyph_e60a:
+    file: glyph/glyphe60a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue60a'
+  glyph_e60b:
+    file: glyph/glyphe60b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue60b'
+  glyph_e620:
+    file: glyph/glyphe620.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue620'
+  glyph_e621:
+    file: glyph/glyphe621.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue621'
+  glyph_e622:
+    file: glyph/glyphe622.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue622'
+  glyph_e623:
+    file: glyph/glyphe623.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue623'
+  glyph_e624:
+    file: glyph/glyphe624.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue624'
+  glyph_e625:
+    file: glyph/glyphe625.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue625'
+  glyph_e626:
+    file: glyph/glyphe626.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue626'
+  glyph_e627:
+    file: glyph/glyphe627.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue627'
+  glyph_e628:
+    file: glyph/glyphe628.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue628'
+  glyph_e629:
+    file: glyph/glyphe629.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue629'
+  glyph_e62a:
+    file: glyph/glyphe62a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue62a'
+  glyph_e62b:
+    file: glyph/glyphe62b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue62b'
+  glyph_e62c:
+    file: glyph/glyphe62c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue62c'
+  glyph_e62d:
+    file: glyph/glyphe62d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue62d'
+  glyph_e660:
+    file: glyph/glyphe660.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue660'
+  glyph_e661:
+    file: glyph/glyphe661.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue661'
+  glyph_e662:
+    file: glyph/glyphe662.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue662'
+  glyph_e663:
+    file: glyph/glyphe663.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue663'
+  glyph_e664:
+    file: glyph/glyphe664.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue664'
+  glyph_e666:
+    file: glyph/glyphe666.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\ue666'
+  glyph_f273:
+    file: glyph/glyphf273.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf273'
+  glyph_f401:
+    file: glyph/glyphf401.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf401'
+  glyph_f402:
+    file: glyph/glyphf402.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf402'
+  glyph_f403:
+    file: glyph/glyphf403.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf403'
+  glyph_f404:
+    file: glyph/glyphf404.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf404'
+  glyph_f405:
+    file: glyph/glyphf405.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf405'
+  glyph_f406:
+    file: glyph/glyphf406.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf406'
+  glyph_f407:
+    file: glyph/glyphf407.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf407'
+  glyph_f408:
+    file: glyph/glyphf408.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf408'
+  glyph_f409:
+    file: glyph/glyphf409.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf409'
+  glyph_f40a:
+    file: glyph/glyphf40a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40a'
+  glyph_f40b:
+    file: glyph/glyphf40b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40b'
+  glyph_f40c:
+    file: glyph/glyphf40c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40c'
+  glyph_f40d:
+    file: glyph/glyphf40d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40d'
+  glyph_f40e:
+    file: glyph/glyphf40e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40e'
+  glyph_f40f:
+    file: glyph/glyphf40f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf40f'
+  glyph_f410:
+    file: glyph/glyphf410.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf410'
+  glyph_f411:
+    file: glyph/glyphf411.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf411'
+  glyph_f412:
+    file: glyph/glyphf412.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf412'
+  glyph_f414:
+    file: glyph/glyphf414.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf414'
+  glyph_f415:
+    file: glyph/glyphf415.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf415'
+  glyph_f416:
+    file: glyph/glyphf416.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf416'
+  glyph_f417:
+    file: glyph/glyphf417.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf417'
+  glyph_f418:
+    file: glyph/glyphf418.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf418'
+  glyph_f419:
+    file: glyph/glyphf419.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf419'
+  glyph_f420:
+    file: glyph/glyphf420.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf420'
+  glyph_f421:
+    file: glyph/glyphf421.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf421'
+  glyph_f422:
+    file: glyph/glyphf422.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf422'
+  glyph_f423:
+    file: glyph/glyphf423.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf423'
+  glyph_f424:
+    file: glyph/glyphf424.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf424'
+  glyph_f425:
+    file: glyph/glyphf425.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf425'
+  glyph_f426:
+    file: glyph/glyphf426.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf426'
+  glyph_f427:
+    file: glyph/glyphf427.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf427'
+  glyph_f428:
+    file: glyph/glyphf428.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf428'
+  glyph_f429:
+    file: glyph/glyphf429.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf429'
+  glyph_f430:
+    file: glyph/glyphf430.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf430'
+  glyph_f431:
+    file: glyph/glyphf431.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf431'
+  glyph_f432:
+    file: glyph/glyphf432.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf432'
+  glyph_f433:
+    file: glyph/glyphf433.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf433'
+  glyph_f434:
+    file: glyph/glyphf434.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf434'
+  glyph_f435:
+    file: glyph/glyphf435.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf435'
+  glyph_f436:
+    file: glyph/glyphf436.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf436'
+  glyph_f437:
+    file: glyph/glyphf437.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf437'
+  glyph_f438:
+    file: glyph/glyphf438.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf438'
+  glyph_f439:
+    file: glyph/glyphf439.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf439'
+  glyph_f440:
+    file: glyph/glyphf440.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf440'
+  glyph_f441:
+    file: glyph/glyphf441.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf441'
+  glyph_f442:
+    file: glyph/glyphf442.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf442'
+  glyph_f443:
+    file: glyph/glyphf443.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf443'
+  glyph_f444:
+    file: glyph/glyphf444.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf444'
+  glyph_f445:
+    file: glyph/glyphf445.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf445'
+  glyph_f446:
+    file: glyph/glyphf446.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf446'
+  glyph_f448:
+    file: glyph/glyphf448.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf448'
+  glyph_f450:
+    file: glyph/glyphf450.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf450'
+  glyph_f455:
+    file: glyph/glyphf455.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf455'
+  glyph_f456:
+    file: glyph/glyphf456.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf456'
+  glyph_f475:
+    file: glyph/glyphf475.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf475'
+  glyph_f476:
+    file: glyph/glyphf476.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf476'
+  glyph_f477:
+    file: glyph/glyphf477.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf477'
+  glyph_f478:
+    file: glyph/glyphf478.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf478'
+  glyph_f479:
+    file: glyph/glyphf479.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf479'
+  glyph_f480:
+    file: glyph/glyphf480.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf480'
+  glyph_f481:
+    file: glyph/glyphf481.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf481'
+  glyph_f482:
+    file: glyph/glyphf482.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf482'
+  glyph_f483:
+    file: glyph/glyphf483.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf483'
+  glyph_f484:
+    file: glyph/glyphf484.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf484'
+  glyph_f485:
+    file: glyph/glyphf485.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf485'
+  glyph_f487:
+    file: glyph/glyphf487.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf487'
+  glyph_f488:
+    file: glyph/glyphf488.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf488'
+  glyph_f489:
+    file: glyph/glyphf489.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf489'
+  glyph_f490:
+    file: glyph/glyphf490.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf490'
+  glyph_f491:
+    file: glyph/glyphf491.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf491'
+  glyph_f492:
+    file: glyph/glyphf492.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf492'
+  glyph_f493:
+    file: glyph/glyphf493.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf493'
+  glyph_f494:
+    file: glyph/glyphf494.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf494'
+  glyph_f495:
+    file: glyph/glyphf495.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf495'
+  glyph_f496:
+    file: glyph/glyphf496.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf496'
+  glyph_f497:
+    file: glyph/glyphf497.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf497'
+  glyph_f501:
+    file: glyph/glyphf501.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf501'
+  glyph_f600:
+    file: glyph/glyphf600.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf600'
+  glyph_f601:
+    file: glyph/glyphf601.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf601'
+  glyph_f602:
+    file: glyph/glyphf602.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf602'
+  glyph_f603:
+    file: glyph/glyphf603.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf603'
+  glyph_f604:
+    file: glyph/glyphf604.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf604'
+  glyph_f605:
+    file: glyph/glyphf605.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf605'
+  glyph_f700:
+    file: glyph/glyphf700.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf700'
+  glyph_f701:
+    file: glyph/glyphf701.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf701'
+  glyph_f702:
+    file: glyph/glyphf702.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf702'
+  glyph_f703:
+    file: glyph/glyphf703.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf703'
+  glyph_f704:
+    file: glyph/glyphf704.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf704'
+  glyph_f705:
+    file: glyph/glyphf705.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf705'
+  glyph_f706:
+    file: glyph/glyphf706.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf706'
+  glyph_f821:
+    file: glyph/glyphf821.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf821'
+  glyph_f834:
+    file: glyph/glyphf834.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf834'
+  glyph_f839:
+    file: glyph/glyphf839.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf839'
+  glyph_f840:
+    file: glyph/glyphf840.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf840'
+  glyph_f841:
+    file: glyph/glyphf841.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf841'
+  glyph_f842:
+    file: glyph/glyphf842.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf842'
+  glyph_f843:
+    file: glyph/glyphf843.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf843'
+  glyph_f844:
+    file: glyph/glyphf844.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf844'
+  glyph_f845:
+    file: glyph/glyphf845.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf845'
+  glyph_f846:
+    file: glyph/glyphf846.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf846'
+  glyph_f847:
+    file: glyph/glyphf847.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf847'
+  glyph_f848:
+    file: glyph/glyphf848.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf848'
+  glyph_f849:
+    file: glyph/glyphf849.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf849'
+  glyph_f84a:
+    file: glyph/glyphf84a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf84a'
+  glyph_f84b:
+    file: glyph/glyphf84b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf84b'
+  glyph_f84c:
+    file: glyph/glyphf84c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf84c'
+  glyph_f84d:
+    file: glyph/glyphf84d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf84d'
+  glyph_f84e:
+    file: glyph/glyphf84e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf84e'
+  glyph_f850:
+    file: glyph/glyphf850.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf850'
+  glyph_f851:
+    file: glyph/glyphf851.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf851'
+  glyph_f852:
+    file: glyph/glyphf852.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf852'
+  glyph_f853:
+    file: glyph/glyphf853.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf853'
+  glyph_f854:
+    file: glyph/glyphf854.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf854'
+  glyph_f855:
+    file: glyph/glyphf855.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf855'
+  glyph_f857:
+    file: glyph/glyphf857.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf857'
+  glyph_f858:
+    file: glyph/glyphf858.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf858'
+  glyph_f859:
+    file: glyph/glyphf859.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf859'
+  glyph_f85c:
+    file: glyph/glyphf85c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf85c'
+  glyph_f85d:
+    file: glyph/glyphf85d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf85d'
+  glyph_f85e:
+    file: glyph/glyphf85e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf85e'
+  glyph_f860:
+    file: glyph/glyphf860.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf860'
+  glyph_f861:
+    file: glyph/glyphf861.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf861'
+  glyph_f862:
+    file: glyph/glyphf862.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf862'
+  glyph_f863:
+    file: glyph/glyphf863.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf863'
+  glyph_f865:
+    file: glyph/glyphf865.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf865'
+  glyph_f866:
+    file: glyph/glyphf866.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf866'
+  glyph_f867:
+    file: glyph/glyphf867.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf867'
+  glyph_f868:
+    file: glyph/glyphf868.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf868'
+  glyph_f869:
+    file: glyph/glyphf869.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf869'
+  glyph_f86b:
+    file: glyph/glyphf86b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf86b'
+  glyph_f86c:
+    file: glyph/glyphf86c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf86c'
+  glyph_f870:
+    file: glyph/glyphf870.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf870'
+  glyph_f871:
+    file: glyph/glyphf871.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf871'
+  glyph_f872:
+    file: glyph/glyphf872.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf872'
+  glyph_f873:
+    file: glyph/glyphf873.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf873'
+  glyph_f874:
+    file: glyph/glyphf874.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf874'
+  glyph_f875:
+    file: glyph/glyphf875.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf875'
+  glyph_f876:
+    file: glyph/glyphf876.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf876'
+  glyph_f877:
+    file: glyph/glyphf877.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf877'
+  glyph_f878:
+    file: glyph/glyphf878.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf878'
+  glyph_f879:
+    file: glyph/glyphf879.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf879'
+  glyph_f87b:
+    file: glyph/glyphf87b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf87b'
+  glyph_f87c:
+    file: glyph/glyphf87c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf87c'
+  glyph_f87d:
+    file: glyph/glyphf87d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf87d'
+  glyph_f87e:
+    file: glyph/glyphf87e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf87e'
+  glyph_f87f:
+    file: glyph/glyphf87f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf87f'
+  glyph_f880:
+    file: glyph/glyphf880.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf880'
+  glyph_f881:
+    file: glyph/glyphf881.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf881'
+  glyph_f882:
+    file: glyph/glyphf882.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf882'
+  glyph_f883:
+    file: glyph/glyphf883.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf883'
+  glyph_f884:
+    file: glyph/glyphf884.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf884'
+  glyph_f885:
+    file: glyph/glyphf885.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf885'
+  glyph_f886:
+    file: glyph/glyphf886.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf886'
+  glyph_f887:
+    file: glyph/glyphf887.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf887'
+  glyph_f888:
+    file: glyph/glyphf888.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf888'
+  glyph_f889:
+    file: glyph/glyphf889.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf889'
+  glyph_f88a:
+    file: glyph/glyphf88a.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88a'
+  glyph_f88b:
+    file: glyph/glyphf88b.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88b'
+  glyph_f88c:
+    file: glyph/glyphf88c.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88c'
+  glyph_f88d:
+    file: glyph/glyphf88d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88d'
+  glyph_f88e:
+    file: glyph/glyphf88e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88e'
+  glyph_f88f:
+    file: glyph/glyphf88f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf88f'
+  glyph_f890:
+    file: glyph/glyphf890.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf890'
+  glyph_f891:
+    file: glyph/glyphf891.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf891'
+  glyph_f895:
+    file: glyph/glyphf895.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf895'
+  glyph_f89d:
+    file: glyph/glyphf89d.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf89d'
+  glyph_f89e:
+    file: glyph/glyphf89e.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf89e'
+  glyph_f89f:
+    file: glyph/glyphf89f.png
+    font: minecraft:default
+    height: 32
+    ascent: 0
+    chars:
+      - '\uf89f'

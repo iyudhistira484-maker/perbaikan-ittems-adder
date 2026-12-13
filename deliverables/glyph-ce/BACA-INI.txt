@@ -1,0 +1,53 @@
+IKON UNTUK CRAFTENGINE (JALUR RESMI)
+=====================================
+
+MASALAH
+  Ikon scoreboard & NPC jadi kotak abu-abu di BEDROCK.
+
+SEBAB
+  Sebelum generate_bedrock_pack aktif, ikon dikirim lewat pack
+  PremiumSetup-Bedrock-GUI.mcpack (berisi font/glyph_E1..F8.png).
+
+  Setelah bedrock.enable: true, CraftEngine mengirim pack Bedrock-nya
+  SENDIRI. Satu client cuma bisa pakai satu pack Bedrock utama, jadi
+  pack lama TERGANTIKAN. CraftEngine tidak menyalin font/ ke pack-nya.
+
+  -> glyph hilang, tapi huruf & angka tetap normal.
+
+INI BUKAN
+  - bukan furniture (pack furniture 0 file font)
+  - bukan panel shop (tidak pernah dipasang)
+  - bukan ItemsAdder / shader
+
+ISI
+  pack.yml
+  glyph.yml                           567 ikon, config images:
+  assets/glyph/textures/glyph/*.png   567 PNG 32x32
+
+KENAPA 567 FILE, BUKAN 12
+  Pack lama menyimpan ikon sebagai 12 halaman atlas 512x512.
+  CraftEngine TIDAK menyalin folder font/. Yang dia kenal adalah
+  config `images:`. Jadi tiap sel 32x32 dipecah jadi satu file,
+  lalu didaftarkan lewat images: dengan codepoint-nya.
+
+  BedrockFontGenerator lalu menerjemahkan images: itu kembali jadi
+  halaman glyph Bedrock. Ini jalur resmi CraftEngine.
+
+CARA PASANG
+  1. Salin SELURUH isi folder ini ke:
+       plugins/CraftEngine/resources/glyph-pribadi/
+
+  2. /ce reload all
+
+  3. Cek log:
+       Loaded images in ... (567)      <- harus 567
+       Loaded pack: glyph-pribadi
+
+  4. WAJIB: /stop lalu start
+     Pack Bedrock hanya dibaca ulang saat Geyser mulai.
+
+  5. Join Bedrock, cek scoreboard & NPC.
+
+KALAU GAGAL
+  Kirim baris log yang mengandung: image, glyph, font, bedrock.
+  Jangan kirim seluruh log.
