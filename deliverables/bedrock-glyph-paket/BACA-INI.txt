@@ -1,0 +1,35 @@
+PAKET GLYPH UNTUK CRAFTENGINE
+=============================
+
+ISI
+  pack.yml                          tanda folder ini pack CE
+  textures/font/glyph_E1..F8.png    12 halaman glyph icon
+  ui/chest_screen.json              panel GUI chest
+  ui/data_driven_container_screen.json
+
+KENAPA PERLU
+  CraftEngine sekarang mengirim pack Bedrock sendiri
+  (generate_bedrock_pack aktif). Pack itu MENGGANTIKAN pack lama
+  PremiumSetup-Bedrock-GUI.mcpack yang dulu dipakai.
+
+  Glyph icon (scoreboard, NPC, panel menu) ada di pack lama, bukan di
+  pack CE. Makanya icon hilang.
+
+CARA PASANG
+  1. Salin SELURUH isi folder ini ke:
+       plugins/CraftEngine/resources/glyph-pribadi/
+     (nama folder bebas, asal ada pack.yml di dalamnya)
+
+  2. /ce reload all
+
+  3. Cari di log: "Loaded pack: glyph-pribadi"
+     Kalau tidak muncul, folder salah tempat.
+
+  4. WAJIB: /stop lalu start
+     Pack Bedrock hanya dibaca ulang saat Geyser mulai.
+
+CATATAN
+  - ui/ akan MENIMPA panel GUI CraftEngine. Kalau setelah dipasang
+    menu CraftEngine jadi aneh, hapus folder ui/ lalu reload lagi.
+    Glyph tetap jalan tanpa ui/.
+  - Kalau tidak ingin ui/, hapus saja folder ui/ dari paket ini.
