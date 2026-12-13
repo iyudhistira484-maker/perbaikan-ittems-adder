@@ -223,3 +223,96 @@ Loaded images in ... (622)      <- 55 + 567
 ```
 
 Kalau masih `55`, jangan lanjut — kirim log-nya.
+
+---
+
+## Percobaan 2: BERHASIL TERBACA — 2026-12-13 03:22
+
+```
+Loaded pack: glyph-ce. Default namespace: glyph     <- namespace BENAR
+Loaded images in 26.02ms (615)                      <- 55 + 567 - 7
+```
+
+**Config terbaca.** Struktur `configuration/` + `resourcepack/` sudah benar.
+
+### 7 yang ditolak — dan ini penting
+
+```
+[1] glyph:glyph_f841 - '' has been occupied by 'internal:pos_48:0:0'
+[2] glyph:glyph_f840 - '' has been occupied by 'internal:pos_32:0:0'
+[3] glyph:glyph_f839 - '' has been occupied by 'internal:pos_10:0:0'
+[4] glyph:glyph_f843 - '' has been occupied by 'internal:pos_128:0:0'
+[5] glyph:glyph_f834 - '' has been occupied by 'internal:pos_5:0:0'
+[6] glyph:glyph_f842 - '' has been occupied by 'internal:pos_64:0:0'
+[7] glyph:glyph_f844 - '' has been occupied by 'internal:pos_256:0:0'
+
+Total 7, semua di U+F834..U+F844.
+```
+
+`internal:pos_N` adalah **karakter spasi** CraftEngine untuk menggeser teks.
+Angka `5, 10, 32, 48, 64, 128, 256` = lebar geseran dalam pixel.
+
+**Tidak bisa dipakai.** CraftEngine butuh codepoint itu. Dan justru
+mekanisme geser inilah yang dulu menaruh ikon scoreboard di posisi yang
+benar:
+
+```
+Money:     <- geser 7 karakter (uint8)
+Level:     <- geser 4
+Claim:     <- geser 5
+```
+
+Sekarang geseran itu **ada**, ikonnya **tidak**.
+
+### Yang hilang di halaman F8
+
+`glyph_F8.png` kehilangan **7 dari 78** ikon:
+
+| Codepoint | Isi di atlas lama |
+|---|---|
+| U+F834 | kotak penuh 32x32 |
+| U+F839 | kotak penuh 32x32 |
+| U+F840..F844 | 5 sel membentuk health/XP bar (tile merah & hijau) |
+
+Sisa **71 ikon F8 tetap masuk** — termasuk kemungkinan ikon scoreboard
+yang bukan bar.
+
+### Belum diuji di client
+
+Log berhenti di `Generated ... 2330 ms`. **Belum ada `/stop` + start**,
+jadi client Bedrock masih memakai pack lama.
+
+Ini langkah yang wajib, dan belum pernah dilakukan sejak v8:
+
+```
+/stop
+```
+
+lalu start. Kalau direct `reload`, `.cedata` lama yang dipakai.
+
+### Kalau setelah restart ikon tetap kotak
+
+Kemungkinan besar codepoint-nya **bergeser**. Dulu pack lama + CE
+bersama-sama di client, sekarang hanya CE. Kalau plugin scoreboard
+memakai `\uF8xx` literal (bukan lewat CE), setelah CE mengambil alih
+halaman `F8` untuk keperluan internal, codepoint itu berubah arti.
+
+Jalan keluarnya ada dua, dan pilihannya bergantung pada **plugin apa
+yang membuat scoreboard**. CraftEngine punya fitur resmi untuk ini:
+
+```yaml
+bedrock:
+  scoreboard:
+    use-java-layout: true
+    profiles:
+      - title-contains: "Earth Survival"
+        elements:
+          - id: panel
+            texture: myserver:sidebar/panel
+            width: 200
+            height: 180
+            anchor: top_right
+```
+
+Itu menggambar dekorasi sidebar langsung dari PNG, tanpa glyph sama
+sekali. Tapi butuh tahu dulu: sidebar-nya milik plugin apa.
