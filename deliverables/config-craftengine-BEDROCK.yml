@@ -516,7 +516,7 @@ image:
   # - Must match the font defined in resource packs
   # - Warning: Do not modify these values unless you fully understand the underlying text rendering mechanics.
   offset-characters:
-    enable: true
+    enable: false
     font: minecraft:default
     -1: '\uf800'
     -2: '\uf801'
@@ -837,7 +837,7 @@ bedrock:
   font:
     # Fonts matching these full-ID regexes use native Bedrock glyphs, including through font references.
     # Layout keeps Java advances, including positive and negative spacing.
-    exclude: []
+    exclude: [ 'minecraft:default' ]
     # Bitmap glyphs drawn in their source colors as standalone images in CraftEngine container titles and HUDs.
     # Select only backgrounds/icons used exclusively in these layouts. Chat, books, text displays
     # and native UI cannot draw the image. Use the original font for glyphs also needed there.

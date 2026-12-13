@@ -316,3 +316,120 @@ bedrock:
 
 Itu menggambar dekorasi sidebar langsung dari PNG, tanpa glyph sama
 sekali. Tapi butuh tahu dulu: sidebar-nya milik plugin apa.
+
+---
+
+## BENTROK TERBUKTI — 2026-12-13 03:28
+
+Kecurigaanmu benar: ini bentrok dengan CraftEngine, dan buktinya **7
+lawan 7, tidak ada yang meleset**.
+
+### Tabel bentrok
+
+| Codepoint yang ditolak | Dipakai CraftEngine untuk |
+|---|---|
+| `U+F834` | geser **+5 px** |
+| `U+F839` | geser **+10 px** |
+| `U+F840` | geser **+32 px** |
+| `U+F841` | geser **+48 px** |
+| `U+F842` | geser **+64 px** |
+| `U+F843` | geser **+128 px** |
+| `U+F844` | geser **+256 px** |
+
+Ketujuh angka itu **persis** isi blok `image.offset-characters` di
+config CraftEngine sendiri:
+
+```yaml
+image:
+  offset-characters:
+    enable: true
+    font: minecraft:default
+    5:   '\uf834'
+    10:  '\uf839'
+    32:  '\uf840'
+    48:  '\uf841'
+    64:  '\uf842'
+    128: '\uf843'
+    256: '\uf844'
+```
+
+Nol tabrakan di luar ketujuh itu. Jadi bukan kebetulan — ini blok yang
+sama.
+
+### Sumber kode
+
+`AbstractFontManager`:
+
+```java
+this.offsetFont = Optional.ofNullable(...getSection("image.offset-characters"))
+        .map(YamlUtils::reader)
+        .filter(section -> section.getBoolean("enable", true))   // <- sakelarnya
+```
+
+Kalau `enable: false`, seluruh blok diabaikan dan ketujuh codepoint itu
+**tidak lagi dipesan** CraftEngine.
+
+### Perbaikan — 2 baris config
+
+```yaml
+image:
+  offset-characters:
+    enable: false          # bebaskan U+F834..U+F844
+
+bedrock:
+  font:
+    exclude: [ 'minecraft:default' ]   # pakai glyph native Bedrock
+```
+
+`bedrock.font.exclude` berisi **regex** (`Config.getPatterns`), jadi titik
+wajib di-escape. Sudah diuji:
+
+| Font | Dikecualikan |
+|---|---|
+| `minecraft:default` | ya |
+| `minecraft:uniform` | tidak |
+| `glyph:default` | tidak |
+| `nameplates:shift_0` | tidak |
+
+Kalau di-exclude, `GlyphAtlas.nativeFont()` dipakai — artinya CraftEngine
+memakai glyph **native Bedrock** dan mempertahankan *advance* Java, bukan
+mengalokasikan codepoint baru. Ini yang mencegah pergeseran arti codepoint.
+
+### Yang perlu kamu tahu soal risikonya
+
+`offset-characters` dipakai untuk `<shift:...>` di MiniMessage, dan
+PlaceholderAPI `%shift_raw_N%` / `%shift_mini_N%`.
+
+**Kalau tidak ada yang memakai `<shift:...>` di servermu, tidak ada
+dampak.** Kalau ada, tag itu akan mengembalikan string kosong. Yang perlu
+dicek cuma satu: pakai `grep` di folder config plugin untuk `<shift`.
+
+Fitur CraftEngine sendiri (furniture, item, GUI) **tidak** memakai
+`<shift:...>` untuk layout Bedrock — layout Bedrock dihitung oleh
+`BedrockSidebarGenerator` / `ContainerTitleLayout`, bukan lewat karakter
+spasi.
+
+### Unduh config siap pakai
+
+**https://drive.google.com/file/d/1B9xCnPmy7FXbh9NGxeA-JLjI2rMSBZ-t/view**
+
+Isinya config kamu, dengan **3** perubahan:
+
+1. step `generate_bedrock_pack` aktif (baris 38-41)
+2. `image.offset-characters.enable: false`
+3. `bedrock.font.exclude: [ 'minecraft:default' ]`
+
+Semua divalidasi: `steps` = 6 termasuk `generate_bedrock_pack`,
+`bedrock.enable: true`, regex exclude tepat sasaran.
+
+### Hasil yang diharapkan
+
+```
+Loaded images in ... (622)      <- 55 + 567, NOL tabrakan
+```
+
+Lalu:
+```
+/stop
+```
+lalu start. Join Bedrock.
