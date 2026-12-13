@@ -164,8 +164,16 @@ def geometry_scale(elemen):
     return min(horiz, _centered_scale(mn[1], mx[1]))
 
 
+# Batas keras Bedrock adalah 4. Jangan pakai 4.0 persis: geometryScale
+# hasil port Python bisa meleset ~0.006% dari perhitungan Java (float32,
+# urutan operasi), dan kalau scale diletakkan tepat di 4.0, error sekecil
+# itu langsung membuat nilainya 4.00002 -> DITOLAK.
+# Terbukti di starlight_chest: 4.000E+0 masih di-skip.
+_BATAS_BEDROCK = 3.9
+
+
 def batasi_scale_bedrock(data):
-    """Kecilkan display scale supaya scale/geometryScale <= 4.
+    """Kecilkan display scale supaya scale/geometryScale <= 3.9.
 
     Tanpa ini, furniture besar (throne, peti, dsb) DILEWATI di Bedrock
     dan tidak muncul sama sekali.
@@ -185,10 +193,10 @@ def batasi_scale_bedrock(data):
         if not sc:
             continue
         rasio = max(sc) / geo
-        if rasio > 4.0:
-            faktor = 4.0 / rasio
+        if rasio > _BATAS_BEDROCK:
+            faktor = _BATAS_BEDROCK / rasio
             tf['scale'] = [round(v * faktor, 6) for v in sc]
-            diubah.append(f'{pos}:{rasio:.2f}->4.00')
+            diubah.append(f'{pos}:{rasio:.2f}->{_BATAS_BEDROCK:.2f}')
     return diubah
 
 

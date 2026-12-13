@@ -529,3 +529,93 @@ Dicek **547 display** di **101 model**: **0** yang masih di atas batas.
 
 Setelah v10, seluruh `Skipped block default:*` **boleh diabaikan** — itu
 pack bawaan CraftEngine, bukan furniture kita.
+
+---
+
+## Update v11 — 2026-12-13 02:21
+
+### Hasil reload ketiga
+
+```
+Generated the Bedrock resource pack and extension data in 1403 ms.  ✅
+```
+
+Dari **1** furniture tinggal... **1** lagi. Tapi kali ini angkanya beda:
+
+```
+Skipped Bedrock item variant ce:starlight/starlight_chest
+  ... FIXED: ( 4.000E+0  4.000E+0  4.000E+0)
+```
+
+**Persis 4.000** — dan tetap ditolak.
+
+### Kenapa 4.000 masih ditolak
+
+Bedrock menolak `> 4`. Kalau nilainya **tepat 4.0**, seharusnya lolos.
+
+Tapi lihat: `4.000E+0` itu **hasil pembulatan tampilan** — nilai aslinya
+`4.00023`. Dan kenapa bisa lewat sedikit? Karena port Python saya
+menghitung `geometryScale` meleset **0.0056%** dari Java:
+
+```
+geo Python  : 0.69946241
+geo CE      : 0.69942298   (dari 4/5.719)
+selisih     : +3.94e-05
+```
+
+Bukan `float32` — sudah saya uji, bedanya cuma 3e-8. Ini beda urutan
+operasi.
+
+**Intinya: batas 4.0 tidak punya ruang sama sekali.** Error sekecil apa
+pun langsung membuatnya ditolak.
+
+### Perbaikan: batas 3.9
+
+Margin 2.5% dari batas keras. Jauh melebihi error pembulatan mana pun.
+
+Yang kena **8 display di 7 model**:
+
+```
+chest: fixed 4.00->3.90, head 3.93->3.90
+dark_throne: head 6.27->3.90
+vladimir_chest: fixed 4.36->3.90
+chandeliers (hitam, hitam-merah, putih): head 4.00->3.90
+```
+
+### ⚠️ Yang berubah cuma tampilan di tangan/rak
+
+Semua yang kena adalah slot **`head`** dan **`fixed`**:
+
+| Slot | Artinya |
+|---|---|
+| `head` | tampilan saat item dipegang di kepala / di item frame |
+| `fixed` | tampilan di rak item frame |
+
+**Ukuran furniture di dunia tidak berubah sama sekali** — itu pakai
+`ground`, dan tidak ada satu pun yang kena.
+
+Kalau pun ada yang sedikit lebih kecil saat dipegang, itu wajar dan tidak
+mengganggu.
+
+### v11
+
+**https://drive.google.com/file/d/17UKuWlmeAPqGpHuZHgk-K10nPEsF5wCF/view**
+
+Dicek **547 display** di **101 model**:
+
+| Ambang | Jumlah |
+|---|---|
+| Rasio tertinggi | **3.90000** |
+| > 4.0 (batas keras) | **0** |
+| > 3.95 (ruang aman) | **0** |
+
+### Langkah
+
+1. Pasang v11
+2. `/ce reload all`
+3. Cari kata `Display scale` di log → **harus 0 baris**
+4. `/stop` lalu start
+5. Join Bedrock → `/ce item get iadeco:dark_throne`
+
+Setelah ini, **satu-satunya WARN yang tersisa** adalah `Skipped block
+default:*` — itu pack bawaan CraftEngine, bukan furniture kita. Abaikan.
