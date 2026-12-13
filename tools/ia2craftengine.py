@@ -21,6 +21,7 @@ import json
 import os
 import re
 import shutil
+import struct
 import zipfile
 
 
@@ -51,6 +52,28 @@ def parse_items(yml_text, ns):
                 buf[mm.group(1)] = mm.group(2).strip('"\'')
             if re.match(r'^\s+furniture_sit:\s*$', line):
                 buf['_sit'] = True
+            # cahaya
+            ll = re.match(r'^\s+light_level:\s*(\d+)', line)
+            if ll:
+                buf['light_level'] = int(ll.group(1))
+            # solid (tidak bisa ditembus)
+            sd = re.match(r'^\s+solid:\s*(true|false)', line)
+            if sd:
+                buf['solid'] = (sd.group(1) == 'true')
+            # lore (dipakai untuk membedakan item yang namanya sama)
+            lo = re.match(r"^\s+-\s*'?\"?(?:&7)?S?5?Z?7?\s*-\s*(.+?)'?\"?\s*$", line)
+            if lo and buf.get('_in_lore'):
+                buf.setdefault('_lore', []).append(lo.group(1))
+            if re.match(r'^\s+lore:\s*$', line):
+                buf['_in_lore'] = True
+            elif re.match(r'^\s+[a-z_]+:', line) and not re.match(r'^\s+-', line):
+                buf['_in_lore'] = False
+            # hitbox custom: hitbox: -> length/width/height
+            if re.match(r'^\s+hitbox:\s*$', line):
+                buf['_hitbox'] = True
+            hb = re.match(r'^\s+(length|width|height|length_offset|width_offset):\s*([\d.\-]+)', line)
+            if hb and buf.get('_hitbox'):
+                buf['hb_' + hb.group(1)] = float(hb.group(2))
             sh = re.match(r'^\s+sit_height:\s*([\d.]+)', line)
             if sh:
                 buf['sit_height'] = sh.group(1)
@@ -119,7 +142,51 @@ def build(zip_path, out_dir):
         for src, rel in model_files.items():
             data = json.loads(z.read(src))
             if not data.get('elements'):
-                continue  # model flat (painting / fabric) dilewati
+                # Model flat (painting): ItemsAdder memakai parent internal
+                # yang dibuat otomatis dan TIDAK ikut di pack. Bangun sendiri
+                # satu bidang setipis mungkin, ukuran dari teksturnya.
+                ukuran = None
+                for val in (data.get('textures') or {}).values():
+                    if not isinstance(val, str) or val.startswith('#'):
+                        continue
+                    if not val.startswith(ns + ':'):
+                        continue
+                    tail = val.split(':', 1)[1]           # paintings/burst
+                    calon = [c for c in names
+                             if c.startswith(root) and c.endswith('/' + tail + '.png')
+                             or c.endswith('/' + tail.split('/')[-1] + '.png')]
+                    for c in calon:
+                        try:
+                            png = z.read(c)
+                            w, h = struct.unpack('>II', png[16:24])
+                            ukuran = (max(1, round(w / 16)), max(1, round(h / 16)))
+                            break
+                        except Exception:
+                            continue
+                    if ukuran:
+                        break
+                if not ukuran:
+                    continue
+                wb, hb_ = ukuran
+                data = {
+                    'credit': 'converted from ItemsAdder',
+                    'textures': dict(data.get('textures') or {}),
+                    'elements': [{
+                        'from': [8 - wb * 8, 0, 7.5],
+                        'to': [8 + wb * 8, hb_ * 16, 8.5],
+                        'faces': {
+                            'south': {'uv': [0, 0, wb * 16, hb_ * 16], 'texture': '#0'},
+                            'north': {'uv': [0, 0, wb * 16, hb_ * 16], 'texture': '#1'},
+                        },
+                    }],
+                    'gui_light': 'front',
+                    'display': {
+                        'gui': {'rotation': [30, 225, 0], 'translation': [0, 0, 0],
+                                'scale': [0.625, 0.625, 0.625]},
+                        'ground': {'rotation': [0, 0, 0], 'translation': [0, 0.5, 0],
+                                   'scale': [0.5, 0.5, 0.5]},
+                    },
+                }
 
             # pindahkan referensi namespace sendiri -> assets/<ns>/textures/item/
             texmap = {}
@@ -214,18 +281,30 @@ def build(zip_path, out_dir):
                 if tinggi > total_h - 0.5:
                     tinggi = round(max(-0.1, total_h - 0.5), 2)
             tinggi = max(-0.1, tinggi)
-            # Hitbox harus mencakup model. Kalau terlalu kecil, item
-            # "nyangkut" di dalam tanah dan susah diklik.
+            # Hitbox. Dua tipe:
+            #   shulker     = TIDAK bisa ditembus (solid, bisa dipijak)
+            #   interaction = BISA ditembus (kursi, meja kecil, lukisan)
+            # Config ItemsAdder: solid: true -> shulker, selain itu interaction.
             lebar_m = geometri_lebar.get((ns, nama_model), (1.0, 1.0))
-            skala_hb = round(max(lebar_m) / 1.0, 2)
-            skala_hb = max(0.5, min(2.5, skala_hb))
+            solid = bool(d.get('solid'))
+            tipe_hb = 'shulker' if solid else 'interaction'
+
             hitbox = [
                 "              - position: 0,0,0",
-                "                type: shulker",
-                f"                scale: {skala_hb}",
+                f"                type: {tipe_hb}",
+            ]
+            if tipe_hb == 'shulker':
+                skala_hb = max(0.5, min(2.5, round(max(lebar_m) / 1.0, 2)))
+                hitbox.append(f"                scale: {skala_hb}")
+                hitbox.append("                interaction_entity: true")
+            else:
+                hitbox.append(f"                width: {round(max(0.3, min(2.0, lebar_m[0])), 2)}")
+                # tinggi hitbox = tinggi model nyata, maksimum 3 blok
+                hh = (h_model - ymin_m) if (h_model is not None and ymin_m is not None) else 0.8
+                hitbox.append(f"                height: {round(max(0.3, min(3.0, hh)), 2)}")
+            hitbox += [
                 "                blocks_building: true",
                 "                interactive: true",
-                "                interaction_entity: true",
             ]
             if d.get('_sit'):
                 hitbox.append(f"                seats:")
@@ -240,6 +319,10 @@ def build(zip_path, out_dir):
                 if nama_tampil.startswith('display-name-'):
                     nama_tampil = nama_tampil[len('display-name-'):].replace('_', ' ').title()
                 break
+            # nama generik (mis. 9 lukisan semuanya "Painting"):
+            # pakai lore supaya bisa dibedakan
+            if nama_tampil in ('Painting', 'Painting'.lower()) and d.get('_lore'):
+                nama_tampil = nama_tampil + ' - ' + d['_lore'][0]
             baris = [
                 f"  {ns}:{item_id}:",
                 f"    material: {mat}",
@@ -256,6 +339,17 @@ def build(zip_path, out_dir):
                 "          rotation: four",
                 "          alignment: center",
                 "      furniture:",
+            ]
+            # cahaya: hanya kalau config asli punya light_level
+            if d.get('light_level'):
+                baris += [
+                    "        behaviors:",
+                    "          - type: glowing_furniture",
+                    "            lights:",
+                    "              - position: 0,0,0",
+                    f"                level: {d['light_level']}",
+                ]
+            baris += [
                 "        settings:",
                 f"          item: {ns}:{item_id}",
                 "        variants:",

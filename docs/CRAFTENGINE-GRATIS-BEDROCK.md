@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1fF4El1Fyq-RtkEEKbSCtWulJzWSwjK6R/view
+**Download:** https://drive.google.com/file/d/1nqMl8Q-IwVronGPJZYlTicJwRGnl0JqW/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -376,3 +376,111 @@ ZIP: 213.337 B, md5 `49dad0c9310e8c6d55fcf27ea76f052c`
 > **Item yang sudah hilang sebelum v7 tidak bisa dikembalikan** oleh paket
 > ini — kehilangannya sudah terjadi di server. Berikan ulang lewat
 > `/ce item get`.
+
+---
+
+## v8 — fitur yang sebelumnya hilang
+
+Setelah membandingkan ulang config ItemsAdder asli dengan yml hasil
+konversi, ternyata **lima fitur tidak terbawa**. Semua sudah ditambahkan.
+
+### 1. Cahaya — 9 lampu
+
+Config asli punya `light_level` (7–15). CraftEngine punya behavior
+**`glowing_furniture`** yang menaruh blok `minecraft:light` di lokasi
+furniture.
+
+```yaml
+        behaviors:
+          - type: glowing_furniture
+            lights:
+              - position: 0,0,0
+                level: 13
+```
+
+| Item | light_level |
+|---|---|
+| white/black/black_and_red_chandeliers | 12 |
+| lamp | 13 |
+| lava_lamp | 7 |
+| lit_campfire | 15 |
+| red/white/cyan_wooden_lamp (fpp) | 13 |
+
+> **Wajib:** `furniture.light-system.enable: true` di `config.yml`
+> CraftEngine. Tanpa itu blok cahayanya tidak ditaruh.
+
+### 2. Solid — 11 furniture bisa dipijak
+
+Ada dua tipe hitbox di CraftEngine:
+
+| Tipe | Sifat |
+|---|---|
+| `shulker` | **tidak bisa ditembus**, bisa dipijak |
+| `interaction` | **bisa ditembus** (untuk kursi, meja kecil, lukisan) |
+
+Config asli punya `solid: true` → sekarang dipetakan ke `shulker`.
+
+computer_desk, glass_table, mini_fridge, old_clock, opened_chest,
+small_fountain, table, vending_machine, dracula_chest,
+starlight_chest, vladimir_chest.
+
+### 3. Hitbox per item
+
+Sebelumnya semua pakai satu shulker skala 1. Sekarang:
+
+- `shulker` skala menyesuaikan lebar model (0.5–2.5)
+- `interaction` memakai `width` + `height` dari tinggi model nyata
+
+### 4. Lukisan — 9 item yang sebelumnya hilang total
+
+Model lukisan memakai `parent: minecraft:item/base/furniture_painting`.
+**Parent itu tidak ada di dalam pack ItemsAdder** — dibuat otomatis saat
+runtime, jadi tidak ikut ter-zip.
+
+Perbaikan: konverter membaca ukuran PNG lukisan dan membangun sendiri
+satu bidang tipis (0.5 px) dengan dua sisi:
+
+| Lukisan | Tekstur | Ukuran |
+|---|---|---|
+| burst, match, skull_and_roses, stage, void | 32×32 | 2×2 blok |
+| courbet, pool | 32×16 | 2×1 blok |
+| graham, wanderer | 16×32 | 1×2 blok |
+
+### 5. Nama lukisan dibedakan
+
+Kesembilan lukisan bernama sama di dictionary (`Painting`). Konverter
+sekarang memakai `lore` dari config asli:
+
+```
+Painting - Burst
+Painting - Courbet
+Painting - Graham
+...
+```
+
+### Hasil v8
+
+| | |
+|---|---|
+| Item | **80** (naik dari 71) |
+| Model | **101** |
+| Kursi bisa diduduki | 44 |
+| Lampu menyala | 9 |
+| Furniture solid | 11 |
+| Hitbox per item | 80 / 80 |
+| `loot` | 80 / 80 |
+| `settings.item` | 80 / 80 |
+| `item_name` | 80 / 80 |
+| **Total masalah verifikasi** | **0** |
+
+ZIP: 245.131 B, md5 `44e57f2a95ee4e71d7b4c017b40de4fe`
+
+### Sisa: Bedrock
+
+Belum termasuk dalam ZIP ini. Butuh:
+1. `craft-engine-geyser-extension-26.11-1130.jar` di
+   `plugins/Geyser-Spigot/extensions/`
+2. Workflow `generate_bedrock_pack` → `craftengine.cedata`
+3. Restart server
+
+Langkahnya ada di `docs/GEYSER-EXTENSION-LANGKAH.md`.
