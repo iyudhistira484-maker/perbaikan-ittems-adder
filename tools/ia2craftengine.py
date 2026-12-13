@@ -25,6 +25,70 @@ import struct
 import zipfile
 
 
+# --------------------------------------------------------------- Bedrock
+# Bedrock menolak display scale di luar [0, 4]. Nilai yang diuji bukan
+# scale mentah, tapi scale / geometryScale, di mana geometryScale adalah
+# faktor pengecilan yang dipakai CraftEngine saat model terlalu besar
+# untuk batas blok Bedrock (MAX_GEOMETRY_SIZE = 30 px, MAX_CENTER_DISTANCE = 22 px).
+#
+# Jadi kalau model punya display.fixed.scale = 4 dan geometrinya dikecilkan
+# 0.638x, hasilnya 6.267 -> DITOLAK, furniture tidak muncul di Bedrock.
+#
+# Terverifikasi: dark_throne -> 4 / 0.63830 = 6.267 == angka di log.
+_MAXSZ, _MAXC, _MARGIN = 30.0, 22.0, 0.0001
+
+
+def _centered_scale(mn, mx):
+    a, b = mn - 8.0, mx - 8.0
+    s = 1.0
+    if b - a > _MAXSZ - _MARGIN:
+        s = (_MAXSZ - _MARGIN) / (b - a)
+    if a < 0:
+        s = min(s, (_MAXC - _MARGIN) / -a)
+    if b > 0:
+        s = min(s, (_MAXC - _MARGIN) / b)
+    if a > 0:
+        s = min(s, (7 - _MARGIN) / a)
+    elif b < 0:
+        s = min(s, (7 - _MARGIN) / -b)
+    return s
+
+
+def geometry_scale(elemen):
+    """Faktor pengecilan yang akan dipakai CraftEngine untuk Bedrock."""
+    lo = [min(e['from'][i] for e in elemen) for i in range(3)]
+    hi = [max(e['to'][i] for e in elemen) for i in range(3)]
+    return min(_centered_scale(lo[i], hi[i]) for i in range(3))
+
+
+def batasi_scale_bedrock(data):
+    """Kecilkan display scale supaya scale/geometryScale <= 4.
+
+    Tanpa ini, furniture besar (throne, peti, dsb) DILEWATI di Bedrock
+    dan tidak muncul sama sekali.
+    """
+    el = data.get('elements') or []
+    if not el:
+        return None
+    geo = geometry_scale(el)
+    if geo <= 0:
+        return None
+    display = data.get('display') or {}
+    diubah = []
+    for pos, tf in display.items():
+        if not isinstance(tf, dict):
+            continue
+        sc = tf.get('scale')
+        if not sc:
+            continue
+        rasio = max(sc) / geo
+        if rasio > 4.0:
+            faktor = 4.0 / rasio
+            tf['scale'] = [round(v * faktor, 6) for v in sc]
+            diubah.append(f'{pos}:{rasio:.2f}->4.00')
+    return diubah
+
+
 def parse_items(yml_text, ns):
     """Ambil item + model_path + material + display_name + furniture_sit."""
     hasil = []
@@ -209,6 +273,11 @@ def build(zip_path, out_dir):
                                "scale": [0.625, 0.625, 0.625]}
             # Model ber-elemen 3D lebih enak dilihat dengan gui_light front.
             data.setdefault('gui_light', 'front')
+
+            # Bedrock menolak display scale di luar [0,4] -> furniture lenyap.
+            ubah = batasi_scale_bedrock(data)
+            if ubah:
+                print(f'    [scale] {nama_model}: ' + ', '.join(ubah))
 
             # JANGAN ubah geometri model dan JANGAN buang blok "display".
             # - Di GUI inventory, client memakai display.gui -> itu yang

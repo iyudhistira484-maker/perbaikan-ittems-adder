@@ -360,3 +360,102 @@ Tapi kalau kamu Premium, ini akan mengaktifkan proteksi pack — mungkin
 bukan yang kamu mau.
 
 Di file yang saya siapkan, baris itu **tetap dikomentari**, jadi aman.
+
+---
+
+## Hasil `/ce reload all` kamu — 2026-12-13 02:09
+
+### ✅ BERHASIL
+
+```
+Generating Bedrock resource pack…
+Generated the Bedrock resource pack and extension data
+  in /home/container/plugins/Geyser-Spigot/extensions/craftengine/data/craftengine.cedata
+  in 3030 ms.
+```
+
+`.cedata` **sudah jadi** di path yang benar. Step `generate_bedrock_pack`
+aktif dan tidak error.
+
+`Loaded furniture in 6.18ms (86)` — 86 karena termasuk furniture bawaan
+CraftEngine + 80 milik kita.
+
+### ⚠️ 3 furniture DILEWATI — tidak akan muncul di Bedrock
+
+```
+Skipped Bedrock item variant ce:iadeco/dark_throne
+  for model iadeco:dark_throne at $.model:
+  Display scale is outside the Bedrock range [0, 4] in HEAD: (6.267...)
+
+Skipped Bedrock item variant ce:starlight/starlight_chest
+  ... in FIXED: (5.719...)
+
+Skipped Bedrock item variant ce:vladimir_pack/vladimir_chest
+  ... in FIXED: (4.363...)
+```
+
+Artinya **3 item ini tidak akan muncul sama sekali** di Bedrock:
+
+| Item | Penyebab |
+|---|---|
+| `iadeco:dark_throne` | HEAD scale 6.267 |
+| `starlight:starlight_chest` | FIXED scale 5.719 |
+| `vladimir_pack:vladimir_chest` | FIXED scale 4.363 |
+
+### Kenapa bisa lewat batas
+
+Bedrock menolak `display scale` di luar **[0, 4]**. Yang diuji **bukan**
+scale mentah, tapi:
+
+```
+scale_diuji = display.scale / geometryScale
+```
+
+`geometryScale` = faktor pengecilan yang dipakai CraftEngine saat model
+terlalu besar untuk batas blok Bedrock (`MAX_GEOMETRY_SIZE = 30 px`,
+`MAX_CENTER_DISTANCE = 22 px`).
+
+Jadi model dengan `display.fixed.scale = 4` **tetap bisa ditolak** kalau
+geometrinya juga dikecilkan.
+
+Diverifikasi: `dark_throne` → `4 / 0.63830 = 6.267` = **persis** angka di
+log kamu. Rumusnya benar.
+
+### Perbaikan: v9
+
+**https://drive.google.com/file/d/1s5AnU2bml_gZVoLQqXOCW_gMW2Z3nmag/view**
+
+Konverter sekarang membatasi scale supaya rasionya ≤ 4:
+
+```
+[scale] dark_throne: head:6.27->4.00
+[scale] chest: head:4.02->4.00, fixed:5.84->4.00
+[scale] vladimir_pack_vladimir_chest: fixed:4.18->4.00
+```
+
+Geometri model **tidak diubah** — hanya nilai display. Model lain
+(101 total) dicek: **0 yang masih di atas batas**.
+
+### ⚪ WARN lain — bukan masalah kita
+
+Semua ini berasal dari **pack bawaan CraftEngine**, bukan furniture kita:
+
+| WARN | Jumlah | Perlu tindakan? |
+|---|---|---|
+| `Skipped block default:*: Weighted block models are unsupported` | 11 | ❌ bukan kita |
+| `States sharing minecraft:barrier[...] have conflicting...` (sofa, table_lamp) | 21 | ❌ bukan kita |
+| `Skipped Bedrock override for vanilla item minecraft:arrow` | 1 | ❌ bukan kita |
+| `Scaled the Bedrock model for block default:palm_pressure_plate` | 1 | ❌ bukan kita |
+
+Kata `default:` = namespace pack bawaan CraftEngine.
+
+### Langkah selanjutnya
+
+1. Pasang v9 (ganti folder `furniture/`)
+2. `/ce reload all`
+3. **`/stop` lalu start** ← wajib, `.cedata` dibaca saat Geyser mulai
+4. Join Bedrock, terima pack
+5. `/ce item get iadeco:dark_throne` → sekarang harus muncul
+
+Kalau 3 item itu tetap tidak muncul, kirim log-nya lagi — saya cek apakah
+`Skipped Bedrock item variant`-nya masih ada.
