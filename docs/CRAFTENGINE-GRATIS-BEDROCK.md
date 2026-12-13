@@ -44,7 +44,7 @@ Tunggu sampai muncul pesan sukses di console.
 
 ### 2. Pack furniture dari saya
 
-**Download:** https://drive.google.com/file/d/1N8pvQaXc1xeoFOl4mSTNlyojPPsc4SrB/view
+**Download:** https://drive.google.com/file/d/1fF4El1Fyq-RtkEEKbSCtWulJzWSwjK6R/view
 
 ```
 plugins/CraftEngine/resources/furniture/
@@ -322,3 +322,57 @@ modelnya tetap menapak di lantai.
 | Nama item benar | 71 / 71 |
 
 ZIP: 212.494 B, md5 `c1c63a3fafab1743d6442c4a27418e8c`
+
+---
+
+## Perbaikan v7 — furniture hilang saat dihancurkan
+
+**Gejala.** Pasang furniture, hancurkan, itemnya **tidak jatuh** dan hilang
+permanen dari inventory.
+
+**Penyebab.** Yml hasil konversi **tidak punya blok `loot`** sama sekali.
+ItemsAdder menjatuhkan furniture secara otomatis, CraftEngine tidak — tanpa
+definisi loot, tidak ada yang di-drop.
+
+Config ItemsAdder asli juga tidak punya kunci `drop`/`loot`/`drops`
+(0 kemunculan), jadi perilaku drop itu bawaan ItemsAdder.
+
+**Perbaikan.** Semua 71 item sekarang memakai template bawaan CraftEngine:
+
+```yaml
+        loot:
+          template: default:loot_table/self
+```
+
+`loot_table/self` menjatuhkan item itu sendiri tanpa perlu argumen — jadi
+tidak ada risiko salah nama item. Template ini terdaftar di
+`default_templates/configuration/templates/loot_tables.yml`.
+
+### Verifikasi menyeluruh — 71/71 item
+
+Setiap item diperiksa satu per satu:
+
+| Pemeriksaan | Hasil |
+|---|---|
+| `loot` terdefinisi | **71 / 71** |
+| `settings.item` = id item | **71 / 71** |
+| `model` menunjuk model yang ada | **71 / 71** |
+| `data.item_name` ada | **71 / 71** |
+| `elements[0].translation` ada | **71 / 71** |
+| `hitboxes` ada | **71 / 71** |
+| `display_transform: NONE` | **71 / 71** |
+| Referensi tekstur rusak | **0** |
+| **Total masalah** | **0** |
+
+### Tambahan di v7
+
+- `settings.item: <namespace>:<item>` pada semua item — identitas furniture.
+- `hitboxes.scale` sekarang **menyesuaikan lebar model** (0.5–2.5),
+  bukan selalu 1.0. Model besar seperti `dark_throne` (lebar 2.9 blok)
+  dapat hitbox 2.5 supaya bisa diklik, model kecil tidak kebesaran.
+
+ZIP: 213.337 B, md5 `49dad0c9310e8c6d55fcf27ea76f052c`
+
+> **Item yang sudah hilang sebelum v7 tidak bisa dikembalikan** oleh paket
+> ini — kehilangannya sudah terjadi di server. Berikan ulang lewat
+> `/ce item get`.

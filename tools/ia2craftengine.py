@@ -89,6 +89,7 @@ def build(zip_path, out_dir):
 
     kamus = parse_dictionary(z, names)
     geometri = {}
+    geometri_lebar = {}
     os.makedirs(os.path.join(out_dir, 'configuration', 'items'), exist_ok=True)
     os.makedirs(os.path.join(out_dir, 'resourcepack', 'assets'), exist_ok=True)
 
@@ -169,6 +170,9 @@ def build(zip_path, out_dir):
                 ymin_m = min(e['from'][1] for e in el2)
                 ymax_m = max(e['to'][1] for e in el2)
                 geometri[(ns, nama_model)] = (ymin_m / 16, ymax_m / 16)
+                geometri_lebar[(ns, nama_model)] = (
+                    (max(e['to'][0] for e in el2) - min(e['from'][0] for e in el2)) / 16,
+                    (max(e['to'][2] for e in el2) - min(e['from'][2] for e in el2)) / 16)
             laporan.append((ns, rel, nama_model))
 
         # tulis yml per namespace
@@ -210,9 +214,15 @@ def build(zip_path, out_dir):
                 if tinggi > total_h - 0.5:
                     tinggi = round(max(-0.1, total_h - 0.5), 2)
             tinggi = max(-0.1, tinggi)
+            # Hitbox harus mencakup model. Kalau terlalu kecil, item
+            # "nyangkut" di dalam tanah dan susah diklik.
+            lebar_m = geometri_lebar.get((ns, nama_model), (1.0, 1.0))
+            skala_hb = round(max(lebar_m) / 1.0, 2)
+            skala_hb = max(0.5, min(2.5, skala_hb))
             hitbox = [
                 "              - position: 0,0,0",
                 "                type: shulker",
+                f"                scale: {skala_hb}",
                 "                blocks_building: true",
                 "                interactive: true",
                 "                interaction_entity: true",
@@ -246,6 +256,8 @@ def build(zip_path, out_dir):
                 "          rotation: four",
                 "          alignment: center",
                 "      furniture:",
+                "        settings:",
+                f"          item: {ns}:{item_id}",
                 "        variants:",
                 "          ground:",
                 "            elements:",
@@ -255,7 +267,13 @@ def build(zip_path, out_dir):
                 "                billboard: FIXED",
                 f"                translation: 0,{geser},0",
                 "            hitboxes:",
-            ] + hitbox
+            ] + hitbox + [
+                # WAJIB: tanpa loot, furniture yang dihancurkan TIDAK drop
+                # apa pun -> item hilang permanen.
+                # loot_table/self otomatis menjatuhkan item itu sendiri.
+                "        loot:",
+                "          template: default:loot_table/self",
+            ]
             satuan.append('\n'.join(baris))
             total += 1
 
