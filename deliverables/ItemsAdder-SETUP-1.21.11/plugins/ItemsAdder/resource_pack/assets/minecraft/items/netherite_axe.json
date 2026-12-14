@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 20332324.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "summoner:summoner_model/nitirintou_himejima2"
+        }
+      },
+      {
+        "threshold": 20332326.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_axe"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_axe"
+    }
+  }
+}

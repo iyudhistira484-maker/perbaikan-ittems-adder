@@ -1,0 +1,115 @@
+info:
+  namespace: wrath
+items:
+  doombringer_axe_awakened:
+    display_name: "doombringer_axe_awakened"
+    permission: doombringer_axe_awakened
+    resource:
+      material: STICK
+      model_id: 2
+      generate: false
+      model_path: wrath_model/doombringer_axe_awakened
+  doombringer_evo:
+    display_name: "doombringer_evo"
+    permission: doombringer_evo
+    resource:
+      material: STICK
+      model_id: 1005049
+      generate: false
+      model_path: wrath_model/doombringer_evo
+  wrath_slash_1:
+    display_name: "wrath_slash_1"
+    permission: wrath_slash_1
+    resource:
+      material: PAPER
+      model_id: 9930
+      generate: false
+      model_path: wrath_model/wrath_slash_1
+  wrath_slash_2:
+    display_name: "wrath_slash_2"
+    permission: wrath_slash_2
+    resource:
+      material: PAPER
+      model_id: 9931
+      generate: false
+      model_path: wrath_model/wrath_slash_2
+  wrath_slash_3:
+    display_name: "wrath_slash_3"
+    permission: wrath_slash_3
+    resource:
+      material: PAPER
+      model_id: 9932
+      generate: false
+      model_path: wrath_model/wrath_slash_3
+  wrath_slash_4:
+    display_name: "wrath_slash_4"
+    permission: wrath_slash_4
+    resource:
+      material: PAPER
+      model_id: 9933
+      generate: false
+      model_path: wrath_model/wrath_slash_4
+  wrath_slash_5:
+    display_name: "wrath_slash_5"
+    permission: wrath_slash_5
+    resource:
+      material: PAPER
+      model_id: 9934
+      generate: false
+      model_path: wrath_model/wrath_slash_5
+  wrath_slash_6:
+    display_name: "wrath_slash_6"
+    permission: wrath_slash_6
+    resource:
+      material: PAPER
+      model_id: 9935
+      generate: false
+      model_path: wrath_model/wrath_slash_6
+  wrath_slash_7:
+    display_name: "wrath_slash_7"
+    permission: wrath_slash_7
+    resource:
+      material: PAPER
+      model_id: 9936
+      generate: false
+      model_path: wrath_model/wrath_slash_7
+  wrath_of_satan_1:
+    display_name: "wrath_of_satan_1"
+    permission: wrath_of_satan_1
+    resource:
+      material: PAPER
+      model_id: 2223
+      generate: false
+      model_path: wrath_model/wrath_of_satan_1
+  wrath_of_satan_2:
+    display_name: "wrath_of_satan_2"
+    permission: wrath_of_satan_2
+    resource:
+      material: PAPER
+      model_id: 2224
+      generate: false
+      model_path: wrath_model/wrath_of_satan_2
+  wrath_of_satan_3:
+    display_name: "wrath_of_satan_3"
+    permission: wrath_of_satan_3
+    resource:
+      material: PAPER
+      model_id: 2225
+      generate: false
+      model_path: wrath_model/wrath_of_satan_3
+  wrath_of_satan_4:
+    display_name: "wrath_of_satan_4"
+    permission: wrath_of_satan_4
+    resource:
+      material: PAPER
+      model_id: 2226
+      generate: false
+      model_path: wrath_model/wrath_of_satan_4
+  wrath_of_satan_5:
+    display_name: "wrath_of_satan_5"
+    permission: wrath_of_satan_5
+    resource:
+      material: PAPER
+      model_id: 2227
+      generate: false
+      model_path: wrath_model/wrath_of_satan_5

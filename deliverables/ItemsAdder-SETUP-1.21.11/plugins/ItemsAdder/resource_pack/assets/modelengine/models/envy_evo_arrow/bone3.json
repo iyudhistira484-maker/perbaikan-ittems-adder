@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/void_arrow"},"elements":[{"from":[6.375,8.0,13.75],"to":[9.625,8.0,24.25],"faces":{"up":{"uv":[16.0,6.0,2.5,10.5],"tintindex":0,"rotation":270,"texture":"#0"},"down":{"uv":[2.5,6.0,16.0,10.5],"tintindex":0,"rotation":270,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/handheld","textures":{"layer0":"minecraft:item/iron_hoe"},"overrides":[{"predicate":{"custom_model_data":10000},"model":"starlight:hoe"},{"predicate":{"custom_model_data":10001},"model":"draculaset:hoe"},{"predicate":{"custom_model_data":10002},"model":"item/iron_hoe"}]}

@@ -1,0 +1,203 @@
+info:
+  namespace: sympathy
+items:
+  judgement_slash_1:
+    display_name: "judgement_slash_1"
+    permission: judgement_slash_1
+    resource:
+      material: PAPER
+      model_id: 20024
+      generate: false
+      model_path: sympathy_model/judgement_slash_1
+  judgement_slash_2:
+    display_name: "judgement_slash_2"
+    permission: judgement_slash_2
+    resource:
+      material: PAPER
+      model_id: 20025
+      generate: false
+      model_path: sympathy_model/judgement_slash_2
+  judgement_slash_3:
+    display_name: "judgement_slash_3"
+    permission: judgement_slash_3
+    resource:
+      material: PAPER
+      model_id: 20026
+      generate: false
+      model_path: sympathy_model/judgement_slash_3
+  judgement_slash_4:
+    display_name: "judgement_slash_4"
+    permission: judgement_slash_4
+    resource:
+      material: PAPER
+      model_id: 20027
+      generate: false
+      model_path: sympathy_model/judgement_slash_4
+  judgement_slash_5:
+    display_name: "judgement_slash_5"
+    permission: judgement_slash_5
+    resource:
+      material: PAPER
+      model_id: 20028
+      generate: false
+      model_path: sympathy_model/judgement_slash_5
+  judgement_pierce_1:
+    display_name: "judgement_pierce_1"
+    permission: judgement_pierce_1
+    resource:
+      material: PAPER
+      model_id: 20029
+      generate: false
+      model_path: sympathy_model/judgement_pierce_1
+  judgement_pierce_2:
+    display_name: "judgement_pierce_2"
+    permission: judgement_pierce_2
+    resource:
+      material: PAPER
+      model_id: 20030
+      generate: false
+      model_path: sympathy_model/judgement_pierce_2
+  judgement_pierce_3:
+    display_name: "judgement_pierce_3"
+    permission: judgement_pierce_3
+    resource:
+      material: PAPER
+      model_id: 20031
+      generate: false
+      model_path: sympathy_model/judgement_pierce_3
+  judgement_pierce_4:
+    display_name: "judgement_pierce_4"
+    permission: judgement_pierce_4
+    resource:
+      material: PAPER
+      model_id: 20032
+      generate: false
+      model_path: sympathy_model/judgement_pierce_4
+  judgement_pierce_5:
+    display_name: "judgement_pierce_5"
+    permission: judgement_pierce_5
+    resource:
+      material: PAPER
+      model_id: 20033
+      generate: false
+      model_path: sympathy_model/judgement_pierce_5
+  angel_walker_1:
+    display_name: "angel_walker_1"
+    permission: angel_walker_1
+    resource:
+      material: PAPER
+      model_id: 222357777
+      generate: false
+      model_path: sympathy_model/angel_walker_1
+  angel_walker_2:
+    display_name: "angel_walker_2"
+    permission: angel_walker_2
+    resource:
+      material: PAPER
+      model_id: 222457777
+      generate: false
+      model_path: sympathy_model/angel_walker_2
+  angel_walker_3:
+    display_name: "angel_walker_3"
+    permission: angel_walker_3
+    resource:
+      material: PAPER
+      model_id: 222557777
+      generate: false
+      model_path: sympathy_model/angel_walker_3
+  angel_walker_4:
+    display_name: "angel_walker_4"
+    permission: angel_walker_4
+    resource:
+      material: PAPER
+      model_id: 222657777
+      generate: false
+      model_path: sympathy_model/angel_walker_4
+  angel_walker_5:
+    display_name: "angel_walker_5"
+    permission: angel_walker_5
+    resource:
+      material: PAPER
+      model_id: 222757777
+      generate: false
+      model_path: sympathy_model/angel_walker_5
+  angel_walker_1_a:
+    display_name: "angel_walker_1_a"
+    permission: angel_walker_1_a
+    resource:
+      material: PAPER
+      model_id: 222857777
+      generate: false
+      model_path: sympathy_model/angel_walker_1_a
+  angel_walker_2_a:
+    display_name: "angel_walker_2_a"
+    permission: angel_walker_2_a
+    resource:
+      material: PAPER
+      model_id: 222957767
+      generate: false
+      model_path: sympathy_model/angel_walker_2_a
+  angel_walker_3_a:
+    display_name: "angel_walker_3_a"
+    permission: angel_walker_3_a
+    resource:
+      material: PAPER
+      model_id: 222567777
+      generate: false
+      model_path: sympathy_model/angel_walker_3_a
+  angel_walker_4_a:
+    display_name: "angel_walker_4_a"
+    permission: angel_walker_4_a
+    resource:
+      material: PAPER
+      model_id: 222667777
+      generate: false
+      model_path: sympathy_model/angel_walker_4_a
+  angel_walker_5_a:
+    display_name: "angel_walker_5_a"
+    permission: angel_walker_5_a
+    resource:
+      material: PAPER
+      model_id: 222777777
+      generate: false
+      model_path: sympathy_model/angel_walker_5_a
+  assassin_impact_1_2:
+    display_name: "assassin_impact_1_2"
+    permission: assassin_impact_1_2
+    resource:
+      material: PAPER
+      model_id: 21136
+      generate: false
+      model_path: sympathy_model/assassin_impact_1_2
+  assassin_impact_2_2:
+    display_name: "assassin_impact_2_2"
+    permission: assassin_impact_2_2
+    resource:
+      material: PAPER
+      model_id: 21147
+      generate: false
+      model_path: sympathy_model/assassin_impact_2_2
+  assassin_impact_3_2:
+    display_name: "assassin_impact_3_2"
+    permission: assassin_impact_3_2
+    resource:
+      material: PAPER
+      model_id: 21158
+      generate: false
+      model_path: sympathy_model/assassin_impact_3_2
+  assassin_impact_4_2:
+    display_name: "assassin_impact_4_2"
+    permission: assassin_impact_4_2
+    resource:
+      material: PAPER
+      model_id: 21169
+      generate: false
+      model_path: sympathy_model/assassin_impact_4_2
+  spear_of_light:
+    display_name: "spear_of_light"
+    permission: spear_of_light
+    resource:
+      material: DIAMOND_SWORD
+      model_id: 1923
+      generate: false
+      model_path: sympathy_model/spear_of_light

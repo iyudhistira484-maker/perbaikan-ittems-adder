@@ -1,0 +1,1 @@
+{"textures":{"3":"modelengine:entity/gempabylamzy"},"elements":[{"from":[-2.0,8.0,-3.0],"to":[18.0,8.0,17.0],"faces":{"up":{"uv":[0.0,0.0,5.0,5.0],"tintindex":0,"rotation":0,"texture":"#3"},"down":{"uv":[0.0,0.0,5.0,5.0],"tintindex":0,"rotation":0,"texture":"#3"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

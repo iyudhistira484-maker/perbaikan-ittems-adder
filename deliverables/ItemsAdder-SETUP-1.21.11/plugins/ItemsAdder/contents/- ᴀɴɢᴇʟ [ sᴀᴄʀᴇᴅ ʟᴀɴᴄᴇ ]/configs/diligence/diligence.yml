@@ -1,0 +1,131 @@
+info:
+  namespace: diligence
+items:
+  sacred_slice_1:
+    display_name: "sacred_slice_1"
+    permission: sacred_slice_1
+    resource:
+      material: PAPER
+      model_id: 1934
+      generate: false
+      model_path: diligence_model/sacred_slice_1
+  sacred_slice_2:
+    display_name: "sacred_slice_2"
+    permission: sacred_slice_2
+    resource:
+      material: PAPER
+      model_id: 1935
+      generate: false
+      model_path: diligence_model/sacred_slice_2
+  sacred_slice_3:
+    display_name: "sacred_slice_3"
+    permission: sacred_slice_3
+    resource:
+      material: PAPER
+      model_id: 1936
+      generate: false
+      model_path: diligence_model/sacred_slice_3
+  sacred_slice_4:
+    display_name: "sacred_slice_4"
+    permission: sacred_slice_4
+    resource:
+      material: PAPER
+      model_id: 1937
+      generate: false
+      model_path: diligence_model/sacred_slice_4
+  sacred_slice_5:
+    display_name: "sacred_slice_5"
+    permission: sacred_slice_5
+    resource:
+      material: PAPER
+      model_id: 1938
+      generate: false
+      model_path: diligence_model/sacred_slice_5
+  sacred_slice_1_1:
+    display_name: "sacred_slice_1_1"
+    permission: sacred_slice_1_1
+    resource:
+      material: PAPER
+      model_id: 19345
+      generate: false
+      model_path: diligence_model/sacred_slice_1_1
+  sacred_slice_2_1:
+    display_name: "sacred_slice_2_1"
+    permission: sacred_slice_2_1
+    resource:
+      material: PAPER
+      model_id: 19356
+      generate: false
+      model_path: diligence_model/sacred_slice_2_1
+  sacred_slice_3_1:
+    display_name: "sacred_slice_3_1"
+    permission: sacred_slice_3_1
+    resource:
+      material: PAPER
+      model_id: 19367
+      generate: false
+      model_path: diligence_model/sacred_slice_3_1
+  sacred_slice_4_1:
+    display_name: "sacred_slice_4_1"
+    permission: sacred_slice_4_1
+    resource:
+      material: PAPER
+      model_id: 19378
+      generate: false
+      model_path: diligence_model/sacred_slice_4_1
+  sacred_slice_5_1:
+    display_name: "sacred_slice_5_1"
+    permission: sacred_slice_5_1
+    resource:
+      material: PAPER
+      model_id: 19389
+      generate: false
+      model_path: diligence_model/sacred_slice_5_1
+  diligence_impact_1:
+    display_name: "diligence_impact_1"
+    permission: diligence_impact_1
+    resource:
+      material: PAPER
+      model_id: 1940
+      generate: false
+      model_path: diligence_model/diligence_impact_1
+  diligence_impact_2:
+    display_name: "diligence_impact_2"
+    permission: diligence_impact_2
+    resource:
+      material: PAPER
+      model_id: 1941
+      generate: false
+      model_path: diligence_model/diligence_impact_2
+  diligence_impact_3:
+    display_name: "diligence_impact_3"
+    permission: diligence_impact_3
+    resource:
+      material: PAPER
+      model_id: 1942
+      generate: false
+      model_path: diligence_model/diligence_impact_3
+  diligence_impact_4:
+    display_name: "diligence_impact_4"
+    permission: diligence_impact_4
+    resource:
+      material: PAPER
+      model_id: 1943
+      generate: false
+      model_path: diligence_model/diligence_impact_4
+  diligence_impact_5:
+    display_name: "diligence_impact_5"
+    permission: diligence_impact_5
+    resource:
+      material: PAPER
+      model_id: 1944
+      generate: false
+      model_path: diligence_model/diligence_impact_5
+  angel_of_diligence:
+    display_name: "angel_of_diligence"
+    permission: angel_of_diligence
+    resource:
+      material: STICK
+      model_id: 1945
+      generate: false
+      model_path: diligence_model/angel_of_diligence

@@ -1,0 +1,5886 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_1"
+        }
+      },
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_2"
+        }
+      },
+      {
+        "threshold": 3.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_3"
+        }
+      },
+      {
+        "threshold": 4.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_4"
+        }
+      },
+      {
+        "threshold": 5.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_5"
+        }
+      },
+      {
+        "threshold": 6.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_6"
+        }
+      },
+      {
+        "threshold": 7.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_blaze_leap_7"
+        }
+      },
+      {
+        "threshold": 8.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_1"
+        }
+      },
+      {
+        "threshold": 9.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_2"
+        }
+      },
+      {
+        "threshold": 10.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_3"
+        }
+      },
+      {
+        "threshold": 12.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_4"
+        }
+      },
+      {
+        "threshold": 13.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_5"
+        }
+      },
+      {
+        "threshold": 14.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_6"
+        }
+      },
+      {
+        "threshold": 15.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_flame_slash_7"
+        }
+      },
+      {
+        "threshold": 16.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_1"
+        }
+      },
+      {
+        "threshold": 17.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_2"
+        }
+      },
+      {
+        "threshold": 18.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_3"
+        }
+      },
+      {
+        "threshold": 19.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_4"
+        }
+      },
+      {
+        "threshold": 20.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_5"
+        }
+      },
+      {
+        "threshold": 21.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_6"
+        }
+      },
+      {
+        "threshold": 22.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_hellfire_slash_7"
+        }
+      },
+      {
+        "threshold": 23.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_orb"
+        }
+      },
+      {
+        "threshold": 24.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_1"
+        }
+      },
+      {
+        "threshold": 25.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_2"
+        }
+      },
+      {
+        "threshold": 26.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_3"
+        }
+      },
+      {
+        "threshold": 27.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_4"
+        }
+      },
+      {
+        "threshold": 28.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_5"
+        }
+      },
+      {
+        "threshold": 29.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_6"
+        }
+      },
+      {
+        "threshold": 30.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_7"
+        }
+      },
+      {
+        "threshold": 31.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_8"
+        }
+      },
+      {
+        "threshold": 32.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_9"
+        }
+      },
+      {
+        "threshold": 33.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/doombringer_axe_inferno_wheel_10"
+        }
+      },
+      {
+        "threshold": 34.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/charge_1"
+        }
+      },
+      {
+        "threshold": 35.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/charge_2"
+        }
+      },
+      {
+        "threshold": 36.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/charge_3"
+        }
+      },
+      {
+        "threshold": 37.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/charge_4"
+        }
+      },
+      {
+        "threshold": 38.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/charge_5"
+        }
+      },
+      {
+        "threshold": 39.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_1"
+        }
+      },
+      {
+        "threshold": 40.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_2"
+        }
+      },
+      {
+        "threshold": 41.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_3"
+        }
+      },
+      {
+        "threshold": 42.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_4"
+        }
+      },
+      {
+        "threshold": 43.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_5"
+        }
+      },
+      {
+        "threshold": 44.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_6"
+        }
+      },
+      {
+        "threshold": 45.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/warrior_slash_7"
+        }
+      },
+      {
+        "threshold": 46.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/whirlwind_1"
+        }
+      },
+      {
+        "threshold": 47.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/whirlwind_2"
+        }
+      },
+      {
+        "threshold": 48.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/whirlwind_3"
+        }
+      },
+      {
+        "threshold": 49.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/whirlwind_4"
+        }
+      },
+      {
+        "threshold": 50.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/whirlwind_5"
+        }
+      },
+      {
+        "threshold": 51.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_1"
+        }
+      },
+      {
+        "threshold": 521.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_2"
+        }
+      },
+      {
+        "threshold": 531.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_3"
+        }
+      },
+      {
+        "threshold": 541.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_4"
+        }
+      },
+      {
+        "threshold": 551.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_5"
+        }
+      },
+      {
+        "threshold": 561.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_6"
+        }
+      },
+      {
+        "threshold": 571.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "doombringer_axe:doombringer_axe_model/satan_slash_7"
+        }
+      },
+      {
+        "threshold": 1934.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_1"
+        }
+      },
+      {
+        "threshold": 1935.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_2"
+        }
+      },
+      {
+        "threshold": 1936.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_3"
+        }
+      },
+      {
+        "threshold": 1937.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_4"
+        }
+      },
+      {
+        "threshold": 1938.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_5"
+        }
+      },
+      {
+        "threshold": 1940.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/diligence_impact_1"
+        }
+      },
+      {
+        "threshold": 1941.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/diligence_impact_2"
+        }
+      },
+      {
+        "threshold": 1942.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/diligence_impact_3"
+        }
+      },
+      {
+        "threshold": 1943.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/diligence_impact_4"
+        }
+      },
+      {
+        "threshold": 1944.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/diligence_impact_5"
+        }
+      },
+      {
+        "threshold": 2091.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "null_armor:null_head"
+        }
+      },
+      {
+        "threshold": 2092.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_arrow"
+        }
+      },
+      {
+        "threshold": 2093.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_arrow_vertical"
+        }
+      },
+      {
+        "threshold": 2094.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_blackhole_1"
+        }
+      },
+      {
+        "threshold": 2095.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_blackhole_2"
+        }
+      },
+      {
+        "threshold": 2096.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_blackhole_3"
+        }
+      },
+      {
+        "threshold": 2097.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_blackhole_4"
+        }
+      },
+      {
+        "threshold": 2098.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_circle_1"
+        }
+      },
+      {
+        "threshold": 2099.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_circle_2"
+        }
+      },
+      {
+        "threshold": 2100.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_circle_3"
+        }
+      },
+      {
+        "threshold": 2101.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_circle_4"
+        }
+      },
+      {
+        "threshold": 2102.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_missile"
+        }
+      },
+      {
+        "threshold": 2103.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_portal_1"
+        }
+      },
+      {
+        "threshold": 2104.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_portal_2"
+        }
+      },
+      {
+        "threshold": 2105.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_portal_3"
+        }
+      },
+      {
+        "threshold": 2106.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_portal_4"
+        }
+      },
+      {
+        "threshold": 2107.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/void_pulse"
+        }
+      },
+      {
+        "threshold": 2108.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_dagger_a"
+        }
+      },
+      {
+        "threshold": 2109.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_dash_1"
+        }
+      },
+      {
+        "threshold": 2110.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_dash_2"
+        }
+      },
+      {
+        "threshold": 2111.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_dash_3"
+        }
+      },
+      {
+        "threshold": 2112.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_dash_4"
+        }
+      },
+      {
+        "threshold": 2113.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_impact_1"
+        }
+      },
+      {
+        "threshold": 2114.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_impact_2"
+        }
+      },
+      {
+        "threshold": 2115.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_impact_3"
+        }
+      },
+      {
+        "threshold": 2116.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_impact_4"
+        }
+      },
+      {
+        "threshold": 2117.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_1"
+        }
+      },
+      {
+        "threshold": 2118.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_2"
+        }
+      },
+      {
+        "threshold": 2119.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_3"
+        }
+      },
+      {
+        "threshold": 2120.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_4"
+        }
+      },
+      {
+        "threshold": 2121.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_5"
+        }
+      },
+      {
+        "threshold": 2122.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_slash_6"
+        }
+      },
+      {
+        "threshold": 2123.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_1"
+        }
+      },
+      {
+        "threshold": 2124.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_2"
+        }
+      },
+      {
+        "threshold": 2125.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_3"
+        }
+      },
+      {
+        "threshold": 2126.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_4"
+        }
+      },
+      {
+        "threshold": 2127.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_5"
+        }
+      },
+      {
+        "threshold": 2128.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_spin_6"
+        }
+      },
+      {
+        "threshold": 2129.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_x_1"
+        }
+      },
+      {
+        "threshold": 2130.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_x_2"
+        }
+      },
+      {
+        "threshold": 2131.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_x_3"
+        }
+      },
+      {
+        "threshold": 2132.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_x_4"
+        }
+      },
+      {
+        "threshold": 2133.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_x_5"
+        }
+      },
+      {
+        "threshold": 2177.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/chain_hook_1"
+        }
+      },
+      {
+        "threshold": 2178.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/chain_hook_2"
+        }
+      },
+      {
+        "threshold": 2179.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/chain_hook_3"
+        }
+      },
+      {
+        "threshold": 2180.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/chain_hook_4"
+        }
+      },
+      {
+        "threshold": 2181.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/chain_hook_5"
+        }
+      },
+      {
+        "threshold": 2182.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/charge_1"
+        }
+      },
+      {
+        "threshold": 2183.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/charge_2"
+        }
+      },
+      {
+        "threshold": 2184.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/charge_3"
+        }
+      },
+      {
+        "threshold": 2185.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/charge_4"
+        }
+      },
+      {
+        "threshold": 2186.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/charge_5"
+        }
+      },
+      {
+        "threshold": 2187.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_sword_1"
+        }
+      },
+      {
+        "threshold": 2188.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_sword_2"
+        }
+      },
+      {
+        "threshold": 2189.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_sword_3"
+        }
+      },
+      {
+        "threshold": 2190.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_sword_4"
+        }
+      },
+      {
+        "threshold": 2191.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_1"
+        }
+      },
+      {
+        "threshold": 2192.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_2"
+        }
+      },
+      {
+        "threshold": 2193.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_3"
+        }
+      },
+      {
+        "threshold": 2194.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_4"
+        }
+      },
+      {
+        "threshold": 2195.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_1"
+        }
+      },
+      {
+        "threshold": 2196.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_2"
+        }
+      },
+      {
+        "threshold": 2197.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_3"
+        }
+      },
+      {
+        "threshold": 2198.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_4"
+        }
+      },
+      {
+        "threshold": 2199.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_5"
+        }
+      },
+      {
+        "threshold": 2200.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_pierce_6"
+        }
+      },
+      {
+        "threshold": 2201.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_1"
+        }
+      },
+      {
+        "threshold": 2202.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_2"
+        }
+      },
+      {
+        "threshold": 2203.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_3"
+        }
+      },
+      {
+        "threshold": 2204.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_4"
+        }
+      },
+      {
+        "threshold": 2205.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_5"
+        }
+      },
+      {
+        "threshold": 2206.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_6"
+        }
+      },
+      {
+        "threshold": 2207.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_slash_7"
+        }
+      },
+      {
+        "threshold": 2208.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/whirlwind_1"
+        }
+      },
+      {
+        "threshold": 2209.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/whirlwind_2"
+        }
+      },
+      {
+        "threshold": 2210.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/whirlwind_3"
+        }
+      },
+      {
+        "threshold": 2211.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/whirlwind_4"
+        }
+      },
+      {
+        "threshold": 2212.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/whirlwind_5"
+        }
+      },
+      {
+        "threshold": 2213.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_shield_1"
+        }
+      },
+      {
+        "threshold": 2214.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_1_broken"
+        }
+      },
+      {
+        "threshold": 2215.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_2_broken"
+        }
+      },
+      {
+        "threshold": 2216.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/shield_barrier_3_broken"
+        }
+      },
+      {
+        "threshold": 2217.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_shield_2"
+        }
+      },
+      {
+        "threshold": 2218.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_shield_3"
+        }
+      },
+      {
+        "threshold": 2219.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/judgement_shield_4"
+        }
+      },
+      {
+        "threshold": 2220.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_1"
+        }
+      },
+      {
+        "threshold": 2221.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_2"
+        }
+      },
+      {
+        "threshold": 2222.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_3"
+        }
+      },
+      {
+        "threshold": 2223.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_of_satan_1"
+        }
+      },
+      {
+        "threshold": 2224.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_of_satan_2"
+        }
+      },
+      {
+        "threshold": 2225.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_of_satan_3"
+        }
+      },
+      {
+        "threshold": 2226.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_of_satan_4"
+        }
+      },
+      {
+        "threshold": 2227.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_of_satan_5"
+        }
+      },
+      {
+        "threshold": 2228.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/backstep_1"
+        }
+      },
+      {
+        "threshold": 2229.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/backstep_2"
+        }
+      },
+      {
+        "threshold": 2230.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/backstep_3"
+        }
+      },
+      {
+        "threshold": 2231.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/backstep_4"
+        }
+      },
+      {
+        "threshold": 2232.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/backstep_5"
+        }
+      },
+      {
+        "threshold": 2233.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_arrow"
+        }
+      },
+      {
+        "threshold": 2234.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_spirit_1"
+        }
+      },
+      {
+        "threshold": 2235.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_spirit_2"
+        }
+      },
+      {
+        "threshold": 2236.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_spirit_3"
+        }
+      },
+      {
+        "threshold": 2237.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_spirit_4"
+        }
+      },
+      {
+        "threshold": 2238.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/dragon_spirit_open"
+        }
+      },
+      {
+        "threshold": 2239.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/hunters_focus_1"
+        }
+      },
+      {
+        "threshold": 2240.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/hunters_focus_2"
+        }
+      },
+      {
+        "threshold": 2241.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/hunters_focus_3"
+        }
+      },
+      {
+        "threshold": 2242.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/javelin"
+        }
+      },
+      {
+        "threshold": 2243.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/quick_shot"
+        }
+      },
+      {
+        "threshold": 2244.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/arcane_missile"
+        }
+      },
+      {
+        "threshold": 2245.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_1"
+        }
+      },
+      {
+        "threshold": 2246.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_2"
+        }
+      },
+      {
+        "threshold": 2247.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_3"
+        }
+      },
+      {
+        "threshold": 2248.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_4"
+        }
+      },
+      {
+        "threshold": 2249.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_5"
+        }
+      },
+      {
+        "threshold": 2250.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/blink_6"
+        }
+      },
+      {
+        "threshold": 2251.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/fireball"
+        }
+      },
+      {
+        "threshold": 2252.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_1"
+        }
+      },
+      {
+        "threshold": 2253.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_2"
+        }
+      },
+      {
+        "threshold": 2254.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_3"
+        }
+      },
+      {
+        "threshold": 2255.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_4"
+        }
+      },
+      {
+        "threshold": 2256.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_5"
+        }
+      },
+      {
+        "threshold": 2257.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/frost_nova_6"
+        }
+      },
+      {
+        "threshold": 2258.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_1"
+        }
+      },
+      {
+        "threshold": 2259.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_2"
+        }
+      },
+      {
+        "threshold": 2260.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_3"
+        }
+      },
+      {
+        "threshold": 2261.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_4"
+        }
+      },
+      {
+        "threshold": 2262.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_5"
+        }
+      },
+      {
+        "threshold": 2263.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_6"
+        }
+      },
+      {
+        "threshold": 2264.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_explode_1"
+        }
+      },
+      {
+        "threshold": 2265.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_explode_2"
+        }
+      },
+      {
+        "threshold": 2266.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/ground_crack_explode_3"
+        }
+      },
+      {
+        "threshold": 2267.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_1"
+        }
+      },
+      {
+        "threshold": 2268.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_2"
+        }
+      },
+      {
+        "threshold": 2269.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_3"
+        }
+      },
+      {
+        "threshold": 2270.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_4"
+        }
+      },
+      {
+        "threshold": 2271.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_5"
+        }
+      },
+      {
+        "threshold": 2272.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_6"
+        }
+      },
+      {
+        "threshold": 2273.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/inferno_chains_7"
+        }
+      },
+      {
+        "threshold": 2274.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/meteor"
+        }
+      },
+      {
+        "threshold": 2366.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2367.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2368.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2369.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2370.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2371.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2372.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2373.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2374.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2375.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2376.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2377.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2378.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2379.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/agile_strike_1"
+        }
+      },
+      {
+        "threshold": 2380.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/agile_strike_2"
+        }
+      },
+      {
+        "threshold": 2381.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/agile_strike_3"
+        }
+      },
+      {
+        "threshold": 2382.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/agile_strike_4"
+        }
+      },
+      {
+        "threshold": 2383.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_1"
+        }
+      },
+      {
+        "threshold": 2384.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_2"
+        }
+      },
+      {
+        "threshold": 2385.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_3"
+        }
+      },
+      {
+        "threshold": 2386.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_4"
+        }
+      },
+      {
+        "threshold": 2387.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_5"
+        }
+      },
+      {
+        "threshold": 2388.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/basic_strike_6"
+        }
+      },
+      {
+        "threshold": 2389.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_1"
+        }
+      },
+      {
+        "threshold": 2390.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_2"
+        }
+      },
+      {
+        "threshold": 2391.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_3"
+        }
+      },
+      {
+        "threshold": 2392.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_4"
+        }
+      },
+      {
+        "threshold": 2393.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_5"
+        }
+      },
+      {
+        "threshold": 2394.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_basic_strike_6"
+        }
+      },
+      {
+        "threshold": 2395.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_1"
+        }
+      },
+      {
+        "threshold": 2396.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_2"
+        }
+      },
+      {
+        "threshold": 2397.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_3"
+        }
+      },
+      {
+        "threshold": 2398.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_4"
+        }
+      },
+      {
+        "threshold": 2399.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_5"
+        }
+      },
+      {
+        "threshold": 2400.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_6"
+        }
+      },
+      {
+        "threshold": 2401.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_1"
+        }
+      },
+      {
+        "threshold": 2402.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_2"
+        }
+      },
+      {
+        "threshold": 2403.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_3"
+        }
+      },
+      {
+        "threshold": 2404.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_4"
+        }
+      },
+      {
+        "threshold": 2405.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_5"
+        }
+      },
+      {
+        "threshold": 2406.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_strike_slash_6"
+        }
+      },
+      {
+        "threshold": 2407.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_1"
+        }
+      },
+      {
+        "threshold": 2408.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_2"
+        }
+      },
+      {
+        "threshold": 2409.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_3"
+        }
+      },
+      {
+        "threshold": 2410.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_4"
+        }
+      },
+      {
+        "threshold": 2411.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_5"
+        }
+      },
+      {
+        "threshold": 2412.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/blue_uppercut_6"
+        }
+      },
+      {
+        "threshold": 2413.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/deadly_squash"
+        }
+      },
+      {
+        "threshold": 2414.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/deadly_squash_2"
+        }
+      },
+      {
+        "threshold": 2415.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/deadly_squash_3"
+        }
+      },
+      {
+        "threshold": 2416.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/deadly_squash_4"
+        }
+      },
+      {
+        "threshold": 2417.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_1"
+        }
+      },
+      {
+        "threshold": 2418.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_2"
+        }
+      },
+      {
+        "threshold": 2419.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_3"
+        }
+      },
+      {
+        "threshold": 2420.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_4"
+        }
+      },
+      {
+        "threshold": 2421.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_5"
+        }
+      },
+      {
+        "threshold": 2422.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/diving_strike_rupture_6"
+        }
+      },
+      {
+        "threshold": 2423.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/evasion_1"
+        }
+      },
+      {
+        "threshold": 2424.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/evasion_2"
+        }
+      },
+      {
+        "threshold": 2425.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/evasion_3"
+        }
+      },
+      {
+        "threshold": 2426.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/evasion_4"
+        }
+      },
+      {
+        "threshold": 2427.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_1_1"
+        }
+      },
+      {
+        "threshold": 2428.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_1_2"
+        }
+      },
+      {
+        "threshold": 2429.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_1_3"
+        }
+      },
+      {
+        "threshold": 2430.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_1_4"
+        }
+      },
+      {
+        "threshold": 2431.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_2_1"
+        }
+      },
+      {
+        "threshold": 2432.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_2_2"
+        }
+      },
+      {
+        "threshold": 2433.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_2_3"
+        }
+      },
+      {
+        "threshold": 2434.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_2_4"
+        }
+      },
+      {
+        "threshold": 2435.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_3_1"
+        }
+      },
+      {
+        "threshold": 2436.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_3_2"
+        }
+      },
+      {
+        "threshold": 2437.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_3_3"
+        }
+      },
+      {
+        "threshold": 2438.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_3_4"
+        }
+      },
+      {
+        "threshold": 2439.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_4_1"
+        }
+      },
+      {
+        "threshold": 2440.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_4_2"
+        }
+      },
+      {
+        "threshold": 2441.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_4_3"
+        }
+      },
+      {
+        "threshold": 2442.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/multi_strike_4_4"
+        }
+      },
+      {
+        "threshold": 2443.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_1"
+        }
+      },
+      {
+        "threshold": 2444.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_2"
+        }
+      },
+      {
+        "threshold": 2445.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_3"
+        }
+      },
+      {
+        "threshold": 2446.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_4"
+        }
+      },
+      {
+        "threshold": 2447.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_5"
+        }
+      },
+      {
+        "threshold": 2448.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_6"
+        }
+      },
+      {
+        "threshold": 2449.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_1"
+        }
+      },
+      {
+        "threshold": 2450.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_2"
+        }
+      },
+      {
+        "threshold": 2451.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_3"
+        }
+      },
+      {
+        "threshold": 2452.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_4"
+        }
+      },
+      {
+        "threshold": 2453.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_5"
+        }
+      },
+      {
+        "threshold": 2454.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/strike_slash_6"
+        }
+      },
+      {
+        "threshold": 2455.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_1"
+        }
+      },
+      {
+        "threshold": 2456.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_2"
+        }
+      },
+      {
+        "threshold": 2457.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_3"
+        }
+      },
+      {
+        "threshold": 2458.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_4"
+        }
+      },
+      {
+        "threshold": 2459.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_5"
+        }
+      },
+      {
+        "threshold": 2460.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/uppercut_6"
+        }
+      },
+      {
+        "threshold": 2500.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_chains"
+        }
+      },
+      {
+        "threshold": 2501.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_mark_1"
+        }
+      },
+      {
+        "threshold": 2502.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_mark_2"
+        }
+      },
+      {
+        "threshold": 2503.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_mark_3"
+        }
+      },
+      {
+        "threshold": 2504.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_mark_4"
+        }
+      },
+      {
+        "threshold": 2505.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_ring_1"
+        }
+      },
+      {
+        "threshold": 2506.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_ring_2"
+        }
+      },
+      {
+        "threshold": 2507.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_ring_3"
+        }
+      },
+      {
+        "threshold": 2508.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_1"
+        }
+      },
+      {
+        "threshold": 2509.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_2"
+        }
+      },
+      {
+        "threshold": 2510.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_3"
+        }
+      },
+      {
+        "threshold": 2511.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_4"
+        }
+      },
+      {
+        "threshold": 2512.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_5"
+        }
+      },
+      {
+        "threshold": 2513.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_smash_rupture_6"
+        }
+      },
+      {
+        "threshold": 2514.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_spear_1"
+        }
+      },
+      {
+        "threshold": 2515.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_spear_2"
+        }
+      },
+      {
+        "threshold": 2516.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_spear_3"
+        }
+      },
+      {
+        "threshold": 2517.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_spear_4"
+        }
+      },
+      {
+        "threshold": 2518.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_1"
+        }
+      },
+      {
+        "threshold": 2519.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_2"
+        }
+      },
+      {
+        "threshold": 2520.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_3"
+        }
+      },
+      {
+        "threshold": 2521.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_4"
+        }
+      },
+      {
+        "threshold": 2522.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_5"
+        }
+      },
+      {
+        "threshold": 2523.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_1"
+        }
+      },
+      {
+        "threshold": 2524.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_2"
+        }
+      },
+      {
+        "threshold": 2525.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_3"
+        }
+      },
+      {
+        "threshold": 2526.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_4"
+        }
+      },
+      {
+        "threshold": 2527.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_5"
+        }
+      },
+      {
+        "threshold": 2528.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_6"
+        }
+      },
+      {
+        "threshold": 2529.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_beam_fx_7"
+        }
+      },
+      {
+        "threshold": 2530.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_1"
+        }
+      },
+      {
+        "threshold": 2531.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_2"
+        }
+      },
+      {
+        "threshold": 2532.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_3"
+        }
+      },
+      {
+        "threshold": 2533.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_4"
+        }
+      },
+      {
+        "threshold": 2534.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_5"
+        }
+      },
+      {
+        "threshold": 2535.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_6"
+        }
+      },
+      {
+        "threshold": 2536.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/light_eruption_7"
+        }
+      },
+      {
+        "threshold": 2537.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_1"
+        }
+      },
+      {
+        "threshold": 2538.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_2"
+        }
+      },
+      {
+        "threshold": 2539.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_3"
+        }
+      },
+      {
+        "threshold": 2540.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_4"
+        }
+      },
+      {
+        "threshold": 2541.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_5"
+        }
+      },
+      {
+        "threshold": 2542.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_6"
+        }
+      },
+      {
+        "threshold": 2543.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_7"
+        }
+      },
+      {
+        "threshold": 2544.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_8"
+        }
+      },
+      {
+        "threshold": 2545.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_9"
+        }
+      },
+      {
+        "threshold": 2546.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_shield_10"
+        }
+      },
+      {
+        "threshold": 2547.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_1"
+        }
+      },
+      {
+        "threshold": 2548.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_2"
+        }
+      },
+      {
+        "threshold": 2549.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_3"
+        }
+      },
+      {
+        "threshold": 2550.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_4"
+        }
+      },
+      {
+        "threshold": 2551.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_5"
+        }
+      },
+      {
+        "threshold": 2552.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_6"
+        }
+      },
+      {
+        "threshold": 2553.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_7"
+        }
+      },
+      {
+        "threshold": 2554.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_8"
+        }
+      },
+      {
+        "threshold": 2555.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_slash_9"
+        }
+      },
+      {
+        "threshold": 2556.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_spin_slash"
+        }
+      },
+      {
+        "threshold": 2557.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_shield_aura"
+        }
+      },
+      {
+        "threshold": 2558.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_clean_1"
+        }
+      },
+      {
+        "threshold": 2559.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_clean_2"
+        }
+      },
+      {
+        "threshold": 2560.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_clean_3"
+        }
+      },
+      {
+        "threshold": 2561.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_clean_4"
+        }
+      },
+      {
+        "threshold": 2562.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/holy_wings_clean_5"
+        }
+      },
+      {
+        "threshold": 2563.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_1"
+        }
+      },
+      {
+        "threshold": 2564.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_2"
+        }
+      },
+      {
+        "threshold": 2565.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_3"
+        }
+      },
+      {
+        "threshold": 2566.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_4"
+        }
+      },
+      {
+        "threshold": 2567.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_5"
+        }
+      },
+      {
+        "threshold": 2568.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_6"
+        }
+      },
+      {
+        "threshold": 2569.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_7"
+        }
+      },
+      {
+        "threshold": 2570.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_8"
+        }
+      },
+      {
+        "threshold": 2576.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_1"
+        }
+      },
+      {
+        "threshold": 2577.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_2"
+        }
+      },
+      {
+        "threshold": 2578.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_3"
+        }
+      },
+      {
+        "threshold": 2579.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_4"
+        }
+      },
+      {
+        "threshold": 2580.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_5"
+        }
+      },
+      {
+        "threshold": 2581.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_6"
+        }
+      },
+      {
+        "threshold": 2582.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_slash_7"
+        }
+      },
+      {
+        "threshold": 2583.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_charge_spin"
+        }
+      },
+      {
+        "threshold": 2647.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_shuriken_blade"
+        }
+      },
+      {
+        "threshold": 2648.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/blue_flame_mark"
+        }
+      },
+      {
+        "threshold": 2686.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_1"
+        }
+      },
+      {
+        "threshold": 2687.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_2"
+        }
+      },
+      {
+        "threshold": 2688.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_3"
+        }
+      },
+      {
+        "threshold": 2689.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_4"
+        }
+      },
+      {
+        "threshold": 2690.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_5"
+        }
+      },
+      {
+        "threshold": 2691.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_6"
+        }
+      },
+      {
+        "threshold": 2692.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_7"
+        }
+      },
+      {
+        "threshold": 2693.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_8"
+        }
+      },
+      {
+        "threshold": 2694.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_bolt_9"
+        }
+      },
+      {
+        "threshold": 2695.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_1"
+        }
+      },
+      {
+        "threshold": 2696.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_2"
+        }
+      },
+      {
+        "threshold": 2697.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_3"
+        }
+      },
+      {
+        "threshold": 2698.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_4"
+        }
+      },
+      {
+        "threshold": 2699.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_5"
+        }
+      },
+      {
+        "threshold": 2700.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_6"
+        }
+      },
+      {
+        "threshold": 2701.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_impact_7"
+        }
+      },
+      {
+        "threshold": 2702.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_1"
+        }
+      },
+      {
+        "threshold": 2703.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_2"
+        }
+      },
+      {
+        "threshold": 2704.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_3"
+        }
+      },
+      {
+        "threshold": 2705.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_4"
+        }
+      },
+      {
+        "threshold": 2706.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_5"
+        }
+      },
+      {
+        "threshold": 2707.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_6"
+        }
+      },
+      {
+        "threshold": 2708.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_slash_7"
+        }
+      },
+      {
+        "threshold": 2709.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_1"
+        }
+      },
+      {
+        "threshold": 2710.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_2"
+        }
+      },
+      {
+        "threshold": 2711.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_3"
+        }
+      },
+      {
+        "threshold": 2712.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_4"
+        }
+      },
+      {
+        "threshold": 2713.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_5"
+        }
+      },
+      {
+        "threshold": 2714.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_6"
+        }
+      },
+      {
+        "threshold": 2715.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_7"
+        }
+      },
+      {
+        "threshold": 2716.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_8"
+        }
+      },
+      {
+        "threshold": 2717.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/arcane_thunder_9"
+        }
+      },
+      {
+        "threshold": 2718.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_icicle"
+        }
+      },
+      {
+        "threshold": 2719.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_1"
+        }
+      },
+      {
+        "threshold": 2720.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_2"
+        }
+      },
+      {
+        "threshold": 2721.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_3"
+        }
+      },
+      {
+        "threshold": 2722.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_4"
+        }
+      },
+      {
+        "threshold": 2723.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_5"
+        }
+      },
+      {
+        "threshold": 2724.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_6"
+        }
+      },
+      {
+        "threshold": 2725.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/blizzard_impact_7"
+        }
+      },
+      {
+        "threshold": 2726.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_1"
+        }
+      },
+      {
+        "threshold": 2727.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_2"
+        }
+      },
+      {
+        "threshold": 2728.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_3"
+        }
+      },
+      {
+        "threshold": 2729.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_4"
+        }
+      },
+      {
+        "threshold": 2730.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_5"
+        }
+      },
+      {
+        "threshold": 2731.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/meteor_storm_explosion_6"
+        }
+      },
+      {
+        "threshold": 2732.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_1"
+        }
+      },
+      {
+        "threshold": 2733.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_2"
+        }
+      },
+      {
+        "threshold": 2734.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_3"
+        }
+      },
+      {
+        "threshold": 2735.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_4"
+        }
+      },
+      {
+        "threshold": 2736.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_5"
+        }
+      },
+      {
+        "threshold": 2737.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/void_rupture_6"
+        }
+      },
+      {
+        "threshold": 2738.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_1"
+        }
+      },
+      {
+        "threshold": 2739.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_2"
+        }
+      },
+      {
+        "threshold": 2740.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_3"
+        }
+      },
+      {
+        "threshold": 2741.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_4"
+        }
+      },
+      {
+        "threshold": 2742.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_5"
+        }
+      },
+      {
+        "threshold": 2743.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_immolation_6"
+        }
+      },
+      {
+        "threshold": 2744.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_1"
+        }
+      },
+      {
+        "threshold": 2745.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_2"
+        }
+      },
+      {
+        "threshold": 2746.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_3"
+        }
+      },
+      {
+        "threshold": 2747.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_4"
+        }
+      },
+      {
+        "threshold": 2748.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_5"
+        }
+      },
+      {
+        "threshold": 2749.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_6"
+        }
+      },
+      {
+        "threshold": 2750.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_7"
+        }
+      },
+      {
+        "threshold": 2751.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/divine_impact_8"
+        }
+      },
+      {
+        "threshold": 2752.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_1"
+        }
+      },
+      {
+        "threshold": 2753.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_2"
+        }
+      },
+      {
+        "threshold": 2754.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_3"
+        }
+      },
+      {
+        "threshold": 2755.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_4"
+        }
+      },
+      {
+        "threshold": 2756.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_5"
+        }
+      },
+      {
+        "threshold": 2757.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_6"
+        }
+      },
+      {
+        "threshold": 2758.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_7"
+        }
+      },
+      {
+        "threshold": 2759.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_8"
+        }
+      },
+      {
+        "threshold": 2760.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/luminous_wave_9"
+        }
+      },
+      {
+        "threshold": 2761.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_1"
+        }
+      },
+      {
+        "threshold": 2762.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_2"
+        }
+      },
+      {
+        "threshold": 2763.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_3"
+        }
+      },
+      {
+        "threshold": 2764.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_4"
+        }
+      },
+      {
+        "threshold": 2765.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_5"
+        }
+      },
+      {
+        "threshold": 2766.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_6"
+        }
+      },
+      {
+        "threshold": 2767.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_7"
+        }
+      },
+      {
+        "threshold": 2768.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/tear_impact_8"
+        }
+      },
+      {
+        "threshold": 2840.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_1"
+        }
+      },
+      {
+        "threshold": 2841.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_2"
+        }
+      },
+      {
+        "threshold": 2842.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_3"
+        }
+      },
+      {
+        "threshold": 2843.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_4"
+        }
+      },
+      {
+        "threshold": 2844.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_5"
+        }
+      },
+      {
+        "threshold": 2845.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_6"
+        }
+      },
+      {
+        "threshold": 2846.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_7"
+        }
+      },
+      {
+        "threshold": 2847.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_8"
+        }
+      },
+      {
+        "threshold": 2848.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_spin"
+        }
+      },
+      {
+        "threshold": 2849.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_1"
+        }
+      },
+      {
+        "threshold": 2850.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_2"
+        }
+      },
+      {
+        "threshold": 2851.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_3"
+        }
+      },
+      {
+        "threshold": 2852.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_4"
+        }
+      },
+      {
+        "threshold": 2853.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_5"
+        }
+      },
+      {
+        "threshold": 2854.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_6"
+        }
+      },
+      {
+        "threshold": 2855.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_7"
+        }
+      },
+      {
+        "threshold": 2856.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_cross_8"
+        }
+      },
+      {
+        "threshold": 2857.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_1"
+        }
+      },
+      {
+        "threshold": 2858.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_2"
+        }
+      },
+      {
+        "threshold": 2859.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_3"
+        }
+      },
+      {
+        "threshold": 2860.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_4"
+        }
+      },
+      {
+        "threshold": 2861.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_5"
+        }
+      },
+      {
+        "threshold": 2862.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_6"
+        }
+      },
+      {
+        "threshold": 2863.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_7"
+        }
+      },
+      {
+        "threshold": 2864.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_8"
+        }
+      },
+      {
+        "threshold": 2865.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_spin"
+        }
+      },
+      {
+        "threshold": 2866.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_1"
+        }
+      },
+      {
+        "threshold": 2867.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_2"
+        }
+      },
+      {
+        "threshold": 2868.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_3"
+        }
+      },
+      {
+        "threshold": 2869.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_4"
+        }
+      },
+      {
+        "threshold": 2870.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_5"
+        }
+      },
+      {
+        "threshold": 2871.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_6"
+        }
+      },
+      {
+        "threshold": 2872.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_wave_7"
+        }
+      },
+      {
+        "threshold": 2873.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_1"
+        }
+      },
+      {
+        "threshold": 2874.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_2"
+        }
+      },
+      {
+        "threshold": 2875.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_3"
+        }
+      },
+      {
+        "threshold": 2876.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_4"
+        }
+      },
+      {
+        "threshold": 2877.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_5"
+        }
+      },
+      {
+        "threshold": 2878.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_6"
+        }
+      },
+      {
+        "threshold": 2879.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_7"
+        }
+      },
+      {
+        "threshold": 2880.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/blood_cut_8"
+        }
+      },
+      {
+        "threshold": 2881.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_mark_1"
+        }
+      },
+      {
+        "threshold": 2882.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_mark_2"
+        }
+      },
+      {
+        "threshold": 2883.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_mark_3"
+        }
+      },
+      {
+        "threshold": 2884.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_mark_4"
+        }
+      },
+      {
+        "threshold": 2885.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_mark_5"
+        }
+      },
+      {
+        "threshold": 2886.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_1"
+        }
+      },
+      {
+        "threshold": 2887.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_2"
+        }
+      },
+      {
+        "threshold": 2888.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_3"
+        }
+      },
+      {
+        "threshold": 2889.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_4"
+        }
+      },
+      {
+        "threshold": 2890.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_5"
+        }
+      },
+      {
+        "threshold": 2891.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_6"
+        }
+      },
+      {
+        "threshold": 2892.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ground_pound_7"
+        }
+      },
+      {
+        "threshold": 2893.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_1"
+        }
+      },
+      {
+        "threshold": 2894.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_2"
+        }
+      },
+      {
+        "threshold": 2895.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_3"
+        }
+      },
+      {
+        "threshold": 2896.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_4"
+        }
+      },
+      {
+        "threshold": 2897.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_5"
+        }
+      },
+      {
+        "threshold": 2898.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_dash_6"
+        }
+      },
+      {
+        "threshold": 2899.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_slash_1"
+        }
+      },
+      {
+        "threshold": 2900.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_slash_2"
+        }
+      },
+      {
+        "threshold": 2901.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_slash_3"
+        }
+      },
+      {
+        "threshold": 2902.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_slash_4"
+        }
+      },
+      {
+        "threshold": 2903.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/laceration_slash_5"
+        }
+      },
+      {
+        "threshold": 2904.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_1_3"
+        }
+      },
+      {
+        "threshold": 2905.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_1_4"
+        }
+      },
+      {
+        "threshold": 2906.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_2_1"
+        }
+      },
+      {
+        "threshold": 2907.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_2_2"
+        }
+      },
+      {
+        "threshold": 2908.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_2_3"
+        }
+      },
+      {
+        "threshold": 2909.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_2_4"
+        }
+      },
+      {
+        "threshold": 2910.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_3_1"
+        }
+      },
+      {
+        "threshold": 2911.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_3_2"
+        }
+      },
+      {
+        "threshold": 2912.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_3_3"
+        }
+      },
+      {
+        "threshold": 2913.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_3_4"
+        }
+      },
+      {
+        "threshold": 2914.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_4_1"
+        }
+      },
+      {
+        "threshold": 2915.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_4_2"
+        }
+      },
+      {
+        "threshold": 2916.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_4_3"
+        }
+      },
+      {
+        "threshold": 2917.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_4_4"
+        }
+      },
+      {
+        "threshold": 2918.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_1"
+        }
+      },
+      {
+        "threshold": 2919.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_2"
+        }
+      },
+      {
+        "threshold": 2920.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_3"
+        }
+      },
+      {
+        "threshold": 2921.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_4"
+        }
+      },
+      {
+        "threshold": 2922.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_5"
+        }
+      },
+      {
+        "threshold": 2923.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_6"
+        }
+      },
+      {
+        "threshold": 2924.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_7"
+        }
+      },
+      {
+        "threshold": 2925.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_cut_8"
+        }
+      },
+      {
+        "threshold": 2926.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_1"
+        }
+      },
+      {
+        "threshold": 2927.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_2"
+        }
+      },
+      {
+        "threshold": 2928.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_3"
+        }
+      },
+      {
+        "threshold": 2929.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_4"
+        }
+      },
+      {
+        "threshold": 2930.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_5"
+        }
+      },
+      {
+        "threshold": 2931.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_6"
+        }
+      },
+      {
+        "threshold": 2932.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_slash_7"
+        }
+      },
+      {
+        "threshold": 2933.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_spin"
+        }
+      },
+      {
+        "threshold": 2934.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_pierce_1"
+        }
+      },
+      {
+        "threshold": 2935.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_pierce_2"
+        }
+      },
+      {
+        "threshold": 2936.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_pierce_3"
+        }
+      },
+      {
+        "threshold": 2937.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_pierce_4"
+        }
+      },
+      {
+        "threshold": 2938.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/shadow_pierce_5"
+        }
+      },
+      {
+        "threshold": 2939.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_1_1"
+        }
+      },
+      {
+        "threshold": 2940.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ninja_shadow_1_2"
+        }
+      },
+      {
+        "threshold": 3000.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_1"
+        }
+      },
+      {
+        "threshold": 3001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_2"
+        }
+      },
+      {
+        "threshold": 3002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_3"
+        }
+      },
+      {
+        "threshold": 3003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_4"
+        }
+      },
+      {
+        "threshold": 3004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_5"
+        }
+      },
+      {
+        "threshold": 3005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_6"
+        }
+      },
+      {
+        "threshold": 3006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_7"
+        }
+      },
+      {
+        "threshold": 3007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/death_slice_evo_8"
+        }
+      },
+      {
+        "threshold": 3008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_1"
+        }
+      },
+      {
+        "threshold": 3009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_2"
+        }
+      },
+      {
+        "threshold": 3011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_3"
+        }
+      },
+      {
+        "threshold": 3012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_4"
+        }
+      },
+      {
+        "threshold": 3013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_5"
+        }
+      },
+      {
+        "threshold": 3014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_6"
+        }
+      },
+      {
+        "threshold": 3015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_7"
+        }
+      },
+      {
+        "threshold": 3016.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/soul_slice_evo_8"
+        }
+      },
+      {
+        "threshold": 7001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/light_shot"
+        }
+      },
+      {
+        "threshold": 7002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/light_shot_barrage"
+        }
+      },
+      {
+        "threshold": 7003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/charge_of_light_arrow"
+        }
+      },
+      {
+        "threshold": 7004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/backdash_1"
+        }
+      },
+      {
+        "threshold": 7005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/backdash_2"
+        }
+      },
+      {
+        "threshold": 7006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/backdash_3"
+        }
+      },
+      {
+        "threshold": 7007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/backdash_4"
+        }
+      },
+      {
+        "threshold": 7008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/backdash_5"
+        }
+      },
+      {
+        "threshold": 9930.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_1"
+        }
+      },
+      {
+        "threshold": 9931.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_2"
+        }
+      },
+      {
+        "threshold": 9932.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_3"
+        }
+      },
+      {
+        "threshold": 9933.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_4"
+        }
+      },
+      {
+        "threshold": 9934.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_5"
+        }
+      },
+      {
+        "threshold": 9935.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_6"
+        }
+      },
+      {
+        "threshold": 9936.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/wrath_slash_7"
+        }
+      },
+      {
+        "threshold": 19345.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_1_1"
+        }
+      },
+      {
+        "threshold": 19346.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:key"
+        }
+      },
+      {
+        "threshold": 19347.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:wings"
+        }
+      },
+      {
+        "threshold": 19356.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_2_1"
+        }
+      },
+      {
+        "threshold": 19367.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_3_1"
+        }
+      },
+      {
+        "threshold": 19378.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_4_1"
+        }
+      },
+      {
+        "threshold": 19389.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/sacred_slice_5_1"
+        }
+      },
+      {
+        "threshold": 20024.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_slash_1"
+        }
+      },
+      {
+        "threshold": 20025.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_slash_2"
+        }
+      },
+      {
+        "threshold": 20026.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_slash_3"
+        }
+      },
+      {
+        "threshold": 20027.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_slash_4"
+        }
+      },
+      {
+        "threshold": 20028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_slash_5"
+        }
+      },
+      {
+        "threshold": 20029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_pierce_1"
+        }
+      },
+      {
+        "threshold": 20030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_pierce_2"
+        }
+      },
+      {
+        "threshold": 20031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_pierce_3"
+        }
+      },
+      {
+        "threshold": 20032.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_pierce_4"
+        }
+      },
+      {
+        "threshold": 20033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/judgement_pierce_5"
+        }
+      },
+      {
+        "threshold": 20034.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:key"
+        }
+      },
+      {
+        "threshold": 20035.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:wings"
+        }
+      },
+      {
+        "threshold": 20036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_left_blue"
+        }
+      },
+      {
+        "threshold": 20037.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_right_blue"
+        }
+      },
+      {
+        "threshold": 20038.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_search"
+        }
+      },
+      {
+        "threshold": 20039.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_cancel"
+        }
+      },
+      {
+        "threshold": 20040.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_arrow_chest"
+        }
+      },
+      {
+        "threshold": 20041.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_back_orange"
+        }
+      },
+      {
+        "threshold": 20042.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "_iainternal:ia_auto_gen/icon_next_orange"
+        }
+      },
+      {
+        "threshold": 20320.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_circle_1"
+        }
+      },
+      {
+        "threshold": 20321.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_circle_2"
+        }
+      },
+      {
+        "threshold": 20322.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_circle_3"
+        }
+      },
+      {
+        "threshold": 20323.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_circle_4"
+        }
+      },
+      {
+        "threshold": 20324.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_circle_5"
+        }
+      },
+      {
+        "threshold": 20325.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_charge_1"
+        }
+      },
+      {
+        "threshold": 20326.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_charge_2"
+        }
+      },
+      {
+        "threshold": 20327.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_charge_3"
+        }
+      },
+      {
+        "threshold": 20328.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_charge_4"
+        }
+      },
+      {
+        "threshold": 20329.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_pierce_1"
+        }
+      },
+      {
+        "threshold": 20330.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_pierce_2"
+        }
+      },
+      {
+        "threshold": 20331.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_pierce_3"
+        }
+      },
+      {
+        "threshold": 20332.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_pierce_4"
+        }
+      },
+      {
+        "threshold": 20333.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_dash_pierce_5"
+        }
+      },
+      {
+        "threshold": 20334.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_ground_slash"
+        }
+      },
+      {
+        "threshold": 20335.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_1"
+        }
+      },
+      {
+        "threshold": 20336.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_2"
+        }
+      },
+      {
+        "threshold": 20337.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_3"
+        }
+      },
+      {
+        "threshold": 20338.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_4"
+        }
+      },
+      {
+        "threshold": 20339.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_5"
+        }
+      },
+      {
+        "threshold": 20340.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_6"
+        }
+      },
+      {
+        "threshold": 20341.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_1"
+        }
+      },
+      {
+        "threshold": 20342.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_2"
+        }
+      },
+      {
+        "threshold": 20343.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_3"
+        }
+      },
+      {
+        "threshold": 20344.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_4"
+        }
+      },
+      {
+        "threshold": 20345.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_5"
+        }
+      },
+      {
+        "threshold": 20346.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_smash_rupture_6"
+        }
+      },
+      {
+        "threshold": 20347.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_spin"
+        }
+      },
+      {
+        "threshold": 20348.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_spin_1"
+        }
+      },
+      {
+        "threshold": 20349.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_spin_2"
+        }
+      },
+      {
+        "threshold": 20350.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_spin_3"
+        }
+      },
+      {
+        "threshold": 20351.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear_spirit_1"
+        }
+      },
+      {
+        "threshold": 20352.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear_spirit_2"
+        }
+      },
+      {
+        "threshold": 20353.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear_spirit_3"
+        }
+      },
+      {
+        "threshold": 20354.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear_spirit_4"
+        }
+      },
+      {
+        "threshold": 20355.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_1"
+        }
+      },
+      {
+        "threshold": 20356.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_2"
+        }
+      },
+      {
+        "threshold": 20357.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_3"
+        }
+      },
+      {
+        "threshold": 20358.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_4"
+        }
+      },
+      {
+        "threshold": 20359.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_5"
+        }
+      },
+      {
+        "threshold": 20360.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_6"
+        }
+      },
+      {
+        "threshold": 20361.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_7"
+        }
+      },
+      {
+        "threshold": 20362.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_8"
+        }
+      },
+      {
+        "threshold": 20363.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_9"
+        }
+      },
+      {
+        "threshold": 20364.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_wings_a"
+        }
+      },
+      {
+        "threshold": 20365.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_slash_2_opp"
+        }
+      },
+      {
+        "threshold": 21136.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/assassin_impact_1_2"
+        }
+      },
+      {
+        "threshold": 21147.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/assassin_impact_2_2"
+        }
+      },
+      {
+        "threshold": 21158.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/assassin_impact_3_2"
+        }
+      },
+      {
+        "threshold": 21169.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/assassin_impact_4_2"
+        }
+      },
+      {
+        "threshold": 21822.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_dash_1"
+        }
+      },
+      {
+        "threshold": 21833.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_dash_2"
+        }
+      },
+      {
+        "threshold": 21844.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_dash_3"
+        }
+      },
+      {
+        "threshold": 21855.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_dash_4"
+        }
+      },
+      {
+        "threshold": 21866.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_dash_5"
+        }
+      },
+      {
+        "threshold": 28577.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 28588.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_2"
+        }
+      },
+      {
+        "threshold": 28599.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_3"
+        }
+      },
+      {
+        "threshold": 28600.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_4"
+        }
+      },
+      {
+        "threshold": 28611.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_5"
+        }
+      },
+      {
+        "threshold": 28622.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_6"
+        }
+      },
+      {
+        "threshold": 28633.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_7"
+        }
+      },
+      {
+        "threshold": 28644.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/hellrider_slash_8"
+        }
+      },
+      {
+        "threshold": 31001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_1"
+        }
+      },
+      {
+        "threshold": 31002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_2"
+        }
+      },
+      {
+        "threshold": 31003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_3"
+        }
+      },
+      {
+        "threshold": 31004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_4"
+        }
+      },
+      {
+        "threshold": 31005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_5"
+        }
+      },
+      {
+        "threshold": 31006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_6"
+        }
+      },
+      {
+        "threshold": 31007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/illusion_impact_7"
+        }
+      },
+      {
+        "threshold": 32001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_1"
+        }
+      },
+      {
+        "threshold": 32002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_2"
+        }
+      },
+      {
+        "threshold": 32003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_3"
+        }
+      },
+      {
+        "threshold": 32004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_4"
+        }
+      },
+      {
+        "threshold": 32005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_5"
+        }
+      },
+      {
+        "threshold": 32006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_6"
+        }
+      },
+      {
+        "threshold": 32007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_blaze_leap_7"
+        }
+      },
+      {
+        "threshold": 32008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_1"
+        }
+      },
+      {
+        "threshold": 32009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_2"
+        }
+      },
+      {
+        "threshold": 32010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_3"
+        }
+      },
+      {
+        "threshold": 32012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_4"
+        }
+      },
+      {
+        "threshold": 32013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_5"
+        }
+      },
+      {
+        "threshold": 32014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_6"
+        }
+      },
+      {
+        "threshold": 32015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_flame_slash_7"
+        }
+      },
+      {
+        "threshold": 32016.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_1"
+        }
+      },
+      {
+        "threshold": 32017.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_2"
+        }
+      },
+      {
+        "threshold": 32018.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_3"
+        }
+      },
+      {
+        "threshold": 32019.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_4"
+        }
+      },
+      {
+        "threshold": 32020.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_5"
+        }
+      },
+      {
+        "threshold": 32021.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_6"
+        }
+      },
+      {
+        "threshold": 32022.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_hellfire_slash_7"
+        }
+      },
+      {
+        "threshold": 32023.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_orb"
+        }
+      },
+      {
+        "threshold": 32024.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_1"
+        }
+      },
+      {
+        "threshold": 32025.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_2"
+        }
+      },
+      {
+        "threshold": 32026.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_3"
+        }
+      },
+      {
+        "threshold": 32027.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_4"
+        }
+      },
+      {
+        "threshold": 32028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_5"
+        }
+      },
+      {
+        "threshold": 32029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_6"
+        }
+      },
+      {
+        "threshold": 32030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_7"
+        }
+      },
+      {
+        "threshold": 32031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_8"
+        }
+      },
+      {
+        "threshold": 32032.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_9"
+        }
+      },
+      {
+        "threshold": 32033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_inferno_wheel_10"
+        }
+      },
+      {
+        "threshold": 33001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_4"
+        }
+      },
+      {
+        "threshold": 33002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_dragon_1"
+        }
+      },
+      {
+        "threshold": 33003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_dragon_2"
+        }
+      },
+      {
+        "threshold": 33004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_dragon_3"
+        }
+      },
+      {
+        "threshold": 33005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_spirit_dragon_4"
+        }
+      },
+      {
+        "threshold": 50001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "compassion:compassion_model/star_slash"
+        }
+      },
+      {
+        "threshold": 50002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "compassion:compassion_model/star_slash_1"
+        }
+      },
+      {
+        "threshold": 50003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "compassion:compassion_model/star_slash_2"
+        }
+      },
+      {
+        "threshold": 61011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_1"
+        }
+      },
+      {
+        "threshold": 61021.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_2"
+        }
+      },
+      {
+        "threshold": 61031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_3"
+        }
+      },
+      {
+        "threshold": 61041.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_4"
+        }
+      },
+      {
+        "threshold": 61051.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_5"
+        }
+      },
+      {
+        "threshold": 61061.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_6"
+        }
+      },
+      {
+        "threshold": 61071.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/dimensional_portal_7"
+        }
+      },
+      {
+        "threshold": 100019.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_1"
+        }
+      },
+      {
+        "threshold": 100026.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_2"
+        }
+      },
+      {
+        "threshold": 100027.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_3"
+        }
+      },
+      {
+        "threshold": 100028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_4"
+        }
+      },
+      {
+        "threshold": 100029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_5"
+        }
+      },
+      {
+        "threshold": 100030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_6"
+        }
+      },
+      {
+        "threshold": 100031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_7"
+        }
+      },
+      {
+        "threshold": 100032.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/graph_slash_8"
+        }
+      },
+      {
+        "threshold": 100033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/esoteric_dash_1"
+        }
+      },
+      {
+        "threshold": 100034.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/esoteric_dash_2"
+        }
+      },
+      {
+        "threshold": 100035.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/esoteric_dash_3"
+        }
+      },
+      {
+        "threshold": 100036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/esoteric_dash_4"
+        }
+      },
+      {
+        "threshold": 222355.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/angel_impact_1_a"
+        }
+      },
+      {
+        "threshold": 222455.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/angel_impact_2_a"
+        }
+      },
+      {
+        "threshold": 222555.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/angel_impact_3_a"
+        }
+      },
+      {
+        "threshold": 222655.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/angel_impact_4_a"
+        }
+      },
+      {
+        "threshold": 222755.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/angel_impact_5_a"
+        }
+      },
+      {
+        "threshold": 551001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/1"
+        }
+      },
+      {
+        "threshold": 551002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/2"
+        }
+      },
+      {
+        "threshold": 551003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/3"
+        }
+      },
+      {
+        "threshold": 551004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/4"
+        }
+      },
+      {
+        "threshold": 551005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/5"
+        }
+      },
+      {
+        "threshold": 551006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/6"
+        }
+      },
+      {
+        "threshold": 551007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/7"
+        }
+      },
+      {
+        "threshold": 551008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/8"
+        }
+      },
+      {
+        "threshold": 551009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/9"
+        }
+      },
+      {
+        "threshold": 551010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/10"
+        }
+      },
+      {
+        "threshold": 551011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/11"
+        }
+      },
+      {
+        "threshold": 551012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/12"
+        }
+      },
+      {
+        "threshold": 551013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/13"
+        }
+      },
+      {
+        "threshold": 551014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/14"
+        }
+      },
+      {
+        "threshold": 551015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/15"
+        }
+      },
+      {
+        "threshold": 551016.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/16"
+        }
+      },
+      {
+        "threshold": 551017.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/17"
+        }
+      },
+      {
+        "threshold": 551018.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/18"
+        }
+      },
+      {
+        "threshold": 551019.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/19"
+        }
+      },
+      {
+        "threshold": 551020.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/20"
+        }
+      },
+      {
+        "threshold": 551021.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/21"
+        }
+      },
+      {
+        "threshold": 551022.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/22"
+        }
+      },
+      {
+        "threshold": 551023.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/23"
+        }
+      },
+      {
+        "threshold": 551024.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/24"
+        }
+      },
+      {
+        "threshold": 551025.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/25"
+        }
+      },
+      {
+        "threshold": 551026.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/26"
+        }
+      },
+      {
+        "threshold": 551027.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/27"
+        }
+      },
+      {
+        "threshold": 551028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/28"
+        }
+      },
+      {
+        "threshold": 551029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/29"
+        }
+      },
+      {
+        "threshold": 551030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/30"
+        }
+      },
+      {
+        "threshold": 551031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/31"
+        }
+      },
+      {
+        "threshold": 551032.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/32"
+        }
+      },
+      {
+        "threshold": 551033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/33"
+        }
+      },
+      {
+        "threshold": 551034.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/34"
+        }
+      },
+      {
+        "threshold": 551035.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/35"
+        }
+      },
+      {
+        "threshold": 551036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/36"
+        }
+      },
+      {
+        "threshold": 551037.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/37"
+        }
+      },
+      {
+        "threshold": 551038.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/38"
+        }
+      },
+      {
+        "threshold": 551039.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/39"
+        }
+      },
+      {
+        "threshold": 551040.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/40"
+        }
+      },
+      {
+        "threshold": 551041.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/41"
+        }
+      },
+      {
+        "threshold": 551042.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/42"
+        }
+      },
+      {
+        "threshold": 551043.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/43"
+        }
+      },
+      {
+        "threshold": 551044.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/44"
+        }
+      },
+      {
+        "threshold": 551045.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/45"
+        }
+      },
+      {
+        "threshold": 551046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/46"
+        }
+      },
+      {
+        "threshold": 551047.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/47"
+        }
+      },
+      {
+        "threshold": 551082.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/82"
+        }
+      },
+      {
+        "threshold": 551083.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/83"
+        }
+      },
+      {
+        "threshold": 551086.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/86"
+        }
+      },
+      {
+        "threshold": 551087.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/87"
+        }
+      },
+      {
+        "threshold": 551088.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/88"
+        }
+      },
+      {
+        "threshold": 551089.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/89"
+        }
+      },
+      {
+        "threshold": 551090.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/90"
+        }
+      },
+      {
+        "threshold": 551091.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/91"
+        }
+      },
+      {
+        "threshold": 22235666.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride_impact_fx_1"
+        }
+      },
+      {
+        "threshold": 22235776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_1"
+        }
+      },
+      {
+        "threshold": 22245666.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride_impact_fx_2"
+        }
+      },
+      {
+        "threshold": 22245776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_2"
+        }
+      },
+      {
+        "threshold": 22255666.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride_impact_fx_3"
+        }
+      },
+      {
+        "threshold": 22255776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_3"
+        }
+      },
+      {
+        "threshold": 22256776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_3_a"
+        }
+      },
+      {
+        "threshold": 22265666.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride_impact_fx_4"
+        }
+      },
+      {
+        "threshold": 22265776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_4"
+        }
+      },
+      {
+        "threshold": 22266776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_4_a"
+        }
+      },
+      {
+        "threshold": 22275666.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride_impact_fx_5"
+        }
+      },
+      {
+        "threshold": 22275776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_5"
+        }
+      },
+      {
+        "threshold": 22277776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_5_a"
+        }
+      },
+      {
+        "threshold": 22285776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_1_a"
+        }
+      },
+      {
+        "threshold": 22295776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "michael:michael_model/angel_dashes_2_a"
+        }
+      },
+      {
+        "threshold": 222357776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_1"
+        }
+      },
+      {
+        "threshold": 222457776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_2"
+        }
+      },
+      {
+        "threshold": 222557776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_3"
+        }
+      },
+      {
+        "threshold": 222567776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_3_a"
+        }
+      },
+      {
+        "threshold": 222657776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_4"
+        }
+      },
+      {
+        "threshold": 222667776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_4_a"
+        }
+      },
+      {
+        "threshold": 222757776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_5"
+        }
+      },
+      {
+        "threshold": 222777776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_5_a"
+        }
+      },
+      {
+        "threshold": 222857776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_1_a"
+        }
+      },
+      {
+        "threshold": 222957760.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/angel_walker_2_a"
+        }
+      },
+      {
+        "threshold": 222957776.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

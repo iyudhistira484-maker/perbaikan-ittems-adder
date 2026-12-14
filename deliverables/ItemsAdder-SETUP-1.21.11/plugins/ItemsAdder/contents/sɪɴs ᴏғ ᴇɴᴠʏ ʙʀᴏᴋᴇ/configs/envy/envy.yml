@@ -1,0 +1,11 @@
+info:
+  namespace: envy
+items:
+  pride0:
+    display_name: "envy"
+    permission: envy
+    resource:
+      material: STICK
+      model_id: 115044
+      generate: false
+      model_path: envy_model/broken_envy

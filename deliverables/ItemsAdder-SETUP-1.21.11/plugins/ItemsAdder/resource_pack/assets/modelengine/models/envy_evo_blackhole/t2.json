@@ -1,0 +1,1 @@
+{"textures":{"1":"modelengine:entity/envy_evo_hole"},"elements":[{"from":[-8.5,7.5,-11.5],"to":[24.5,7.5,28.0],"faces":{"up":{"uv":[4.53125,4.0625,0.46875,0.3125],"tintindex":0,"rotation":0,"texture":"#1"},"down":{"uv":[4.53125,0.3125,0.46875,4.0625],"tintindex":0,"rotation":0,"texture":"#1"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/ancient_sky_scythe"
+        }
+      },
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reaper:reaper_model/avarice_scythe_evo"
+        }
+      },
+      {
+        "threshold": 3.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 4.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "vladimir_pack:vladimir_pack/vladimir_hoe"
+        }
+      },
+      {
+        "threshold": 1524.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "surthar:surthar_model/surthar_evo"
+        }
+      },
+      {
+        "threshold": 1525.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_hoe"
+    }
+  }
+}

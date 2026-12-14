@@ -1,0 +1,125 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 10000.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:battle_axe"
+        }
+      },
+      {
+        "threshold": 10001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:blade"
+        }
+      },
+      {
+        "threshold": 10002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:dagger"
+        }
+      },
+      {
+        "threshold": 10003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:sickle"
+        }
+      },
+      {
+        "threshold": 10004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:spear"
+        }
+      },
+      {
+        "threshold": 10005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:staff"
+        }
+      },
+      {
+        "threshold": 10006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:sword"
+        }
+      },
+      {
+        "threshold": 10007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:battleaxe"
+        }
+      },
+      {
+        "threshold": 10008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:blade"
+        }
+      },
+      {
+        "threshold": 10009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:dagger"
+        }
+      },
+      {
+        "threshold": 10010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:halberd"
+        }
+      },
+      {
+        "threshold": 10011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:sickle"
+        }
+      },
+      {
+        "threshold": 10012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:spear"
+        }
+      },
+      {
+        "threshold": 10013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:staff"
+        }
+      },
+      {
+        "threshold": 10014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:sword"
+        }
+      },
+      {
+        "threshold": 10015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_sword"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_sword"
+    }
+  }
+}

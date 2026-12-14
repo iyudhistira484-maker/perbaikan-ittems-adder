@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/handheld","textures":{"layer0":"minecraft:item/iron_pickaxe"},"overrides":[{"predicate":{"custom_model_data":10000},"model":"starlight:pickaxe"},{"predicate":{"custom_model_data":10001},"model":"draculaset:pickaxe"},{"predicate":{"custom_model_data":10002},"model":"item/iron_pickaxe"}]}

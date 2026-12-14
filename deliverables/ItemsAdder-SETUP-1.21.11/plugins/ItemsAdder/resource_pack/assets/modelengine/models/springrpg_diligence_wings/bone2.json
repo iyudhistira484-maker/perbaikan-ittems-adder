@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/diligence_wings"},"elements":[{"from":[8.0,0.0,8.0],"to":[21.0,17.0,8.0],"faces":{"south":{"uv":[5.46875,1.3541667,12.15625,11.729167],"tintindex":0,"rotation":0,"texture":"#0"},"north":{"uv":[11.875,1.3541667,5.1875,11.729167],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

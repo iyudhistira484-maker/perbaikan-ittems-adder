@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/template_skull","overrides":[{"predicate":{"custom_model_data":36},"model":"flamos:flamos_model/flamos_head"},{"predicate":{"custom_model_data":37},"model":"item/skeleton_skull"}]}

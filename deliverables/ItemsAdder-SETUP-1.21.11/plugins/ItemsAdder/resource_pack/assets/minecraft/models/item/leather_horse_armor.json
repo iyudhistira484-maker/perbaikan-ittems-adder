@@ -1,0 +1,6818 @@
+{
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "modelengine:arcane_magic_circle/middle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "modelengine:arcane_magic_circle/outer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "modelengine:arcane_magic_circle/letters"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "modelengine:arctic_charge/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "modelengine:barrel_explosive/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "modelengine:barrel_poison/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "modelengine:blink_ikkan/group4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "modelengine:blink_ikkan/group3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "modelengine:blink_ikkan/group5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "modelengine:blink_ikkan/group2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "modelengine:blink_ikkan/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "modelengine:blink_ikkan/group10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "modelengine:blink_ikkan/group8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "modelengine:blink_ikkan/group7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "modelengine:blink_ikkan/group6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "modelengine:bolt/light_orb"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "modelengine:bolt/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "modelengine:bolt/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "modelengine:bolt/tail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "modelengine:bolt/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "modelengine:bolt/right_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "modelengine:bolt/left_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "modelengine:boulder/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "modelengine:chest_aqua/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "modelengine:chest_aqua/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "modelengine:chest_aqua/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "modelengine:chest_bone/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "modelengine:chest_bone/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "modelengine:chest_bone/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "modelengine:chest_forest/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "modelengine:chest_forest/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "modelengine:chest_forest/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "modelengine:chest_golden/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "modelengine:chest_golden/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "modelengine:chest_golden/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "modelengine:chest_ice/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "modelengine:chest_ice/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 38
+      },
+      "model": "modelengine:chest_ice/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 39
+      },
+      "model": "modelengine:chest_light/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 40
+      },
+      "model": "modelengine:chest_light/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "modelengine:chest_light/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "modelengine:chest_magma/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "modelengine:chest_magma/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "modelengine:chest_magma/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 45
+      },
+      "model": "modelengine:chest_shadow/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 46
+      },
+      "model": "modelengine:chest_shadow/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 47
+      },
+      "model": "modelengine:chest_shadow/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 48
+      },
+      "model": "modelengine:chest_wind/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 49
+      },
+      "model": "modelengine:chest_wind/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 50
+      },
+      "model": "modelengine:chest_wind/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "modelengine:chest_wooden/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 52
+      },
+      "model": "modelengine:chest_wooden/cover"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 53
+      },
+      "model": "modelengine:chest_wooden/button"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 54
+      },
+      "model": "modelengine:dawnbringer_angel/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 55
+      },
+      "model": "modelengine:dawnbringer_angel/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 56
+      },
+      "model": "modelengine:dawnbringer_angel/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 57
+      },
+      "model": "modelengine:dawnbringer_angel/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 58
+      },
+      "model": "modelengine:dawnbringer_angel/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 59
+      },
+      "model": "modelengine:dawnbringer_angel/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 60
+      },
+      "model": "modelengine:dawnbringer_angel/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "modelengine:dawnbringer_angel/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 62
+      },
+      "model": "modelengine:divine_cross/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 63
+      },
+      "model": "modelengine:dragon_beam/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 64
+      },
+      "model": "modelengine:dragon_beam/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 65
+      },
+      "model": "modelengine:dragon_beam/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 66
+      },
+      "model": "modelengine:dragon_beam/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 67
+      },
+      "model": "modelengine:dragon_beam/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 68
+      },
+      "model": "modelengine:ergeox/sword_spawn"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 69
+      },
+      "model": "modelengine:ergeox/leg1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 70
+      },
+      "model": "modelengine:ergeox/leg2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "modelengine:ergeox/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 72
+      },
+      "model": "modelengine:ergeox/sug_leg3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 73
+      },
+      "model": "modelengine:ergeox/sug_leg2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 74
+      },
+      "model": "modelengine:ergeox/garment2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 75
+      },
+      "model": "modelengine:ergeox/sub_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 76
+      },
+      "model": "modelengine:ergeox/garment1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 77
+      },
+      "model": "modelengine:ergeox/back_gun"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 78
+      },
+      "model": "modelengine:ergeox/foot3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 79
+      },
+      "model": "modelengine:ergeox/foot2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 80
+      },
+      "model": "modelengine:ergeox/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "modelengine:ergeox/turbine1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 82
+      },
+      "model": "modelengine:ergeox/turbine2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 83
+      },
+      "model": "modelengine:ergeox/arm1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 84
+      },
+      "model": "modelengine:ergeox/arm2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 85
+      },
+      "model": "modelengine:ergeox/cape"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 86
+      },
+      "model": "modelengine:ergeox/sub_arm1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 87
+      },
+      "model": "modelengine:ergeox/sub_arm2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 88
+      },
+      "model": "modelengine:ergeox/sub_cape"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 89
+      },
+      "model": "modelengine:ergeox/hand1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 90
+      },
+      "model": "modelengine:ergeox/hand2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 91
+      },
+      "model": "modelengine:ergeox/min_cape"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 92
+      },
+      "model": "modelengine:ergeox/sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 93
+      },
+      "model": "modelengine:ergeox/gun"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 94
+      },
+      "model": "modelengine:ergeox_bullet/ergeox_bullet1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95
+      },
+      "model": "modelengine:flash_roger/group4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 96
+      },
+      "model": "modelengine:flash_roger/group3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 97
+      },
+      "model": "modelengine:flash_roger/group5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 98
+      },
+      "model": "modelengine:flash_roger/group2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 99
+      },
+      "model": "modelengine:flash_roger/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 100
+      },
+      "model": "modelengine:flash_roger/group10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 101
+      },
+      "model": "modelengine:flash_roger/group8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 102
+      },
+      "model": "modelengine:flash_roger/group7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 103
+      },
+      "model": "modelengine:flash_roger/group6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 104
+      },
+      "model": "modelengine:forest_dragon/bone13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 105
+      },
+      "model": "modelengine:forest_dragon/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 106
+      },
+      "model": "modelengine:forest_dragon/bone14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 107
+      },
+      "model": "modelengine:forest_dragon/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 108
+      },
+      "model": "modelengine:forest_dragon/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 109
+      },
+      "model": "modelengine:forest_dragon/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 110
+      },
+      "model": "modelengine:forest_dragon/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 111
+      },
+      "model": "modelengine:forest_dragon/bone10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 112
+      },
+      "model": "modelengine:forest_dragon/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 113
+      },
+      "model": "modelengine:forest_dragon/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 114
+      },
+      "model": "modelengine:forest_dragon/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 115
+      },
+      "model": "modelengine:forest_dragon/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 116
+      },
+      "model": "modelengine:forest_dragon/bone11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 117
+      },
+      "model": "modelengine:forest_dragon/bone12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 118
+      },
+      "model": "modelengine:forest_dragon/bone15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 119
+      },
+      "model": "modelengine:forest_dragon/bone16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 120
+      },
+      "model": "modelengine:forest_dragon/bone17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 121
+      },
+      "model": "modelengine:forest_dragon/bone18"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 122
+      },
+      "model": "modelengine:forest_dragon/bone19"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 123
+      },
+      "model": "modelengine:frost_ball/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 124
+      },
+      "model": "modelengine:frost_shield_shield/shield"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 125
+      },
+      "model": "modelengine:fx_arctic_charge/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 126
+      },
+      "model": "modelengine:fx_babarian_axe/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 127
+      },
+      "model": "modelengine:fx_babarian_double_edge_1/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 128
+      },
+      "model": "modelengine:fx_babarian_double_edge_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 129
+      },
+      "model": "modelengine:fx_babarian_double_edge_2/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 130
+      },
+      "model": "modelengine:fx_babarian_double_edge_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 131
+      },
+      "model": "modelengine:fx_babarian_double_edge_3/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 132
+      },
+      "model": "modelengine:fx_babarian_double_edge_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 133
+      },
+      "model": "modelengine:fx_babarian_double_edge_4/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 134
+      },
+      "model": "modelengine:fx_babarian_double_edge_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 135
+      },
+      "model": "modelengine:fx_babarian_double_edge_5/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 136
+      },
+      "model": "modelengine:fx_babarian_double_edge_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 137
+      },
+      "model": "modelengine:fx_babarian_double_edge_6/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 138
+      },
+      "model": "modelengine:fx_babarian_double_edge_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 139
+      },
+      "model": "modelengine:fx_babarian_double_edge_7/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 140
+      },
+      "model": "modelengine:fx_babarian_double_edge_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 141
+      },
+      "model": "modelengine:fx_babarian_impact_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 142
+      },
+      "model": "modelengine:fx_babarian_impact_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 143
+      },
+      "model": "modelengine:fx_babarian_impact_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 144
+      },
+      "model": "modelengine:fx_babarian_impact_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 145
+      },
+      "model": "modelengine:fx_babarian_impact_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 146
+      },
+      "model": "modelengine:fx_babarian_impact_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 147
+      },
+      "model": "modelengine:fx_babarian_impact_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 148
+      },
+      "model": "modelengine:fx_babarian_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 149
+      },
+      "model": "modelengine:fx_babarian_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 150
+      },
+      "model": "modelengine:fx_babarian_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 151
+      },
+      "model": "modelengine:fx_babarian_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 152
+      },
+      "model": "modelengine:fx_babarian_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 153
+      },
+      "model": "modelengine:fx_babarian_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 154
+      },
+      "model": "modelengine:fx_babarian_slash_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 155
+      },
+      "model": "modelengine:fx_cone_rupture/bone10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 156
+      },
+      "model": "modelengine:fx_cone_rupture/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 157
+      },
+      "model": "modelengine:fx_cone_rupture/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 158
+      },
+      "model": "modelengine:fx_cone_rupture/bone11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 159
+      },
+      "model": "modelengine:fx_cone_rupture/bone12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 160
+      },
+      "model": "modelengine:fx_cone_rupture/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 161
+      },
+      "model": "modelengine:fx_cone_rupture/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 162
+      },
+      "model": "modelengine:fx_cone_rupture/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 163
+      },
+      "model": "modelengine:fx_cone_rupture/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 164
+      },
+      "model": "modelengine:fx_cone_rupture/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 165
+      },
+      "model": "modelengine:fx_cone_rupture/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 166
+      },
+      "model": "modelengine:fx_dash_batu/stone_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 167
+      },
+      "model": "modelengine:fx_dash_batu/stone_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 168
+      },
+      "model": "modelengine:fx_dash_batu/stone_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 169
+      },
+      "model": "modelengine:fx_dash_batu/stone_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 170
+      },
+      "model": "modelengine:fx_dash_batu/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 171
+      },
+      "model": "modelengine:fx_dash_batu/stone_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 172
+      },
+      "model": "modelengine:fx_dash_batu/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 173
+      },
+      "model": "modelengine:fx_eternal_fury_aura/aura"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 174
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 175
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 176
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 177
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 178
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 179
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 180
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 181
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 182
+      },
+      "model": "modelengine:fx_eternal_fury_aura/group9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 183
+      },
+      "model": "modelengine:fx_freeze/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 184
+      },
+      "model": "modelengine:fx_freeze/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 185
+      },
+      "model": "modelengine:fx_frost_shield/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 186
+      },
+      "model": "modelengine:fx_frost_strike_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 187
+      },
+      "model": "modelengine:fx_frost_strike_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 188
+      },
+      "model": "modelengine:fx_frost_strike_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 189
+      },
+      "model": "modelengine:fx_frost_strike_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 190
+      },
+      "model": "modelengine:fx_frost_strike_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 191
+      },
+      "model": "modelengine:fx_frost_strike_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 192
+      },
+      "model": "modelengine:fx_frost_strike_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 193
+      },
+      "model": "modelengine:fx_frostbite/lower"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 194
+      },
+      "model": "modelengine:fx_frostbite/upper"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 195
+      },
+      "model": "modelengine:fx_hellrider_fang/red_spike"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 196
+      },
+      "model": "modelengine:fx_hellrider_fang/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 197
+      },
+      "model": "modelengine:fx_hellrider_fang/main"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 198
+      },
+      "model": "modelengine:fx_ice_crater_big/stone_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 199
+      },
+      "model": "modelengine:fx_ice_crater_big/stone_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 200
+      },
+      "model": "modelengine:fx_ice_crater_big/stone_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 201
+      },
+      "model": "modelengine:fx_ice_crater_big/stone_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 202
+      },
+      "model": "modelengine:fx_ice_crater_big/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 203
+      },
+      "model": "modelengine:fx_ice_crater_big/body3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 204
+      },
+      "model": "modelengine:fx_ice_crater_big/stone_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 205
+      },
+      "model": "modelengine:fx_ice_crater_big/body4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 206
+      },
+      "model": "modelengine:fx_ice_crater_big/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 207
+      },
+      "model": "modelengine:fx_ice_crater_small/stone_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 208
+      },
+      "model": "modelengine:fx_ice_crater_small/stone_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 209
+      },
+      "model": "modelengine:fx_ice_crater_small/stone_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 210
+      },
+      "model": "modelengine:fx_ice_crater_small/stone_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 211
+      },
+      "model": "modelengine:fx_ice_crater_small/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 212
+      },
+      "model": "modelengine:fx_ice_crater_small/stone_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 213
+      },
+      "model": "modelengine:fx_ice_crater_small/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 214
+      },
+      "model": "modelengine:fx_mirror_shuriken/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 215
+      },
+      "model": "modelengine:fx_permafrost_lance/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 216
+      },
+      "model": "modelengine:fx_permafrost_lance/group2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 217
+      },
+      "model": "modelengine:fx_shadow_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 218
+      },
+      "model": "modelengine:fx_shadow_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 219
+      },
+      "model": "modelengine:fx_shadow_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 220
+      },
+      "model": "modelengine:fx_shadow_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 221
+      },
+      "model": "modelengine:fx_shadow_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 222
+      },
+      "model": "modelengine:fx_shadow_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 223
+      },
+      "model": "modelengine:fx_snowflake/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 224
+      },
+      "model": "modelengine:fx_snowflake/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 225
+      },
+      "model": "modelengine:fx_snowflake/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 226
+      },
+      "model": "modelengine:fx_taunt/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 227
+      },
+      "model": "modelengine:fx_war_cry_aura/aura"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 228
+      },
+      "model": "modelengine:fx_war_cry_aura/group7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 229
+      },
+      "model": "modelengine:fx_war_cry_aura/group4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 230
+      },
+      "model": "modelengine:fx_war_cry_aura/group3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 231
+      },
+      "model": "modelengine:fx_war_cry_aura/group6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 232
+      },
+      "model": "modelengine:fx_war_cry_aura/group5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 233
+      },
+      "model": "modelengine:fx_war_cry_aura/group2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 234
+      },
+      "model": "modelengine:fx_war_cry_aura/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 235
+      },
+      "model": "modelengine:fx_war_cry_spread_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 236
+      },
+      "model": "modelengine:fx_war_cry_spread_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 237
+      },
+      "model": "modelengine:fx_war_cry_spread_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 238
+      },
+      "model": "modelengine:fx_war_cry_spread_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 239
+      },
+      "model": "modelengine:fx_war_cry_spread_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 240
+      },
+      "model": "modelengine:fx_war_cry_spread_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 241
+      },
+      "model": "modelengine:fx_war_cry_spread_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 242
+      },
+      "model": "modelengine:god_embodiment/high"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 243
+      },
+      "model": "modelengine:god_embodiment/low"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 244
+      },
+      "model": "modelengine:god_embodiment/bottom"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 245
+      },
+      "model": "modelengine:god_embodiment/mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 246
+      },
+      "model": "modelengine:god_embodiment/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 247
+      },
+      "model": "modelengine:god_embodiment/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 248
+      },
+      "model": "modelengine:god_embodiment/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 249
+      },
+      "model": "modelengine:god_embodiment/left_back"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 250
+      },
+      "model": "modelengine:god_embodiment/left_front"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 251
+      },
+      "model": "modelengine:god_embodiment/right_back"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 252
+      },
+      "model": "modelengine:god_embodiment/right_front"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 253
+      },
+      "model": "modelengine:god_embodiment/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 254
+      },
+      "model": "modelengine:god_embodiment/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 255
+      },
+      "model": "modelengine:god_embodiment/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 256
+      },
+      "model": "modelengine:god_embodiment/left_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 257
+      },
+      "model": "modelengine:god_embodiment/right_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 258
+      },
+      "model": "modelengine:god_embodiment/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 259
+      },
+      "model": "modelengine:god_embodiment/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 260
+      },
+      "model": "modelengine:god_of_death/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 261
+      },
+      "model": "modelengine:god_of_death/stomach"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 262
+      },
+      "model": "modelengine:god_of_death/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 263
+      },
+      "model": "modelengine:god_of_death/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 264
+      },
+      "model": "modelengine:god_of_death/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 265
+      },
+      "model": "modelengine:god_of_death/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 266
+      },
+      "model": "modelengine:god_of_death/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 267
+      },
+      "model": "modelengine:god_of_death/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 268
+      },
+      "model": "modelengine:god_of_death/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 269
+      },
+      "model": "modelengine:god_of_death/left_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 270
+      },
+      "model": "modelengine:god_of_death/right_thumb"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 271
+      },
+      "model": "modelengine:god_of_death/right_fingers"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 272
+      },
+      "model": "modelengine:god_of_death/weapon"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 273
+      },
+      "model": "modelengine:god_of_death/left_thumb"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 274
+      },
+      "model": "modelengine:god_of_death/left_fingers"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 275
+      },
+      "model": "modelengine:god_of_death/right_thumb_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 276
+      },
+      "model": "modelengine:god_of_death/right_fingers_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 277
+      },
+      "model": "modelengine:god_of_death/left_thumb_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 278
+      },
+      "model": "modelengine:god_of_death/left_fingers_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 279
+      },
+      "model": "modelengine:guardian_shield/shield"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 280
+      },
+      "model": "modelengine:hastur/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 281
+      },
+      "model": "modelengine:hastur/stomach"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 282
+      },
+      "model": "modelengine:hastur/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 283
+      },
+      "model": "modelengine:hastur/left_chains"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 284
+      },
+      "model": "modelengine:hastur/right_chains"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 285
+      },
+      "model": "modelengine:hastur/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 286
+      },
+      "model": "modelengine:hastur/cloak"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 287
+      },
+      "model": "modelengine:hastur/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 288
+      },
+      "model": "modelengine:hastur/left_chains_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 289
+      },
+      "model": "modelengine:hastur/right_chains_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 290
+      },
+      "model": "modelengine:hastur/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 291
+      },
+      "model": "modelengine:hastur/cloak_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 292
+      },
+      "model": "modelengine:hastur/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 293
+      },
+      "model": "modelengine:herald_of_light_core/right_feather4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 294
+      },
+      "model": "modelengine:herald_of_light_core/right_feather"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 295
+      },
+      "model": "modelengine:herald_of_light_core/right_feather2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 296
+      },
+      "model": "modelengine:herald_of_light_core/ring"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 297
+      },
+      "model": "modelengine:herald_of_light_core/right_feather3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 298
+      },
+      "model": "modelengine:herald_of_light_core/left_feather4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 299
+      },
+      "model": "modelengine:herald_of_light_core/left_feather3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 300
+      },
+      "model": "modelengine:herald_of_light_core/left_feather"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 301
+      },
+      "model": "modelengine:herald_of_light_core/left_feather2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 302
+      },
+      "model": "modelengine:herald_of_light_core/reflect_mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 303
+      },
+      "model": "modelengine:herald_of_light_core/mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 304
+      },
+      "model": "modelengine:herald_of_light_core/mirror2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 305
+      },
+      "model": "modelengine:herald_of_light_core/mirror3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 306
+      },
+      "model": "modelengine:herald_of_light_core/mirror4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 307
+      },
+      "model": "modelengine:herald_of_light_core/left_wing_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 308
+      },
+      "model": "modelengine:herald_of_light_core/left_wing_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 309
+      },
+      "model": "modelengine:herald_of_light_core/ring2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 310
+      },
+      "model": "modelengine:herald_of_light_core/right_wing_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 311
+      },
+      "model": "modelengine:herald_of_light_core/right_wing_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 312
+      },
+      "model": "modelengine:herald_of_light_core/left_wing_part_two_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 313
+      },
+      "model": "modelengine:herald_of_light_core/left_wing_part_two_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 314
+      },
+      "model": "modelengine:herald_of_light_core/core_rotation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 315
+      },
+      "model": "modelengine:herald_of_light_core/right_wing_part_two_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 316
+      },
+      "model": "modelengine:herald_of_light_core/right_wing_part_two_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 317
+      },
+      "model": "modelengine:herald_of_light_core/beam_rotation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 318
+      },
+      "model": "modelengine:herald_of_light_core/beam_rotation2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 319
+      },
+      "model": "modelengine:herald_of_light_core/beam3_rotation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 320
+      },
+      "model": "modelengine:herald_of_light_core/beam4_rotation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 321
+      },
+      "model": "modelengine:herald_of_light_core/core_beam_rotation"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 322
+      },
+      "model": "modelengine:herald_of_light_phase_1/reflect_mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 323
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 324
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 325
+      },
+      "model": "modelengine:herald_of_light_phase_1/hood"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 326
+      },
+      "model": "modelengine:herald_of_light_phase_1/back_cape_part_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 327
+      },
+      "model": "modelengine:herald_of_light_phase_1/body_size"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 328
+      },
+      "model": "modelengine:herald_of_light_phase_1/front_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 329
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 330
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 331
+      },
+      "model": "modelengine:herald_of_light_phase_1/back_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 332
+      },
+      "model": "modelengine:herald_of_light_phase_1/mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 333
+      },
+      "model": "modelengine:herald_of_light_phase_1/mirror2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 334
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_arm_cape_part_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 335
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_hand_beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 336
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 337
+      },
+      "model": "modelengine:herald_of_light_phase_1/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 338
+      },
+      "model": "modelengine:herald_of_light_phase_1/chain"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 339
+      },
+      "model": "modelengine:herald_of_light_phase_1/back_cape_part_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 340
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_arm_cape_part_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 341
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_hand_beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 342
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 343
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_arm_cape_part_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 344
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_cut_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 345
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_arm_cape_part_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 346
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_cut_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 347
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_cape_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 348
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_cape_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 349
+      },
+      "model": "modelengine:herald_of_light_phase_1/right_shoulder"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 350
+      },
+      "model": "modelengine:herald_of_light_phase_1/left_shoulder"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 351
+      },
+      "model": "modelengine:herald_of_light_phase_2/light_knight_phase_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 352
+      },
+      "model": "modelengine:herald_of_light_phase_2/reflect_mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 353
+      },
+      "model": "modelengine:herald_of_light_phase_2/front_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 354
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_wing_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 355
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_wing_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 356
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_wing_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 357
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 358
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 359
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_wing_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 360
+      },
+      "model": "modelengine:herald_of_light_phase_2/back_cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 361
+      },
+      "model": "modelengine:herald_of_light_phase_2/mirror"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 362
+      },
+      "model": "modelengine:herald_of_light_phase_2/mirror2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 363
+      },
+      "model": "modelengine:herald_of_light_phase_2/core"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 364
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_chest_part"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 365
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 366
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 367
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_chest_part"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 368
+      },
+      "model": "modelengine:herald_of_light_phase_2/mirror_beam_spin_effect2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 369
+      },
+      "model": "modelengine:herald_of_light_phase_2/mirror_beam_spin_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 370
+      },
+      "model": "modelengine:herald_of_light_phase_2/spear"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 371
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_hand_beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 372
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_spear_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 373
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 374
+      },
+      "model": "modelengine:herald_of_light_phase_2/shield"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 375
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_hand_beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 376
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 377
+      },
+      "model": "modelengine:herald_of_light_phase_2/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 378
+      },
+      "model": "modelengine:herald_of_light_phase_2/beam_spin_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 379
+      },
+      "model": "modelengine:herald_of_light_phase_2/beam_spin_effect2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 380
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_shoulder"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 381
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_cut_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 382
+      },
+      "model": "modelengine:herald_of_light_phase_2/left_cut_effect"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 383
+      },
+      "model": "modelengine:herald_of_light_phase_2/feather_crest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 384
+      },
+      "model": "modelengine:herald_of_light_phase_2/right_shoulder"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 385
+      },
+      "model": "modelengine:holy_lantern/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 386
+      },
+      "model": "modelengine:holy_spear/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 387
+      },
+      "model": "modelengine:ice_cast/magic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 388
+      },
+      "model": "modelengine:ice_cast/ring"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 389
+      },
+      "model": "modelengine:light_blue_ball_shoot/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 390
+      },
+      "model": "modelengine:light_blue_ball_shoot/cube"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 391
+      },
+      "model": "modelengine:light_herald_spear/spear"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 392
+      },
+      "model": "modelengine:light_herald_spear2/spear"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 393
+      },
+      "model": "modelengine:light_projectile/light_fireball"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 394
+      },
+      "model": "modelengine:light_projectile/light_fireball_part_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 395
+      },
+      "model": "modelengine:light_warrior/wing3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 396
+      },
+      "model": "modelengine:light_warrior/wing4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 397
+      },
+      "model": "modelengine:light_warrior/wing2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 398
+      },
+      "model": "modelengine:light_warrior/core_part"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 399
+      },
+      "model": "modelengine:light_warrior/wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 400
+      },
+      "model": "modelengine:light_warrior/light_warrior"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 401
+      },
+      "model": "modelengine:light_warrior/cloth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 402
+      },
+      "model": "modelengine:light_warrior/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 403
+      },
+      "model": "modelengine:light_warrior/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 404
+      },
+      "model": "modelengine:light_warrior/left_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 405
+      },
+      "model": "modelengine:light_warrior/spear"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 406
+      },
+      "model": "modelengine:light_warrior/shield"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 407
+      },
+      "model": "modelengine:log/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 408
+      },
+      "model": "modelengine:lostassets_bucaneer_boom/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 409
+      },
+      "model": "modelengine:lostassets_bucaneer_tentacle/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 410
+      },
+      "model": "modelengine:lostassets_bucaneer_tentacle/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 411
+      },
+      "model": "modelengine:lostassets_bucaneer_tentacle/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 412
+      },
+      "model": "modelengine:lostassets_bucaneer_tentacle/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 413
+      },
+      "model": "modelengine:lostassets_bucaneer_tentacle/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 414
+      },
+      "model": "modelengine:lostassets_revenant/torso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 415
+      },
+      "model": "modelengine:lostassets_revenant/rightarm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 416
+      },
+      "model": "modelengine:lostassets_revenant/leftarm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 417
+      },
+      "model": "modelengine:lostassets_revenant/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 418
+      },
+      "model": "modelengine:lostassets_revenant/doombringer_greatsword_brutal_legends"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 419
+      },
+      "model": "modelengine:lucifer/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 420
+      },
+      "model": "modelengine:lucifer/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 421
+      },
+      "model": "modelengine:lucifer/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 422
+      },
+      "model": "modelengine:lucifer/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 423
+      },
+      "model": "modelengine:lucifer/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 424
+      },
+      "model": "modelengine:lucifer/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 425
+      },
+      "model": "modelengine:lucifer/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 426
+      },
+      "model": "modelengine:lucifer/left_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 427
+      },
+      "model": "modelengine:lucifer/right_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 428
+      },
+      "model": "modelengine:lucifer/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 429
+      },
+      "model": "modelengine:lucifer/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 430
+      },
+      "model": "modelengine:lucifer_wings/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 431
+      },
+      "model": "modelengine:magical_blade/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 432
+      },
+      "model": "modelengine:magical_blades/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 433
+      },
+      "model": "modelengine:magical_blades/body3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 434
+      },
+      "model": "modelengine:magical_blades/body4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 435
+      },
+      "model": "modelengine:magical_blades/body5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 436
+      },
+      "model": "modelengine:magical_blades/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 437
+      },
+      "model": "modelengine:megalodon/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 438
+      },
+      "model": "modelengine:megalodon/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 439
+      },
+      "model": "modelengine:megalodon/lefthand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 440
+      },
+      "model": "modelengine:megalodon/chain1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 441
+      },
+      "model": "modelengine:megalodon/sword3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 442
+      },
+      "model": "modelengine:megalodon/righthand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 443
+      },
+      "model": "modelengine:megalodon/sword4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 444
+      },
+      "model": "modelengine:megalodon/fin"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 445
+      },
+      "model": "modelengine:megalodon/tailroot"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 446
+      },
+      "model": "modelengine:megalodon/mouth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 447
+      },
+      "model": "modelengine:megalodon/chain2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 448
+      },
+      "model": "modelengine:megalodon/sword"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 449
+      },
+      "model": "modelengine:megalodon/tail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 450
+      },
+      "model": "modelengine:megalodon/chain3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 451
+      },
+      "model": "modelengine:megalodon/tail2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 452
+      },
+      "model": "modelengine:megalodon/sword2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 453
+      },
+      "model": "modelengine:megalodon/chain4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 454
+      },
+      "model": "modelengine:megalodon/tail3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 455
+      },
+      "model": "modelengine:meteor_storm_magic_circle/middle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 456
+      },
+      "model": "modelengine:meteor_storm_magic_circle/outer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 457
+      },
+      "model": "modelengine:meteor_storm_magic_circle/letters"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 458
+      },
+      "model": "modelengine:meteor_storm_meteor/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 459
+      },
+      "model": "modelengine:npc_mammon/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 460
+      },
+      "model": "modelengine:npc_mammon/rightleg2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 461
+      },
+      "model": "modelengine:npc_mammon/rightarm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 462
+      },
+      "model": "modelengine:npc_mammon/tangan2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 463
+      },
+      "model": "modelengine:npc_mammon/wingarm1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 464
+      },
+      "model": "modelengine:npc_mammon/tangan1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 465
+      },
+      "model": "modelengine:npc_mammon/leftleg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 466
+      },
+      "model": "modelengine:npc_mammon/wingarm2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 467
+      },
+      "model": "modelengine:npc_mammon/wingarm3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 468
+      },
+      "model": "modelengine:npc_mammon/rightarm4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 469
+      },
+      "model": "modelengine:npc_mammon/wingarm4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 470
+      },
+      "model": "modelengine:npc_mammon/leftarm4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 471
+      },
+      "model": "modelengine:npc_mammon/rightarm2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 472
+      },
+      "model": "modelengine:npc_mammon/rightleg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 473
+      },
+      "model": "modelengine:npc_mammon/leftleg2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 474
+      },
+      "model": "modelengine:npc_mammon/finger_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 475
+      },
+      "model": "modelengine:npc_mammon/finger_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 476
+      },
+      "model": "modelengine:npc_mammon/finger_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 477
+      },
+      "model": "modelengine:npc_mammon/finger_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 478
+      },
+      "model": "modelengine:npc_mammon/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 479
+      },
+      "model": "modelengine:npc_mammon/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 480
+      },
+      "model": "modelengine:npc_mammon/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 481
+      },
+      "model": "modelengine:npc_mammon/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 482
+      },
+      "model": "modelengine:npc_mammon/bone11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 483
+      },
+      "model": "modelengine:npc_mammon/finger_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 484
+      },
+      "model": "modelengine:npc_mammon/finger_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 485
+      },
+      "model": "modelengine:npc_mammon/finger_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 486
+      },
+      "model": "modelengine:npc_mammon/finger_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 487
+      },
+      "model": "modelengine:npc_mammon/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 488
+      },
+      "model": "modelengine:npc_mammon/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 489
+      },
+      "model": "modelengine:npc_mammon/bone13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 490
+      },
+      "model": "modelengine:npc_mammon/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 491
+      },
+      "model": "modelengine:npc_mammon/finger_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 492
+      },
+      "model": "modelengine:npc_mammon/finger_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 493
+      },
+      "model": "modelengine:npc_mammon/finger_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 494
+      },
+      "model": "modelengine:npc_mammon/finger_16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 495
+      },
+      "model": "modelengine:npc_mammon/bone15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 496
+      },
+      "model": "modelengine:npc_mammon/finger_21"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 497
+      },
+      "model": "modelengine:npc_mammon/finger_22"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 498
+      },
+      "model": "modelengine:npc_mammon/finger_23"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 499
+      },
+      "model": "modelengine:npc_mammon/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 500
+      },
+      "model": "modelengine:npc_mammon/finger_24"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 501
+      },
+      "model": "modelengine:npc_mammon/bone14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 502
+      },
+      "model": "modelengine:npc_mammon/finger_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 503
+      },
+      "model": "modelengine:npc_mammon/finger_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 504
+      },
+      "model": "modelengine:npc_mammon/finger_17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 505
+      },
+      "model": "modelengine:npc_mammon/finger_15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 506
+      },
+      "model": "modelengine:npc_mammon/mouth_open"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 507
+      },
+      "model": "modelengine:npc_mammon/kepala"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 508
+      },
+      "model": "modelengine:npc_mammon/finger_20"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 509
+      },
+      "model": "modelengine:npc_mammon/finger_18"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 510
+      },
+      "model": "modelengine:npc_mammon/finger_19"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 511
+      },
+      "model": "modelengine:npc_mammon/finger_25"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 512
+      },
+      "model": "modelengine:npc_mammon/bone12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 513
+      },
+      "model": "modelengine:npc_mammon/tanduk"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 514
+      },
+      "model": "modelengine:npc_mammon/tanduk3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 515
+      },
+      "model": "modelengine:npc_mammon/tanduk4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 516
+      },
+      "model": "modelengine:npc_mammon/tanduk2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 517
+      },
+      "model": "modelengine:ore_copper/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 518
+      },
+      "model": "modelengine:ore_diamond/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 519
+      },
+      "model": "modelengine:ore_dragonite/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 520
+      },
+      "model": "modelengine:ore_emerald/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 521
+      },
+      "model": "modelengine:ore_gold/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 522
+      },
+      "model": "modelengine:ore_iron/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 523
+      },
+      "model": "modelengine:ore_ruby/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 524
+      },
+      "model": "modelengine:ore_sapphire/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 525
+      },
+      "model": "modelengine:ore_topaz/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 526
+      },
+      "model": "modelengine:paladin_hammer_fx/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 527
+      },
+      "model": "modelengine:pebbles_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 528
+      },
+      "model": "modelengine:pebbles_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 529
+      },
+      "model": "modelengine:phoenix/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 530
+      },
+      "model": "modelengine:phoenix/tail_left_last"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 531
+      },
+      "model": "modelengine:phoenix/tail_right_last"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 532
+      },
+      "model": "modelengine:phoenix/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 533
+      },
+      "model": "modelengine:phoenix/tail_right"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 534
+      },
+      "model": "modelengine:phoenix/tail_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 535
+      },
+      "model": "modelengine:phoenix/tail_left"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 536
+      },
+      "model": "modelengine:phoenix/tail_left_last_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 537
+      },
+      "model": "modelengine:phoenix/tail_right_last_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 538
+      },
+      "model": "modelengine:phoenix/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 539
+      },
+      "model": "modelengine:phoenix/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 540
+      },
+      "model": "modelengine:phoenix/neck"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 541
+      },
+      "model": "modelengine:phoenix/tail_right_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 542
+      },
+      "model": "modelengine:phoenix/tail_mid_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 543
+      },
+      "model": "modelengine:phoenix/tail_left_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 544
+      },
+      "model": "modelengine:phoenix/right_wing_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 545
+      },
+      "model": "modelengine:phoenix/left_wing_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 546
+      },
+      "model": "modelengine:phoenix/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 547
+      },
+      "model": "modelengine:phoenix/right_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 548
+      },
+      "model": "modelengine:phoenix/left_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 549
+      },
+      "model": "modelengine:phoenix/jaw"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 550
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx/vfx"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 551
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 552
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/left_wings"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 553
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/right_wings"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 554
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/left_wings2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 555
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/right_wings2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 556
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/left_wings3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 557
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_death_landing/right_wings3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 558
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 559
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 560
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 561
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 562
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 563
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 564
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 565
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 566
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 567
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 568
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 569
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_vfx_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 570
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 571
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 572
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 573
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 574
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 575
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 576
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 577
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/devastate_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 578
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 579
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 580
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 581
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 582
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 583
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 584
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 585
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 586
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 587
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 588
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 589
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_ground_vfx_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 590
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 591
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 592
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 593
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 594
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 595
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 596
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 597
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 598
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/smoke_ring_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 599
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 600
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 601
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 602
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 603
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 604
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 605
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 606
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 607
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 608
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 609
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_summoner"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 610
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_cooldown"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 611
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/death_landing_vfx_radius"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 612
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 613
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 614
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 615
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 616
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 617
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 618
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_part/soul_slash_impact_vfx_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 619
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/ground_vfx_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 620
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/ground_vfx_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 621
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 622
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/ground_vfx_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 623
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 624
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_1_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 625
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_3_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 626
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_2_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 627
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_5_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 628
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_4_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 629
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_1_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 630
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_3_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 631
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_2_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 632
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_5_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 633
+      },
+      "model": "modelengine:ps_ec_soul_demonic_vfx_soul_capture/fg_4_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 634
+      },
+      "model": "modelengine:reaping_claw/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 635
+      },
+      "model": "modelengine:reaping_claw/mid_finger"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 636
+      },
+      "model": "modelengine:reaping_claw/thumb"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 637
+      },
+      "model": "modelengine:reaping_claw/right_finger"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 638
+      },
+      "model": "modelengine:reaping_claw/left_finger"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 639
+      },
+      "model": "modelengine:reaping_claw/mid_finger_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 640
+      },
+      "model": "modelengine:reaping_claw/thumb_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 641
+      },
+      "model": "modelengine:reaping_claw/right_finger_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 642
+      },
+      "model": "modelengine:reaping_claw/left_finger_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 643
+      },
+      "model": "modelengine:rise_shark/first"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 644
+      },
+      "model": "modelengine:rise_shark/second"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 645
+      },
+      "model": "modelengine:rise_shark/third"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 646
+      },
+      "model": "modelengine:rise_shark/fourth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 647
+      },
+      "model": "modelengine:rise_shark/fifth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 648
+      },
+      "model": "modelengine:rise_shark/sixth"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 649
+      },
+      "model": "modelengine:rise_shark/seventh"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 650
+      },
+      "model": "modelengine:rise_shark/last"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 651
+      },
+      "model": "modelengine:runestone_heal/magic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 652
+      },
+      "model": "modelengine:runestone_heal/left_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 653
+      },
+      "model": "modelengine:runestone_heal/right_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 654
+      },
+      "model": "modelengine:runestone_heal/stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 655
+      },
+      "model": "modelengine:runestone_resistance/magic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 656
+      },
+      "model": "modelengine:runestone_resistance/left_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 657
+      },
+      "model": "modelengine:runestone_resistance/right_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 658
+      },
+      "model": "modelengine:runestone_resistance/stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 659
+      },
+      "model": "modelengine:runestone_speed/magic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 660
+      },
+      "model": "modelengine:runestone_speed/left_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 661
+      },
+      "model": "modelengine:runestone_speed/right_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 662
+      },
+      "model": "modelengine:runestone_speed/stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 663
+      },
+      "model": "modelengine:runestone_strength/magic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 664
+      },
+      "model": "modelengine:runestone_strength/left_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 665
+      },
+      "model": "modelengine:runestone_strength/right_stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 666
+      },
+      "model": "modelengine:runestone_strength/stone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 667
+      },
+      "model": "modelengine:shadow_dragon/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 668
+      },
+      "model": "modelengine:shadow_dragon/left_thigh"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 669
+      },
+      "model": "modelengine:shadow_dragon/right_thigh"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 670
+      },
+      "model": "modelengine:shadow_dragon/tail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 671
+      },
+      "model": "modelengine:shadow_dragon/stomach"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 672
+      },
+      "model": "modelengine:shadow_dragon/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 673
+      },
+      "model": "modelengine:shadow_dragon/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 674
+      },
+      "model": "modelengine:shadow_dragon/tail_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 675
+      },
+      "model": "modelengine:shadow_dragon/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 676
+      },
+      "model": "modelengine:shadow_dragon/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 677
+      },
+      "model": "modelengine:shadow_dragon/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 678
+      },
+      "model": "modelengine:shadow_dragon/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 679
+      },
+      "model": "modelengine:shadow_dragon/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 680
+      },
+      "model": "modelengine:shadow_dragon/left_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 681
+      },
+      "model": "modelengine:shadow_dragon/right_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 682
+      },
+      "model": "modelengine:shadow_dragon/tail_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 683
+      },
+      "model": "modelengine:shadow_dragon/neck"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 684
+      },
+      "model": "modelengine:shadow_dragon/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 685
+      },
+      "model": "modelengine:shadow_dragon/right_wing_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 686
+      },
+      "model": "modelengine:shadow_dragon/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 687
+      },
+      "model": "modelengine:shadow_dragon/left_wing_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 688
+      },
+      "model": "modelengine:shadow_dragon/left_foot"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 689
+      },
+      "model": "modelengine:shadow_dragon/right_foot"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 690
+      },
+      "model": "modelengine:shadow_dragon/tail_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 691
+      },
+      "model": "modelengine:shadow_dragon/upper_neck"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 692
+      },
+      "model": "modelengine:shadow_dragon/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 693
+      },
+      "model": "modelengine:shadow_dragon/right_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 694
+      },
+      "model": "modelengine:shadow_dragon/left_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 695
+      },
+      "model": "modelengine:shadow_dragon/left_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 696
+      },
+      "model": "modelengine:shadow_dragon/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 697
+      },
+      "model": "modelengine:shadow_dragon/jaw"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 698
+      },
+      "model": "modelengine:shark_big_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 699
+      },
+      "model": "modelengine:shark_big_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 700
+      },
+      "model": "modelengine:shark_big_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 701
+      },
+      "model": "modelengine:shark_big_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 702
+      },
+      "model": "modelengine:shark_big_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 703
+      },
+      "model": "modelengine:shark_big_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 704
+      },
+      "model": "modelengine:shark_ground_crack/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 705
+      },
+      "model": "modelengine:shark_muter_muter/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 706
+      },
+      "model": "modelengine:shark_muter_muter/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 707
+      },
+      "model": "modelengine:shark_muter_muter/lower_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 708
+      },
+      "model": "modelengine:shark_muter_muter/solower_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 709
+      },
+      "model": "modelengine:shark_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 710
+      },
+      "model": "modelengine:shark_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 711
+      },
+      "model": "modelengine:shark_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 712
+      },
+      "model": "modelengine:shark_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 713
+      },
+      "model": "modelengine:shark_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 714
+      },
+      "model": "modelengine:shark_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 715
+      },
+      "model": "modelengine:shark_slash_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 716
+      },
+      "model": "modelengine:shark_spin/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 717
+      },
+      "model": "modelengine:shark_tornado/stome_footer_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 718
+      },
+      "model": "modelengine:shark_tornado/stom_top_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 719
+      },
+      "model": "modelengine:shark_tornado/stom_top_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 720
+      },
+      "model": "modelengine:shark_tornado/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 721
+      },
+      "model": "modelengine:shark_tornado/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 722
+      },
+      "model": "modelengine:shark_tornado/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 723
+      },
+      "model": "modelengine:shark_tornado/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 724
+      },
+      "model": "modelengine:shark_tornado/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 725
+      },
+      "model": "modelengine:shark_tornado/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 726
+      },
+      "model": "modelengine:shark_tornado/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 727
+      },
+      "model": "modelengine:shark_tornado/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 728
+      },
+      "model": "modelengine:shark_tornado/bone15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 729
+      },
+      "model": "modelengine:shark_tornado/bone16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 730
+      },
+      "model": "modelengine:shark_tornado/bone13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 731
+      },
+      "model": "modelengine:shark_tornado/bone14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 732
+      },
+      "model": "modelengine:soul_scythe/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 733
+      },
+      "model": "modelengine:soul_smash/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 734
+      },
+      "model": "modelengine:soul_smash/hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 735
+      },
+      "model": "modelengine:soul_smash/fg_1_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 736
+      },
+      "model": "modelengine:soul_smash/fg_3_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 737
+      },
+      "model": "modelengine:soul_smash/fg_2_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 738
+      },
+      "model": "modelengine:soul_smash/fg_5_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 739
+      },
+      "model": "modelengine:soul_smash/fg_4_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 740
+      },
+      "model": "modelengine:soul_smash/fg_1_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 741
+      },
+      "model": "modelengine:soul_smash/fg_3_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 742
+      },
+      "model": "modelengine:soul_smash/fg_2_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 743
+      },
+      "model": "modelengine:soul_smash/fg_5_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 744
+      },
+      "model": "modelengine:soul_smash/fg_4_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 745
+      },
+      "model": "modelengine:spirit_guardian/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 746
+      },
+      "model": "modelengine:spirit_guardian/upper_body_up"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 747
+      },
+      "model": "modelengine:spirit_guardian/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 748
+      },
+      "model": "modelengine:spirit_guardian/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 749
+      },
+      "model": "modelengine:spirit_guardian/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 750
+      },
+      "model": "modelengine:spirit_guardian/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 751
+      },
+      "model": "modelengine:spirit_guardian/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 752
+      },
+      "model": "modelengine:spirit_guardian/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 753
+      },
+      "model": "modelengine:spirit_guardian/right_hand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 754
+      },
+      "model": "modelengine:spirit_guardian/doombringer_greatsword_brutal_legends"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 755
+      },
+      "model": "modelengine:spirit_horse/upper_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 756
+      },
+      "model": "modelengine:spirit_horse/left_thigh"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 757
+      },
+      "model": "modelengine:spirit_horse/right_thigh"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 758
+      },
+      "model": "modelengine:spirit_horse/upper_body_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 759
+      },
+      "model": "modelengine:spirit_horse/tail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 760
+      },
+      "model": "modelengine:spirit_horse/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 761
+      },
+      "model": "modelengine:spirit_horse/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 762
+      },
+      "model": "modelengine:spirit_horse/chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 763
+      },
+      "model": "modelengine:spirit_horse/tail_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 764
+      },
+      "model": "modelengine:spirit_horse/left_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 765
+      },
+      "model": "modelengine:spirit_horse/right_ankle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 766
+      },
+      "model": "modelengine:spirit_horse/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 767
+      },
+      "model": "modelengine:spirit_horse/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 768
+      },
+      "model": "modelengine:spirit_horse/neck"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 769
+      },
+      "model": "modelengine:spirit_horse/tail_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 770
+      },
+      "model": "modelengine:spirit_horse/right_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 771
+      },
+      "model": "modelengine:spirit_horse/left_wrist"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 772
+      },
+      "model": "modelengine:spirit_horse/neck_mid"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 773
+      },
+      "model": "modelengine:spirit_horse/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 774
+      },
+      "model": "modelengine:sun_light_beam/ring3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 775
+      },
+      "model": "modelengine:sun_light_beam/ring"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 776
+      },
+      "model": "modelengine:sun_light_beam/ring2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 777
+      },
+      "model": "modelengine:sun_light_beam/beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 778
+      },
+      "model": "modelengine:sun_light_long_beam/ring3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 779
+      },
+      "model": "modelengine:sun_light_long_beam/ring"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 780
+      },
+      "model": "modelengine:sun_light_long_beam/ring2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 781
+      },
+      "model": "modelengine:sun_light_long_beam/beam"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 782
+      },
+      "model": "modelengine:tear_of_god/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 783
+      },
+      "model": "modelengine:vase_common/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 784
+      },
+      "model": "modelengine:vase_small/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 785
+      },
+      "model": "modelengine:vase_tall/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 786
+      },
+      "model": "modelengine:vfx_blood_bat/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 787
+      },
+      "model": "modelengine:vfx_blood_bat/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 788
+      },
+      "model": "modelengine:vfx_blood_bat/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 789
+      },
+      "model": "modelengine:vfx_blood_bat/right_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 790
+      },
+      "model": "modelengine:vfx_blood_bat/left_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 791
+      },
+      "model": "modelengine:vfx_blood_impact_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 792
+      },
+      "model": "modelengine:vfx_blood_impact_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 793
+      },
+      "model": "modelengine:vfx_blood_impact_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 794
+      },
+      "model": "modelengine:vfx_blood_impact_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 795
+      },
+      "model": "modelengine:vfx_blood_impact_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 796
+      },
+      "model": "modelengine:vfx_blood_impact_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 797
+      },
+      "model": "modelengine:vfx_blood_impact_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 798
+      },
+      "model": "modelengine:vfx_blood_meteor/strings1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 799
+      },
+      "model": "modelengine:vfx_blood_meteor/strings2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 800
+      },
+      "model": "modelengine:vfx_blood_meteor/orb"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 801
+      },
+      "model": "modelengine:vfx_blood_rupture_1/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 802
+      },
+      "model": "modelengine:vfx_blood_rupture_2/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 803
+      },
+      "model": "modelengine:vfx_blood_rupture_3/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 804
+      },
+      "model": "modelengine:vfx_blood_rupture_4/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 805
+      },
+      "model": "modelengine:vfx_blood_rupture_5/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 806
+      },
+      "model": "modelengine:vfx_blood_spike_b/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 807
+      },
+      "model": "modelengine:vfx_blood_spike_m/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 808
+      },
+      "model": "modelengine:vfx_blood_spike_s/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 809
+      },
+      "model": "modelengine:vfx_blood_transform/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 810
+      },
+      "model": "modelengine:vfx_bloodborne_dagger/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 811
+      },
+      "model": "modelengine:vfx_bloodborne_dagger/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 812
+      },
+      "model": "modelengine:vfx_bloodborne_grimoire/left_page"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 813
+      },
+      "model": "modelengine:vfx_bloodborne_grimoire/right_page"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 814
+      },
+      "model": "modelengine:vfx_bloodborne_needle/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 815
+      },
+      "model": "modelengine:vfx_bloodborne_scythe/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 816
+      },
+      "model": "modelengine:vfx_bloodborne_scythe/madebylispixel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 817
+      },
+      "model": "modelengine:vfx_bloodborne_scythe/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 818
+      },
+      "model": "modelengine:vfx_bloodborne_scythe_spin/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 819
+      },
+      "model": "modelengine:vfx_bloodborne_scythe_spin/madebylispixel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 820
+      },
+      "model": "modelengine:vfx_bloodborne_scythe_spin/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 821
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/wave1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 822
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/wave2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 823
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 824
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 825
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 826
+      },
+      "model": "modelengine:vfx_bloodmoon_dash/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 827
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 828
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 829
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 830
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 831
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 832
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 833
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 834
+      },
+      "model": "modelengine:vfx_bloodmoon_slash_8/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 835
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_1/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 836
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 837
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_2/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 838
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 839
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_3/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 840
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 841
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_4/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 842
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 843
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_5/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 844
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 845
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_6/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 846
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 847
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_7/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 848
+      },
+      "model": "modelengine:vfx_bloodmoon_thrust_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 849
+      },
+      "model": "modelengine:vfx_gale_dash_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 850
+      },
+      "model": "modelengine:vfx_gale_dash_10/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 851
+      },
+      "model": "modelengine:vfx_gale_dash_11/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 852
+      },
+      "model": "modelengine:vfx_gale_dash_12/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 853
+      },
+      "model": "modelengine:vfx_gale_dash_13/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 854
+      },
+      "model": "modelengine:vfx_gale_dash_14/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 855
+      },
+      "model": "modelengine:vfx_gale_dash_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 856
+      },
+      "model": "modelengine:vfx_gale_dash_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 857
+      },
+      "model": "modelengine:vfx_gale_dash_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 858
+      },
+      "model": "modelengine:vfx_gale_dash_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 859
+      },
+      "model": "modelengine:vfx_gale_dash_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 860
+      },
+      "model": "modelengine:vfx_gale_dash_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 861
+      },
+      "model": "modelengine:vfx_gale_dash_8/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 862
+      },
+      "model": "modelengine:vfx_gale_dash_9/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 863
+      },
+      "model": "modelengine:vfx_gale_ground_impact/wave1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 864
+      },
+      "model": "modelengine:vfx_gale_ground_impact/wave2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 865
+      },
+      "model": "modelengine:vfx_gale_impact/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 866
+      },
+      "model": "modelengine:vfx_gale_impact/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 867
+      },
+      "model": "modelengine:vfx_gale_slash_1/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 868
+      },
+      "model": "modelengine:vfx_gale_slash_10/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 869
+      },
+      "model": "modelengine:vfx_gale_slash_11/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 870
+      },
+      "model": "modelengine:vfx_gale_slash_2/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 871
+      },
+      "model": "modelengine:vfx_gale_slash_3/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 872
+      },
+      "model": "modelengine:vfx_gale_slash_4/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 873
+      },
+      "model": "modelengine:vfx_gale_slash_5/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 874
+      },
+      "model": "modelengine:vfx_gale_slash_6/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 875
+      },
+      "model": "modelengine:vfx_gale_slash_7/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 876
+      },
+      "model": "modelengine:vfx_gale_slash_8/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 877
+      },
+      "model": "modelengine:vfx_gale_slash_9/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 878
+      },
+      "model": "modelengine:vfx_gale_spear/trail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 879
+      },
+      "model": "modelengine:vfx_gale_spear/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 880
+      },
+      "model": "modelengine:vfx_gale_spear/wave3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 881
+      },
+      "model": "modelengine:vfx_gale_spear/wave1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 882
+      },
+      "model": "modelengine:vfx_gale_spear/wave2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 883
+      },
+      "model": "modelengine:vfx_gale_spin/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 884
+      },
+      "model": "modelengine:vfx_gale_thrust_1/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 885
+      },
+      "model": "modelengine:vfx_gale_thrust_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 886
+      },
+      "model": "modelengine:vfx_gale_thrust_2/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 887
+      },
+      "model": "modelengine:vfx_gale_thrust_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 888
+      },
+      "model": "modelengine:vfx_gale_thrust_3/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 889
+      },
+      "model": "modelengine:vfx_gale_thrust_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 890
+      },
+      "model": "modelengine:vfx_gale_thrust_4/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 891
+      },
+      "model": "modelengine:vfx_gale_thrust_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 892
+      },
+      "model": "modelengine:vfx_gale_thrust_5/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 893
+      },
+      "model": "modelengine:vfx_gale_thrust_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 894
+      },
+      "model": "modelengine:vfx_gale_thrust_6/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 895
+      },
+      "model": "modelengine:vfx_gale_thrust_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 896
+      },
+      "model": "modelengine:vfx_gale_thrust_7/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 897
+      },
+      "model": "modelengine:vfx_gale_thrust_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 898
+      },
+      "model": "modelengine:vfx_gale_thrust_8/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 899
+      },
+      "model": "modelengine:vfx_gale_thrust_8/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 900
+      },
+      "model": "modelengine:vfx_gale_thrust_9/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 901
+      },
+      "model": "modelengine:vfx_gale_thrust_9/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 902
+      },
+      "model": "modelengine:vfx_gale_tornado/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 903
+      },
+      "model": "modelengine:vfx_gale_tornado/body3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 904
+      },
+      "model": "modelengine:vfx_gale_tornado/body4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 905
+      },
+      "model": "modelengine:vfx_gale_tornado/body5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 906
+      },
+      "model": "modelengine:vfx_gale_tornado/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 907
+      },
+      "model": "modelengine:vfx_gale_vault_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 908
+      },
+      "model": "modelengine:vfx_gale_vault_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 909
+      },
+      "model": "modelengine:vfx_gale_vault_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 910
+      },
+      "model": "modelengine:vfx_gale_vault_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 911
+      },
+      "model": "modelengine:vfx_gale_vault_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 912
+      },
+      "model": "modelengine:vfx_gale_vault_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 913
+      },
+      "model": "modelengine:vfx_gale_vault_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 914
+      },
+      "model": "modelengine:vfx_gale_vault_8/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 915
+      },
+      "model": "modelengine:vfx_ghost_pierce_1/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 916
+      },
+      "model": "modelengine:vfx_ghost_pierce_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 917
+      },
+      "model": "modelengine:vfx_ghost_pierce_2/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 918
+      },
+      "model": "modelengine:vfx_ghost_pierce_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 919
+      },
+      "model": "modelengine:vfx_ghost_pierce_3/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 920
+      },
+      "model": "modelengine:vfx_ghost_pierce_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 921
+      },
+      "model": "modelengine:vfx_ghost_pierce_4/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 922
+      },
+      "model": "modelengine:vfx_ghost_pierce_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 923
+      },
+      "model": "modelengine:vfx_ghost_pierce_5/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 924
+      },
+      "model": "modelengine:vfx_ghost_pierce_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 925
+      },
+      "model": "modelengine:vfx_ghost_pierce_6/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 926
+      },
+      "model": "modelengine:vfx_ghost_pierce_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 927
+      },
+      "model": "modelengine:vfx_ghost_pierce_7/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 928
+      },
+      "model": "modelengine:vfx_ghost_pierce_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 929
+      },
+      "model": "modelengine:vfx_ghost_pierce_8/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 930
+      },
+      "model": "modelengine:vfx_ghost_pierce_8/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 931
+      },
+      "model": "modelengine:vfx_ghost_spin/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 932
+      },
+      "model": "modelengine:vfx_ghost_zigzag_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 933
+      },
+      "model": "modelengine:vfx_ghost_zigzag_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 934
+      },
+      "model": "modelengine:vfx_ghost_zigzag_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 935
+      },
+      "model": "modelengine:vfx_ghost_zigzag_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 936
+      },
+      "model": "modelengine:vfx_ghost_zigzag_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 937
+      },
+      "model": "modelengine:vfx_ghost_zigzag_6/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 938
+      },
+      "model": "modelengine:vfx_ghost_zigzag_7/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 939
+      },
+      "model": "modelengine:vfx_ghost_zigzag_8/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 940
+      },
+      "model": "modelengine:vfx_ground_crack/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 941
+      },
+      "model": "modelengine:vfx_ground_crack_debris/stone_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 942
+      },
+      "model": "modelengine:vfx_ground_crack_debris/stone_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 943
+      },
+      "model": "modelengine:vfx_ground_crack_debris/stone_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 944
+      },
+      "model": "modelengine:vfx_ground_crack_debris/stone_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 945
+      },
+      "model": "modelengine:vfx_ground_crack_debris/stone_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 946
+      },
+      "model": "modelengine:vfx_meditation_beads/left_bead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 947
+      },
+      "model": "modelengine:vfx_meditation_beads/right_back_bead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 948
+      },
+      "model": "modelengine:vfx_meditation_beads/right_bead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 949
+      },
+      "model": "modelengine:vfx_meditation_beads/front_bead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 950
+      },
+      "model": "modelengine:vfx_meditation_beads/left_back_bead"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 951
+      },
+      "model": "modelengine:vfx_michael_fists/gauntlet2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 952
+      },
+      "model": "modelengine:vfx_michael_fists/gauntlet"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 953
+      },
+      "model": "modelengine:vfx_michael_gauntlet/gauntlet"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 954
+      },
+      "model": "modelengine:vfx_shark_anchor/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 955
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/body_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 956
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 957
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 958
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 959
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 960
+      },
+      "model": "modelengine:vfx_shark_anchor_muter/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 961
+      },
+      "model": "modelengine:vfx_shark_rust/wave1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 962
+      },
+      "model": "modelengine:vfx_shark_rust/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 963
+      },
+      "model": "modelengine:vfx_shark_rust/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 964
+      },
+      "model": "modelengine:vfx_shark_rust/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 965
+      },
+      "model": "modelengine:vfx_shark_rust/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 966
+      },
+      "model": "modelengine:void_chains/chain_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 967
+      },
+      "model": "modelengine:void_chains/chain_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 968
+      },
+      "model": "modelengine:void_chains/chain_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 969
+      },
+      "model": "modelengine:void_chains/chain_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 970
+      },
+      "model": "modelengine:void_chains/chain_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 971
+      },
+      "model": "modelengine:void_chains/chain_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 972
+      },
+      "model": "modelengine:void_chains/chain_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 973
+      },
+      "model": "modelengine:wrath_dash/stone_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 974
+      },
+      "model": "modelengine:wrath_dash/stone_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 975
+      },
+      "model": "modelengine:wrath_dash/stone_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 976
+      },
+      "model": "modelengine:wrath_dash/stone_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 977
+      },
+      "model": "modelengine:wrath_dash/body2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 978
+      },
+      "model": "modelengine:wrath_dash/body3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 979
+      },
+      "model": "modelengine:wrath_dash/stone_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 980
+      },
+      "model": "modelengine:wrath_dash/body4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 981
+      },
+      "model": "modelengine:wrath_dash/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 982
+      },
+      "model": "modelengine:wrath_dash/group10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 983
+      },
+      "model": "modelengine:wrath_dash/group8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 984
+      },
+      "model": "modelengine:wrath_dash/group7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 985
+      },
+      "model": "modelengine:wrath_dash/group6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 986
+      },
+      "model": "modelengine:wrath_dash/group4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 987
+      },
+      "model": "modelengine:wrath_dash/group3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 988
+      },
+      "model": "modelengine:wrath_dash/group5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 989
+      },
+      "model": "modelengine:wrath_dash/group2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 990
+      },
+      "model": "modelengine:wrath_dash/group"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 991
+      },
+      "model": "modelengine:vfx_buster/buster_skill"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 992
+      },
+      "model": "modelengine:vfx_buster/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 993
+      },
+      "model": "modelengine:vfx_buster/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 994
+      },
+      "model": "modelengine:vfx_buster/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 995
+      },
+      "model": "modelengine:vfx_buster/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 996
+      },
+      "model": "modelengine:vfx_buster/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 997
+      },
+      "model": "modelengine:vfx_heavenly_shelter/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 998
+      },
+      "model": "modelengine:vfx_heavenly_shelter/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 999
+      },
+      "model": "modelengine:vfx_heavenly_shelter/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1000
+      },
+      "model": "modelengine:vfx_mana_sphere/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1001
+      },
+      "model": "modelengine:vfx_mana_sphere/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1002
+      },
+      "model": "modelengine:vfx_mana_stride/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1003
+      },
+      "model": "modelengine:vfx_mana_stride/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1004
+      },
+      "model": "modelengine:vfx_mana_stride/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1005
+      },
+      "model": "modelengine:vfx_mana_stride_1/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "modelengine:vfx_mana_stride_2/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "modelengine:vfx_mana_stride_3/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "modelengine:vfx_mana_stride_4/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1009
+      },
+      "model": "modelengine:vfx_mana_stride_5/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1010
+      },
+      "model": "modelengine:fx_divine_rage/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1011
+      },
+      "model": "modelengine:fx_divine_rage/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1012
+      },
+      "model": "modelengine:fx_judgement_of_heaven/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1013
+      },
+      "model": "modelengine:fx_charge_of_light/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1014
+      },
+      "model": "modelengine:fx_light_hole/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1015
+      },
+      "model": "modelengine:fx_light_hole/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1016
+      },
+      "model": "modelengine:fx_compassion_circle/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1017
+      },
+      "model": "modelengine:fx_compassion_circle_blue/root"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1018
+      },
+      "model": "modelengine:fx_shooting_star/fx"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1019
+      },
+      "model": "modelengine:fx_shooting_star/kaira"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1020
+      },
+      "model": "modelengine:fx_shooting_star/star"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1021
+      },
+      "model": "modelengine:fx_shooting_star/flip"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1022
+      },
+      "model": "modelengine:fx_stargaze_trail/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1023
+      },
+      "model": "modelengine:fx_stargaze_trail/fx3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1024
+      },
+      "model": "modelengine:fx_stargaze_trail/kaira3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1025
+      },
+      "model": "modelengine:fx_stargaze_trail/fx2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1026
+      },
+      "model": "modelengine:fx_stargaze_trail/kaira2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1027
+      },
+      "model": "modelengine:fx_stargaze_trail/fx"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1028
+      },
+      "model": "modelengine:fx_stargaze_trail/kaira"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1029
+      },
+      "model": "modelengine:fx_stargaze_trail/star3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1030
+      },
+      "model": "modelengine:fx_stargaze_trail/flip3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1031
+      },
+      "model": "modelengine:fx_stargaze_trail/star2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1032
+      },
+      "model": "modelengine:fx_stargaze_trail/flip2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1033
+      },
+      "model": "modelengine:fx_stargaze_trail/star"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1034
+      },
+      "model": "modelengine:fx_stargaze_trail/flip"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1035
+      },
+      "model": "modelengine:fx_aether_strike/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1036
+      },
+      "model": "modelengine:fx_honor_circle/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1037
+      },
+      "model": "modelengine:envy_evo_arrow/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1038
+      },
+      "model": "modelengine:envy_evo_arrow/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1039
+      },
+      "model": "modelengine:envy_evo_arrow/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1040
+      },
+      "model": "modelengine:envy_evo_arrowrain/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1041
+      },
+      "model": "modelengine:envy_evo_arrowrain/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1042
+      },
+      "model": "modelengine:envy_evo_blackhole/globe"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1043
+      },
+      "model": "modelengine:envy_evo_blackhole/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1044
+      },
+      "model": "modelengine:envy_evo_blackhole/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1045
+      },
+      "model": "modelengine:envy_evo_blackhole/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1046
+      },
+      "model": "modelengine:envy_evo_blackhole/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1047
+      },
+      "model": "modelengine:envy_evo_blackhole/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1048
+      },
+      "model": "modelengine:envy_evo_blackhole/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1049
+      },
+      "model": "modelengine:envy_evo_blackhole/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1050
+      },
+      "model": "modelengine:envy_evo_blackhole/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1051
+      },
+      "model": "modelengine:envy_evo_blackhole/t2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1052
+      },
+      "model": "modelengine:envy_evo_blast/bone17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1053
+      },
+      "model": "modelengine:envy_evo_blast/bone15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1054
+      },
+      "model": "modelengine:envy_evo_blast/bone16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1055
+      },
+      "model": "modelengine:envy_evo_blast/bone10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1056
+      },
+      "model": "modelengine:envy_evo_blast/bone13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1057
+      },
+      "model": "modelengine:envy_evo_blast/bone14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1058
+      },
+      "model": "modelengine:envy_evo_blast/bone11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1059
+      },
+      "model": "modelengine:envy_evo_blast/bone12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1060
+      },
+      "model": "modelengine:envy_evo_blast/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1061
+      },
+      "model": "modelengine:envy_evo_blast/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1062
+      },
+      "model": "modelengine:envy_evo_blast/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1063
+      },
+      "model": "modelengine:envy_evo_blast/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1064
+      },
+      "model": "modelengine:envy_evo_blast/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1065
+      },
+      "model": "modelengine:envy_evo_blast/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1066
+      },
+      "model": "modelengine:envy_evo_blast/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1067
+      },
+      "model": "modelengine:envy_evo_blast/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1068
+      },
+      "model": "modelengine:envy_evo_chain/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1069
+      },
+      "model": "modelengine:envy_evo_chain/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1070
+      },
+      "model": "modelengine:envy_evo_chain/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1071
+      },
+      "model": "modelengine:envy_evo_chain/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1072
+      },
+      "model": "modelengine:envy_evo_chain/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1073
+      },
+      "model": "modelengine:envy_evo_chain/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1074
+      },
+      "model": "modelengine:envy_evo_chain/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1075
+      },
+      "model": "modelengine:envy_evo_chain/scythe"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1076
+      },
+      "model": "modelengine:envy_evo_chainbind/chain"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1077
+      },
+      "model": "modelengine:envy_evo_chainbind/chain2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1078
+      },
+      "model": "modelengine:envy_evo_chainslash/slash2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1079
+      },
+      "model": "modelengine:envy_evo_chainslash/slash"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1080
+      },
+      "model": "modelengine:envy_evo_chainslash/slash3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1081
+      },
+      "model": "modelengine:envy_evo_chainslash/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1082
+      },
+      "model": "modelengine:envy_evo_chainslash/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1083
+      },
+      "model": "modelengine:envy_evo_chainslash/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1084
+      },
+      "model": "modelengine:envy_evo_chainslash/bone10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1085
+      },
+      "model": "modelengine:envy_evo_chainslash/bone9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1086
+      },
+      "model": "modelengine:envy_evo_chainslash/bone8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1087
+      },
+      "model": "modelengine:envy_evo_chainslash/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1088
+      },
+      "model": "modelengine:envy_evo_chainslash/bone7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1089
+      },
+      "model": "modelengine:envy_evo_chainslash/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1090
+      },
+      "model": "modelengine:envy_evo_rose/spike2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1091
+      },
+      "model": "modelengine:envy_evo_rose/spike3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1092
+      },
+      "model": "modelengine:envy_evo_rose/spike4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1093
+      },
+      "model": "modelengine:envy_evo_rose/rose"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1094
+      },
+      "model": "modelengine:envy_evo_rose/spike"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1095
+      },
+      "model": "modelengine:envy_evo_rose/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1096
+      },
+      "model": "modelengine:envy_evo_rose/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1097
+      },
+      "model": "modelengine:envy_evo_rose/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1098
+      },
+      "model": "modelengine:fx_baroness/sacred_lance"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1099
+      },
+      "model": "modelengine:vfx_blue_rupture_1/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1100
+      },
+      "model": "modelengine:vfx_blue_rupture_2/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1101
+      },
+      "model": "modelengine:vfx_blue_rupture_3/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1102
+      },
+      "model": "modelengine:vfx_blue_rupture_4/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1103
+      },
+      "model": "modelengine:vfx_blue_rupture_5/crack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1104
+      },
+      "model": "modelengine:fx_olkalilre/sacred_lance"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1105
+      },
+      "model": "modelengine:fx_sacred_sling/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1106
+      },
+      "model": "modelengine:fx_sacred_sling/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1107
+      },
+      "model": "modelengine:fx_sacred_sling/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1108
+      },
+      "model": "modelengine:fx_sacred_sling/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1109
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1110
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1111
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1112
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1113
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1114
+      },
+      "model": "modelengine:springrpg_diligence_wings/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1115
+      },
+      "model": "modelengine:burung/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1116
+      },
+      "model": "modelengine:burung/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1117
+      },
+      "model": "modelengine:burung/right_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1118
+      },
+      "model": "modelengine:burung/left_wing"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1119
+      },
+      "model": "modelengine:burung/tail"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1120
+      },
+      "model": "modelengine:burung/right_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1121
+      },
+      "model": "modelengine:burung/left_wing_end"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1122
+      },
+      "model": "modelengine:archane_grace/bone3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1123
+      },
+      "model": "modelengine:archane_grace/bone2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1124
+      },
+      "model": "modelengine:archane_grace/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10000
+      },
+      "model": "magiccosmetics:item/hotdog"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10001
+      },
+      "model": "magiccosmetics:item/balloon"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10002
+      },
+      "model": "magiccosmetics:item/stick"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10003
+      },
+      "model": "magiccosmetics:item/brush"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10004
+      },
+      "model": "magiccosmetics:item/tone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10005
+      },
+      "model": "magiccosmetics:item/backpack"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10006
+      },
+      "model": "magiccosmetics:item/stand"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10007
+      },
+      "model": "magiccosmetics:item/token"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10008
+      },
+      "model": "magiccosmetics:item/mexhat"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10010
+      },
+      "model": "magiccosmetics:item/topeng/lenatha"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10011
+      },
+      "model": "item/leather_horse_armor"
+    }
+  ],
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/leather_horse_armor"
+  }
+}

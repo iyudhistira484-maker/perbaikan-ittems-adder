@@ -1,0 +1,49 @@
+info:
+  namespace: darkness_armor
+armors_rendering:
+  darkness_set_armor:
+    color: '#08080c'
+    layer_1: darkness_armor_layer_1
+    layer_2: darkness_armor_layer_2
+    use_color: false
+items:
+  darkness_helmet:
+    resource:
+      model_id: 8000
+      generate: true
+      textures:
+      - darkness_helmet
+    specific_properties:
+      armor:
+        slot: head
+        custom_armor: darkness_set_armor
+  darkness_chestplate:
+    resource:
+      model_id: 8001
+      generate: true
+      textures:
+      - darkness_chestplate
+    specific_properties:
+      armor:
+        slot: chest
+        custom_armor: darkness_set_armor
+  darkness_leggings:
+    resource:
+      model_id: 8002
+      generate: true
+      textures:
+      - darkness_leggings
+    specific_properties:
+      armor:
+        slot: legs
+        custom_armor: darkness_set_armor
+  darkness_boots:
+    resource:
+      model_id: 8003
+      generate: true
+      textures:
+      - darkness_boots
+    specific_properties:
+      armor:
+        slot: feet
+        custom_armor: darkness_set_armor

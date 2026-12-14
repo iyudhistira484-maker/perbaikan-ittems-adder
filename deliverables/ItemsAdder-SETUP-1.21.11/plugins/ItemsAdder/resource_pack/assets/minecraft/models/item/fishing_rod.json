@@ -1,0 +1,1 @@
+{"parent":"item/handheld_rod","textures":{"layer0":"item/fishing_rod"},"overrides":[{"predicate":{"cast":1},"model":"item/fishing_rod_cast"},{"predicate":{"custom_model_data":10000},"model":"draculaset:fishing"},{"predicate":{"cast":1,"custom_model_data":10000},"model":"draculaset:fishing_cast"},{"predicate":{"custom_model_data":10001},"model":"item/fishing_rod"}]}

@@ -1,0 +1,1140 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/ajul"
+        }
+      },
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/maji"
+        }
+      },
+      {
+        "threshold": 3.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/ikan"
+        }
+      },
+      {
+        "threshold": 4.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/omend"
+        }
+      },
+      {
+        "threshold": 5.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/ragnarok"
+        }
+      },
+      {
+        "threshold": 6.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/ubi"
+        }
+      },
+      {
+        "threshold": 7.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/misterius"
+        }
+      },
+      {
+        "threshold": 8.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/gempita"
+        }
+      },
+      {
+        "threshold": 9.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/awan"
+        }
+      },
+      {
+        "threshold": 10.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/febri"
+        }
+      },
+      {
+        "threshold": 11.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/garox"
+        }
+      },
+      {
+        "threshold": 12.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/ikan1"
+        }
+      },
+      {
+        "threshold": 13.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/indra"
+        }
+      },
+      {
+        "threshold": 14.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/tirta"
+        }
+      },
+      {
+        "threshold": 15.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/tanduk_eles"
+        }
+      },
+      {
+        "threshold": 16.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/tanduk_leviatan"
+        }
+      },
+      {
+        "threshold": 17.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/demon_aspect"
+        }
+      },
+      {
+        "threshold": 18.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/topeng_mata_aspect"
+        }
+      },
+      {
+        "threshold": 19.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/purge"
+        }
+      },
+      {
+        "threshold": 20.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/mata_indra"
+        }
+      },
+      {
+        "threshold": 21.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/mata"
+        }
+      },
+      {
+        "threshold": 22.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/peci_tinggi"
+        }
+      },
+      {
+        "threshold": 24.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/michan_ears"
+        }
+      },
+      {
+        "threshold": 25.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/noya"
+        }
+      },
+      {
+        "threshold": 26.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/kamen_rider"
+        }
+      },
+      {
+        "threshold": 27.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/kepala_catur"
+        }
+      },
+      {
+        "threshold": 28.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/dezibabz"
+        }
+      },
+      {
+        "threshold": 29.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/commander_horn"
+        }
+      },
+      {
+        "threshold": 30.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/tanduk_grr"
+        }
+      },
+      {
+        "threshold": 31.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/nova_ears"
+        }
+      },
+      {
+        "threshold": 32.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/mata_ajul"
+        }
+      },
+      {
+        "threshold": 33.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/kedoy"
+        }
+      },
+      {
+        "threshold": 34.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 35.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/citem"
+        }
+      },
+      {
+        "threshold": 36.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "magiccosmetics:item/topeng/greed_crown"
+        }
+      },
+      {
+        "threshold": 2009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/null_bow"
+        }
+      },
+      {
+        "threshold": 2028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2031.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2032.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2034.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2035.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2037.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2038.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2039.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2052.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2053.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2054.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2055.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2056.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2057.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2058.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2059.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2060.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2061.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2062.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/icon_quick_shot"
+        }
+      },
+      {
+        "threshold": 2063.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/icon_windrazor"
+        }
+      },
+      {
+        "threshold": 2064.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2065.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2066.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2067.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2068.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2069.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2076.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2077.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2078.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2079.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2080.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2081.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2082.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2083.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2084.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2085.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2086.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2087.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2088.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2089.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2090.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2091.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2092.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2093.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2100.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2101.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2102.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2103.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2104.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2105.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2106.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2107.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2108.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2109.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2110.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2111.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2112.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2132.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2133.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2134.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2135.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2136.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2137.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2138.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2139.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2140.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2141.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2142.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2143.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2144.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2145.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2153.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2154.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2155.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2156.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2157.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2158.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2159.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2160.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2161.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2162.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2163.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2164.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2165.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2166.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2179.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2180.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2181.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2182.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2183.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2184.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2185.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2186.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2187.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2188.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2189.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2190.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2191.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2192.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2193.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2194.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2195.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2196.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2197.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2198.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2199.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2200.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2201.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2202.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2203.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2204.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2205.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2206.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2216.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2217.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2218.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2219.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2220.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2221.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2222.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      },
+      {
+        "threshold": 2223.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/coal"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/coal"
+    }
+  }
+}

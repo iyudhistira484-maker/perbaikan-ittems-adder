@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/envy_evo_blast"},"elements":[{"from":[3.5,7.200001,-2.7999992],"to":[12.5,10.6,-2.7999992],"faces":{"south":{"uv":[4.5,4.0,9.0,5.5],"tintindex":0,"rotation":0,"texture":"#0"},"north":{"uv":[0.0,4.0,4.5,5.5],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

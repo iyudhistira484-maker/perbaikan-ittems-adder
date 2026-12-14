@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 10000.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:chest"
+        }
+      },
+      {
+        "threshold": 10001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:chest"
+        }
+      },
+      {
+        "threshold": 10002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/sea_lantern"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/sea_lantern"
+    }
+  }
+}

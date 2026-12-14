@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/envy_evo_chain"},"elements":[{"from":[8.0,8.0,4.75],"to":[8.0,24.0,11.25],"faces":{"east":{"uv":[7.375,4.0,5.75,8.0],"tintindex":0,"rotation":0,"texture":"#0"},"west":{"uv":[5.75,4.0,7.375,8.0],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

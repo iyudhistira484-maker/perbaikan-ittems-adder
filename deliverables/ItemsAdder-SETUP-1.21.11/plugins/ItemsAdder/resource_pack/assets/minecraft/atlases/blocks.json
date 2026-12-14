@@ -1,0 +1,2954 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/allay/allay",
+      "sprite": "minecraft:entity/allay/allay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/armadillo",
+      "sprite": "minecraft:entity/armadillo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/armorstand/wood",
+      "sprite": "minecraft:entity/armorstand/wood"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/axolotl/axolotl_blue",
+      "sprite": "minecraft:entity/axolotl/axolotl_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/axolotl/axolotl_cyan",
+      "sprite": "minecraft:entity/axolotl/axolotl_cyan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/axolotl/axolotl_gold",
+      "sprite": "minecraft:entity/axolotl/axolotl_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/axolotl/axolotl_lucy",
+      "sprite": "minecraft:entity/axolotl/axolotl_lucy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/axolotl/axolotl_wild",
+      "sprite": "minecraft:entity/axolotl/axolotl_wild"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bat",
+      "sprite": "minecraft:entity/bat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/beacon_beam",
+      "sprite": "minecraft:entity/beacon_beam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bear/polarbear",
+      "sprite": "minecraft:entity/bear/polarbear"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bee/bee",
+      "sprite": "minecraft:entity/bee/bee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bee/bee_angry",
+      "sprite": "minecraft:entity/bee/bee_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bee/bee_angry_nectar",
+      "sprite": "minecraft:entity/bee/bee_angry_nectar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bee/bee_nectar",
+      "sprite": "minecraft:entity/bee/bee_nectar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bee/bee_stinger",
+      "sprite": "minecraft:entity/bee/bee_stinger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/blaze",
+      "sprite": "minecraft:entity/blaze"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/acacia",
+      "sprite": "minecraft:entity/boat/acacia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/bamboo",
+      "sprite": "minecraft:entity/boat/bamboo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/birch",
+      "sprite": "minecraft:entity/boat/birch"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/cherry",
+      "sprite": "minecraft:entity/boat/cherry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/dark_oak",
+      "sprite": "minecraft:entity/boat/dark_oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/jungle",
+      "sprite": "minecraft:entity/boat/jungle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/mangrove",
+      "sprite": "minecraft:entity/boat/mangrove"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/oak",
+      "sprite": "minecraft:entity/boat/oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/pale_oak",
+      "sprite": "minecraft:entity/boat/pale_oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/boat/spruce",
+      "sprite": "minecraft:entity/boat/spruce"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/breeze/breeze",
+      "sprite": "minecraft:entity/breeze/breeze"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/breeze/breeze_eyes",
+      "sprite": "minecraft:entity/breeze/breeze_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/breeze/breeze_wind",
+      "sprite": "minecraft:entity/breeze/breeze_wind"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/camel/camel",
+      "sprite": "minecraft:entity/camel/camel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/camel/camel_husk",
+      "sprite": "minecraft:entity/camel/camel_husk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/all_black",
+      "sprite": "minecraft:entity/cat/all_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/black",
+      "sprite": "minecraft:entity/cat/black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/british_shorthair",
+      "sprite": "minecraft:entity/cat/british_shorthair"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/calico",
+      "sprite": "minecraft:entity/cat/calico"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/cat_collar",
+      "sprite": "minecraft:entity/cat/cat_collar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/jellie",
+      "sprite": "minecraft:entity/cat/jellie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/ocelot",
+      "sprite": "minecraft:entity/cat/ocelot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/persian",
+      "sprite": "minecraft:entity/cat/persian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/ragdoll",
+      "sprite": "minecraft:entity/cat/ragdoll"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/red",
+      "sprite": "minecraft:entity/cat/red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/siamese",
+      "sprite": "minecraft:entity/cat/siamese"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/tabby",
+      "sprite": "minecraft:entity/cat/tabby"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cat/white",
+      "sprite": "minecraft:entity/cat/white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/acacia",
+      "sprite": "minecraft:entity/chest_boat/acacia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/bamboo",
+      "sprite": "minecraft:entity/chest_boat/bamboo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/birch",
+      "sprite": "minecraft:entity/chest_boat/birch"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/cherry",
+      "sprite": "minecraft:entity/chest_boat/cherry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/dark_oak",
+      "sprite": "minecraft:entity/chest_boat/dark_oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/jungle",
+      "sprite": "minecraft:entity/chest_boat/jungle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/mangrove",
+      "sprite": "minecraft:entity/chest_boat/mangrove"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/oak",
+      "sprite": "minecraft:entity/chest_boat/oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/pale_oak",
+      "sprite": "minecraft:entity/chest_boat/pale_oak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest_boat/spruce",
+      "sprite": "minecraft:entity/chest_boat/spruce"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chicken/cold_chicken",
+      "sprite": "minecraft:entity/chicken/cold_chicken"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chicken/temperate_chicken",
+      "sprite": "minecraft:entity/chicken/temperate_chicken"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chicken/warm_chicken",
+      "sprite": "minecraft:entity/chicken/warm_chicken"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/copper_golem",
+      "sprite": "minecraft:entity/copper_golem/copper_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/copper_golem_eyes",
+      "sprite": "minecraft:entity/copper_golem/copper_golem_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/exposed_copper_golem",
+      "sprite": "minecraft:entity/copper_golem/exposed_copper_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/exposed_copper_golem_eyes",
+      "sprite": "minecraft:entity/copper_golem/exposed_copper_golem_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/oxidized_copper_golem",
+      "sprite": "minecraft:entity/copper_golem/oxidized_copper_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/oxidized_copper_golem_eyes",
+      "sprite": "minecraft:entity/copper_golem/oxidized_copper_golem_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/weathered_copper_golem",
+      "sprite": "minecraft:entity/copper_golem/weathered_copper_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/copper_golem/weathered_copper_golem_eyes",
+      "sprite": "minecraft:entity/copper_golem/weathered_copper_golem_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cow/brown_mooshroom",
+      "sprite": "minecraft:entity/cow/brown_mooshroom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cow/cold_cow",
+      "sprite": "minecraft:entity/cow/cold_cow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cow/red_mooshroom",
+      "sprite": "minecraft:entity/cow/red_mooshroom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cow/temperate_cow",
+      "sprite": "minecraft:entity/cow/temperate_cow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/cow/warm_cow",
+      "sprite": "minecraft:entity/cow/warm_cow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/creaking/creaking",
+      "sprite": "minecraft:entity/creaking/creaking"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/creaking/creaking_eyes",
+      "sprite": "minecraft:entity/creaking/creaking_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/creeper/creeper",
+      "sprite": "minecraft:entity/creeper/creeper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/creeper/creeper_armor",
+      "sprite": "minecraft:entity/creeper/creeper_armor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/dolphin",
+      "sprite": "minecraft:entity/dolphin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/end_crystal/end_crystal",
+      "sprite": "minecraft:entity/end_crystal/end_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/end_crystal/end_crystal_beam",
+      "sprite": "minecraft:entity/end_crystal/end_crystal_beam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/end_gateway_beam",
+      "sprite": "minecraft:entity/end_gateway_beam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/end_portal",
+      "sprite": "minecraft:entity/end_portal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderdragon/dragon",
+      "sprite": "minecraft:entity/enderdragon/dragon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderdragon/dragon_exploding",
+      "sprite": "minecraft:entity/enderdragon/dragon_exploding"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderdragon/dragon_eyes",
+      "sprite": "minecraft:entity/enderdragon/dragon_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderdragon/dragon_fireball",
+      "sprite": "minecraft:entity/enderdragon/dragon_fireball"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderman/enderman",
+      "sprite": "minecraft:entity/enderman/enderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderman/enderman_eyes",
+      "sprite": "minecraft:entity/enderman/enderman_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/endermite",
+      "sprite": "minecraft:entity/endermite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/camel_husk_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/camel_husk_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/camel_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/camel_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/donkey_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/donkey_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/black_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/black_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/blue_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/blue_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/brown_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/brown_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/cyan_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/cyan_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/gray_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/gray_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/green_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/green_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/light_blue_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/light_blue_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/light_gray_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/light_gray_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/lime_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/lime_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/magenta_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/magenta_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/orange_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/orange_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/pink_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/pink_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/purple_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/purple_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/red_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/red_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/white_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/white_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/happy_ghast_body/yellow_harness",
+      "sprite": "minecraft:entity/equipment/happy_ghast_body/yellow_harness"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/copper",
+      "sprite": "minecraft:entity/equipment/horse_body/copper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/diamond",
+      "sprite": "minecraft:entity/equipment/horse_body/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/gold",
+      "sprite": "minecraft:entity/equipment/horse_body/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/iron",
+      "sprite": "minecraft:entity/equipment/horse_body/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/leather",
+      "sprite": "minecraft:entity/equipment/horse_body/leather"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/leather_overlay",
+      "sprite": "minecraft:entity/equipment/horse_body/leather_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_body/netherite",
+      "sprite": "minecraft:entity/equipment/horse_body/netherite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/horse_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/horse_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/chainmail",
+      "sprite": "minecraft:entity/equipment/humanoid/chainmail"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/copper",
+      "sprite": "minecraft:entity/equipment/humanoid/copper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/diamond",
+      "sprite": "minecraft:entity/equipment/humanoid/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/gold",
+      "sprite": "minecraft:entity/equipment/humanoid/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/iron",
+      "sprite": "minecraft:entity/equipment/humanoid/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/leather",
+      "sprite": "minecraft:entity/equipment/humanoid/leather"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/leather_overlay",
+      "sprite": "minecraft:entity/equipment/humanoid/leather_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/netherite",
+      "sprite": "minecraft:entity/equipment/humanoid/netherite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid/turtle_scute",
+      "sprite": "minecraft:entity/equipment/humanoid/turtle_scute"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/chainmail",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/chainmail"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/copper",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/copper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/diamond",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/gold",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/iron",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/leather",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/leather"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/leather_overlay",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/leather_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/humanoid_leggings/netherite",
+      "sprite": "minecraft:entity/equipment/humanoid_leggings/netherite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/black",
+      "sprite": "minecraft:entity/equipment/llama_body/black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/blue",
+      "sprite": "minecraft:entity/equipment/llama_body/blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/brown",
+      "sprite": "minecraft:entity/equipment/llama_body/brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/cyan",
+      "sprite": "minecraft:entity/equipment/llama_body/cyan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/gray",
+      "sprite": "minecraft:entity/equipment/llama_body/gray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/green",
+      "sprite": "minecraft:entity/equipment/llama_body/green"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/light_blue",
+      "sprite": "minecraft:entity/equipment/llama_body/light_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/light_gray",
+      "sprite": "minecraft:entity/equipment/llama_body/light_gray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/lime",
+      "sprite": "minecraft:entity/equipment/llama_body/lime"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/magenta",
+      "sprite": "minecraft:entity/equipment/llama_body/magenta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/orange",
+      "sprite": "minecraft:entity/equipment/llama_body/orange"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/pink",
+      "sprite": "minecraft:entity/equipment/llama_body/pink"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/purple",
+      "sprite": "minecraft:entity/equipment/llama_body/purple"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/red",
+      "sprite": "minecraft:entity/equipment/llama_body/red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/trader_llama",
+      "sprite": "minecraft:entity/equipment/llama_body/trader_llama"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/white",
+      "sprite": "minecraft:entity/equipment/llama_body/white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/llama_body/yellow",
+      "sprite": "minecraft:entity/equipment/llama_body/yellow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/mule_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/mule_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_body/copper",
+      "sprite": "minecraft:entity/equipment/nautilus_body/copper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_body/diamond",
+      "sprite": "minecraft:entity/equipment/nautilus_body/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_body/gold",
+      "sprite": "minecraft:entity/equipment/nautilus_body/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_body/iron",
+      "sprite": "minecraft:entity/equipment/nautilus_body/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_body/netherite",
+      "sprite": "minecraft:entity/equipment/nautilus_body/netherite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/nautilus_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/nautilus_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/pig_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/pig_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/skeleton_horse_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/skeleton_horse_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/strider_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/strider_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/wings/elytra",
+      "sprite": "minecraft:entity/equipment/wings/elytra"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/wolf_body/armadillo_scute",
+      "sprite": "minecraft:entity/equipment/wolf_body/armadillo_scute"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/wolf_body/armadillo_scute_overlay",
+      "sprite": "minecraft:entity/equipment/wolf_body/armadillo_scute_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/equipment/zombie_horse_saddle/saddle",
+      "sprite": "minecraft:entity/equipment/zombie_horse_saddle/saddle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/experience_orb",
+      "sprite": "minecraft:entity/experience_orb"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/cod",
+      "sprite": "minecraft:entity/fish/cod"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/pufferfish",
+      "sprite": "minecraft:entity/fish/pufferfish"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/salmon",
+      "sprite": "minecraft:entity/fish/salmon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a",
+      "sprite": "minecraft:entity/fish/tropical_a"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_1",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_2",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_3",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_4",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_5",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_a_pattern_6",
+      "sprite": "minecraft:entity/fish/tropical_a_pattern_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b",
+      "sprite": "minecraft:entity/fish/tropical_b"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_1",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_2",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_3",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_4",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_5",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fish/tropical_b_pattern_6",
+      "sprite": "minecraft:entity/fish/tropical_b_pattern_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fishing_hook",
+      "sprite": "minecraft:entity/fishing_hook"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fox/fox",
+      "sprite": "minecraft:entity/fox/fox"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fox/fox_sleep",
+      "sprite": "minecraft:entity/fox/fox_sleep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fox/snow_fox",
+      "sprite": "minecraft:entity/fox/snow_fox"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/fox/snow_fox_sleep",
+      "sprite": "minecraft:entity/fox/snow_fox_sleep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/frog/cold_frog",
+      "sprite": "minecraft:entity/frog/cold_frog"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/frog/temperate_frog",
+      "sprite": "minecraft:entity/frog/temperate_frog"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/frog/warm_frog",
+      "sprite": "minecraft:entity/frog/warm_frog"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/ghast/ghast",
+      "sprite": "minecraft:entity/ghast/ghast"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/ghast/ghast_shooting",
+      "sprite": "minecraft:entity/ghast/ghast_shooting"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/ghast/happy_ghast",
+      "sprite": "minecraft:entity/ghast/happy_ghast"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/ghast/happy_ghast_baby",
+      "sprite": "minecraft:entity/ghast/happy_ghast_baby"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/ghast/happy_ghast_ropes",
+      "sprite": "minecraft:entity/ghast/happy_ghast_ropes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/goat/goat",
+      "sprite": "minecraft:entity/goat/goat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/guardian",
+      "sprite": "minecraft:entity/guardian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/guardian_beam",
+      "sprite": "minecraft:entity/guardian_beam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/guardian_elder",
+      "sprite": "minecraft:entity/guardian_elder"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/hoglin/hoglin",
+      "sprite": "minecraft:entity/hoglin/hoglin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/hoglin/zoglin",
+      "sprite": "minecraft:entity/hoglin/zoglin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/donkey",
+      "sprite": "minecraft:entity/horse/donkey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_black",
+      "sprite": "minecraft:entity/horse/horse_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_brown",
+      "sprite": "minecraft:entity/horse/horse_brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_chestnut",
+      "sprite": "minecraft:entity/horse/horse_chestnut"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_creamy",
+      "sprite": "minecraft:entity/horse/horse_creamy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_darkbrown",
+      "sprite": "minecraft:entity/horse/horse_darkbrown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_gray",
+      "sprite": "minecraft:entity/horse/horse_gray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_markings_blackdots",
+      "sprite": "minecraft:entity/horse/horse_markings_blackdots"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_markings_white",
+      "sprite": "minecraft:entity/horse/horse_markings_white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_markings_whitedots",
+      "sprite": "minecraft:entity/horse/horse_markings_whitedots"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_markings_whitefield",
+      "sprite": "minecraft:entity/horse/horse_markings_whitefield"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_skeleton",
+      "sprite": "minecraft:entity/horse/horse_skeleton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_white",
+      "sprite": "minecraft:entity/horse/horse_white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/horse_zombie",
+      "sprite": "minecraft:entity/horse/horse_zombie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/horse/mule",
+      "sprite": "minecraft:entity/horse/mule"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/evoker",
+      "sprite": "minecraft:entity/illager/evoker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/evoker_fangs",
+      "sprite": "minecraft:entity/illager/evoker_fangs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/illusioner",
+      "sprite": "minecraft:entity/illager/illusioner"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/pillager",
+      "sprite": "minecraft:entity/illager/pillager"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/ravager",
+      "sprite": "minecraft:entity/illager/ravager"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/vex",
+      "sprite": "minecraft:entity/illager/vex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/vex_charging",
+      "sprite": "minecraft:entity/illager/vex_charging"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/illager/vindicator",
+      "sprite": "minecraft:entity/illager/vindicator"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/iron_golem/iron_golem",
+      "sprite": "minecraft:entity/iron_golem/iron_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/iron_golem/iron_golem_crackiness_high",
+      "sprite": "minecraft:entity/iron_golem/iron_golem_crackiness_high"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/iron_golem/iron_golem_crackiness_low",
+      "sprite": "minecraft:entity/iron_golem/iron_golem_crackiness_low"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/iron_golem/iron_golem_crackiness_medium",
+      "sprite": "minecraft:entity/iron_golem/iron_golem_crackiness_medium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/lead_knot",
+      "sprite": "minecraft:entity/lead_knot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/llama/brown",
+      "sprite": "minecraft:entity/llama/brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/llama/creamy",
+      "sprite": "minecraft:entity/llama/creamy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/llama/gray",
+      "sprite": "minecraft:entity/llama/gray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/llama/spit",
+      "sprite": "minecraft:entity/llama/spit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/llama/white",
+      "sprite": "minecraft:entity/llama/white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/minecart",
+      "sprite": "minecraft:entity/minecart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/nautilus/nautilus",
+      "sprite": "minecraft:entity/nautilus/nautilus"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/nautilus/nautilus_baby",
+      "sprite": "minecraft:entity/nautilus/nautilus_baby"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/nautilus/zombie_nautilus",
+      "sprite": "minecraft:entity/nautilus/zombie_nautilus"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/nautilus/zombie_nautilus_coral",
+      "sprite": "minecraft:entity/nautilus/zombie_nautilus_coral"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/aggressive_panda",
+      "sprite": "minecraft:entity/panda/aggressive_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/brown_panda",
+      "sprite": "minecraft:entity/panda/brown_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/lazy_panda",
+      "sprite": "minecraft:entity/panda/lazy_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/panda",
+      "sprite": "minecraft:entity/panda/panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/playful_panda",
+      "sprite": "minecraft:entity/panda/playful_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/weak_panda",
+      "sprite": "minecraft:entity/panda/weak_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/panda/worried_panda",
+      "sprite": "minecraft:entity/panda/worried_panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/parrot/parrot_blue",
+      "sprite": "minecraft:entity/parrot/parrot_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/parrot/parrot_green",
+      "sprite": "minecraft:entity/parrot/parrot_green"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/parrot/parrot_grey",
+      "sprite": "minecraft:entity/parrot/parrot_grey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/parrot/parrot_red_blue",
+      "sprite": "minecraft:entity/parrot/parrot_red_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/parrot/parrot_yellow_blue",
+      "sprite": "minecraft:entity/parrot/parrot_yellow_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/phantom",
+      "sprite": "minecraft:entity/phantom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/phantom_eyes",
+      "sprite": "minecraft:entity/phantom_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/pig/cold_pig",
+      "sprite": "minecraft:entity/pig/cold_pig"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/pig/temperate_pig",
+      "sprite": "minecraft:entity/pig/temperate_pig"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/pig/warm_pig",
+      "sprite": "minecraft:entity/pig/warm_pig"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/piglin/piglin",
+      "sprite": "minecraft:entity/piglin/piglin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/piglin/piglin_brute",
+      "sprite": "minecraft:entity/piglin/piglin_brute"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/piglin/zombified_piglin",
+      "sprite": "minecraft:entity/piglin/zombified_piglin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/alex",
+      "sprite": "minecraft:entity/player/slim/alex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/ari",
+      "sprite": "minecraft:entity/player/slim/ari"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/efe",
+      "sprite": "minecraft:entity/player/slim/efe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/kai",
+      "sprite": "minecraft:entity/player/slim/kai"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/makena",
+      "sprite": "minecraft:entity/player/slim/makena"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/noor",
+      "sprite": "minecraft:entity/player/slim/noor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/steve",
+      "sprite": "minecraft:entity/player/slim/steve"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/sunny",
+      "sprite": "minecraft:entity/player/slim/sunny"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/slim/zuri",
+      "sprite": "minecraft:entity/player/slim/zuri"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/alex",
+      "sprite": "minecraft:entity/player/wide/alex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/ari",
+      "sprite": "minecraft:entity/player/wide/ari"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/efe",
+      "sprite": "minecraft:entity/player/wide/efe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/kai",
+      "sprite": "minecraft:entity/player/wide/kai"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/makena",
+      "sprite": "minecraft:entity/player/wide/makena"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/noor",
+      "sprite": "minecraft:entity/player/wide/noor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/steve",
+      "sprite": "minecraft:entity/player/wide/steve"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/sunny",
+      "sprite": "minecraft:entity/player/wide/sunny"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/zuri",
+      "sprite": "minecraft:entity/player/wide/zuri"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/projectiles/arrow",
+      "sprite": "minecraft:entity/projectiles/arrow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/projectiles/spectral_arrow",
+      "sprite": "minecraft:entity/projectiles/spectral_arrow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/projectiles/tipped_arrow",
+      "sprite": "minecraft:entity/projectiles/tipped_arrow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/projectiles/wind_charge",
+      "sprite": "minecraft:entity/projectiles/wind_charge"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/black",
+      "sprite": "minecraft:entity/rabbit/black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/brown",
+      "sprite": "minecraft:entity/rabbit/brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/caerbannog",
+      "sprite": "minecraft:entity/rabbit/caerbannog"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/gold",
+      "sprite": "minecraft:entity/rabbit/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/salt",
+      "sprite": "minecraft:entity/rabbit/salt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/toast",
+      "sprite": "minecraft:entity/rabbit/toast"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/white",
+      "sprite": "minecraft:entity/rabbit/white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/rabbit/white_splotched",
+      "sprite": "minecraft:entity/rabbit/white_splotched"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/sheep/sheep",
+      "sprite": "minecraft:entity/sheep/sheep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/sheep/sheep_wool",
+      "sprite": "minecraft:entity/sheep/sheep_wool"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/sheep/sheep_wool_undercoat",
+      "sprite": "minecraft:entity/sheep/sheep_wool_undercoat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/silverfish",
+      "sprite": "minecraft:entity/silverfish"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/bogged",
+      "sprite": "minecraft:entity/skeleton/bogged"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/bogged_overlay",
+      "sprite": "minecraft:entity/skeleton/bogged_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/parched",
+      "sprite": "minecraft:entity/skeleton/parched"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/skeleton",
+      "sprite": "minecraft:entity/skeleton/skeleton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/stray",
+      "sprite": "minecraft:entity/skeleton/stray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/stray_overlay",
+      "sprite": "minecraft:entity/skeleton/stray_overlay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/wither_skeleton",
+      "sprite": "minecraft:entity/skeleton/wither_skeleton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/slime/magmacube",
+      "sprite": "minecraft:entity/slime/magmacube"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/slime/slime",
+      "sprite": "minecraft:entity/slime/slime"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/sniffer/sniffer",
+      "sprite": "minecraft:entity/sniffer/sniffer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/snow_golem",
+      "sprite": "minecraft:entity/snow_golem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/spider/cave_spider",
+      "sprite": "minecraft:entity/spider/cave_spider"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/spider/spider",
+      "sprite": "minecraft:entity/spider/spider"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/spider_eyes",
+      "sprite": "minecraft:entity/spider_eyes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/squid/glow_squid",
+      "sprite": "minecraft:entity/squid/glow_squid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/squid/squid",
+      "sprite": "minecraft:entity/squid/squid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/strider/strider",
+      "sprite": "minecraft:entity/strider/strider"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/strider/strider_cold",
+      "sprite": "minecraft:entity/strider/strider_cold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/tadpole/tadpole",
+      "sprite": "minecraft:entity/tadpole/tadpole"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/trident",
+      "sprite": "minecraft:entity/trident"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/trident_riptide",
+      "sprite": "minecraft:entity/trident_riptide"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/turtle/big_sea_turtle",
+      "sprite": "minecraft:entity/turtle/big_sea_turtle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/armorer",
+      "sprite": "minecraft:entity/villager/profession/armorer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/butcher",
+      "sprite": "minecraft:entity/villager/profession/butcher"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/cartographer",
+      "sprite": "minecraft:entity/villager/profession/cartographer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/cleric",
+      "sprite": "minecraft:entity/villager/profession/cleric"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/farmer",
+      "sprite": "minecraft:entity/villager/profession/farmer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/fisherman",
+      "sprite": "minecraft:entity/villager/profession/fisherman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/fletcher",
+      "sprite": "minecraft:entity/villager/profession/fletcher"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/leatherworker",
+      "sprite": "minecraft:entity/villager/profession/leatherworker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/librarian",
+      "sprite": "minecraft:entity/villager/profession/librarian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/mason",
+      "sprite": "minecraft:entity/villager/profession/mason"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/nitwit",
+      "sprite": "minecraft:entity/villager/profession/nitwit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/shepherd",
+      "sprite": "minecraft:entity/villager/profession/shepherd"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/toolsmith",
+      "sprite": "minecraft:entity/villager/profession/toolsmith"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession/weaponsmith",
+      "sprite": "minecraft:entity/villager/profession/weaponsmith"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession_level/diamond",
+      "sprite": "minecraft:entity/villager/profession_level/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession_level/emerald",
+      "sprite": "minecraft:entity/villager/profession_level/emerald"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession_level/gold",
+      "sprite": "minecraft:entity/villager/profession_level/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession_level/iron",
+      "sprite": "minecraft:entity/villager/profession_level/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/profession_level/stone",
+      "sprite": "minecraft:entity/villager/profession_level/stone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/desert",
+      "sprite": "minecraft:entity/villager/type/desert"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/jungle",
+      "sprite": "minecraft:entity/villager/type/jungle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/plains",
+      "sprite": "minecraft:entity/villager/type/plains"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/savanna",
+      "sprite": "minecraft:entity/villager/type/savanna"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/snow",
+      "sprite": "minecraft:entity/villager/type/snow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/swamp",
+      "sprite": "minecraft:entity/villager/type/swamp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/type/taiga",
+      "sprite": "minecraft:entity/villager/type/taiga"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/villager/villager",
+      "sprite": "minecraft:entity/villager/villager"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wandering_trader",
+      "sprite": "minecraft:entity/wandering_trader"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/warden/warden",
+      "sprite": "minecraft:entity/warden/warden"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/warden/warden_bioluminescent_layer",
+      "sprite": "minecraft:entity/warden/warden_bioluminescent_layer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/warden/warden_heart",
+      "sprite": "minecraft:entity/warden/warden_heart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/warden/warden_pulsating_spots_1",
+      "sprite": "minecraft:entity/warden/warden_pulsating_spots_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/warden/warden_pulsating_spots_2",
+      "sprite": "minecraft:entity/warden/warden_pulsating_spots_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/witch",
+      "sprite": "minecraft:entity/witch"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wither/wither",
+      "sprite": "minecraft:entity/wither/wither"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wither/wither_armor",
+      "sprite": "minecraft:entity/wither/wither_armor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wither/wither_invulnerable",
+      "sprite": "minecraft:entity/wither/wither_invulnerable"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf",
+      "sprite": "minecraft:entity/wolf/wolf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_angry",
+      "sprite": "minecraft:entity/wolf/wolf_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_armor_crackiness_high",
+      "sprite": "minecraft:entity/wolf/wolf_armor_crackiness_high"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_armor_crackiness_low",
+      "sprite": "minecraft:entity/wolf/wolf_armor_crackiness_low"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_armor_crackiness_medium",
+      "sprite": "minecraft:entity/wolf/wolf_armor_crackiness_medium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_ashen",
+      "sprite": "minecraft:entity/wolf/wolf_ashen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_ashen_angry",
+      "sprite": "minecraft:entity/wolf/wolf_ashen_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_ashen_tame",
+      "sprite": "minecraft:entity/wolf/wolf_ashen_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_black",
+      "sprite": "minecraft:entity/wolf/wolf_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_black_angry",
+      "sprite": "minecraft:entity/wolf/wolf_black_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_black_tame",
+      "sprite": "minecraft:entity/wolf/wolf_black_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_chestnut",
+      "sprite": "minecraft:entity/wolf/wolf_chestnut"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_chestnut_angry",
+      "sprite": "minecraft:entity/wolf/wolf_chestnut_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_chestnut_tame",
+      "sprite": "minecraft:entity/wolf/wolf_chestnut_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_collar",
+      "sprite": "minecraft:entity/wolf/wolf_collar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_rusty",
+      "sprite": "minecraft:entity/wolf/wolf_rusty"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_rusty_angry",
+      "sprite": "minecraft:entity/wolf/wolf_rusty_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_rusty_tame",
+      "sprite": "minecraft:entity/wolf/wolf_rusty_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_snowy",
+      "sprite": "minecraft:entity/wolf/wolf_snowy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_snowy_angry",
+      "sprite": "minecraft:entity/wolf/wolf_snowy_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_snowy_tame",
+      "sprite": "minecraft:entity/wolf/wolf_snowy_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_spotted",
+      "sprite": "minecraft:entity/wolf/wolf_spotted"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_spotted_angry",
+      "sprite": "minecraft:entity/wolf/wolf_spotted_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_spotted_tame",
+      "sprite": "minecraft:entity/wolf/wolf_spotted_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_striped",
+      "sprite": "minecraft:entity/wolf/wolf_striped"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_striped_angry",
+      "sprite": "minecraft:entity/wolf/wolf_striped_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_striped_tame",
+      "sprite": "minecraft:entity/wolf/wolf_striped_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_tame",
+      "sprite": "minecraft:entity/wolf/wolf_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_woods",
+      "sprite": "minecraft:entity/wolf/wolf_woods"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_woods_angry",
+      "sprite": "minecraft:entity/wolf/wolf_woods_angry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/wolf/wolf_woods_tame",
+      "sprite": "minecraft:entity/wolf/wolf_woods_tame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie/drowned",
+      "sprite": "minecraft:entity/zombie/drowned"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie/drowned_outer_layer",
+      "sprite": "minecraft:entity/zombie/drowned_outer_layer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie/husk",
+      "sprite": "minecraft:entity/zombie/husk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie/zombie",
+      "sprite": "minecraft:entity/zombie/zombie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/armorer",
+      "sprite": "minecraft:entity/zombie_villager/profession/armorer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/butcher",
+      "sprite": "minecraft:entity/zombie_villager/profession/butcher"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/cartographer",
+      "sprite": "minecraft:entity/zombie_villager/profession/cartographer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/cleric",
+      "sprite": "minecraft:entity/zombie_villager/profession/cleric"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/farmer",
+      "sprite": "minecraft:entity/zombie_villager/profession/farmer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/fisherman",
+      "sprite": "minecraft:entity/zombie_villager/profession/fisherman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/fletcher",
+      "sprite": "minecraft:entity/zombie_villager/profession/fletcher"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/leatherworker",
+      "sprite": "minecraft:entity/zombie_villager/profession/leatherworker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/librarian",
+      "sprite": "minecraft:entity/zombie_villager/profession/librarian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/mason",
+      "sprite": "minecraft:entity/zombie_villager/profession/mason"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/nitwit",
+      "sprite": "minecraft:entity/zombie_villager/profession/nitwit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/shepherd",
+      "sprite": "minecraft:entity/zombie_villager/profession/shepherd"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/toolsmith",
+      "sprite": "minecraft:entity/zombie_villager/profession/toolsmith"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession/weaponsmith",
+      "sprite": "minecraft:entity/zombie_villager/profession/weaponsmith"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession_level/diamond",
+      "sprite": "minecraft:entity/zombie_villager/profession_level/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession_level/emerald",
+      "sprite": "minecraft:entity/zombie_villager/profession_level/emerald"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession_level/gold",
+      "sprite": "minecraft:entity/zombie_villager/profession_level/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession_level/iron",
+      "sprite": "minecraft:entity/zombie_villager/profession_level/iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/profession_level/stone",
+      "sprite": "minecraft:entity/zombie_villager/profession_level/stone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/desert",
+      "sprite": "minecraft:entity/zombie_villager/type/desert"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/jungle",
+      "sprite": "minecraft:entity/zombie_villager/type/jungle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/plains",
+      "sprite": "minecraft:entity/zombie_villager/type/plains"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/savanna",
+      "sprite": "minecraft:entity/zombie_villager/type/savanna"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/snow",
+      "sprite": "minecraft:entity/zombie_villager/type/snow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/swamp",
+      "sprite": "minecraft:entity/zombie_villager/type/swamp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/type/taiga",
+      "sprite": "minecraft:entity/zombie_villager/type/taiga"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/zombie_villager/zombie_villager",
+      "sprite": "minecraft:entity/zombie_villager/zombie_villager"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/add_on_e",
+      "sprite": "modelengine:entity/add_on_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/arcane_magic_circle_e",
+      "sprite": "modelengine:entity/arcane_magic_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/axe_babarian_e",
+      "sprite": "modelengine:entity/axe_babarian_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_1_e",
+      "sprite": "modelengine:entity/babarian_impact_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_2_e",
+      "sprite": "modelengine:entity/babarian_impact_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_3_e",
+      "sprite": "modelengine:entity/babarian_impact_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_4_e",
+      "sprite": "modelengine:entity/babarian_impact_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_5_e",
+      "sprite": "modelengine:entity/babarian_impact_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_6_e",
+      "sprite": "modelengine:entity/babarian_impact_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_impact_7_e",
+      "sprite": "modelengine:entity/babarian_impact_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_1_e",
+      "sprite": "modelengine:entity/babarian_slash_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_2_e",
+      "sprite": "modelengine:entity/babarian_slash_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_3_e",
+      "sprite": "modelengine:entity/babarian_slash_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_4_e",
+      "sprite": "modelengine:entity/babarian_slash_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_5_e",
+      "sprite": "modelengine:entity/babarian_slash_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_6_e",
+      "sprite": "modelengine:entity/babarian_slash_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/babarian_slash_7_e",
+      "sprite": "modelengine:entity/babarian_slash_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/bolt_e",
+      "sprite": "modelengine:entity/bolt_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/bound_crack_e",
+      "sprite": "modelengine:entity/bound_crack_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/chest_aqua_e",
+      "sprite": "modelengine:entity/chest_aqua_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/chest_golden_e",
+      "sprite": "modelengine:entity/chest_golden_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/chest_light_e",
+      "sprite": "modelengine:entity/chest_light_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/chest_magma_e",
+      "sprite": "modelengine:entity/chest_magma_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/circle_of_compassion_blue_e",
+      "sprite": "modelengine:entity/circle_of_compassion_blue_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/circle_of_compassion_e",
+      "sprite": "modelengine:entity/circle_of_compassion_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/circle_of_honor_e",
+      "sprite": "modelengine:entity/circle_of_honor_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/cone_rupture_e",
+      "sprite": "modelengine:entity/cone_rupture_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_10_e",
+      "sprite": "modelengine:entity/dash_gale_10_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_11_e",
+      "sprite": "modelengine:entity/dash_gale_11_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_12_e",
+      "sprite": "modelengine:entity/dash_gale_12_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_13_e",
+      "sprite": "modelengine:entity/dash_gale_13_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_14_e",
+      "sprite": "modelengine:entity/dash_gale_14_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_1_e",
+      "sprite": "modelengine:entity/dash_gale_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_2_e",
+      "sprite": "modelengine:entity/dash_gale_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_3_e",
+      "sprite": "modelengine:entity/dash_gale_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_4_e",
+      "sprite": "modelengine:entity/dash_gale_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_5_e",
+      "sprite": "modelengine:entity/dash_gale_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_6_e",
+      "sprite": "modelengine:entity/dash_gale_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_7_e",
+      "sprite": "modelengine:entity/dash_gale_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_8_e",
+      "sprite": "modelengine:entity/dash_gale_8_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dash_gale_9_e",
+      "sprite": "modelengine:entity/dash_gale_9_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/dawnbringer_angel_e",
+      "sprite": "modelengine:entity/dawnbringer_angel_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/diligence_wings_e",
+      "sprite": "modelengine:entity/diligence_wings_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/divine_cross_e",
+      "sprite": "modelengine:entity/divine_cross_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/divine_magic_circle_e",
+      "sprite": "modelengine:entity/divine_magic_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/envy_evo_blast_e",
+      "sprite": "modelengine:entity/envy_evo_blast_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/envy_evo_chain_e",
+      "sprite": "modelengine:entity/envy_evo_chain_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/envy_evo_chainbind_e",
+      "sprite": "modelengine:entity/envy_evo_chainbind_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ergeox_e",
+      "sprite": "modelengine:entity/ergeox_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_arctic_charge_e",
+      "sprite": "modelengine:entity/fx_arctic_charge_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_aura_circle_e",
+      "sprite": "modelengine:entity/fx_aura_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_debris_e",
+      "sprite": "modelengine:entity/fx_debris_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_eternal_fury_aura",
+      "sprite": "modelengine:entity/fx_eternal_fury_aura"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_eternal_fury_aura_e",
+      "sprite": "modelengine:entity/fx_eternal_fury_aura_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_freeze_e",
+      "sprite": "modelengine:entity/fx_freeze_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_frost_shield_e",
+      "sprite": "modelengine:entity/fx_frost_shield_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_frostbite_e",
+      "sprite": "modelengine:entity/fx_frostbite_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_mirror_shuriken_e",
+      "sprite": "modelengine:entity/fx_mirror_shuriken_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_taunt_e",
+      "sprite": "modelengine:entity/fx_taunt_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_aura_circle_e",
+      "sprite": "modelengine:entity/fx_war_cry_aura_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_aura_e",
+      "sprite": "modelengine:entity/fx_war_cry_aura_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_1_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_2_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_3_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_4_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_5_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_6_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/fx_war_cry_spread_7_e",
+      "sprite": "modelengine:entity/fx_war_cry_spread_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/gloves",
+      "sprite": "modelengine:entity/gloves"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/gloves_e",
+      "sprite": "modelengine:entity/gloves_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/god_embodiment_e",
+      "sprite": "modelengine:entity/god_embodiment_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/god_of_death_e",
+      "sprite": "modelengine:entity/god_of_death_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/god_of_death_reaper_e",
+      "sprite": "modelengine:entity/god_of_death_reaper_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/hastur_e",
+      "sprite": "modelengine:entity/hastur_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/holy_lantern_e",
+      "sprite": "modelengine:entity/holy_lantern_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/holy_spear_e",
+      "sprite": "modelengine:entity/holy_spear_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/hook_e",
+      "sprite": "modelengine:entity/hook_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ice_crater_big_e",
+      "sprite": "modelengine:entity/ice_crater_big_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ice_crater_small_e",
+      "sprite": "modelengine:entity/ice_crater_small_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/impact_blue_shark_e",
+      "sprite": "modelengine:entity/impact_blue_shark_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/lucifer_e",
+      "sprite": "modelengine:entity/lucifer_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/magical_blade",
+      "sprite": "modelengine:entity/magical_blade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/magical_blade_e",
+      "sprite": "modelengine:entity/magical_blade_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/mana_stride_1_e",
+      "sprite": "modelengine:entity/mana_stride_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/mana_stride_2_e",
+      "sprite": "modelengine:entity/mana_stride_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/mana_stride_4_e",
+      "sprite": "modelengine:entity/mana_stride_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/mana_stride_5_e",
+      "sprite": "modelengine:entity/mana_stride_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/mana_stride_e",
+      "sprite": "modelengine:entity/mana_stride_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/meteor_storm_magic_circle_e",
+      "sprite": "modelengine:entity/meteor_storm_magic_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/meteor_storm_meteor_e",
+      "sprite": "modelengine:entity/meteor_storm_meteor_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/monk_chi_blast_e",
+      "sprite": "modelengine:entity/monk_chi_blast_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/nagaglaive",
+      "sprite": "modelengine:entity/nagaglaive"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_copper_e",
+      "sprite": "modelengine:entity/ore_copper_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_diamond_e",
+      "sprite": "modelengine:entity/ore_diamond_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_dragonite_e",
+      "sprite": "modelengine:entity/ore_dragonite_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_emerald_e",
+      "sprite": "modelengine:entity/ore_emerald_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_gold_e",
+      "sprite": "modelengine:entity/ore_gold_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_iron_e",
+      "sprite": "modelengine:entity/ore_iron_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_ruby_e",
+      "sprite": "modelengine:entity/ore_ruby_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_sapphire_e",
+      "sprite": "modelengine:entity/ore_sapphire_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ore_topaz_e",
+      "sprite": "modelengine:entity/ore_topaz_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/paladin_hammer_fx_e",
+      "sprite": "modelengine:entity/paladin_hammer_fx_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/pasted",
+      "sprite": "modelengine:entity/pasted"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/pasted1",
+      "sprite": "modelengine:entity/pasted1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/phoenix_e",
+      "sprite": "modelengine:entity/phoenix_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ps_ec_soul_demonic_vfx_1_e",
+      "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ps_ec_soul_demonic_vfx_2_e",
+      "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/ps_ec_soul_demonic_vfx_3_e",
+      "sprite": "modelengine:entity/ps_ec_soul_demonic_vfx_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/radiant_spin_e",
+      "sprite": "modelengine:entity/radiant_spin_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/reaping_claw_e",
+      "sprite": "modelengine:entity/reaping_claw_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/retexture_ice_crater_big_e",
+      "sprite": "modelengine:entity/retexture_ice_crater_big_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/retexture_ice_crater_small_e",
+      "sprite": "modelengine:entity/retexture_ice_crater_small_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/runestone_heal_e",
+      "sprite": "modelengine:entity/runestone_heal_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/runestone_resistance_e",
+      "sprite": "modelengine:entity/runestone_resistance_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/runestone_speed_e",
+      "sprite": "modelengine:entity/runestone_speed_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/runestone_strength_e",
+      "sprite": "modelengine:entity/runestone_strength_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/scythe_reaper_soul_e",
+      "sprite": "modelengine:entity/scythe_reaper_soul_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_dragon_e",
+      "sprite": "modelengine:entity/shadow_dragon_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash1_e",
+      "sprite": "modelengine:entity/shadow_slash1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash2_e",
+      "sprite": "modelengine:entity/shadow_slash2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash3_e",
+      "sprite": "modelengine:entity/shadow_slash3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash4_e",
+      "sprite": "modelengine:entity/shadow_slash4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash5_e",
+      "sprite": "modelengine:entity/shadow_slash5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_slash6_e",
+      "sprite": "modelengine:entity/shadow_slash6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shadow_spirit_e",
+      "sprite": "modelengine:entity/shadow_spirit_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shark_crack_big_e",
+      "sprite": "modelengine:entity/shark_crack_big_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/shark_impact_e",
+      "sprite": "modelengine:entity/shark_impact_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_10_e",
+      "sprite": "modelengine:entity/slash_gale_10_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_11_e",
+      "sprite": "modelengine:entity/slash_gale_11_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_1_e",
+      "sprite": "modelengine:entity/slash_gale_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_2_e",
+      "sprite": "modelengine:entity/slash_gale_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_3_e",
+      "sprite": "modelengine:entity/slash_gale_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_4_e",
+      "sprite": "modelengine:entity/slash_gale_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_5_e",
+      "sprite": "modelengine:entity/slash_gale_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_6_e",
+      "sprite": "modelengine:entity/slash_gale_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_7_e",
+      "sprite": "modelengine:entity/slash_gale_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_8_e",
+      "sprite": "modelengine:entity/slash_gale_8_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/slash_gale_9_e",
+      "sprite": "modelengine:entity/slash_gale_9_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/snowflake_fx_e",
+      "sprite": "modelengine:entity/snowflake_fx_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/spark_e",
+      "sprite": "modelengine:entity/spark_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/spin_gale_e",
+      "sprite": "modelengine:entity/spin_gale_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/spirit_horse_e",
+      "sprite": "modelengine:entity/spirit_horse_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/tear_of_god_e",
+      "sprite": "modelengine:entity/tear_of_god_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/texture_e",
+      "sprite": "modelengine:entity/texture_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_1_e",
+      "sprite": "modelengine:entity/thrust_gale_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_2_e",
+      "sprite": "modelengine:entity/thrust_gale_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_3_e",
+      "sprite": "modelengine:entity/thrust_gale_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_4_e",
+      "sprite": "modelengine:entity/thrust_gale_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_5_e",
+      "sprite": "modelengine:entity/thrust_gale_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_6_e",
+      "sprite": "modelengine:entity/thrust_gale_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_7_e",
+      "sprite": "modelengine:entity/thrust_gale_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_8_e",
+      "sprite": "modelengine:entity/thrust_gale_8_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/thrust_gale_9_e",
+      "sprite": "modelengine:entity/thrust_gale_9_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/tornado_gale_e",
+      "sprite": "modelengine:entity/tornado_gale_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/type1_e",
+      "sprite": "modelengine:entity/type1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_1_e",
+      "sprite": "modelengine:entity/vault_gale_1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_2_e",
+      "sprite": "modelengine:entity/vault_gale_2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_3_e",
+      "sprite": "modelengine:entity/vault_gale_3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_4_e",
+      "sprite": "modelengine:entity/vault_gale_4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_5_e",
+      "sprite": "modelengine:entity/vault_gale_5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_6_e",
+      "sprite": "modelengine:entity/vault_gale_6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_7_e",
+      "sprite": "modelengine:entity/vault_gale_7_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vault_gale_8_e",
+      "sprite": "modelengine:entity/vault_gale_8_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vfx_gale_impact_circle_e",
+      "sprite": "modelengine:entity/vfx_gale_impact_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vfx_gale_impact_line_e",
+      "sprite": "modelengine:entity/vfx_gale_impact_line_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vfx_gale_spear_e",
+      "sprite": "modelengine:entity/vfx_gale_spear_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vfx_gale_spear_trail_e",
+      "sprite": "modelengine:entity/vfx_gale_spear_trail_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/vfx_wind_circle_e",
+      "sprite": "modelengine:entity/vfx_wind_circle_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/void_arrow_e",
+      "sprite": "modelengine:entity/void_arrow_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/void_chains_e",
+      "sprite": "modelengine:entity/void_chains_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wings_texture_e",
+      "sprite": "modelengine:entity/wings_texture_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash1_e",
+      "sprite": "modelengine:entity/wrath_slash1_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash2_e",
+      "sprite": "modelengine:entity/wrath_slash2_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash3_e",
+      "sprite": "modelengine:entity/wrath_slash3_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash4_e",
+      "sprite": "modelengine:entity/wrath_slash4_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash5_e",
+      "sprite": "modelengine:entity/wrath_slash5_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash6_e",
+      "sprite": "modelengine:entity/wrath_slash6_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "modelengine:entity/wrath_slash7_e",
+      "sprite": "modelengine:entity/wrath_slash7_e"
+    }
+  ]
+}

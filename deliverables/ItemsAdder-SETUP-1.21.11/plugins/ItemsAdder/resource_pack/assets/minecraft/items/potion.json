@@ -1,0 +1,136 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 7990900.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:wings_cosmetic",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 7990901.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:wings_cosmetic_self",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 7990902.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:wings_cosmetic_self_2",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 7990903.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "draculaset:wings_cosmetic_normal_2",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8390008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:wings_cosmetic",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8390009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:wings_cosmetic_self",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8390010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:wings_cosmetic_self_2",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8390011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "starlight:wings_cosmetic_normal_2",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8390012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/potion",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}

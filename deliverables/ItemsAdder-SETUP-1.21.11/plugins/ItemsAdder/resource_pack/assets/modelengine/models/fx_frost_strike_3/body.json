@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/wrath_slash3"},"elements":[{"from":[-14.1875,8.0,-14.1875],"to":[30.1875,8.0,30.1875],"faces":{"up":{"uv":[0.0,0.0,16.0,16.0],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[0.0,16.0,16.0,0.0],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

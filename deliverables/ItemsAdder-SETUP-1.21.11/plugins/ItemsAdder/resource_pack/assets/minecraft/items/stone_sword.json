@@ -1,0 +1,293 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_scythe"
+        }
+      },
+      {
+        "threshold": 34.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flamos:flamos_model/flamos_scythe_shiny"
+        }
+      },
+      {
+        "threshold": 130.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "monk:monk_model/monk_gauntlet"
+        }
+      },
+      {
+        "threshold": 2009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/null_bow"
+        }
+      },
+      {
+        "threshold": 2010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:null_model/null_bow_shiny"
+        }
+      },
+      {
+        "threshold": 2011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_blade"
+        }
+      },
+      {
+        "threshold": 2012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "assassin:assassin_model/assassin_blade_shiny"
+        }
+      },
+      {
+        "threshold": 2017.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_sword"
+        }
+      },
+      {
+        "threshold": 2018.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "warrior:warrior_model/warrior_sword_shiny"
+        }
+      },
+      {
+        "threshold": 2019.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow"
+        }
+      },
+      {
+        "threshold": 2020.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archer:archer_model/archer_bow_shiny"
+        }
+      },
+      {
+        "threshold": 2021.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/mage_staff"
+        }
+      },
+      {
+        "threshold": 2022.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "mage:mage_model/mage_staff_shiny"
+        }
+      },
+      {
+        "threshold": 2025.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear"
+        }
+      },
+      {
+        "threshold": 2026.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "dragon_warrior:dragon_warrior_model/dragon_warrior_spear_shiny"
+        }
+      },
+      {
+        "threshold": 2027.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "druid:druid_model/druid_staff"
+        }
+      },
+      {
+        "threshold": 2028.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_sword"
+        }
+      },
+      {
+        "threshold": 2029.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/martial_artist_gauntlet"
+        }
+      },
+      {
+        "threshold": 2030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/martial_artist_gauntlet_shiny"
+        }
+      },
+      {
+        "threshold": 2033.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "summoner:summoner_model/summoner_tome"
+        }
+      },
+      {
+        "threshold": 2034.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "summoner:summoner_model/summoner_tome_shiny"
+        }
+      },
+      {
+        "threshold": 2035.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_hammer"
+        }
+      },
+      {
+        "threshold": 2036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "paladin:paladin_model/paladin_hammer_shiny"
+        }
+      },
+      {
+        "threshold": 2044.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/archmage_staff_shiny"
+        }
+      },
+      {
+        "threshold": 2046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/cleric_mace_shiny"
+        }
+      },
+      {
+        "threshold": 2052.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/mystical_card_illusionist_shiny"
+        }
+      },
+      {
+        "threshold": 2056.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "barbarian:babarian_model/axe_babarian"
+        }
+      },
+      {
+        "threshold": 2057.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "barbarian:babarian_model/axe_babarian_shiny"
+        }
+      },
+      {
+        "threshold": 2058.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "arctic_knight:arctic_knight_model/frigid_lance_arctic_knight"
+        }
+      },
+      {
+        "threshold": 2059.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "arctic_knight:arctic_knight_model/frigid_lance_darkice_arctic_knight"
+        }
+      },
+      {
+        "threshold": 2061.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_sword"
+        }
+      },
+      {
+        "threshold": 2062.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "artificer:artificer_model/artificer_blaster"
+        }
+      },
+      {
+        "threshold": 2063.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_sword"
+        }
+      },
+      {
+        "threshold": 2068.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gale_glaive:gale_glaive_model/gale_glaive_windreaver"
+        }
+      },
+      {
+        "threshold": 2069.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gale_glaive:gale_glaive_model/gale_glaive_windreaver_ancient"
+        }
+      },
+      {
+        "threshold": 5051.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "illusionist:illusionist_model/mystical_card_illusionist"
+        }
+      },
+      {
+        "threshold": 551001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/weapon1"
+        }
+      },
+      {
+        "threshold": 551002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/weapon2"
+        }
+      },
+      {
+        "threshold": 551004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:lostassets/weapon4"
+        }
+      },
+      {
+        "threshold": 551005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_sword"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stone_sword"
+    }
+  }
+}

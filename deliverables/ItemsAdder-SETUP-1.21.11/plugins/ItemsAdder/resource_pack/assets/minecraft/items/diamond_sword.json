@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1923.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sympathy:sympathy_model/spear_of_light"
+        }
+      },
+      {
+        "threshold": 2037.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "gluttony_evo:gluttony_evo_model/sin_of_gluttony_evo"
+        }
+      },
+      {
+        "threshold": 80319.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "martial_artist:martial_artist_model/sungauntlet"
+        }
+      },
+      {
+        "threshold": 80320.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "vladimir_pack:vladimir_pack/vladimir_sword"
+        }
+      },
+      {
+        "threshold": 80321.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_sword"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_sword"
+    }
+  }
+}

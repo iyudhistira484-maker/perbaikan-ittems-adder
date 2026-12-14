@@ -1,0 +1,32 @@
+{
+  "surthar.hellrider_slash": {
+    "category": "master",
+    "sounds": [
+      "surthar/surthar_sound/hellrider_slash"
+    ]
+  },
+  "surthar.hellrider_slash1": {
+    "category": "master",
+    "sounds": [
+      "surthar/surthar_sound/hellrider_slash1"
+    ]
+  },
+  "surthar.hellrider_dash": {
+    "category": "master",
+    "sounds": [
+      "surthar/surthar_sound/hellrider_dash"
+    ]
+  },
+  "surthar.hellrider_dash1": {
+    "category": "master",
+    "sounds": [
+      "surthar/surthar_sound/hellrider_dash1"
+    ]
+  },
+  "cns.dragon_arrow_hit": {
+    "category": "master",
+    "sounds": [
+      "cns/aysel/dragon_arrow_hit"
+    ]
+  }
+}

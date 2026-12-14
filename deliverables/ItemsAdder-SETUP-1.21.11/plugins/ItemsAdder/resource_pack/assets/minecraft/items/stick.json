@@ -1,0 +1,146 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/doombringer_axe_awakened"
+        }
+      },
+      {
+        "threshold": 1518.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "honor:honor_model/scythe_of_antares"
+        }
+      },
+      {
+        "threshold": 1945.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "diligence:diligence_model/angel_of_diligence"
+        }
+      },
+      {
+        "threshold": 2007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "sanguinity:sanguinity_model/bow_of_light"
+        }
+      },
+      {
+        "threshold": 2043.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "archmage:archmage_model/archmage_staff"
+        }
+      },
+      {
+        "threshold": 2045.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cleric:cleric_model/cleric_mace"
+        }
+      },
+      {
+        "threshold": 2055.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "compassion:compassion_model/star_of_light"
+        }
+      },
+      {
+        "threshold": 9011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:envy_evo_model/crossbow_of_envious_evo"
+        }
+      },
+      {
+        "threshold": 15555.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "principality:principality_model/principality"
+        }
+      },
+      {
+        "threshold": 115044.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "envy:envy_model/broken_envy"
+        }
+      },
+      {
+        "threshold": 1005036.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride4"
+        }
+      },
+      {
+        "threshold": 1005042.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride3"
+        }
+      },
+      {
+        "threshold": 1005043.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride2"
+        }
+      },
+      {
+        "threshold": 1005044.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride0"
+        }
+      },
+      {
+        "threshold": 1005045.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "pride:pride_model/pride1"
+        }
+      },
+      {
+        "threshold": 1005049.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "wrath:wrath_model/doombringer_evo"
+        }
+      },
+      {
+        "threshold": 5545454.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "knowledge:knowledge_model/arcana_codex"
+        }
+      },
+      {
+        "threshold": 77781720.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "righteousness:righteousness_model/lightbringer_radiant_seraph"
+        }
+      },
+      {
+        "threshold": 77781728.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stick"
+    }
+  }
+}

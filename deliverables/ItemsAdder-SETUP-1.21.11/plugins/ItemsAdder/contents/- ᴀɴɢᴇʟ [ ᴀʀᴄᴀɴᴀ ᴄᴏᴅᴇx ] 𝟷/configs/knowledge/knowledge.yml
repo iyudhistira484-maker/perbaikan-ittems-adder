@@ -1,0 +1,51 @@
+info:
+  namespace: knowledge
+items:
+  arcana_codex:
+    display_name: "arcana_codex"
+    permission: arcana_codex
+    resource:
+      material: STICK
+      model_id: 5545454
+      generate: false
+      model_path: knowledge_model/arcana_codex
+  angel_impact_1_a:
+    display_name: "angel_impact_1_a"
+    permission: angel_impact_1_a
+    resource:
+      material: PAPER
+      model_id: 222355
+      generate: false
+      model_path: knowledge_model/angel_impact_1_a
+  angel_impact_2_a:
+    display_name: "angel_impact_2_a"
+    permission: angel_impact_2_a
+    resource:
+      material: PAPER
+      model_id: 222455
+      generate: false
+      model_path: knowledge_model/angel_impact_2_a
+  angel_impact_3_a:
+    display_name: "angel_impact_3_a"
+    permission: angel_impact_3_a
+    resource:
+      material: PAPER
+      model_id: 222555
+      generate: false
+      model_path: knowledge_model/angel_impact_3_a
+  angel_impact_4_a:
+    display_name: "angel_impact_4_a"
+    permission: angel_impact_4_a
+    resource:
+      material: PAPER
+      model_id: 222655
+      generate: false
+      model_path: knowledge_model/angel_impact_4_a
+  angel_impact_5_a:
+    display_name: "angel_impact_5_a"
+    permission: angel_impact_5_a
+    resource:
+      material: PAPER
+      model_id: 222755
+      generate: false
+      model_path: knowledge_model/angel_impact_5_a

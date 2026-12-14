@@ -1,0 +1,43 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "dyeable": {
+          "color_when_undyed": -6265536
+        },
+        "texture": "minecraft:leather"
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "ia_armor_repair:legacy",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "ia_armor_repair:legacy_overlay",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ia_armor_repair:legacy",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "ia_armor_repair:legacy_overlay",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      }
+    ]
+  }
+}

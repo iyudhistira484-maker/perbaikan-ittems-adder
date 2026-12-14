@@ -1,0 +1,36 @@
+{
+  "samus.flamos_slash": {
+    "category": "master",
+    "sounds": [
+      "flamos:samus/doombringer_axe/flamos_slash_1",
+	  "flamos:samus/doombringer_axe/flamos_slash_2",
+	  "flamos:samus/doombringer_axe/flamos_slash"
+    ]
+  },
+  "samus.flamos_big_slash": {
+    "category": "master",
+    "sounds": [
+      "flamos:samus/doombringer_axe/flamos_big_slash_1",
+	  "flamos:samus/doombringer_axe/flamos_big_slash_2",
+	  "flamos:samus/doombringer_axe/flamos_big_slash"
+    ]
+  },
+  "samus.flamos_ult": {
+    "category": "master",
+    "sounds": [
+      "flamos:samus/doombringer_axe/flamos_ult"
+    ]
+  },
+  "samus.flamos_leap": {
+    "category": "master",
+    "sounds": [
+      "flamos:samus/doombringer_axe/flamos_leap"
+    ]
+  },
+  "samus.flamos_fire_orb": {
+    "category": "master",
+    "sounds": [
+      "flamos:samus/doombringer_axe/flamos_fire_orb"
+    ]
+  }
+}

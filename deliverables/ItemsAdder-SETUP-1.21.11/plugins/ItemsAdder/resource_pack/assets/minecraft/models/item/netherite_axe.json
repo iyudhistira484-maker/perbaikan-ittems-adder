@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/handheld","textures":{"layer0":"minecraft:item/netherite_axe"},"overrides":[{"predicate":{"custom_model_data":20332323},"model":"summoner:summoner_model/nitirintou_himejima2"},{"predicate":{"custom_model_data":20332324},"model":"item/netherite_axe"}]}

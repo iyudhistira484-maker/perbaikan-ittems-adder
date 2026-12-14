@@ -1,0 +1,15 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "item/paper"
+    },
+	"overrides": [	
+		{"predicate": {"custom_model_data":61011}, "model": "envy_evo_model/dimensional_portal_1"},
+		{"predicate": {"custom_model_data":61021}, "model": "envy_evo_model/dimensional_portal_2"},
+		{"predicate": {"custom_model_data":61031}, "model": "envy_evo_model/dimensional_portal_3"},
+		{"predicate": {"custom_model_data":61041}, "model": "envy_evo_model/dimensional_portal_4"},
+		{"predicate": {"custom_model_data":61051}, "model": "envy_evo_model/dimensional_portal_5"},
+		{"predicate": {"custom_model_data":61061}, "model": "envy_evo_model/dimensional_portal_6"},
+		{"predicate": {"custom_model_data":61071}, "model": "envy_evo_model/dimensional_portal_7"}
+    ]
+}

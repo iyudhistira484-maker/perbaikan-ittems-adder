@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "description": "ItemsAdder | ARMOR FIX | Java 1.21.11\nFour worn armor sets; weapon/Envy/world fixes retained. Missing icons remain.",
+    "min_format": [
+      75,
+      0
+    ],
+    "max_format": [
+      75,
+      0
+    ]
+  }
+}
